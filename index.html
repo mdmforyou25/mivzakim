@@ -173,6 +173,6 @@ document.addEventListener('click',e=>{
   else if(t.tagName==='MARK'){document.querySelectorAll('mark.on').forEach(m=>m.classList.remove('on'));const w=t.dataset.w;document.querySelectorAll(`mark[data-w="${w}"]`).forEach(m=>m.classList.add('on'));
     const b=document.querySelector(`[data-box="${w}"]`);if(b)b.scrollIntoView({behavior:'smooth',block:'center'})}
 });
-Promise.all([fetch('data.json').then(r=>r.json()),fetch('glossary.json').then(r=>r.json())]).then(([d,g])=>{DATA=d;GL=g;setSaved(saved());render()});
+Promise.all([fetch('data.json?v=3').then(r=>r.json()),fetch('glossary.json?v=3').then(r=>r.json())]).then(([d,g])=>{DATA=d;GL=g;setSaved(saved());render()});
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
 </script></body></html>
