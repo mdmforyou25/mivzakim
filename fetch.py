@@ -55,6 +55,12 @@ for src,url,mode in SOURCES:
         out.append({'id':'%s-%s'%(src,link.rstrip('/').rsplit('/',1)[-1]),'title':title,'text':body,'url':link,'time':tag(it,'pubDate'),'ts':ts,'src':src})
         ok+=1
     print(src,ok,'items')
-out.sort(key=lambda o:-o['ts'])
-json.dump({'items':out},open('data.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
-print('total',len(out),'withtext',sum(1 for o in out if o['text']))
+old={}
+try:
+    old={o['id']:o for o in json.load(open('data.json',encoding='utf-8')).get('items',[])}
+except Exception:
+    old={}
+for o in out: old[o['id']]=o
+items=sorted(old.values(),key=lambda o:-o.get('ts',0))[:1500]
+json.dump({'items':items},open('data.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
+print('total',len(items),'withtext',sum(1 for o in items if o['text']))
