@@ -72,7 +72,7 @@ summary{cursor:pointer;display:flex;justify-content:space-between;gap:10px}
 <footer>مبزقيم · مجاني ومن غير إعلانات · الكلمات المحفوظة بتفضل على موبايلك بس</footer>
 <script>
 const REPO="mdmforyou25/mivzakim";
-const SRC={'ynet':'واي نت','walla':'واللا','maariv':'معاريف'};
+const SRC={'ynet':'ynet','walla':'וואלה','maariv':'מעריב'};
 const $=s=>document.querySelector(s);
 let DATA,GL;
 const curSrc=()=>{const m=location.hash.match(/^#\/i\/(.+)$/);if(!m)return null;const id=decodeURIComponent(m[1]);const it=DATA.items.find(i=>i.id===id);return it?{id,title:it.title}:null};
