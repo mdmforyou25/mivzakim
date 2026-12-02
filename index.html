@@ -6,125 +6,173 @@
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon.svg">
 <style>
-:root{--bg:#f4f1ea;--card:#fff;--ink:#1d2433;--mut:#6b7280;--navy:#14213d;--hl:#fde68a;--acc:#2a6f97}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.6}
-header{background:var(--navy);color:#fff;padding:14px 16px;position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px}
-header h1{font-size:1.15rem;margin:0;flex:1}
-header button{background:#ffffff22;color:#fff;border:0;border-radius:8px;padding:6px 12px;font-size:.9rem}
-main{max-width:760px;margin:0 auto;padding:12px}
-.card{background:var(--card);border-radius:14px;padding:16px;margin:12px 0;box-shadow:0 1px 4px #0001}
-.meta{color:var(--mut);font-size:.8rem}
-.he{direction:rtl;font-family:"Segoe UI","Arial Hebrew",Arial,sans-serif}
-h2.he{font-size:1.25rem;margin:.2rem 0 .5rem}
-p.he{font-size:1.1rem;margin:.3rem 0 .8rem}
-mark{background:var(--hl);border-radius:4px;padding:0 2px;cursor:pointer;color:inherit}
+:root{--bg1:#f6f2e9;--bg2:#e9eef5;--card:#fff;--ink:#1d2433;--mut:#6b7280;--navy:#14213d;--navy2:#1d3160;--hl:#fde68a;--acc:#2a6f97;--gold:#e3a008}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.6;min-height:100vh;
+background:linear-gradient(160deg,var(--bg1) 0%,var(--bg2) 55%,#dfe7f3 100%);background-attachment:fixed}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;
+background-image:radial-gradient(#14213d11 1px,transparent 1px);background-size:22px 22px}
+header{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;padding:14px 16px 12px;display:flex;align-items:center;gap:12px;box-shadow:0 2px 10px #0003}
+header .logo{width:44px;height:44px;flex:none;filter:drop-shadow(0 2px 3px #0005)}
+header h1{font-size:1.2rem;margin:0;line-height:1.2}
+header .sub{font-size:.75rem;opacity:.85;margin-top:2px}
+nav.tabs{display:flex;gap:8px;max-width:760px;margin:14px auto 0;padding:0 12px}
+nav.tabs button{flex:1;border:0;border-radius:999px;padding:10px;font-size:1rem;font-weight:600;cursor:pointer;
+background:#ffffffaa;color:var(--navy);transition:all .25s ease;border:1px solid #d7dcea}
+nav.tabs button.on{background:var(--navy);color:#fff;box-shadow:0 3px 8px #14213d44}
+main{max-width:760px;margin:0 auto;padding:10px 12px 30px;position:relative}
+.view{animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.card{background:var(--card);border-radius:16px;padding:16px;margin:12px 0;box-shadow:0 2px 8px #0001,0 1px 2px #0001;border:1px solid #e8e4da;transition:transform .2s ease,box-shadow .2s ease}
+a.card{display:block;text-decoration:none;color:inherit;padding:12px 16px}
+a.card:active{transform:scale(.985)}
+.meta{color:var(--mut);font-size:.8rem;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.chip{display:inline-block;border-radius:999px;padding:1px 10px;font-size:.72rem;font-weight:700;color:#fff}
+.chip.ynet{background:#c81e1e}
+.chip.walla{background:#0057b8}
+.chip.maariv{background:#0e9f6e}
+.chip.cnt{background:#fff3c4;color:#92400e;border:1px solid #f0d96b}
+.he{direction:rtl;font-family:"Segoe UI","Arial Hebrew","Noto Sans Hebrew",Arial,sans-serif}
+h2.he{font-size:1.25rem;margin:.4rem 0 .5rem;line-height:1.5}
+p.he{font-size:1.12rem;margin:.3rem 0 .8rem}
+mark{background:var(--hl);border-radius:4px;padding:0 2px;cursor:pointer;transition:background .2s}
 mark.on{outline:2px solid var(--acc)}
+.tap{cursor:pointer;border-bottom:1px dotted #c9c2ae}
 .words{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}
-.w{background:#fffbe6;border:1px solid #f0d96b;border-radius:12px;padding:10px 12px;display:block;font-size:.9rem}
+.w{background:#fffbe6;border:1px solid #f0d96b;border-radius:12px;padding:10px 12px;font-size:.9rem;box-shadow:0 1px 3px #00000008}
 .w.ex{grid-column:1/-1}
-.w b.h{font-size:1.25rem;display:inline-block;text-align:right}
-.w .tag{background:#fde68a;color:#78350f;border-radius:6px;font-size:.7rem;padding:1px 6px;margin-inline-start:6px}
-.w .ar{font-size:1.05rem;margin-top:2px}.w .en{color:#374151;direction:ltr;text-align:right}
-.w .parts{margin-top:6px;padding-top:6px;border-top:1px dashed #e5d28a;font-size:.85rem}
-.w .meta2{margin-top:6px;font-size:.75rem;color:var(--mut)}
-.w .k{color:var(--mut)}
-.w button{margin-top:8px;padding:3px 12px;font-size:.8rem}
-.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
-.btn{border:1px solid #d1d5db;background:#fff;border-radius:999px;padding:6px 14px;font-size:.88rem;color:var(--ink);text-decoration:none;cursor:pointer}
-.btn.p{background:var(--navy);color:#fff;border-color:var(--navy)}
-.hint{color:var(--mut);font-size:.85rem}
-#saved{display:none}
+.w b.h{font-size:1.25rem;text-align:right}
+.w .tag{background:#92400e;color:#fff;border-radius:999px;font-size:.65rem;padding:1px 8px;margin-inline-start:6px;vertical-align:middle}
+.w .ar{font-size:1.05rem;margin-top:2px;font-weight:600}
+.w .en{color:#374151;direction:ltr;text-align:right;font-size:.85rem}
+.w .parts{font-size:.8rem;color:#555;margin-top:4px;border-top:1px dashed #e5d78a;padding-top:4px}
+.w .k{color:#92400e;font-size:.75rem}
+.meta2{font-size:.78rem;color:var(--mut);margin-top:4px}
+.row{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.btn{border:1px solid #d1d5db;background:#fff;border-radius:999px;padding:7px 16px;font-size:.88rem;color:var(--ink);text-decoration:none;cursor:pointer;transition:all .2s}
+.btn:active{transform:scale(.96)}
+.btn.p{background:var(--acc);color:#fff;border-color:var(--acc)}
+.hint{color:var(--mut);font-size:.9rem}
 footer{text-align:center;color:var(--mut);font-size:.8rem;padding:20px}
+#q{width:100%;padding:11px;border:1px solid #d1d5db;border-radius:12px;font-size:1rem;background:#ffffffdd}
+.fixform{margin-top:6px;border-top:1px dashed #e5d78a;padding-top:6px}
+.fixform input{width:100%;padding:8px;border:1px solid #d1d5db;border-radius:8px;font-size:.9rem;margin-top:4px}
+details{border-bottom:1px solid #eee;padding:8px 0}
+summary{cursor:pointer;display:flex;justify-content:space-between;gap:10px}
 </style></head><body>
-<header><h1>📰 מבזקים + كلمات</h1><button id="tab">كلماتي (<span id="n">0</span>)</button></header>
+<header>
+<svg class="logo" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="44" height="44" rx="11" fill="#e3a008"/><rect x="6" y="30" width="36" height="8" rx="4" fill="#fde68a"/><text x="24" y="25" font-size="24" font-weight="700" text-anchor="middle" fill="#14213d" font-family="Arial">מ</text><circle cx="37" cy="12" r="4" fill="#fde68a"/></svg>
+<div><h1>מבזקים + كلمات</h1><div class="sub">مبزقيم: أخبار عبرية والكلمات الصعبة مترجمة · ynet · וואלה · מעריב</div></div>
+</header>
+<nav class="tabs"><button id="tabNews" class="on">📰 الأخبار</button><button id="tabSaved">📖 كلماتي (<span id="n">0</span>)</button></nav>
 <main>
-<div id="feed"></div>
-<div id="saved"></div>
-<footer>الأخبار من ynet (رابط المصدر تحت كل מבזק). مجاني، من غير إعلانات. المعاني بتتزود مع الوقت.</footer>
+<div id="feed" class="view"></div>
+<div id="saved" class="view" style="display:none"></div>
 </main>
+<footer>مبزقيم · مجاني ومن غير إعلانات · الكلمات المحفوظة بتفضل على موبايلك بس</footer>
 <script>
-const REPO="mdmforyou25/mivzakim"; // اسم المستودع على GitHub هيتحط هنا: "user/repo"
+const REPO="mdmforyou25/mivzakim";
+const SRC={'ynet':'واي نت','walla':'واللا','maariv':'معاريف'};
 const $=s=>document.querySelector(s);
 let DATA,GL;
 const curSrc=()=>{const m=location.hash.match(/^#\/i\/(.+)$/);if(!m)return null;const id=decodeURIComponent(m[1]);const it=DATA.items.find(i=>i.id===id);return it?{id,title:it.title}:null};
 const saved=()=>JSON.parse(localStorage.getItem('saved')||'{}');
 const setSaved=o=>{localStorage.setItem('saved',JSON.stringify(o));$('#n').textContent=Object.keys(o).length};
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fix=()=>JSON.parse(localStorage.getItem('fix')||'{}');
+const setFix=o=>localStorage.setItem('fix',JSON.stringify(o));
+const ALL=()=>Object.assign({},GL,fix());
 const PRE=['','ה','ו','ב','ל','מ','ש','כ','וה','וב','ול','מה','שה','לה','בה','כש'];
-function lookup(tok){for(const p of PRE){if(p&&!tok.startsWith(p))continue;const b=tok.slice(p.length);if(b.length>=2&&GL[b])return b}return null}
+function lookup(tok){const A=ALL();for(const p of PRE){if(p&&!tok.startsWith(p))continue;const b=tok.slice(p.length);if(b.length>=2&&A[b])return b}return null}
 function annotate(text){
   const found=[];let html='';
-  const phrases=Object.keys(GL).filter(k=>k.includes(' '));
+  const phrases=Object.keys(ALL()).filter(k=>k.includes(' '));
   const re=/[\u0590-\u05ff'"׳״]+|[^\u0590-\u05ff]+/g;
-  const parts=text.match(re)||[];
-  const joined=text;
-  // phrases first via placeholder
-  let t=joined;const ph={};let i=0;
+  let t=text;const ph={};let i=0;
   for(const p of phrases){const k=p.split(' ');const rx=new RegExp('(?<![\\u0590-\\u05ff])[והבלמשכ]{0,2}'+k.join('\\s+'));if(rx.test(t)){t=t.replace(rx,m=>{const id='\u0001'+(i++)+'\u0002';ph[id]=[m,p];return id});}}
   const toks=t.match(/\u0001\d+\u0002|[\u0590-\u05ff]+|[^\u0590-\u05ff\u0001]+/g)||[];
   for(const tk of toks){
     if(ph[tk]){found.push(ph[tk][1]);html+=`<mark data-w="${esc(ph[tk][1])}">${esc(ph[tk][0])}</mark>`;continue}
-    if(/^[\u0590-\u05ff]+$/.test(tk)){const k=lookup(tk);if(k){if(!found.includes(k))found.push(k);html+=`<mark data-w="${esc(k)}">${esc(tk)}</mark>`;continue}}
+    if(/^[\u0590-\u05ff]+$/.test(tk)){const k=lookup(tk);if(k){if(!found.includes(k))found.push(k);html+=`<mark data-w="${esc(k)}">${esc(tk)}</mark>`;continue}html+=`<span class="tap" data-raw="${esc(tk)}">${esc(tk)}</span>`;continue}
     html+=esc(tk);
   }
   return {html,found};
 }
 function when(s){try{return new Date(s).toLocaleString('ar-EG',{dateStyle:'medium',timeStyle:'short'})}catch(e){return s}}
-function wordBox(k,sv){const g=GL[k];
+function chip(it){return `<span class="chip ${esc(it.src||'')}">${SRC[it.src]||esc(it.src||'')}</span>`}
+function wordBox(k,sv){const g=ALL()[k];const mine=fix()[k]?' <span class="chip cnt">تصحيحك</span>':'';
  const meta=[g.root?`<span class="k">الجذر</span> <span class="he">${g.root}</span>`:'',g.inf?`<span class="k">المصدر</span> <span class="he">${g.inf}</span>`:''].filter(Boolean).join(' · ');
- return `<div class="w${g.expr?' ex':''}" data-box="${esc(k)}"><b class="h he">${esc(k)}</b>${g.expr?'<span class="tag">ביטוי</span>':''}
+ return `<div class="w${g.expr?' ex':''}" data-box="${esc(k)}"><b class="h he">${esc(k)}</b>${g.expr?'<span class="tag">ביטוי</span>':''}${mine}
 <div class="ar">${g.ar}</div><div class="en">${g.en}</div>
 ${g.parts?`<div class="parts"><span class="k">كل كلمة لوحدها</span>${g.parts.map(p=>`<div><b class="he">${p[0]}</b> = ${p[1]} · ${p[2]}</div>`).join('')}</div>`:''}
 ${meta?`<div class="meta2">${meta}</div>`:''}
-<button class="btn" data-save="${esc(k)}">${sv[k]?'✓ محفوظة':'احفظ الكلمة'}</button></div>`}
+<div class="row"><button class="btn" data-save="${esc(k)}">${sv[k]?'✓ محفوظة':'احفظ الكلمة'}</button><button class="btn" data-edit="${esc(k)}">صحّح / ضيف ترجمة</button></div>
+<div class="fixform" data-form="${esc(k)}" style="display:none"><input data-f-ar placeholder="المعنى بالعربي" value="${esc(g.ar||'')}"><input data-f-en placeholder="English" value="${esc(g.en||'')}"><div class="meta2">التصحيح بيتحفظ على موبايلك فورا · "ابعت للموقع" بيفتح بلاغ على GitHub عشان التصحيح يوصل لكل الناس بعد المراجعة</div><div class="row"><button class="btn" data-fix-save="${esc(k)}">احفظ عندي</button><button class="btn" data-fix-send="${esc(k)}">ابعت للموقع</button></div></div></div>`}
 function card(it,ix,sv){
+  const at=annotate(it.title||'');
   const a=annotate(it.text||'');
-  return `<article class="card" id="c${ix}"><a class="btn" href="#/" style="display:inline-block;margin-bottom:8px">← رجوع للعناوين</a><div class="meta">${when(it.time)} · ynet</div>
-<h2 class="he">${esc(it.title)}</h2>
+  const found=[...at.found];for(const k of a.found)if(!found.includes(k))found.push(k);
+  return `<article class="card" id="c${ix}"><a class="btn" href="#/" style="display:inline-block;margin-bottom:8px">← رجوع للعناوين</a>
+<div class="meta">${chip(it)}<span>${when(it.time)}</span></div>
+<h2 class="he">${at.html}</h2>
 <p class="he">${a.html}</p>
-${a.found.length?`<div class="words">${a.found.map(k=>wordBox(k,sv)).join('')}</div>`:'<div class="hint">مفيش كلمات صعبة معلّمة هنا لسه.</div>'}
+${found.length?`<div class="words">${found.map(k=>wordBox(k,sv)).join('')}</div>`:'<div class="hint">مفيش كلمات صعبة معلّمة هنا لسه.</div>'}
 <div class="row"><a class="btn p" href="${it.url}" target="_blank" rel="noopener">المصدر</a>
 <button class="btn" data-save-all="${ix}">احفظ الكلمات</button>
-<button class="btn" data-rep="${ix}">بلّغ عن غلط</button></div></article>`}
+<button class="btn" data-rep="${ix}">بلّغ عن غلط</button></div>
+<details id="addw" style="margin-top:10px"><summary style="cursor:pointer">➕ ضيف كلمة من عندك (أو دوس على أي كلمة في الخبر)</summary><div class="fixform" style="display:block"><input data-nw-h class="he" placeholder="המילה بالعبري"><input data-nw-a placeholder="المعنى بالعربي"><input data-nw-e placeholder="English"><div class="row"><button class="btn" data-add-word="${ix}">ضيفها</button></div></div></details></article>`}
 function render(){
   const sv=saved();$('#n').textContent=Object.keys(sv).length;
   const m=location.hash.match(/^#\/i\/(.+)$/);
   const ix=m?DATA.items.findIndex(i=>i.id===decodeURIComponent(m[1])):-1;
   if(ix>=0){$('#feed').innerHTML=card(DATA.items[ix],ix,sv);window.scrollTo(0,0);return}
-  $('#feed').innerHTML=DATA.items.map(it=>{const n=annotate(it.text||'').found.length;
-    return `<a class="card he" href="#/i/${encodeURIComponent(it.id)}" style="display:block;text-decoration:none;color:inherit;padding:12px 16px"><div class="meta">${when(it.time)}${n?` · ${n} كلمات`:''}</div><div style="font-size:1.1rem;font-weight:600">${esc(it.title)}</div></a>`}).join('');
+  $('#feed').innerHTML=DATA.items.map(it=>{const n=annotate(it.title+' '+(it.text||'')).found.length;
+    return `<a class="card he" href="#/i/${encodeURIComponent(it.id)}"><div class="meta">${chip(it)}<span>${when(it.time)}</span>${n?`<span class="chip cnt">${n} كلمة</span>`:''}</div><div style="font-size:1.08rem;font-weight:600;margin-top:4px">${esc(it.title)}</div></a>`}).join('');
 }
-window.addEventListener('hashchange',()=>{if(DATA){$('#saved').style.display='none';$('#feed').style.display='block';render()}});
-function box(k,g,btn){const meta=[g.root?`<span class="k">الجذر</span> <span class="he">${g.root}</span>`:'',g.inf?`<span class="k">المصدر</span> <span class="he">${g.inf}</span>`:''].filter(Boolean).join(' · ');
+window.addEventListener('hashchange',()=>{if(DATA){showTab('news');render()}});
+function box(k,g){const meta=[g.root?`<span class="k">الجذر</span> <span class="he">${g.root}</span>`:'',g.inf?`<span class="k">المصدر</span> <span class="he">${g.inf}</span>`:''].filter(Boolean).join(' · ');
  return `<div class="w${g.expr?' ex':''}" style="margin-top:6px"><div class="ar">${g.ar}</div><div class="en">${g.en}</div>
 ${g.parts?`<div class="parts"><span class="k">كل كلمة لوحدها</span>${g.parts.map(p=>`<div><b class="he">${p[0]}</b> = ${p[1]} · ${p[2]}</div>`).join('')}</div>`:''}
-${meta?`<div class="meta2">${meta}</div>`:''}
-${g.src?`<div class="meta2">من המבזק: <a href="#/i/${encodeURIComponent(g.src.id)}" class="he">${esc(g.src.title)}</a></div>`:''}
-<button class="btn" data-del="${esc(k)}">احذف من كلماتي</button></div>`}
+${meta?`<div class="meta2">${meta}</div>`:''}</div>`}
 function renderSaved(){
-  const sv=saved();const q=($('#q')?$('#q').value:'').trim().toLowerCase();
-  const ks=Object.keys(sv).sort((a,b)=>a.localeCompare(b,'he'));
-  const list=ks.filter(k=>!q||(k+' '+sv[k].ar+' '+sv[k].en).toLowerCase().includes(q));
-  $('#saved').innerHTML=`<div class="card"><h2 style="margin:0 0 8px">كلماتي (${ks.length})</h2>
-<input id="q" type="search" placeholder="ابحث بالعبري أو العربي أو English" value="${esc(q)}" style="width:100%;padding:10px;border:1px solid #d1d5db;border-radius:10px;font-size:1rem">
-<div id="sl">${list.length?list.map(k=>`<details style="border-bottom:1px solid #eee;padding:8px 0"><summary style="cursor:pointer;display:flex;justify-content:space-between;gap:10px"><b class="he" style="font-size:1.15rem">${esc(k)}${sv[k].expr?' <small style="color:#92400e;font-weight:400">ביטוי</small>':''}</b><span>${sv[k].ar}</span></summary>${box(k,sv[k])}</details>`).join(''):'<div class="hint" style="margin-top:10px">'+(ks.length?'مفيش نتيجة.':'لسه محفظتش كلمات.')+'</div>'}</div>
-${ks.length?'<div class="row"><button class="btn" id="copy">انسخ القائمة</button><button class="btn" id="clr">امسح الكل</button></div>':''}</div>`;
-  if(q){const i=$('#q');i.focus();i.setSelectionRange(q.length,q.length)}
+  const sv=saved();const ks=Object.keys(sv).sort((a,b)=>a.localeCompare(b,'he'));
+  const q=($('#q')||{}).value||'';
+  const list=ks.filter(k=>!q||k.includes(q)||(sv[k].ar||'').includes(q)||(sv[k].en||'').toLowerCase().includes(q.toLowerCase()));
+  $('#saved').innerHTML=`<div class="card"><h2 style="margin-top:0">📖 كلماتي (${ks.length})</h2>
+<input id="q" type="search" placeholder="ابحث بالعبري أو العربي أو English" value="${esc(q)}">
+<div id="sl">${list.length?list.map(k=>`<details><summary><b class="he" style="font-size:1.15rem">${esc(k)}${sv[k].expr?' <small style="color:#92400e;font-weight:400">ביטוי</small>':''}</b><span>${sv[k].ar}</span></summary>${box(k,sv[k])}${sv[k].src?`<div class="meta2">من المبزق: <a href="#/i/${encodeURIComponent(sv[k].src.id)}" class="he">${esc(sv[k].src.title)}</a></div>`:''}<div class="row"><button class="btn" data-del="${esc(k)}">امسح</button></div></details>`).join(''):'<div class="hint" style="margin-top:10px">'+(ks.length?'مفيش نتيجة.':'لسه محفظتش كلمات. افتح خبر ودوس "احفظ الكلمة".')+'</div>'}</div>
+${ks.length?'<div class="row"><button class="btn" id="copy">انسخ القائمة</button><button class="btn" id="clr">امسح الكل</button></div>':''}<div class="row" style="margin-top:8px"><button class="btn" id="exp">صدّر نسخة احتياطية</button><button class="btn" id="imp">استرجع نسخة</button><input id="impf" type="file" accept="application/json" style="display:none"></div></div>`;
+}
+function showTab(t){
+  const s=t==='saved';
+  $('#saved').style.display=s?'block':'none';$('#feed').style.display=s?'none':'block';
+  $('#tabNews').classList.toggle('on',!s);$('#tabSaved').classList.toggle('on',s);
+  if(s)renderSaved();
 }
 document.addEventListener('input',e=>{if(e.target.id==='q')renderSaved()});
 document.addEventListener('click',e=>{
-  const t=e.target;let sv=saved();
+  const t=e.target.closest('[data-save],[data-save-all],[data-rep],[data-del],[data-edit],[data-fix-save],[data-fix-send],[data-add-word],#copy,#clr,#tabNews,#tabSaved,#exp,#imp,mark,.tap');if(!t)return;
+  const sv=saved();
   if(t.dataset.save){const k=t.dataset.save;if(sv[k])delete sv[k];else sv[k]=Object.assign({},GL[k],{src:curSrc()});setSaved(sv);t.textContent=sv[k]?'✓ محفوظة':'احفظ الكلمة';}
-  else if(t.dataset.del){delete sv[t.dataset.del];setSaved(sv);renderSaved()}
   else if(t.dataset.saveAll!==undefined){const c=$('#c'+t.dataset.saveAll);c.querySelectorAll('[data-box]').forEach(b=>{sv[b.dataset.box]=Object.assign({},GL[b.dataset.box],{src:curSrc()})});setSaved(sv);c.querySelectorAll('[data-save]').forEach(b=>b.textContent='✓ محفوظة');t.textContent='اتحفظت ✓'}
+  else if(t.dataset.del){const k=t.dataset.del;if(sv[k]){delete sv[k];setSaved(sv);renderSaved()}}
+  else if(t.dataset.edit){const f=document.querySelector(`[data-form="${t.dataset.edit}"]`);if(f)f.style.display=f.style.display==='none'?'block':'none'}
+  else if(t.dataset.fixSave){const f=t.closest('.fixform');const k=t.dataset.fixSave;const ar=f.querySelector('[data-f-ar]').value.trim();const en=f.querySelector('[data-f-en]').value.trim();const F=fix();F[k]=Object.assign({},ALL()[k],{ar,en,mine:1});setFix(F);render();}
+  else if(t.dataset.fixSend){const f=t.closest('.fixform');const k=t.dataset.fixSend;const ar=f.querySelector('[data-f-ar]').value.trim();const en=f.querySelector('[data-f-en]').value.trim();const g=ALL()[k];const txt='الكلمة: '+k+'\nالترجمة الحالية: '+(g.ar||'')+' / '+(g.en||'')+'\nالمقترحة: '+ar+' / '+en;
+    if(REPO)window.open(`https://github.com/${REPO}/issues/new?title=${encodeURIComponent('تصحيح ترجمة: '+k)}&body=${encodeURIComponent(txt)}`)}
+  else if(t.dataset.addWord!==undefined){const c=t.closest('article');const h=c.querySelector('[data-nw-h]').value.trim();const ar=c.querySelector('[data-nw-a]').value.trim();const en=c.querySelector('[data-nw-e]').value.trim();if(/^[\u0590-\u05ff'"׳״\s-]{2,}$/.test(h)&&ar){const F=fix();F[h]={ar,en,root:'',inf:'',mine:1};setFix(F);render();}}
   else if(t.dataset.rep!==undefined){const it=DATA.items[t.dataset.rep];const txt='غلط في: '+it.url;
-    if(REPO)window.open(`https://github.com/${REPO}/issues/new?title=${encodeURIComponent('بلاغ غلط')}&body=${encodeURIComponent(txt+'\n\nالغلط: ')}`);
-    else{navigator.clipboard&&navigator.clipboard.writeText(txt);alert('الزرار هيشتغل بعد ربط GitHub. رابط الخبر اتنسخ.')}}
-  else if(t.tagName==='MARK'){const b=t.closest('article').querySelector(`[data-box="${CSS.escape(t.dataset.w)}"]`);if(b){b.scrollIntoView({block:'center',behavior:'smooth'});b.style.background='#fef9c3';setTimeout(()=>b.style.background='',1200)}}
-  else if(t.id==='tab'){const s=$('#saved'),f=$('#feed');const show=s.style.display!=='block';s.style.display=show?'block':'none';f.style.display=show?'none':'block';if(show)renderSaved();t.firstChild.textContent=show?'الأخبار ':'كلماتي ('}
+    if(REPO)window.open(`https://github.com/${REPO}/issues/new?title=${encodeURIComponent('بلاغ غلط')}&body=${encodeURIComponent(txt+'\n\nالغلط: ')}`)}
+  else if(t.id==='tabNews'){location.hash='#/';showTab('news');render()}
+  else if(t.id==='tabSaved'){showTab('saved')}
   else if(t.id==='copy'){navigator.clipboard.writeText(Object.entries(saved()).map(([k,g])=>`${k} - ${g.ar} - ${g.en}`).join('\n'));t.textContent='اتنسخت ✓'}
-  else if(t.id==='clr'){if(confirm('تمسح كل الكلمات؟')){setSaved({});renderSaved()}}
+  else if(t.id==='clr'){if(confirm('تمسح كل الكلمات المحفوظة؟')){setSaved({});renderSaved()}}
+  else if(t.classList.contains('tap')){const d=document.getElementById('addw');if(d){d.open=true;const i=d.querySelector('[data-nw-h]');if(i)i.value=t.dataset.raw;d.scrollIntoView({behavior:'smooth',block:'center'});}}
+  else if(t.id==='exp'){const data=JSON.stringify({saved:saved(),fix:fix()},null,1);const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'application/json'}));a.download='mivzak-backup.json';a.click();}
+  else if(t.id==='imp'){const inp=document.getElementById('impf');if(inp)inp.click();}
+  else if(t.tagName==='MARK'){document.querySelectorAll('mark.on').forEach(m=>m.classList.remove('on'));const w=t.dataset.w;document.querySelectorAll(`mark[data-w="${w}"]`).forEach(m=>m.classList.add('on'));
+    const b=document.querySelector(`[data-box="${w}"]`);if(b)b.scrollIntoView({behavior:'smooth',block:'center'})}
 });
-Promise.all([fetch('data.json').then(r=>r.json()),fetch('glossary.json').then(r=>r.json())]).then(([d,g])=>{DATA=d;GL=g;render()}).catch(()=>{$('#feed').innerHTML='<div class="card">مش قادر أحمّل الأخبار. افتح الموقع من رابطه مش من الملف مباشرة.</div>'});
-if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+Promise.all([fetch('data.json').then(r=>r.json()),fetch('glossary.json').then(r=>r.json())]).then(([d,g])=>{DATA=d;GL=g;setSaved(saved());render()});
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
 </script></body></html>
