@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#14213d">
+<title>מבזקים + كلمات</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg">
+<style>
+:root{--bg:#f4f1ea;--card:#fff;--ink:#1d2433;--mut:#6b7280;--navy:#14213d;--hl:#fde68a;--acc:#2a6f97}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.6}
+header{background:var(--navy);color:#fff;padding:14px 16px;position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px}
+header h1{font-size:1.15rem;margin:0;flex:1}
+header button{background:#ffffff22;color:#fff;border:0;border-radius:8px;padding:6px 12px;font-size:.9rem}
+main{max-width:760px;margin:0 auto;padding:12px}
+.card{background:var(--card);border-radius:14px;padding:16px;margin:12px 0;box-shadow:0 1px 4px #0001}
+.meta{color:var(--mut);font-size:.8rem}
+.he{direction:rtl;font-family:"Segoe UI","Arial Hebrew",Arial,sans-serif}
+h2.he{font-size:1.25rem;margin:.2rem 0 .5rem}
+p.he{font-size:1.1rem;margin:.3rem 0 .8rem}
+mark{background:var(--hl);border-radius:4px;padding:0 2px;cursor:pointer;color:inherit}
+mark.on{outline:2px solid var(--acc)}
+.words{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}
+.w{background:#fffbe6;border:1px solid #f0d96b;border-radius:12px;padding:10px 12px;display:block;font-size:.9rem}
+.w.ex{grid-column:1/-1}
+.w b.h{font-size:1.25rem;display:inline-block;text-align:right}
+.w .tag{background:#fde68a;color:#78350f;border-radius:6px;font-size:.7rem;padding:1px 6px;margin-inline-start:6px}
+.w .ar{font-size:1.05rem;margin-top:2px}.w .en{color:#374151;direction:ltr;text-align:right}
+.w .parts{margin-top:6px;padding-top:6px;border-top:1px dashed #e5d28a;font-size:.85rem}
+.w .meta2{margin-top:6px;font-size:.75rem;color:var(--mut)}
+.w .k{color:var(--mut)}
+.w button{margin-top:8px;padding:3px 12px;font-size:.8rem}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.btn{border:1px solid #d1d5db;background:#fff;border-radius:999px;padding:6px 14px;font-size:.88rem;color:var(--ink);text-decoration:none;cursor:pointer}
+.btn.p{background:var(--navy);color:#fff;border-color:var(--navy)}
+.hint{color:var(--mut);font-size:.85rem}
+#saved{display:none}
+footer{text-align:center;color:var(--mut);font-size:.8rem;padding:20px}
+</style></head><body>
+<header><h1>📰 מבזקים + كلمات</h1><button id="tab">كلماتي (<span id="n">0</span>)</button></header>
+<main>
+<div id="feed"></div>
+<div id="saved"></div>
+<footer>الأخبار من ynet (رابط المصدر تحت كل מבזק). مجاني، من غير إعلانات. المعاني بتتزود مع الوقت.</footer>
+</main>
+<script>
+const REPO=""; // اسم المستودع على GitHub هيتحط هنا: "user/repo"
+const $=s=>document.querySelector(s);
+let DATA,GL;
+const curSrc=()=>{const m=location.hash.match(/^#\/i\/(.+)$/);if(!m)return null;const id=decodeURIComponent(m[1]);const it=DATA.items.find(i=>i.id===id);return it?{id,title:it.title}:null};
+const saved=()=>JSON.parse(localStorage.getItem('saved')||'{}');
+const setSaved=o=>{localStorage.setItem('saved',JSON.stringify(o));$('#n').textContent=Object.keys(o).length};
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const PRE=['','ה','ו','ב','ל','מ','ש','כ','וה','וב','ול','מה','שה','לה','בה','כש'];
+function lookup(tok){for(const p of PRE){if(p&&!tok.startsWith(p))continue;const b=tok.slice(p.length);if(b.length>=2&&GL[b])return b}return null}
+function annotate(text){
+  const found=[];let html='';
+  const phrases=Object.keys(GL).filter(k=>k.includes(' '));
+  const re=/[\u0590-\u05ff'"׳״]+|[^\u0590-\u05ff]+/g;
+  const parts=text.match(re)||[];
+  const joined=text;
+  // phrases first via placeholder
+  let t=joined;const ph={};let i=0;
+  for(const p of phrases){const k=p.split(' ');const rx=new RegExp('(?<![\\u0590-\\u05ff])[והבלמשכ]{0,2}'+k.join('\\s+'));if(rx.test(t)){t=t.replace(rx,m=>{const id='\u0001'+(i++)+'\u0002';ph[id]=[m,p];return id});}}
+  const toks=t.match(/\u0001\d+\u0002|[\u0590-\u05ff]+|[^\u0590-\u05ff\u0001]+/g)||[];
+  for(const tk of toks){
+    if(ph[tk]){found.push(ph[tk][1]);html+=`<mark data-w="${esc(ph[tk][1])}">${esc(ph[tk][0])}</mark>`;continue}
+    if(/^[\u0590-\u05ff]+$/.test(tk)){const k=lookup(tk);if(k){if(!found.includes(k))found.push(k);html+=`<mark data-w="${esc(k)}">${esc(tk)}</mark>`;continue}}
+    html+=esc(tk);
+  }
+  return {html,found};
+}
+function when(s){try{return new Date(s).toLocaleString('ar-EG',{dateStyle:'medium',timeStyle:'short'})}catch(e){return s}}
+function wordBox(k,sv){const g=GL[k];
+ const meta=[g.root?`<span class="k">الجذر</span> <span class="he">${g.root}</span>`:'',g.inf?`<span class="k">المصدر</span> <span class="he">${g.inf}</span>`:''].filter(Boolean).join(' · ');
+ return `<div class="w${g.expr?' ex':''}" data-box="${esc(k)}"><b class="h he">${esc(k)}</b>${g.expr?'<span class="tag">ביטוי</span>':''}
+<div class="ar">${g.ar}</div><div class="en">${g.en}</div>
+${g.parts?`<div class="parts"><span class="k">كل كلمة لوحدها</span>${g.parts.map(p=>`<div><b class="he">${p[0]}</b> = ${p[1]} · ${p[2]}</div>`).join('')}</div>`:''}
+${meta?`<div class="meta2">${meta}</div>`:''}
+<button class="btn" data-save="${esc(k)}">${sv[k]?'✓ محفوظة':'احفظ الكلمة'}</button></div>`}
+function card(it,ix,sv){
+  const a=annotate(it.text||'');
+  return `<article class="card" id="c${ix}"><a class="btn" href="#/" style="display:inline-block;margin-bottom:8px">← رجوع للعناوين</a><div class="meta">${when(it.time)} · ynet</div>
+<h2 class="he">${esc(it.title)}</h2>
+<p class="he">${a.html}</p>
+${a.found.length?`<div class="words">${a.found.map(k=>wordBox(k,sv)).join('')}</div>`:'<div class="hint">مفيش كلمات صعبة معلّمة هنا لسه.</div>'}
+<div class="row"><a class="btn p" href="${it.url}" target="_blank" rel="noopener">المصدر</a>
+<button class="btn" data-save-all="${ix}">احفظ الكلمات</button>
+<button class="btn" data-rep="${ix}">بلّغ عن غلط</button></div></article>`}
+function render(){
+  const sv=saved();$('#n').textContent=Object.keys(sv).length;
+  const m=location.hash.match(/^#\/i\/(.+)$/);
+  const ix=m?DATA.items.findIndex(i=>i.id===decodeURIComponent(m[1])):-1;
+  if(ix>=0){$('#feed').innerHTML=card(DATA.items[ix],ix,sv);window.scrollTo(0,0);return}
+  $('#feed').innerHTML=DATA.items.map(it=>{const n=annotate(it.text||'').found.length;
+    return `<a class="card he" href="#/i/${encodeURIComponent(it.id)}" style="display:block;text-decoration:none;color:inherit;padding:12px 16px"><div class="meta">${when(it.time)}${n?` · ${n} كلمات`:''}</div><div style="font-size:1.1rem;font-weight:600">${esc(it.title)}</div></a>`}).join('');
+}
+window.addEventListener('hashchange',()=>{if(DATA){$('#saved').style.display='none';$('#feed').style.display='block';render()}});
+function box(k,g,btn){const meta=[g.root?`<span class="k">الجذر</span> <span class="he">${g.root}</span>`:'',g.inf?`<span class="k">المصدر</span> <span class="he">${g.inf}</span>`:''].filter(Boolean).join(' · ');
+ return `<div class="w${g.expr?' ex':''}" style="margin-top:6px"><div class="ar">${g.ar}</div><div class="en">${g.en}</div>
+${g.parts?`<div class="parts"><span class="k">كل كلمة لوحدها</span>${g.parts.map(p=>`<div><b class="he">${p[0]}</b> = ${p[1]} · ${p[2]}</div>`).join('')}</div>`:''}
+${meta?`<div class="meta2">${meta}</div>`:''}
+${g.src?`<div class="meta2">من המבזק: <a href="#/i/${encodeURIComponent(g.src.id)}" class="he">${esc(g.src.title)}</a></div>`:''}
+<button class="btn" data-del="${esc(k)}">احذف من كلماتي</button></div>`}
+function renderSaved(){
+  const sv=saved();const q=($('#q')?$('#q').value:'').trim().toLowerCase();
+  const ks=Object.keys(sv).sort((a,b)=>a.localeCompare(b,'he'));
+  const list=ks.filter(k=>!q||(k+' '+sv[k].ar+' '+sv[k].en).toLowerCase().includes(q));
+  $('#saved').innerHTML=`<div class="card"><h2 style="margin:0 0 8px">كلماتي (${ks.length})</h2>
+<input id="q" type="search" placeholder="ابحث بالعبري أو العربي أو English" value="${esc(q)}" style="width:100%;padding:10px;border:1px solid #d1d5db;border-radius:10px;font-size:1rem">
+<div id="sl">${list.length?list.map(k=>`<details style="border-bottom:1px solid #eee;padding:8px 0"><summary style="cursor:pointer;display:flex;justify-content:space-between;gap:10px"><b class="he" style="font-size:1.15rem">${esc(k)}${sv[k].expr?' <small style="color:#92400e;font-weight:400">ביטוי</small>':''}</b><span>${sv[k].ar}</span></summary>${box(k,sv[k])}</details>`).join(''):'<div class="hint" style="margin-top:10px">'+(ks.length?'مفيش نتيجة.':'لسه محفظتش كلمات.')+'</div>'}</div>
+${ks.length?'<div class="row"><button class="btn" id="copy">انسخ القائمة</button><button class="btn" id="clr">امسح الكل</button></div>':''}</div>`;
+  if(q){const i=$('#q');i.focus();i.setSelectionRange(q.length,q.length)}
+}
+document.addEventListener('input',e=>{if(e.target.id==='q')renderSaved()});
+document.addEventListener('click',e=>{
+  const t=e.target;let sv=saved();
+  if(t.dataset.save){const k=t.dataset.save;if(sv[k])delete sv[k];else sv[k]=Object.assign({},GL[k],{src:curSrc()});setSaved(sv);t.textContent=sv[k]?'✓ محفوظة':'احفظ الكلمة';}
+  else if(t.dataset.del){delete sv[t.dataset.del];setSaved(sv);renderSaved()}
+  else if(t.dataset.saveAll!==undefined){const c=$('#c'+t.dataset.saveAll);c.querySelectorAll('[data-box]').forEach(b=>{sv[b.dataset.box]=Object.assign({},GL[b.dataset.box],{src:curSrc()})});setSaved(sv);c.querySelectorAll('[data-save]').forEach(b=>b.textContent='✓ محفوظة');t.textContent='اتحفظت ✓'}
+  else if(t.dataset.rep!==undefined){const it=DATA.items[t.dataset.rep];const txt='غلط في: '+it.url;
+    if(REPO)window.open(`https://github.com/${REPO}/issues/new?title=${encodeURIComponent('بلاغ غلط')}&body=${encodeURIComponent(txt+'\n\nالغلط: ')}`);
+    else{navigator.clipboard&&navigator.clipboard.writeText(txt);alert('الزرار هيشتغل بعد ربط GitHub. رابط الخبر اتنسخ.')}}
+  else if(t.tagName==='MARK'){const b=t.closest('article').querySelector(`[data-box="${CSS.escape(t.dataset.w)}"]`);if(b){b.scrollIntoView({block:'center',behavior:'smooth'});b.style.background='#fef9c3';setTimeout(()=>b.style.background='',1200)}}
+  else if(t.id==='tab'){const s=$('#saved'),f=$('#feed');const show=s.style.display!=='block';s.style.display=show?'block':'none';f.style.display=show?'none':'block';if(show)renderSaved();t.firstChild.textContent=show?'الأخبار ':'كلماتي ('}
+  else if(t.id==='copy'){navigator.clipboard.writeText(Object.entries(saved()).map(([k,g])=>`${k} - ${g.ar} - ${g.en}`).join('\n'));t.textContent='اتنسخت ✓'}
+  else if(t.id==='clr'){if(confirm('تمسح كل الكلمات؟')){setSaved({});renderSaved()}}
+});
+Promise.all([fetch('data.json').then(r=>r.json()),fetch('glossary.json').then(r=>r.json())]).then(([d,g])=>{DATA=d;GL=g;render()}).catch(()=>{$('#feed').innerHTML='<div class="card">مش قادر أحمّل الأخبار. افتح الموقع من رابطه مش من الملف مباشرة.</div>'});
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script></body></html>
