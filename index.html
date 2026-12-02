@@ -54,7 +54,7 @@ mark.on{outline:2px solid var(--acc)}
 .btn.p{background:var(--acc);color:#fff;border-color:var(--acc)}
 .hint{color:var(--mut);font-size:.9rem}
 footer{text-align:center;color:var(--mut);font-size:.8rem;padding:20px}
-#q{width:100%;padding:11px;border:1px solid #d1d5db;border-radius:12px;font-size:1rem;background:#ffffffdd}
+#q,#sq{width:100%;padding:11px;border:1px solid #d1d5db;border-radius:12px;font-size:1rem;background:#ffffffdd}
 .fixform{margin-top:6px;border-top:1px dashed #e5d78a;padding-top:6px}
 .fixform input{width:100%;padding:8px;border:1px solid #d1d5db;border-radius:8px;font-size:.9rem;margin-top:4px}
 details{border-bottom:1px solid #eee;padding:8px 0}
@@ -121,12 +121,16 @@ ${found.length?`<div class="words">${found.map(k=>wordBox(k,sv)).join('')}</div>
 <button class="btn" data-save-all="${ix}">احفظ الكلمات</button>
 <button class="btn" data-rep="${ix}">بلّغ عن غلط</button></div>
 <details id="addw" style="margin-top:10px"><summary style="cursor:pointer">➕ ضيف كلمة من عندك (أو دوس على أي كلمة في الخبر)</summary><div class="fixform" style="display:block"><input data-nw-h class="he" placeholder="המילה بالعبري"><input data-nw-a placeholder="المعنى بالعربي"><input data-nw-e placeholder="English"><div class="row"><button class="btn" data-add-word="${ix}">ضيفها</button></div></div></details></article>`}
+const norm=s=>(s||'').replace(/[\u0591-\u05C7]/g,'');
+function matchItem(it,q){const nq=norm(q).trim();if(!nq)return true;const hay=norm(it.title+' '+(it.text||''));if(hay.includes(nq))return true;const sq=nq.replace(/^[והבלמשכ]{1,2}/,'');if(sq.length<2)return false;const toks=hay.match(/[\u0590-\u05ff]+/g)||[];return toks.some(t=>{const b=t.replace(/^[והבלמשכ]{1,2}/,'');return b===sq||b.includes(sq)})}
+let SQ='';
 function render(){
   const sv=saved();$('#n').textContent=Object.keys(sv).length;
   const m=location.hash.match(/^#\/i\/(.+)$/);
   const ix=m?DATA.items.findIndex(i=>i.id===decodeURIComponent(m[1])):-1;
   if(ix>=0){$('#feed').innerHTML=card(DATA.items[ix],ix,sv);window.scrollTo(0,0);return}
-  $('#feed').innerHTML=DATA.items.map(it=>{const n=annotate(it.title+' '+(it.text||'')).found.length;
+  const list=DATA.items.filter(it=>matchItem(it,SQ));
+  $('#feed').innerHTML=`<div class="card" style="padding:10px 14px"><input id="sq" type="search" placeholder="🔍 ابحث بكلمة في الأرشيف كله (עברית)" value="${esc(SQ)}"><div class="meta" style="margin-top:6px">${SQ?list.length+' نتيجة من '+DATA.items.length+' خبر':'أرشيف '+DATA.items.length+' خبر · آخرهم فوق'}</div></div>`+list.slice(0,80).map(it=>{const n=annotate(it.title+' '+(it.text||'')).found.length;
     return `<a class="card he" href="#/i/${encodeURIComponent(it.id)}"><div class="meta">${chip(it)}<span>${when(it.time)}</span>${n?`<span class="chip cnt">${n} كلمة</span>`:''}</div><div style="font-size:1.08rem;font-weight:600;margin-top:4px">${esc(it.title)}</div></a>`}).join('');
 }
 window.addEventListener('hashchange',()=>{if(DATA){showTab('news');render()}});
@@ -149,7 +153,7 @@ function showTab(t){
   $('#tabNews').classList.toggle('on',!s);$('#tabSaved').classList.toggle('on',s);
   if(s)renderSaved();
 }
-document.addEventListener('input',e=>{if(e.target.id==='q')renderSaved()});
+document.addEventListener('input',e=>{if(e.target.id==='q')renderSaved();if(e.target.id==='sq'){SQ=e.target.value;render()}});
 document.addEventListener('click',e=>{
   const t=e.target.closest('[data-save],[data-save-all],[data-rep],[data-del],[data-edit],[data-fix-save],[data-fix-send],[data-add-word],#copy,#clr,#tabNews,#tabSaved,#exp,#imp,mark,.tap');if(!t)return;
   const sv=saved();
