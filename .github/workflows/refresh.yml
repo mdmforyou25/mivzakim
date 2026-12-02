@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 jobs:
   refresh:
     runs-on: ubuntu-latest
@@ -16,3 +17,7 @@ jobs:
           git config user.email "bot@users.noreply.github.com"
           git add data.json
           git diff --cached --quiet || (git commit -m "refresh mivzakim" && git push)
+      - name: schedule next run (GitHub cron is best-effort; this keeps the loop alive)
+        run: |
+          sleep 300
+          curl -s -X POST -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" -H "Accept: application/vnd.github+json" https://api.github.com/repos/${{ github.repository }}/actions/workflows/refresh.yml/dispatches -d '{"ref":"main"}'
