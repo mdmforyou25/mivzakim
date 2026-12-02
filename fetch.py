@@ -1,17 +1,60 @@
-import re,json,html,urllib.request,time
-UA={'User-Agent':'Mozilla/5.0'}
-def get(u):
-    return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=25).read().decode('utf-8','ignore')
-rss=get('https://www.ynet.co.il/Integration/StoryRss1854.xml')
-out=[]
-for it in re.findall(r'<item>(.*?)</item>',rss,re.S)[:30]:
-    g=lambda t:(re.search(r'<%s><!\[CDATA\[(.*?)\]\]></%s>'%(t,t),it,re.S) or [None,''])[1]
-    link=g('link'); body=''
+import re,json,html,gzip,time
+import urllib.request,urllib.error,urllib.parse
+from email.utils import parsedate_to_datetime
+UA={'User-Agent':'Mozilla/5.0','Accept-Encoding':'identity'}
+def get(u,depth=4):
     try:
-        h=get(link); m=re.search(r'"articleBody":\s*("(?:[^"\\]|\\.)*")',h)
-        if m: body=json.loads(m.group(1))
-    except Exception as e: pass
-    out.append({'id':link.rsplit('/',1)[-1],'title':g('title').strip(),'text':body.strip(),'url':link,'time':g('pubDate')})
-    time.sleep(0.3)
-json.dump({'source':'ynet','items':out},open('data.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
-print(len(out),sum(1 for o in out if o['text']))
+        r=urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=25)
+        b=r.read()
+    except urllib.error.HTTPError as e:
+        if e.code in (301,302,303,307,308) and depth:
+            loc=e.headers.get('Location')
+            if loc: return get(urllib.parse.urljoin(u,loc),depth-1)
+        raise
+    if b[:2]==b'\x1f\x8b': b=gzip.decompress(b)
+    return b.decode('utf-8','ignore')
+def tag(it,t):
+    m=re.search(r'<%s(?:\s[^>]*)?>(.*?)</%s>'%(t,t),it,re.S)
+    if not m: return ''
+    s=m.group(1)
+    c=re.match(r'\s*<!\[CDATA\[(.*)\]\]>\s*$',s,re.S)
+    if c: s=c.group(1)
+    return html.unescape(s).strip()
+def clean(s): return re.sub(r'<[^>]+>',' ',s).replace('&nbsp;',' ').strip()
+def body_from_page(u):
+    try:
+        h=get(u)
+        m=re.search(r'"articleBody"\s*:\s*("(?:[^"\\]|\\.)*")',h)
+        return json.loads(m.group(1)).strip() if m else ''
+    except Exception:
+        return ''
+SOURCES=[
+    ('ynet','https://www.ynet.co.il/Integration/StoryRss1854.xml','page'),
+    ('walla','https://rss.walla.co.il/feed/22','desc'),
+    ('maariv','https://www.maariv.co.il/Rss/RssFeedsMivzakiChadashot','page'),
+]
+out=[]
+for src,url,mode in SOURCES:
+    try:
+        rss=get(url)
+    except Exception as e:
+        print(src,'FEED_FAIL',repr(e)); continue
+    items=re.findall(r'<item>(.*?)</item>',rss,re.S)
+    ok=0
+    for it in items[:30]:
+        title=tag(it,'title')
+        link=tag(it,'link')
+        if not title or not link: continue
+        if mode=='desc':
+            body=clean(tag(it,'description'))
+        else:
+            body=body_from_page(link); time.sleep(0.2)
+        ts=0
+        try: ts=parsedate_to_datetime(tag(it,'pubDate')).timestamp()
+        except Exception: pass
+        out.append({'id':'%s-%s'%(src,link.rstrip('/').rsplit('/',1)[-1]),'title':title,'text':body,'url':link,'time':tag(it,'pubDate'),'ts':ts,'src':src})
+        ok+=1
+    print(src,ok,'items')
+out.sort(key=lambda o:-o['ts'])
+json.dump({'items':out},open('data.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
+print('total',len(out),'withtext',sum(1 for o in out if o['text']))
