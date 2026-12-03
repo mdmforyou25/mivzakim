@@ -1,7 +1,7 @@
 import re,json,html,gzip,time
 import urllib.request,urllib.error,urllib.parse
 from email.utils import parsedate_to_datetime
-UA={'User-Agent':'Mozilla/5.0','Accept-Encoding':'identity'}
+UA={'User-Agent':'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36','Accept-Encoding':'identity','Accept':'application/rss+xml,application/xml,text/xml;q=0.9,*/*;q=0.8','Accept-Language':'he,en;q=0.8'}
 def get(u,depth=4):
     try:
         r=urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=25)
@@ -44,6 +44,10 @@ SOURCES=[
     ('walla','https://rss.walla.co.il/feed/4','desc','תרבות'),
     ('maariv','https://www.maariv.co.il/Rss/RssFeedsMivzakiChadashot','page',None),
     ('maariv','https://www.maariv.co.il/Rss/RssChadashot','page',None),
+    ('ynet','https://www.ynet.co.il/Integration/StoryRss3.xml','page','ספורט'),
+    ('ynet','https://www.ynet.co.il/Integration/StoryRss6.xml','page','כלכלה'),
+    ('i24','https://www.i24news.tv/he/rss','desc',None),
+    ('srugim','https://www.srugim.co.il/feed/','desc',None),
 ]
 out=[]
 for src,url,mode,cat in SOURCES:
