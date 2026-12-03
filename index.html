@@ -102,10 +102,11 @@ summary{cursor:pointer;display:flex;justify-content:space-between;gap:10px}
 const REPO="mdmforyou25/mivzakim";
 const SRC={'ynet':'ynet','walla':'וואלה','maariv':'מעריב'};
 const $=s=>document.querySelector(s);
+const setN=v=>{let n=$('#n');if(!n){const b=$('#tabSaved');if(b){b.innerHTML='📖 كلماتي (<span id="n">0</span>)';n=$('#n')}}if(n)n.textContent=v};
 let DATA,GL;
 const curSrc=()=>{const m=location.hash.match(/^#\/i\/(.+)$/);if(!m)return null;const id=decodeURIComponent(m[1]);const it=DATA.items.find(i=>i.id===id);return it?{id,title:it.title}:null};
 const saved=()=>JSON.parse(localStorage.getItem('saved')||'{}');
-const setSaved=o=>{localStorage.setItem('saved',JSON.stringify(o));const n=$('#n');if(n)n.textContent=Object.keys(o).length};
+const setSaved=o=>{localStorage.setItem('saved',JSON.stringify(o));setN(Object.keys(o).length)};
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const fix=()=>JSON.parse(localStorage.getItem('fix')||'{}');
 const setFix=o=>localStorage.setItem('fix',JSON.stringify(o));
@@ -238,7 +239,7 @@ let FILT='';
 function streakOf(sv){const days=new Set(Object.values(sv).map(v=>v.d).filter(Boolean));let s=0;const d=new Date();if(!days.has(d.toDateString()))d.setDate(d.getDate()-1);while(days.has(d.toDateString())){s++;d.setDate(d.getDate()-1)}return s}
 let SQ='';
 function render(){
-  const sv=saved();$('#n').textContent=Object.keys(sv).length;
+  const sv=saved();setN(Object.keys(sv).length);
   const today=new Date().toDateString();const todayCount=Object.values(sv).filter(v=>v.d===today).length;
   const streak=streakOf(sv);
   const tb=$('#tabSaved');if(tb)tb.innerHTML=`📖 كلماتي (${Object.keys(sv).length})${todayCount?` · النهارده +${todayCount}`:''}${streak>1?` · 🔥 ${streak} أيام`:''}`;
@@ -344,8 +345,8 @@ const setStars=a=>localStorage.setItem('stars',JSON.stringify(a));
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();window._pwaPrompt=e;const b=$('#installBtn');if(b)b.style.display=''});
 if(localStorage.getItem('theme')==='dark'){document.body.classList.add('dark')}
 if('speechSynthesis' in window){speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>speechSynthesis.getVoices()}
-Promise.all([fetch('data.json?v=16').then(r=>r.json()),fetch('glossary.json?v=16').then(r=>r.json())]).then(([d,g])=>{DATA=d;GL=g;setSaved(saved());render()});
+Promise.all([fetch('data.json?v=17').then(r=>r.json()),fetch('glossary.json?v=17').then(r=>r.json())]).then(([d,g])=>{DATA=d;GL=g;setSaved(saved());render()});
 setInterval(()=>{if(document.hidden||!DATA||!$('#newbar'))return;
  fetch('data.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{const seen={};DATA.items.forEach(i=>seen[i.id]=1);const fresh=d.items.filter(i=>!seen[i.id]).length;const b=$('#newbar');b.innerHTML=fresh?`<button class="btn p" id="loadNew">يتوفر ${fresh} خبر جديد · حدّث الآن</button>`:''}).catch(()=>{})},60000);
-if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js?v=16');
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js?v=17');
 </script></body></html>
