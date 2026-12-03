@@ -36,17 +36,17 @@ try:
 except Exception:
     old={}
 SOURCES=[
-    ('ynet','https://www.ynet.co.il/Integration/StoryRss1854.xml','page'),
-    ('ynet','https://www.ynet.co.il/Integration/StoryRss2.xml','page'),
-    ('walla','https://rss.walla.co.il/feed/22','desc'),
-    ('walla','https://rss.walla.co.il/feed/1','desc'),
-    ('walla','https://rss.walla.co.il/feed/3','desc'),
-    ('walla','https://rss.walla.co.il/feed/4','desc'),
-    ('maariv','https://www.maariv.co.il/Rss/RssFeedsMivzakiChadashot','page'),
-    ('maariv','https://www.maariv.co.il/Rss/RssChadashot','page'),
+    ('ynet','https://www.ynet.co.il/Integration/StoryRss1854.xml','page',None),
+    ('ynet','https://www.ynet.co.il/Integration/StoryRss2.xml','page',None),
+    ('walla','https://rss.walla.co.il/feed/22','desc',None),
+    ('walla','https://rss.walla.co.il/feed/1','desc',None),
+    ('walla','https://rss.walla.co.il/feed/3','desc','ספורט'),
+    ('walla','https://rss.walla.co.il/feed/4','desc','תרבות'),
+    ('maariv','https://www.maariv.co.il/Rss/RssFeedsMivzakiChadashot','page',None),
+    ('maariv','https://www.maariv.co.il/Rss/RssChadashot','page',None),
 ]
 out=[]
-for src,url,mode in SOURCES:
+for src,url,mode,cat in SOURCES:
     try:
         rss=get(url)
     except Exception as e:
@@ -67,10 +67,14 @@ for src,url,mode in SOURCES:
         ts=0
         try: ts=parsedate_to_datetime(tag(it,'pubDate')).timestamp()
         except Exception: pass
-        out.append({'id':iid,'title':title,'text':body,'url':link,'time':tag(it,'pubDate'),'ts':ts,'src':src})
+        o={'id':iid,'title':title,'text':body,'url':link,'time':tag(it,'pubDate'),'ts':ts,'src':src}
+        if cat: o['cat']=cat
+        out.append(o)
         ok+=1
-    print(src,ok,'items')
-for o in out: old[o['id']]=o
+    print(src,cat or '',ok,'items')
+for o in out:
+    if o['id'] in old and 'cat' not in o and 'cat' in old[o['id']]: o['cat']=old[o['id']]['cat']
+    old[o['id']]=o
 items=sorted(old.values(),key=lambda o:-o.get('ts',0))[:1500]
 # audio: Hebrew speech (edge-tts) for the newest KEEP items; prune older mp3s.
 # Fully guarded: any audio failure must never break the news refresh.
