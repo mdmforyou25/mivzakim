@@ -143,7 +143,7 @@ function card(it,ix,sv){
   const ann=paras.map(p=>annotate(p));
   const found=[...at.found];for(const a of ann)for(const k of a.found)if(!found.includes(k))found.push(k);
   return `<article class="card" id="c${ix}"><a class="btn" href="#/" style="display:inline-block;margin-bottom:8px">← رجوع للعناوين</a>
-<div class="meta">${chip(it)}<span>${when(it.time)}</span><a class="btn p" href="${it.url}" target="_blank" rel="noopener" style="margin-inline-start:auto">المصدر</a><button class="btn tts" data-star="${esc(it.id)}" title="نجمة">${stars().includes(it.id)?'⭐':'☆'}</button>${'speechSynthesis' in window?`<button class="btn tts" data-tts="${ix}" title="اسمع الخبر">🔊</button>`:''}</div>
+<div class="meta">${chip(it)}<span>${when(it.time)}</span><a class="btn p" href="${it.url}" target="_blank" rel="noopener" style="margin-inline-start:auto">المصدر</a><button class="btn tts" data-star="${esc(it.id)}" title="نجمة">${stars().includes(it.id)?'⭐':'☆'}</button>${(it.audio||'speechSynthesis' in window)?`<button class="btn tts" data-tts="${ix}" title="اسمع الخبر">🔊</button>`:''}</div>
 <h2 class="he">${at.html}</h2>
 ${ann.map(a=>`<p class="he">${a.html}</p>`).join('')}
 ${found.length?`<div class="words">${found.map(k=>wordBox(k,sv)).join('')}</div>`:'<div class="hint">مفيش كلمات صعبة معلّمة هنا لسه.</div>'}
@@ -303,7 +303,9 @@ document.addEventListener('click',e=>{
   const sv=saved();
   if(t.dataset.save){const k=t.dataset.save;if(sv[k])delete sv[k];else sv[k]=Object.assign({},GL[k],{src:curSrc(),d:new Date().toDateString()});setSaved(sv);t.textContent=sv[k]?'✓ محفوظة':'احفظ الكلمة';}
   else if(t.dataset.tts!==undefined){const it=DATA.items[+t.dataset.tts];
-   if(speechSynthesis.speaking){speechSynthesis.cancel();document.querySelectorAll('[data-tts]').forEach(b=>b.textContent='🔊');return}
+   if(window._au){window._au.pause();window._au=null;document.querySelectorAll('[data-tts]').forEach(b=>b.textContent='🔊');if(window.speechSynthesis)speechSynthesis.cancel();return}
+   if(window.speechSynthesis&&speechSynthesis.speaking){speechSynthesis.cancel();document.querySelectorAll('[data-tts]').forEach(b=>b.textContent='🔊');return}
+   if(it.audio){const au=new Audio('audio/'+encodeURIComponent(it.id)+'.mp3');window._au=au;t.textContent='⏹';au.onended=()=>{t.textContent='🔊';window._au=null};au.onerror=()=>{window._au=null;t.textContent='🔊';it.audio=0;t.click()};au.play().catch(()=>{t.textContent='🔊';window._au=null});return}
    const v=speechSynthesis.getVoices().find(v=>v.lang&&v.lang.toLowerCase().replace('_','-').startsWith('he'));
    if(!v){alert('الصوت العبري مش متسطّب على الجهاز ده، عشان كده مش هينفع يقرا الخبر.\n\nعلى ويندوز: الإعدادات ← الوقت واللغة ← الكلام ← إضافة أصوات ← اختار «العبرية Hebrew» ← وبعدها افتح الصفحة تاني.\nعلى أندرويد: الإعدادات ← تحويل النص إلى كلام ← محرك Google ← ثبّت اللغة العبرية.');return}
    const txt=(it.title||'')+'. '+(it.text||'');
@@ -345,8 +347,8 @@ const setStars=a=>localStorage.setItem('stars',JSON.stringify(a));
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();window._pwaPrompt=e;const b=$('#installBtn');if(b)b.style.display=''});
 if(localStorage.getItem('theme')==='dark'){document.body.classList.add('dark')}
 if('speechSynthesis' in window){speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>speechSynthesis.getVoices()}
-Promise.all([fetch('data.json?v=18').then(r=>r.json()),fetch('glossary.json?v=18').then(r=>r.json())]).then(([d,g])=>{DATA=d;GL=g;setSaved(saved());render()});
+Promise.all([fetch('data.json?v=19').then(r=>r.json()),fetch('glossary.json?v=19').then(r=>r.json())]).then(([d,g])=>{DATA=d;GL=g;setSaved(saved());render()});
 setInterval(()=>{if(document.hidden||!DATA||!$('#newbar'))return;
  fetch('data.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{const seen={};DATA.items.forEach(i=>seen[i.id]=1);const fresh=d.items.filter(i=>!seen[i.id]).length;const b=$('#newbar');b.innerHTML=fresh?`<button class="btn p" id="loadNew">يتوفر ${fresh} خبر جديد · حدّث الآن</button>`:''}).catch(()=>{})},60000);
-if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js?v=18');
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js?v=19');
 </script></body></html>
