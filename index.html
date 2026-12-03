@@ -116,33 +116,38 @@ const $=s=>document.querySelector(s);
 const setN=v=>{let n=$('#n');if(!n){const b=$('#tabSaved');if(b){b.innerHTML='📖 המילים שלי (<span id="n">0</span>)';n=$('#n')}}if(n)n.textContent=v};
 let DATA,GL;
 const curSrc=()=>{const m=location.hash.match(/^#\/i\/(.+)$/);if(!m)return null;const id=decodeURIComponent(m[1]);const it=DATA.items.find(i=>i.id===id);return it?{id,title:it.title}:null};
-const saved=()=>JSON.parse(localStorage.getItem('saved')||'{}');
-const opens=()=>JSON.parse(localStorage.getItem('opens')||'{}');
-const setOpens=o=>localStorage.setItem('opens',JSON.stringify(o));
+let _svC=null,_stC=null,_ocC=null;
+const saved=()=>{if(_svC)return _svC;return _svC=JSON.parse(localStorage.getItem('saved')||'{}')};
+const opens=()=>{if(_ocC)return _ocC;return _ocC=JSON.parse(localStorage.getItem('opens')||'{}')};
+const setOpens=o=>{_ocC=o;localStorage.setItem('opens',JSON.stringify(o))};
 const dayStart=o=>{const d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()-o);return d.getTime()/1000};
 const fmtT=ts=>{const d=new Date(ts*1000);return String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')};
 let DAY=0,dayInit=false;
-const setSaved=o=>{localStorage.setItem('saved',JSON.stringify(o));setN(Object.keys(o).length)};
+const setSaved=o=>{_svC=o;localStorage.setItem('saved',JSON.stringify(o));setN(Object.keys(o).length)};
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const fix=()=>JSON.parse(localStorage.getItem('fix')||'{}');
-const setFix=o=>localStorage.setItem('fix',JSON.stringify(o));
-const ALL=()=>Object.assign({},GL,fix());
+const setFix=o=>{localStorage.setItem('fix',JSON.stringify(o));_ainv()};
+let _AC=null;const _annC=new Map();
+const _acache=()=>{if(_AC)return _AC;const A=Object.assign({},GL,fix());const phrases=Object.keys(A).filter(k=>k.includes(' ')).sort((a,b)=>b.split(' ').length-a.split(' ').length||b.length-a.length).map(p=>({p,rx:new RegExp('(?<![\\u0590-\\u05ff])[והבלמשכ]{0,2}'+p.split(' ').join('\\s+'))}));return _AC={A,phrases}};
+const _ainv=()=>{_AC=null;_annC.clear()};
+const ALL=()=>_acache().A;
 const PRE=['','ה','ו','ב','ל','מ','ש','כ','וה','וב','ול','מה','שה','לה','בה','כש'];
 const STOP=new Set(['של','את','עם','כל','על','מה','כי','גם','כמה','הוא','היא','מול','יש','אל','אם','או','עד','רק','עוד','אני','אנחנו','בין','נגד','כדי','הזה','אך','זה','זאת','אלה','אלו','הם','הן','אתה','אתם','אתן','מי','אין','היה','היו','יהיה','להיות','כמו','אצל','תחת','לפני','אחרי','בלי','הזאת','האלה']);
 function lookup(tok){const A=ALL();for(const p of PRE){if(p&&!tok.startsWith(p))continue;const b=tok.slice(p.length);if(b.length>=2&&A[b])return b}return null}
 function annotate(text){
+  const hit=_annC.get(text);if(hit)return hit;
   const found=[];let html='';
-  const phrases=Object.keys(ALL()).filter(k=>k.includes(' ')).sort((a,b)=>b.split(' ').length-a.split(' ').length||b.length-a.length);
+  const phrases=_acache().phrases;
   const re=/[\u0590-\u05ff'"׳״]+|[^\u0590-\u05ff]+/g;
   let t=text;const ph={};let i=0;
-  for(const p of phrases){const k=p.split(' ');const rx=new RegExp('(?<![\\u0590-\\u05ff])[והבלמשכ]{0,2}'+k.join('\\s+'));if(rx.test(t)){t=t.replace(rx,m=>{const id='\u0001'+(i++)+'\u0002';ph[id]=[m,p];return id});}}
+  for(const o of phrases){if(o.rx.test(t)){t=t.replace(o.rx,m=>{const id='\u0001'+(i++)+'\u0002';ph[id]=[m,o.p];return id});}}
   const toks=t.match(/\u0001\d+\u0002|[\u0590-\u05ff]+|[^\u0590-\u05ff\u0001]+/g)||[];
   for(const tk of toks){
     if(ph[tk]){found.push(ph[tk][1]);html+=`<mark data-w="${esc(ph[tk][1])}">${esc(ph[tk][0])}</mark>`;continue}
     if(/^[\u0590-\u05ff]+$/.test(tk)){const k=lookup(tk);if(k&&!STOP.has(k)){if(!found.includes(k))found.push(k);html+=`<mark data-w="${esc(k)}">${esc(tk)}</mark>`;continue}html+=`<span class="tap" data-raw="${esc(tk)}">${esc(tk)}</span>`;continue}
     html+=esc(tk);
   }
-  return {html,found};
+  const r={html,found};if(_annC.size>4000)_annC.clear();_annC.set(text,r);return r;
 }
 function when(s){try{return new Date(s).toLocaleString('ar-EG',{dateStyle:'medium',timeStyle:'short'})}catch(e){return s}}
 const LOGO={'ynet':'https://www.ynet.co.il/images/favicon/favicon_1.ico','walla':'https://www.walla.co.il/favicon.ico','maariv':'https://www.maariv.co.il/favicon.png','i24':'https://www.i24news.co.il/images/favicon.png','srugim':'https://www.srugim.co.il/assets/images/logo/apple-touch-icon.png'};
@@ -264,7 +269,7 @@ function render(){
   const m=location.hash.match(/^#\/i\/(.+)$/);
   const ix=m?DATA.items.findIndex(i=>i.id===decodeURIComponent(m[1])):-1;
   if(ix>=0){$('#feed').innerHTML=card(DATA.items[ix],ix,sv);window.scrollTo(0,0);return}
-  $('#feed').innerHTML=`<div class="card" style="padding:10px 14px"><input id="sq" type="search" placeholder="🔍 חפש מילה בכל הארכיון" value="${esc(SQ)}"><div class="meta" style="margin-top:6px"><span id="smeta"></span> <button class="btn tts" id="refreshBtn" title="רענן חדשות">🔄 רענן</button><span id="rstat" class="meta2"></span><span class="meta2" style="opacity:.55;font-size:.7rem">v30</span> <button class="btn tts" id="randBtn" title="מילה אקראית">🎲 מילה</button></div><div id="dtb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="fb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="newbar" style="margin-top:6px"></div></div><div id="res"></div>`;
+  $('#feed').innerHTML=`<div class="card" style="padding:10px 14px"><input id="sq" type="search" placeholder="🔍 חפש מילה בכל הארכיון" value="${esc(SQ)}"><div class="meta" style="margin-top:6px"><span id="smeta"></span> <button class="btn tts" id="refreshBtn" title="רענן חדשות">🔄 רענן</button><span id="rstat" class="meta2"></span><span class="meta2" style="opacity:.55;font-size:.7rem">v31</span> <button class="btn tts" id="randBtn" title="מילה אקראית">🎲 מילה</button></div><div id="dtb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="fb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="newbar" style="margin-top:6px"></div></div><div id="res"></div>`;
   renderList();
 }
 let PAGE=1;
@@ -301,7 +306,7 @@ function renderList(){
   el.innerHTML=wotd+slice.map(g=>{try{const it=g[0];const n=annotate(it.title+' '+(it.text||'')).found.length;const others=g.slice(1);
     return `<a class="card he r2" href="#/i/${encodeURIComponent(it.id)}"><span class="ttl">${hlMark(it.title)}</span><span class="rm"><span class="tm">${it.ts?fmtT(it.ts):''}</span>${chip(it)}${it.cat?`<span class="chip cat">${esc(it.cat)}</span>`:''}${n?`<span class="chip cnt">${n}</span>`:''}<span style="flex:1"></span><button class="btn tts ic" data-share="${esc(it.id)}" title="שתף">📤</button><button class="btn tts ic" data-star="${esc(it.id)}" title="כוכב">${st.includes(it.id)?'⭐':'☆'}</button></span></a>`+(others.length?`<div class="meta" style="margin:-6px 4px 12px;display:flex;gap:5px;align-items:center;flex-wrap:wrap">אותה ידיעה: ${others.map(o=>`<a class="chip ${esc(o.src)}" href="#/i/${encodeURIComponent(o.id)}" style="text-decoration:none">${esc(SRC[o.src]||o.src)}</a>`).join(' ')}</div>`:'')}catch(err){return '<div class="card" style="padding:12px"><b>⚠️ שגיאה בפריט הזה</b></div>'}}).join('')+pg;
 }
-window.addEventListener('hashchange',()=>{if(DATA){showTab('news');render()}});
+window.addEventListener('hashchange',()=>{if(DATA){showTab('news');render();if(!location.hash.match(/^#\/i\//)){const y=+sessionStorage.getItem('mzk_scroll')||0;if(y)window.scrollTo(0,y)}}});
 function box(k,g){const meta=[g.root?`<span class="k">שורש</span> <span class="he">${g.root}</span>`:'',g.inf?`<span class="k">מקור</span> <span class="he">${g.inf}</span>`:''].filter(Boolean).join(' · ');
  return `<div class="w${g.expr?' ex':''}" style="margin-top:6px"><div class="ar">${g.ar}</div><div class="en">${g.en}</div>
 ${g.parts?`<div class="parts"><span class="k">כל מילה בפני עצמה</span>${g.parts.map(p=>`<div><b class="he">${p[0]}</b> = ${p[1]} · ${p[2]}</div>`).join('')}</div>`:''}
@@ -324,7 +329,7 @@ function showTab(t){
 document.addEventListener('input',e=>{if(e.target.id==='q')renderSaved();if(e.target.id==='sq'){SQ=e.target.value;PAGE=1;clearTimeout(window._sqT);window._sqT=setTimeout(renderList,250)}});
 document.addEventListener('click',e=>{
   const t=e.target.closest('[data-save],[data-save-all],[data-rep],[data-tts],[data-del],[data-edit],[data-fix-save],[data-fix-send],[data-add-word],[data-pg],[data-f],[data-day],[data-star],[data-share],a.card,#copy,#clr,#tabNews,#tabSaved,#exp,#imp,#refreshBtn,#themeBtn,#randBtn,#installBtn,mark,.tap');if(!t)return;
-  if(t.matches('a.card')&&(t.getAttribute('href')||'').startsWith('#/i/')){const id=decodeURIComponent(t.getAttribute('href').slice(4));const oc=opens();oc[id]=(oc[id]||0)+1;setOpens(oc);return}
+  if(t.matches('a.card')&&(t.getAttribute('href')||'').startsWith('#/i/')){const id=decodeURIComponent(t.getAttribute('href').slice(4));const oc=opens();oc[id]=(oc[id]||0)+1;setOpens(oc);try{sessionStorage.setItem('mzk_scroll',window.scrollY)}catch(e){}return}
   const sv=saved();
   if(t.dataset.save){const k=t.dataset.save;if(sv[k])delete sv[k];else sv[k]=Object.assign({},GL[k],{src:curSrc(),d:new Date().toDateString()});setSaved(sv);t.textContent=sv[k]?'✓ נשמרה':'שמור מילה';}
   else if(t.dataset.tts!==undefined){const it=DATA.items[+t.dataset.tts];
@@ -374,14 +379,14 @@ document.addEventListener('click',e=>{
   else if(t.tagName==='MARK'){document.querySelectorAll('mark.on').forEach(m=>m.classList.remove('on'));const w=t.dataset.w;document.querySelectorAll(`mark[data-w="${w}"]`).forEach(m=>m.classList.add('on'));
     const b=document.querySelector(`[data-box="${w}"]`);if(b)b.scrollIntoView({behavior:'smooth',block:'center'})}
 });
-const stars=()=>{try{return JSON.parse(localStorage.getItem('stars')||'[]')}catch(e){return[]}};
-const setStars=a=>localStorage.setItem('stars',JSON.stringify(a));
+const stars=()=>{if(_stC)return _stC;try{return _stC=JSON.parse(localStorage.getItem('stars')||'[]')}catch(e){return[]}};
+const setStars=a=>{_stC=a;localStorage.setItem('stars',JSON.stringify(a))};
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();window._pwaPrompt=e;const b=$('#installBtn');if(b)b.style.display=''});
 if(localStorage.getItem('theme')==='dark'){document.body.classList.add('dark')}
 if('speechSynthesis' in window){speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>speechSynthesis.getVoices()}
-function boot(){Promise.all([fetch('data.json?v=30').then(r=>{if(!r.ok)throw 0;return r.json()}),fetch('glossary.json?v=30').then(r=>{if(!r.ok)throw 0;return r.json()})]).then(([d,g])=>{DATA=d;GL=g;setSaved(saved());render()}).catch(()=>{const f=$('#feed');if(f)f.innerHTML='<div class="card" style="padding:20px;text-align:center"><b>⚠️ לא הצלחנו לטעון את החדשות</b><div class="meta" style="margin:10px 0">בדוק את החיבור ונסה שוב</div><button class="btn p" onclick="location.reload()">🔄 נסה שוב</button></div>';setTimeout(boot,15000)})}
+function boot(){Promise.all([fetch('data.json?v=31').then(r=>{if(!r.ok)throw 0;return r.json()}),fetch('glossary.json?v=31').then(r=>{if(!r.ok)throw 0;return r.json()})]).then(([d,g])=>{DATA=d;GL=g;setSaved(saved());render()}).catch(()=>{const f=$('#feed');if(f)f.innerHTML='<div class="card" style="padding:20px;text-align:center"><b>⚠️ לא הצלחנו לטעון את החדשות</b><div class="meta" style="margin:10px 0">בדוק את החיבור ונסה שוב</div><button class="btn p" onclick="location.reload()">🔄 נסה שוב</button></div>';setTimeout(boot,15000)})}
 boot();
 setInterval(()=>{if(document.hidden||!DATA||!$('#newbar'))return;
  fetch('data.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{const seen={};DATA.items.forEach(i=>seen[i.id]=1);const fresh=d.items.filter(i=>!seen[i.id]).length;const b=$('#newbar');b.innerHTML=fresh?`<button class="btn p" id="loadNew">${fresh} חדשות חדשות · לחץ לרענון</button>`:''}).catch(()=>{})},60000);
-if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js?v=30');let re=0;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!re){re=1;location.reload()}})}
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js?v=31');let re=0;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!re){re=1;location.reload()}})}
 </script></body></html>
