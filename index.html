@@ -141,26 +141,105 @@ function hitW(w,terms){const tf=forms(norm(w));return terms.some(q=>forms(q).som
 function hlMark(t){const terms=qTerms();if(!terms.length)return esc(t);return esc(t).replace(/[\u0590-\u05ff]+/g,w=>hitW(w,terms)?'<mark class="s">'+w+'</mark>':w)}
 function snipHtml(it){const t=it.text||'';if(!t)return '';const terms=qTerms();if(!terms.length)return '';const toks=t.match(/[\u0590-\u05ff]+|[^\u0590-\u05ff]+/g)||[];let pos=0,hit=-1;for(const w of toks){if(/^[\u0590-\u05ff]+$/.test(w)&&hitW(w,terms)){hit=pos;break}pos+=w.length}
  if(hit<0)return '';const s=Math.max(0,hit-30);const e=Math.min(t.length,hit+90);return `<div class="meta2 he" style="margin-top:4px">…${hlMark(t.slice(s,e))}…</div>`}
+const QUOTES=[
+{q:'רוב האנשים זקוקים ליותר אהבה מכפי שהם יכולים להשיג',a:'עמוס עוז',ar:'معظم الناس محتاجة حب أكتر مما تقدر توصله'},
+{q:'מי שמנסה להגשים את חלומותיו כדאי שידע שמחיר ההגשמה הוא פשרה',a:'עמוס עוז',ar:'اللي بيحاول يحقق أحلامه لازم يعرف إن تمن التحقيق هو التنازل'},
+{q:'התרבות אינה מוזיאון, מותר לגעת!',a:'עמוס עוז',ar:'الثقافة مش متحف، مسموح تلمسها وتغير فيها'},
+{q:'אהבה צריכה ידידים כדי לשרוד את עצמה',a:'עמוס עוז',ar:'الحب محتاج أصحاب عشان يعيش'},
+{q:'אנשים מפתיעים כל הזמן. מפתיעים אחד את השני, מפתיעים גם את עצמם',a:'עמוס עוז',ar:'الناس بيفاجئوا بعض وبيفاجئوا نفسهم طول الوقت'},
+{q:'הבחירה היא בין לעבור את החיים האלה בערנות או בנמנום',a:'עמוס עוז',ar:'الاختيار إنك تعيش حياتك صاحي أو نايم'},
+{q:'שוויון אמיתי פירושו: זכותו השווה של כל אדם להיות שונה',a:'עמוס עוז',ar:'المساواة الحقيقية إن كل واحد ليه نفس الحق يكون مختلف'},
+{q:'אני לא צריך שכולם יאהבו אותי כל הזמן',a:'עמוס עוז',ar:'مش لازم كل الناس تحبني طول الوقت'},
+{q:'אילו יכולתי לכתוב מוזיקה, בכלל לא הייתי כותב ספרים. אבל אינני יכול, אז אני כותב',a:'עמוס עוז',ar:'لو كنت أعرف ألحن موسيقى، ما كنتش هكتب كتب خالص. بس مش بعرف، فبكتب'},
+{q:'משפחה איננה מירוץ שליחים, ומקצוע אינו לפיד',a:'עמוס עוז, מיכאל שלי',ar:'العيلة مش سباق تتابع، والمهنة مش مشعل'},
+{q:'רוב האנשים לא חיים בשביל. הם חיים. נקודה.',a:'עמוס עוז, מיכאל שלי',ar:'معظم الناس مش عايشة عشان هدف. هما بيعيشوا وبس'},
+{q:'הנורמליות היא בריחה מהחיים',a:'עמוס עוז, קופסה שחורה',ar:'العادية هروب من الحياة'},
+{q:'אופיו של אדם נוצר בידי ההרגל',a:'עמוס עוז, קופסה שחורה',ar:'شخصية الإنسان بتتكون من العادة'},
+{q:'חייתי חיים ארוכים מאוד ופעם אחר פעם, ראיתי כבר שכמעט את הכל אפשר לשנות חזרה',a:'עמוס עוז',ar:'عشت حياة طويلة وشفت مرة ورا مرة إن تقريبًا كل حاجة ممكن تتصلح'},
+{q:'המבחן של להצליח הוא לא מספר העותקים שנמכר, אלא הקורא הבודד שקורא לבד ושקוע בספר',a:'עמוס עוז',ar:'مقياس النجاح مش عدد النسخ اللي اتباعت، لكن القارئ اللي قاعد لوحده وغارق في الكتاب'},
+{q:'בארץ הלוהטת הזאת, מילים צריכות להיות צל',a:'יהודה עמיחי',ar:'في البلد الحارة دي، الكلام لازم يبقى ظل'},
+{q:'הבדידות היא דלת, חשבתי קיר',a:'יהודה עמיחי',ar:'الوحدة باب، كنت فاكرها حيطة'},
+{q:'האנשים בחושך תמיד רואים את אלה שבאור',a:'יהודה עמיחי',ar:'الناس اللي في الضلمة دايمًا شايفة اللي في النور'},
+{q:'שמחות הן בלי הורים. אף שמחה אחת לא תלמד מן הקודמת',a:'יהודה עמיחי',ar:'الأفراح مالهاش أهل، ولا فرحة بتتعلم من اللي قبلها'},
+{q:'גם האגרוף היה פעם כף יד פתוחה ואצבעות',a:'יהודה עמיחי',ar:'حتى القبضة كانت يوم كف مفتوح وصوابع'},
+{q:'מן המקום שבו אנו צודקים לא יצמחו לעולם פרחים באביב',a:'יהודה עמיחי',ar:'من المكان اللي احنا على حق فيه، العمر ما هيطلع ورد في الربيع'},
+{q:'אני רוצה להיות שוב כתוב בספר החיים, כל יום להיות כתוב, עד שהיד הכותבת תכאב',a:'יהודה עמיחי',ar:'عايز أفضل مكتوب في كتاب الحياة، كل يوم أكون مكتوب، لحد ما إيد اللي بتكتب توجع'},
+{q:'והנחל עדיין נקרא נחל גם כשאין בו מים, והשמחה עדיין נקראת שמחה',a:'יהודה עמיחי',ar:'والوادي لسه اسمه وادي حتى لو مفيهوش مية، والفرحة لسه اسمها فرحة'},
+{q:'אני מבוגר מרוב הבתים בארץ ומרוב יערותיה הגבוהים ממני',a:'יהודה עמיחי',ar:'أنا أكبر من معظم بيوت البلد ومن غاباتها اللي أطول مني'},
+{q:'מרחוק כל דבר נראה נס — אבל מקרוב גם נס לא נראה כך',a:'יהודה עמיחי',ar:'من بعيد كل حاجة بتبان معجزة، بس من قريب حتى المعجزة مش بتبان كده'},
+{q:'אבני ירושלים מלאות בהיסטוריה',a:'יהודה עמיחי',ar:'حجارة القدس مليانة تاريخ'},
+{q:'כך נוסע הזמן. הוא יקר ושביר. הובילוהו לאט',a:'נתן אלתרמן',ar:'كده الوقت بيعدي. هو غالي وهش، سوقه على مهلك'},
+{q:'כל יצירה היא מזון לנפש',a:'נתן אלתרמן',ar:'كل عمل فني أكل للروح'},
+{q:'היכולת המפליאה לראות דברים שגרתיים ביותר בעיניים אחרות, בעיניים חדשות',a:'נתן אלתרמן',ar:'القدرة العجيبة إنك تشوف الحاجات العادية جدًا بعيون تانية، بعيون جديدة'},
+{q:'לאור החשמל מתהלכים אנשים ונשים, כמו בתוך ספרים פתוחים',a:'נתן אלתרמן',ar:'على نور الكهربا ماشيين رجالة وستات، كأنهم جوه كتب مفتوحة'},
+{q:'אינם שוכחים את החסד של מילת אהבה אחת',a:'נתן אלתרמן',ar:'بينسيوش جميل كلمة حب واحدة'},
+{q:'גם למראה נושן יש רגע של הולדת',a:'נתן אלתרמן',ar:'حتى المنظر القديم ليه لحظة ميلاد'},
+{q:'רק מילה בעברית חודרת אל עורקיי, אל נשמתי',a:'אהוד מנור, אין לי ארץ אחרת',ar:'بس كلمة بالعبرية بتوصل لعروقي، لروحي'},
+{q:'עוד תראה, עוד תראה כמה טוב יהיה בשנה, בשנה הבאה',a:'אהוד מנור, בשנה הבאה',ar:'هتشوف، هتشوف قد إيه هيبقى حلو السنة الجاية'},
+{q:'איתך אני יודע שרק איתך אני חופשי',a:'אהוד מנור',ar:'معاك أنا عارف إني بس معاك حر'},
+{q:'כשנתתי לך שעה, לי נתת את חייך. כשנתתי לך דמעה, את נתת לי חיוך',a:'אהוד מנור, אח מילת מפתח',ar:'لما أديتك ساعة، أديتيني عمرك. لما أديتك دمعة، أديتيني ابتسامة'},
+{q:'אדם הוא רק אדם ורוב ימיו לילות ואין אדם מושלם בכל המעלות',a:'אהוד מנור, בן אדם',ar:'الإنسان بس إنسان ومعظم أيامه ليالي، ومفيش إنسان كامل في كل الفضايل'},
+{q:'הימים היחפים של בנימינה – כן, אני זוכר, הכול זרם לאט, השמש לא מיהר, אנשים אמרו שלום, חבר היה חבר',a:'אהוד מנור, ימי בנימינה',ar:'أيام بنيامينا الحافية، أيوه فاكر، كل حاجة كانت ماشية على مهلا، الشمس ما كانتش مستعجلة، الناس كانت بتسلم، والصاحب كان صاحب'},
+{q:'ארץ אוחזת הריה ומימיה באצבעות קשות',a:'דוד גרוסמן',ar:'بلد ماسكة جبالها وميّتها بصوابع قاسية'},
+{q:'חיוך שכזה היה לו לפליקס שמי שהסתכל בו התחיל גם הוא לחייך',a:'דוד גרוסמן',ar:'فليكس كان عنده ابتسامة كده، إن اللي يبصلها يبدأ يبتسم هو كمان'},
+{q:'אם תרצו, אין זו אגדה',a:'בנימין זאב הרצל',ar:'لو عايزين، مش خرافة، يعني الحلم ممكن يتحقق'},
+{q:'יהיה בסדר',a:'מיוחס לדוד בן־גוריון',ar:'هيبقى كويس'},
+{q:'אל תהיה צנוע, אתה לא כזה גדול',a:'מיוחס לגולדה מאיר',ar:'ماتبقاش متواضع، انت مش عظيم قد كده'},
+{q:'סבבה',a:'סלנג עברי, מהערבית',ar:'تمام، كل حاجة كويسة (من العربية)'},
+{q:'אחלה',a:'סלנג עברי',ar:'جامد، ممتاز'},
+{q:'יאללה',a:'סלנג עברי, מהערבית',ar:'يلا بينا (من العربية)'},
+{q:'חלאס',a:'סלנג עברי, מהערבית',ar:'خلاص، كفاية (من العربية)'},
+{q:'בלגן',a:'מילה עברית מיידיש',ar:'كركبة، فوضى'},
+{q:'חבל על הזמן',a:'ביטוי עברי מדובר',ar:'حاجة جامدة أوي (بالمعنى الكويس)'},
+{q:'לא נורא',a:'ביטוי עברי מדובר',ar:'معلش، مش مشكلة'},
+{q:'אין בעיה',a:'ביטוי עברי מדובר',ar:'مفيش مشكلة'},
+{q:'כל הכבוד',a:'ביטוי עברי מדובר',ar:'برافو عليك'},
+{q:'לאט לאט',a:'ביטוי עברי מדובר',ar:'واحدة واحدة، على مهلك'},
+{q:'מה לעשות',a:'ביטוי עברי מדובר',ar:'نعمل إيه بس، دي الدنيا'},
+{q:'בלי لחץ',a:'ביטוי עברי מדובר',ar:'من غير قلق، بهدوء'},
+{q:'בדיוק',a:'מילה עברית',ar:'بالظبط'},
+{q:'מה נשמע?',a:'ביטוי עברי מדובר',ar:'إيه الأخبار؟'},
+{q:'נודניק',a:'מילה עברית מיידיש',ar:'شخص تقيل بيلح'},
+{q:'פרחח',a:'סלנג עברי',ar:'شاب طايش خفيف'},
+{q:'אלוף',a:'סלנג עברי',ar:'بطل، ممتاز (مجاملة)'},
+{q:'גיבור',a:'סלנג עברי',ar:'بطل (مجاملة)'},
+{q:'בטח',a:'ביטוי עברי מדובר',ar:'أكيد، طبعًا'},
+{q:'תודה רבה',a:'ביטוי עברי',ar:'شكرًا جدًا'},
+{q:'בבקשה',a:'ביטוי עברי',ar:'اتفضل، العفو'}
+];
+const TOPICS=[['ביטחון',/צה"ל|חמאס|רקט|חיזבאללה|מלחמה|חטוף|חטופים|טיל|טילים|פיגוע|גבול|עזה|لبنون|لبنان|לבנון|איראן|צבא|כוחות/],['פוליטיקה',/נתניהו|כנסת|ממשלה|بחירות|בחירות|מפלגה|קואליציה|אופוזיציה|بית המשפט|בית המשפט|עליון|שר |שרה |לביא|טרמפ/],['כלכלה',/שקל|דולר|בורסה|משכורת|מחירים|מחיר|ריבית|משק|כלכלה|دלק|דלק/],['ספורט',/כדורגל|ליגה|מכבי|הפועל|שחקן|אליפות|ספורט|כדורסל|אולימפי/],['תרבות',/סרט|סדרה|مוזיקה|מוזיקה|זמר|תרבות|תיאטרון|פסטיבל|אוסקר|יורוויזיון|שיר /],['מזג אוויר',/גשם|חום|קור|סופה|מזג|טמפרטור|שלג/],['בריאות',/קורונה|חולים|בית חולים|רופא|תרופה|בריאות|חיסון/]];
+function topicOf(it){const t=(it.title||'')+' '+(it.text||'');return TOPICS.filter(x=>x[1].test(t)).map(x=>x[0])}
+let FILT='';
+function streakOf(sv){const days=new Set(Object.values(sv).map(v=>v.d).filter(Boolean));let s=0;const d=new Date();if(!days.has(d.toDateString()))d.setDate(d.getDate()-1);while(days.has(d.toDateString())){s++;d.setDate(d.getDate()-1)}return s}
 let SQ='';
 function render(){
   const sv=saved();$('#n').textContent=Object.keys(sv).length;
   const today=new Date().toDateString();const todayCount=Object.values(sv).filter(v=>v.d===today).length;
-  const tb=$('#tabSaved');if(tb)tb.innerHTML=`📖 كلماتي (${Object.keys(sv).length})${todayCount?` · النهارده +${todayCount}`:''}`;
+  const streak=streakOf(sv);
+  const tb=$('#tabSaved');if(tb)tb.innerHTML=`📖 كلماتي (${Object.keys(sv).length})${todayCount?` · النهارده +${todayCount}`:''}${streak>1?` · 🔥 ${streak} أيام`:''}`;
   const m=location.hash.match(/^#\/i\/(.+)$/);
   const ix=m?DATA.items.findIndex(i=>i.id===decodeURIComponent(m[1])):-1;
   if(ix>=0){$('#feed').innerHTML=card(DATA.items[ix],ix,sv);window.scrollTo(0,0);return}
-  $('#feed').innerHTML=`<div class="card" style="padding:10px 14px"><input id="sq" type="search" placeholder="🔍 ابحث بكلمة في الأرشيف كله (עברית)" value="${esc(SQ)}"><div class="meta" style="margin-top:6px"><span id="smeta"></span> <button class="btn tts" id="refreshBtn" title="حدّث الأخبار">🔄 حدّث</button></div><div id="newbar" style="margin-top:6px"></div></div><div id="res"></div>`;
+  $('#feed').innerHTML=`<div class="card" style="padding:10px 14px"><input id="sq" type="search" placeholder="🔍 ابحث بكلمة في الأرشيف كله (עברית)" value="${esc(SQ)}"><div class="meta" style="margin-top:6px"><span id="smeta"></span> <button class="btn tts" id="refreshBtn" title="حدّث الأخبار">🔄 حدّث</button></div><div id="fb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="newbar" style="margin-top:6px"></div></div><div id="res"></div>`;
   renderList();
 }
 let PAGE=1;
+function renderFilters(){
+  const f=$('#fb');if(!f)return;
+  const srcs=[...new Set(DATA.items.map(i=>i.src))];
+  const tops=TOPICS.map(x=>x[0]).filter(n=>DATA.items.some(it=>topicOf(it).includes(n)));
+  f.innerHTML=`<button class="btn pgn${!FILT?' on':''}" data-f="">الكل</button>`+srcs.map(s=>`<button class="btn pgn${FILT==='s:'+s?' on':''}" data-f="s:${esc(s)}">${esc(SRC[s]||s)}</button>`).join('')+tops.map(n=>`<button class="btn pgn${FILT==='t:'+n?' on':''}" data-f="t:${esc(n)}">${esc(n)}</button>`).join('');
+}
 function renderList(){
   const el=$('#res');if(!el)return;
-  const list=DATA.items.filter(it=>matchItem(it,SQ));
+  renderFilters();
+  let list=DATA.items.filter(it=>matchItem(it,SQ));
+  if(FILT){const ty=FILT[0],v=FILT.slice(2);if(ty==='s')list=list.filter(it=>it.src===v);else list=list.filter(it=>topicOf(it).includes(v))}
   $('#smeta').textContent=SQ?list.length+' نتيجة من '+DATA.items.length+' خبر':'أرشيف '+DATA.items.length+' خبر · آخرهم فوق';
   const per=15;const pages=Math.max(1,Math.ceil(list.length/per));if(PAGE>pages)PAGE=pages;
   const slice=list.slice((PAGE-1)*per,PAGE*per);
-  const keys=Object.keys(ALL());const wk=keys[Math.floor(Date.now()/864e5)%keys.length];const wg=ALL()[wk];
-  const wotd=(PAGE===1&&!SQ)?`<div class="card" style="background:linear-gradient(135deg,#fff8e1,#ffe3b8);border-color:#f2d591"><div class="meta"><span class="chip" style="background:var(--gold)">✨ كلمة اليوم</span></div><div class="he" style="font-size:1.25rem;font-weight:700;margin-top:4px">${esc(wk)}</div><div style="font-size:1rem">${esc(wg.ar)} · ${esc(wg.en)}</div></div>`:'';
+  const QT=QUOTES[Math.floor(Date.now()/864e5)%QUOTES.length];const qan=annotate(QT.q);const svq=saved();
+  const wotd=(PAGE===1&&!SQ&&!FILT)?`<div class="card" style="background:linear-gradient(135deg,#fff8e1,#ffe3b8);border-color:#f2d591"><div class="meta"><span class="chip" style="background:var(--gold)">✨ حكمة اليوم</span></div><div class="he" dir="rtl" style="font-size:1.12rem;font-weight:600;margin-top:6px;line-height:1.8">${qan.html}</div><div class="meta" style="margin-top:2px">— ${esc(QT.a)}</div><div style="margin-top:6px;font-size:.95rem">💡 ${esc(QT.ar)}</div>${qan.found.length?`<div class="words">${qan.found.map(k=>wordBox(k,svq)).join('')}</div>`:''}</div>`:'';
   let pg='';
   if(pages>1){let nums='';for(let i=1;i<=pages;i++){if(pages>12&&Math.abs(i-PAGE)>3&&i>1&&i<pages){if(nums.slice(-3)!=='… ')nums+='… ';continue}nums+=`<button class="btn pgn${i===PAGE?' on':''}" data-pg="${i}">${i}</button>`}pg=`<div class="card" style="padding:8px 14px;display:flex;gap:6px;justify-content:center;align-items:center;flex-wrap:wrap"><button class="btn" data-pg="${PAGE-1}" ${PAGE<=1?'disabled':''}>‹ السابق</button><span>${nums}</span><button class="btn" data-pg="${PAGE+1}" ${PAGE>=pages?'disabled':''}>التالي ›</button></div>`}
   el.innerHTML=wotd+slice.map(it=>{const n=annotate(it.title+' '+(it.text||'')).found.length;
@@ -188,9 +267,9 @@ function showTab(t){
 }
 document.addEventListener('input',e=>{if(e.target.id==='q')renderSaved();if(e.target.id==='sq'){SQ=e.target.value;PAGE=1;clearTimeout(window._sqT);window._sqT=setTimeout(renderList,250)}});
 document.addEventListener('click',e=>{
-  const t=e.target.closest('[data-save],[data-save-all],[data-rep],[data-tts],[data-del],[data-edit],[data-fix-save],[data-fix-send],[data-add-word],[data-pg],#copy,#clr,#tabNews,#tabSaved,#exp,#imp,#refreshBtn,mark,.tap');if(!t)return;
+  const t=e.target.closest('[data-save],[data-save-all],[data-rep],[data-tts],[data-del],[data-edit],[data-fix-save],[data-fix-send],[data-add-word],[data-pg],[data-f],#copy,#clr,#tabNews,#tabSaved,#exp,#imp,#refreshBtn,#themeBtn,mark,.tap');if(!t)return;
   const sv=saved();
-  if(t.dataset.save){const k=t.dataset.save;if(sv[k])delete sv[k];else sv[k]=Object.assign({},GL[k],{src:curSrc()});setSaved(sv);t.textContent=sv[k]?'✓ محفوظة':'احفظ الكلمة';}
+  if(t.dataset.save){const k=t.dataset.save;if(sv[k])delete sv[k];else sv[k]=Object.assign({},GL[k],{src:curSrc(),d:new Date().toDateString()});setSaved(sv);t.textContent=sv[k]?'✓ محفوظة':'احفظ الكلمة';}
   else if(t.dataset.tts!==undefined){const it=DATA.items[+t.dataset.tts];
    if(speechSynthesis.speaking){speechSynthesis.cancel();document.querySelectorAll('.tts').forEach(b=>b.textContent='🔊');return}
    const v=speechSynthesis.getVoices().find(v=>v.lang&&v.lang.toLowerCase().replace('_','-').startsWith('he'));
@@ -205,8 +284,9 @@ document.addEventListener('click',e=>{
   else if(t.id==='refreshBtn'){t.textContent='⏳';const old=DATA.items.length;
    fetch('data.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{const seen={};DATA.items.forEach(i=>seen[i.id]=1);const fresh=d.items.filter(i=>!seen[i.id]).length;DATA.items=d.items.slice();DATA.items.forEach(i=>{delete i._n;delete i._t});renderList();t.textContent=fresh?'🔄 وصل '+fresh+' خبر جديد':'🔄 مفيش جديد لسه';setTimeout(()=>{if(t.textContent.startsWith('🔄'))t.textContent='🔄 حدّث'},4000)}).catch(()=>{t.textContent='⚠️ جرّب تاني';setTimeout(()=>{t.textContent='🔄 حدّث'},3000)})}
   else if(t.id==='themeBtn'){document.body.classList.toggle('dark');const dk=document.body.classList.contains('dark');localStorage.setItem('theme',dk?'dark':'light');t.textContent=dk?'☀️':'🌙'}
+  else if(t.dataset.f!==undefined){FILT=t.dataset.f;PAGE=1;renderList()}
   else if(t.dataset.pg!==undefined){PAGE=Math.max(1,+t.dataset.pg);renderList();$('#res').scrollIntoView({behavior:'smooth',block:'start'})}
-  else if(t.dataset.saveAll!==undefined){const c=$('#c'+t.dataset.saveAll);c.querySelectorAll('[data-box]').forEach(b=>{sv[b.dataset.box]=Object.assign({},GL[b.dataset.box],{src:curSrc()})});setSaved(sv);c.querySelectorAll('[data-save]').forEach(b=>b.textContent='✓ محفوظة');t.textContent='اتحفظت ✓'}
+  else if(t.dataset.saveAll!==undefined){const c=$('#c'+t.dataset.saveAll);const td=new Date().toDateString();c.querySelectorAll('[data-box]').forEach(b=>{sv[b.dataset.box]=Object.assign({},GL[b.dataset.box],{src:curSrc(),d:td})});setSaved(sv);c.querySelectorAll('[data-save]').forEach(b=>b.textContent='✓ محفوظة');t.textContent='اتحفظت ✓'}
   else if(t.dataset.del){const k=t.dataset.del;if(sv[k]){delete sv[k];setSaved(sv);renderSaved()}}
   else if(t.dataset.edit){const f=document.querySelector(`[data-form="${t.dataset.edit}"]`);if(f)f.style.display=f.style.display==='none'?'block':'none'}
   else if(t.dataset.fixSave){const f=t.closest('.fixform');const k=t.dataset.fixSave;const ar=f.querySelector('[data-f-ar]').value.trim();const en=f.querySelector('[data-f-en]').value.trim();const F=fix();F[k]=Object.assign({},ALL()[k],{ar,en,mine:1});setFix(F);render();}
@@ -227,7 +307,7 @@ document.addEventListener('click',e=>{
 });
 if(localStorage.getItem('theme')==='dark'){document.body.classList.add('dark')}
 if('speechSynthesis' in window){speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>speechSynthesis.getVoices()}
-Promise.all([fetch('data.json?v=10').then(r=>r.json()),fetch('glossary.json?v=10').then(r=>r.json())]).then(([d,g])=>{DATA=d;GL=g;setSaved(saved());render()});
+Promise.all([fetch('data.json?v=11').then(r=>r.json()),fetch('glossary.json?v=11').then(r=>r.json())]).then(([d,g])=>{DATA=d;GL=g;setSaved(saved());render()});
 setInterval(()=>{if(document.hidden||!DATA||!$('#newbar'))return;
  fetch('data.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{const seen={};DATA.items.forEach(i=>seen[i.id]=1);const fresh=d.items.filter(i=>!seen[i.id]).length;const b=$('#newbar');b.innerHTML=fresh?`<button class="btn p" id="loadNew">يتوفر ${fresh} خبر جديد · حدّث الآن</button>`:''}).catch(()=>{})},60000);
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
