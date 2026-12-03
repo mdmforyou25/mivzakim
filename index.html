@@ -1,5 +1,15 @@
 <!doctype html>
-<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<html lang="ar" dir="rtl"><head>
+<script>
+window.__pendFatal=false;window.__bootOk=false;
+window.__fatal=function(m){if(window.__bootOk)return;window.__pendFatal=true;var d=document.getElementById('fatal');if(d)d.style.display='flex';if(m){var e=document.getElementById('fatalMsg');if(e)e.textContent=m}};
+window.__hideFatal=function(){window.__pendFatal=false;var d=document.getElementById('fatal');if(d)d.style.display='none'};
+window.addEventListener('error',function(){window.__fatal()});
+window.addEventListener('unhandledrejection',function(){window.__fatal()});
+document.addEventListener('DOMContentLoaded',function(){if(window.__pendFatal)window.__fatal()});
+window.__resetCache=function(){try{if('serviceWorker' in navigator&&navigator.serviceWorker.getRegistrations)navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){r.unregister()})});if('caches' in window)caches.keys().then(function(ks){ks.forEach(function(k){caches.delete(k)})})}catch(e){}setTimeout(function(){var u=location.href.split('#')[0].split('?')[0];location.replace(u+'?fresh='+Date.now())},500)};
+</script>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#14213d">
 <title>מבזקים עם תרגום</title>
@@ -17,6 +27,7 @@ body.dark .btn{background:#232c42;color:#e8eaf0;border-color:#46536f}
 body.dark .btn.pgn.on{background:#e53935;color:#fff;border-color:#e53935;opacity:1!important;display:inline-block!important}
 body.dark #q,body.dark #sq{background:#12161f;color:#e8eaf0;border-color:#46536f}
 body.dark #q::placeholder,body.dark #sq::placeholder{color:#8b96ac}
+body.dark #fatal{background:#0b1220;color:#e5e7eb}body.dark #fatal #fatalMsg{color:#9aa4b8}
 body.dark .w{background:#2a2413;border-color:#6b5d2a;color:#e8eaf0;box-shadow:none}
 body.dark .w .en{color:#b9c2d6}
 body.dark .w .parts{color:#b9c2d6;border-top-color:#6b5d2a}
@@ -109,6 +120,13 @@ summary{cursor:pointer;display:flex;justify-content:space-between;gap:10px}
 <div id="saved" class="view" style="display:none"></div>
 </main>
 <footer>מבזקים · חינם ובלי פרסומות · המילים השמורות נשארות רק במכשיר שלך</footer>
+<div id="fatal" dir="rtl" style="display:none;position:fixed;inset:0;background:#f5f3ec;z-index:999;padding:60px 24px;text-align:center">
+<div style="font-size:1.3rem;font-weight:700">⚠️ משהו השתבש בטעינה</div>
+<div id="fatalMsg" style="margin:14px 0;color:#666">בדוק את החיבור ונסה שוב</div>
+<button class="btn p" onclick="location.reload()">🔄 נסה שוב</button>
+<button class="btn" style="margin-inline-start:8px" onclick="window.__resetCache()">🗑 נקה מטמון</button>
+</div>
+
 <script>
 const REPO="mdmforyou25/mivzakim";
 const SRC={'ynet':'ynet','walla':'וואלה','maariv':'מעריב','i24':'i24NEWS','srugim':'סרוגים'};
@@ -269,7 +287,7 @@ function render(){
   const m=location.hash.match(/^#\/i\/(.+)$/);
   const ix=m?DATA.items.findIndex(i=>i.id===decodeURIComponent(m[1])):-1;
   if(ix>=0){$('#feed').innerHTML=card(DATA.items[ix],ix,sv);window.scrollTo(0,0);return}
-  $('#feed').innerHTML=`<div class="card" style="padding:10px 14px"><input id="sq" type="search" placeholder="🔍 חפש מילה בכל הארכיון" value="${esc(SQ)}"><div class="meta" style="margin-top:6px"><span id="smeta"></span> <button class="btn tts" id="refreshBtn" title="רענן חדשות">🔄 רענן</button><span id="rstat" class="meta2"></span><span class="meta2" style="opacity:.55;font-size:.7rem">v32</span> <button class="btn tts" id="randBtn" title="מילה אקראית">🎲 מילה</button></div><div id="dtb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="fb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="newbar" style="margin-top:6px"></div></div><div id="res"></div>`;
+  $('#feed').innerHTML=`<div class="card" style="padding:10px 14px"><input id="sq" type="search" placeholder="🔍 חפש מילה בכל הארכיון" value="${esc(SQ)}"><div class="meta" style="margin-top:6px"><span id="smeta"></span> <button class="btn tts" id="refreshBtn" title="רענן חדשות">🔄 רענן</button><span id="rstat" class="meta2"></span><span class="meta2" style="opacity:.55;font-size:.7rem">v33</span> <button class="btn tts" id="randBtn" title="מילה אקראית">🎲 מילה</button></div><div id="dtb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="fb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="newbar" style="margin-top:6px"></div></div><div id="res"></div>`;
   renderList();
 }
 let PAGE=1;
@@ -384,9 +402,10 @@ const setStars=a=>{_stC=a;localStorage.setItem('stars',JSON.stringify(a))};
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();window._pwaPrompt=e;const b=$('#installBtn');if(b)b.style.display=''});
 if(localStorage.getItem('theme')==='dark'){document.body.classList.add('dark')}
 if('speechSynthesis' in window){speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>speechSynthesis.getVoices()}
-function boot(){Promise.all([fetch('data.json?v=32').then(r=>{if(!r.ok)throw 0;return r.json()}),fetch('glossary.json?v=32').then(r=>{if(!r.ok)throw 0;return r.json()})]).then(([d,g])=>{DATA=d;GL=g;setSaved(saved());render()}).catch(()=>{const f=$('#feed');if(f)f.innerHTML='<div class="card" style="padding:20px;text-align:center"><b>⚠️ לא הצלחנו לטעון את החדשות</b><div class="meta" style="margin:10px 0">בדוק את החיבור ונסה שוב</div><button class="btn p" onclick="location.reload()">🔄 נסה שוב</button></div>';setTimeout(boot,15000)})}
+function boot(){const to=setTimeout(()=>{window.__fatal()},15000);
+Promise.all([fetch('data.json?v=33').then(r=>{if(!r.ok)throw 0;return r.json()}),fetch('glossary.json?v=33').then(r=>{if(!r.ok)throw 0;return r.json()})]).then(([d,g])=>{clearTimeout(to);try{DATA=d;GL=g;setSaved(saved());render();window.__bootOk=true;window.__hideFatal()}catch(e){window.__fatal()}}).catch(()=>{clearTimeout(to);window.__fatal();setTimeout(boot,15000)})}
 boot();
 setInterval(()=>{if(document.hidden||!DATA||!$('#newbar'))return;
  fetch('data.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{const seen={};DATA.items.forEach(i=>seen[i.id]=1);const fresh=d.items.filter(i=>!seen[i.id]).length;const b=$('#newbar');b.innerHTML=fresh?`<button class="btn p" id="loadNew">${fresh} חדשות חדשות · לחץ לרענון</button>`:''}).catch(()=>{})},60000);
-if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js?v=32');let re=0;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!re){re=1;location.reload()}})}
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js?v=33');let re=0;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!re){re=1;location.reload()}})}
 </script></body></html>
