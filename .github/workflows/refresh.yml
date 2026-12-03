@@ -8,21 +8,30 @@ permissions:
   actions: write
 concurrency:
   group: refresh-loop
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
-      - run: pip install edge-tts
-      - run: python3 fetch.py
-      - run: |
+      - name: fetch news
+        run: python3 fetch.py
+      - name: commit news
+        run: |
           git config user.name "mivzakim-bot"
           git config user.email "bot@users.noreply.github.com"
+          git add data.json
+          git diff --cached --quiet || (git commit -m "refresh news" && (git push || (git pull --rebase && git push) || true))
+      - name: audio (non-blocking, capped)
+        continue-on-error: true
+        run: |
+          pip install edge-tts
+          timeout 420 python3 audio.py || true
           git add data.json audio
-          git diff --cached --quiet || (git commit -m "refresh mivzakim" && (git push || (git pull --rebase && git push) || true))
-      - name: schedule next run (GitHub cron is best-effort; this keeps the loop alive)
+          git diff --cached --quiet || (git commit -m "refresh audio" && (git pull --rebase && git push) || true)
+      - name: schedule next run (keeps the loop alive alongside cron)
         if: always()
         run: |
-          sleep 300
-          curl -sf -X POST -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" -H "Accept: application/vnd.github+json" https://api.github.com/repos/${{ github.repository }}/actions/workflows/refresh.yml/dispatches -d '{"ref":"main"}' || (sleep 30 && curl -sf -X POST -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" -H "Accept: application/vnd.github+json" https://api.github.com/repos/${{ github.repository }}/actions/workflows/refresh.yml/dispatches -d '{"ref":"main"}')
+          sleep 240
+          curl -sf -X POST -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" -H "Accept: application/vnd.github+json" https://api.github.com/repos/${{ github.repository }}/actions/workflows/refresh.yml/dispatches -d '{"ref":"main"}' || true
