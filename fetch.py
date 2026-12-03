@@ -80,35 +80,5 @@ for o in out:
     if o['id'] in old and 'cat' not in o and 'cat' in old[o['id']]: o['cat']=old[o['id']]['cat']
     old[o['id']]=o
 items=sorted(old.values(),key=lambda o:-o.get('ts',0))[:1500]
-# audio: Hebrew speech (edge-tts) for the newest KEEP items; prune older mp3s.
-# Fully guarded: any audio failure must never break the news refresh.
-try:
-    import os,asyncio
-    os.makedirs('audio',exist_ok=True)
-    KEEP=60
-    recent_ids={o['id'] for o in items[:KEEP]}
-    for fn in os.listdir('audio'):
-        if fn.endswith('.mp3') and fn[:-4] not in recent_ids:
-            os.remove(os.path.join('audio',fn))
-    for o in items:
-        if o['id'] not in recent_ids and 'audio' in o: del o['audio']
-    todo=[o for o in items[:KEEP] if not os.path.exists('audio/%s.mp3'%o['id'])]
-    if todo:
-        import edge_tts
-        async def tts_all():
-            for o in todo:
-                txt=(o.get('title','')+'. '+(o.get('text') or '')).strip()[:3000]
-                if not txt: continue
-                for attempt in (1,2):
-                    try:
-                        await edge_tts.Communicate(txt,'he-IL-AvriNeural').save('audio/%s.mp3'%o['id'])
-                        print('tts ok',o['id']); break
-                    except Exception as e:
-                        print('tts fail',o['id'],attempt,repr(e)); await asyncio.sleep(2)
-        asyncio.run(tts_all())
-    for o in items[:KEEP]:
-        if os.path.exists('audio/%s.mp3'%o['id']): o['audio']=1
-except Exception as e:
-    print('audio section skipped:',repr(e))
 json.dump({'items':items},open('data.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
 print('total',len(items),'withtext',sum(1 for o in items if o['text']),'withaudio',sum(1 for o in items if o.get('audio')))
