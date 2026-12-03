@@ -303,12 +303,12 @@ document.addEventListener('click',e=>{
   const sv=saved();
   if(t.dataset.save){const k=t.dataset.save;if(sv[k])delete sv[k];else sv[k]=Object.assign({},GL[k],{src:curSrc(),d:new Date().toDateString()});setSaved(sv);t.textContent=sv[k]?'✓ محفوظة':'احفظ الكلمة';}
   else if(t.dataset.tts!==undefined){const it=DATA.items[+t.dataset.tts];
-   if(speechSynthesis.speaking){speechSynthesis.cancel();document.querySelectorAll('.tts').forEach(b=>b.textContent='🔊');return}
+   if(speechSynthesis.speaking){speechSynthesis.cancel();document.querySelectorAll('[data-tts]').forEach(b=>b.textContent='🔊');return}
    const v=speechSynthesis.getVoices().find(v=>v.lang&&v.lang.toLowerCase().replace('_','-').startsWith('he'));
    if(!v){alert('الصوت العبري مش متسطّب على الجهاز ده، عشان كده مش هينفع يقرا الخبر.\n\nعلى ويندوز: الإعدادات ← الوقت واللغة ← الكلام ← إضافة أصوات ← اختار «العبرية Hebrew» ← وبعدها افتح الصفحة تاني.\nعلى أندرويد: الإعدادات ← تحويل النص إلى كلام ← محرك Google ← ثبّت اللغة العبرية.');return}
    const txt=(it.title||'')+'. '+(it.text||'');
    const chunks=txt.match(/[^.!?\n]+[.!?\n]*/g)||[txt];let ci=0;
-   const done=()=>{document.querySelectorAll('.tts').forEach(b=>b.textContent='🔊')};
+   const done=()=>{document.querySelectorAll('[data-tts]').forEach(b=>b.textContent='🔊')};
    const speakNext=()=>{if(ci>=chunks.length){done();return}const u=new SpeechSynthesisUtterance(chunks[ci++]);u.lang='he-IL';u.voice=v;u.rate=.95;u.onend=speakNext;u.onerror=speakNext;speechSynthesis.speak(u)};
    t.textContent='⏹';speechSynthesis.cancel();speakNext()}
   else if(t.id==='loadNew'){const y=window.scrollY,h=document.body.scrollHeight;
@@ -345,8 +345,8 @@ const setStars=a=>localStorage.setItem('stars',JSON.stringify(a));
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();window._pwaPrompt=e;const b=$('#installBtn');if(b)b.style.display=''});
 if(localStorage.getItem('theme')==='dark'){document.body.classList.add('dark')}
 if('speechSynthesis' in window){speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>speechSynthesis.getVoices()}
-Promise.all([fetch('data.json?v=17').then(r=>r.json()),fetch('glossary.json?v=17').then(r=>r.json())]).then(([d,g])=>{DATA=d;GL=g;setSaved(saved());render()});
+Promise.all([fetch('data.json?v=18').then(r=>r.json()),fetch('glossary.json?v=18').then(r=>r.json())]).then(([d,g])=>{DATA=d;GL=g;setSaved(saved());render()});
 setInterval(()=>{if(document.hidden||!DATA||!$('#newbar'))return;
  fetch('data.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{const seen={};DATA.items.forEach(i=>seen[i.id]=1);const fresh=d.items.filter(i=>!seen[i.id]).length;const b=$('#newbar');b.innerHTML=fresh?`<button class="btn p" id="loadNew">يتوفر ${fresh} خبر جديد · حدّث الآن</button>`:''}).catch(()=>{})},60000);
-if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js?v=17');
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js?v=18');
 </script></body></html>
