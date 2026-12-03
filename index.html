@@ -128,6 +128,7 @@ const fix=()=>JSON.parse(localStorage.getItem('fix')||'{}');
 const setFix=o=>localStorage.setItem('fix',JSON.stringify(o));
 const ALL=()=>Object.assign({},GL,fix());
 const PRE=['','ה','ו','ב','ל','מ','ש','כ','וה','וב','ול','מה','שה','לה','בה','כש'];
+const STOP=new Set(['של','את','עם','כל','על','מה','כי','גם','כמה','הוא','היא','מול','יש','אל','אם','או','עד','רק','עוד','אני','אנחנו','בין','נגד','כדי','הזה','אך','זה','זאת','אלה','אלו','הם','הן','אתה','אתם','אתן','מי','אין','היה','היו','יהיה','להיות','כמו','אצל','תחת','לפני','אחרי','בלי','הזאת','האלה']);
 function lookup(tok){const A=ALL();for(const p of PRE){if(p&&!tok.startsWith(p))continue;const b=tok.slice(p.length);if(b.length>=2&&A[b])return b}return null}
 function annotate(text){
   const found=[];let html='';
@@ -138,7 +139,7 @@ function annotate(text){
   const toks=t.match(/\u0001\d+\u0002|[\u0590-\u05ff]+|[^\u0590-\u05ff\u0001]+/g)||[];
   for(const tk of toks){
     if(ph[tk]){found.push(ph[tk][1]);html+=`<mark data-w="${esc(ph[tk][1])}">${esc(ph[tk][0])}</mark>`;continue}
-    if(/^[\u0590-\u05ff]+$/.test(tk)){const k=lookup(tk);if(k){if(!found.includes(k))found.push(k);html+=`<mark data-w="${esc(k)}">${esc(tk)}</mark>`;continue}html+=`<span class="tap" data-raw="${esc(tk)}">${esc(tk)}</span>`;continue}
+    if(/^[\u0590-\u05ff]+$/.test(tk)){const k=lookup(tk);if(k&&!STOP.has(k)){if(!found.includes(k))found.push(k);html+=`<mark data-w="${esc(k)}">${esc(tk)}</mark>`;continue}html+=`<span class="tap" data-raw="${esc(tk)}">${esc(tk)}</span>`;continue}
     html+=esc(tk);
   }
   return {html,found};
@@ -327,16 +328,15 @@ document.addEventListener('click',e=>{
   const sv=saved();
   if(t.dataset.save){const k=t.dataset.save;if(sv[k])delete sv[k];else sv[k]=Object.assign({},GL[k],{src:curSrc(),d:new Date().toDateString()});setSaved(sv);t.textContent=sv[k]?'✓ נשמרה':'שמור מילה';}
   else if(t.dataset.tts!==undefined){const it=DATA.items[+t.dataset.tts];
-   if(window._au){window._au.pause();window._au=null;document.querySelectorAll('[data-tts]').forEach(b=>b.textContent='🔊');if(window.speechSynthesis)speechSynthesis.cancel();return}
-   if(window.speechSynthesis&&speechSynthesis.speaking){speechSynthesis.cancel();document.querySelectorAll('[data-tts]').forEach(b=>b.textContent='🔊');return}
-   if(it.audio){const au=new Audio('audio/'+encodeURIComponent(it.id)+'.mp3');window._au=au;t.textContent='⏹';au.onended=()=>{t.textContent='🔊';window._au=null};au.onerror=()=>{window._au=null;t.textContent='🔊';it.audio=0;t.click()};au.play().catch(()=>{t.textContent='🔊';window._au=null});return}
+   if(window._au||window._ttsOn){const same=window._auBtn===t;if(window._au){try{window._au.pause()}catch(e){}window._au=null}if(window.speechSynthesis){try{speechSynthesis.cancel()}catch(e){}}window._ttsOn=false;window._auBtn=null;document.querySelectorAll('[data-tts]').forEach(b=>b.textContent='🔊');if(same)return}
+   if(it.audio){const au=new Audio('audio/'+encodeURIComponent(it.id)+'.mp3');window._au=au;window._auBtn=t;t.textContent='⏹';au.onended=()=>{if(window._auBtn===t)window._auBtn=null;window._au=null;t.textContent='🔊'};au.onerror=()=>{if(window._auBtn===t)window._auBtn=null;window._au=null;t.textContent='🔊';it.audio=0;t.click()};au.play().catch(()=>{if(window._auBtn===t)window._auBtn=null;window._au=null;t.textContent='🔊'});return}
    const v=speechSynthesis.getVoices().find(v=>v.lang&&v.lang.toLowerCase().replace('_','-').startsWith('he'));
    if(!v){alert('קול עברי לא מוגדר במכשיר, לכן אי אפשר להקריא את הידיעה.\n\nבווינדוס: הגדרות ← זמן ושפה ← דיבור ← הוספת קולות ← בחר עברית Hebrew ← ואז פתח את הדף מחדש.\nבאנדרואיד: הגדרות ← המרת טקסט לדיבור ← מנוע Google ← התקן עברית.');return}
    const txt=(it.title||'')+'. '+(it.text||'');
    const chunks=txt.match(/[^.!?\n]+[.!?\n]*/g)||[txt];let ci=0;
-   const done=()=>{document.querySelectorAll('[data-tts]').forEach(b=>b.textContent='🔊')};
+   const done=()=>{window._ttsOn=false;window._auBtn=null;document.querySelectorAll('[data-tts]').forEach(b=>b.textContent='🔊')};
    const speakNext=()=>{if(ci>=chunks.length){done();return}const u=new SpeechSynthesisUtterance(chunks[ci++]);u.lang='he-IL';u.voice=v;u.rate=.95;u.onend=speakNext;u.onerror=speakNext;speechSynthesis.speak(u)};
-   t.textContent='⏹';speechSynthesis.cancel();speakNext()}
+   window._ttsOn=true;window._auBtn=t;t.textContent='⏹';speechSynthesis.cancel();speakNext()}
   else if(t.id==='loadNew'){const y=window.scrollY,h=document.body.scrollHeight;
    fetch('data.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{DATA.items=d.items;DATA.items.forEach(i=>{delete i._t;delete i._n});renderList();$('#newbar').innerHTML='';window.scrollTo(0,y+(document.body.scrollHeight-h))}).catch(()=>{})}
   else if(t.id==='refreshBtn'){t.textContent='⏳';const old=DATA.items.length;
@@ -373,9 +373,9 @@ const setStars=a=>localStorage.setItem('stars',JSON.stringify(a));
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();window._pwaPrompt=e;const b=$('#installBtn');if(b)b.style.display=''});
 if(localStorage.getItem('theme')==='dark'){document.body.classList.add('dark')}
 if('speechSynthesis' in window){speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>speechSynthesis.getVoices()}
-function boot(){Promise.all([fetch('data.json?v=26').then(r=>{if(!r.ok)throw 0;return r.json()}),fetch('glossary.json?v=26').then(r=>{if(!r.ok)throw 0;return r.json()})]).then(([d,g])=>{DATA=d;GL=g;setSaved(saved());render()}).catch(()=>{const f=$('#feed');if(f)f.innerHTML='<div class="card" style="padding:20px;text-align:center"><b>⚠️ לא הצלחנו לטעון את החדשות</b><div class="meta" style="margin:10px 0">בדוק את החיבור ונסה שוב</div><button class="btn p" onclick="location.reload()">🔄 נסה שוב</button></div>';setTimeout(boot,15000)})}
+function boot(){Promise.all([fetch('data.json?v=27').then(r=>{if(!r.ok)throw 0;return r.json()}),fetch('glossary.json?v=27').then(r=>{if(!r.ok)throw 0;return r.json()})]).then(([d,g])=>{DATA=d;GL=g;setSaved(saved());render()}).catch(()=>{const f=$('#feed');if(f)f.innerHTML='<div class="card" style="padding:20px;text-align:center"><b>⚠️ לא הצלחנו לטעון את החדשות</b><div class="meta" style="margin:10px 0">בדוק את החיבור ונסה שוב</div><button class="btn p" onclick="location.reload()">🔄 נסה שוב</button></div>';setTimeout(boot,15000)})}
 boot();
 setInterval(()=>{if(document.hidden||!DATA||!$('#newbar'))return;
  fetch('data.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{const seen={};DATA.items.forEach(i=>seen[i.id]=1);const fresh=d.items.filter(i=>!seen[i.id]).length;const b=$('#newbar');b.innerHTML=fresh?`<button class="btn p" id="loadNew">${fresh} חדשות חדשות · לחץ לרענון</button>`:''}).catch(()=>{})},60000);
-if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js?v=26');
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js?v=27');
 </script></body></html>
