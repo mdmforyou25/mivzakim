@@ -60,6 +60,8 @@ mark.on{outline:2px solid var(--acc)}
 .btn.pgn{padding:3px 11px;font-size:.85rem}
 .btn.pgn.on{background:var(--b600);color:#fff;border-color:var(--b600)}
 .btn:disabled{opacity:.4;cursor:default}
+.wotd{background:linear-gradient(135deg,#fff8e1,#ffe3b8);border-color:#f2d591}
+body.dark .wotd{background:linear-gradient(135deg,#3d3416,#2a2413);border-color:#6b5d2a}
 .btn.p{background:var(--acc);color:#fff;border-color:var(--acc)}
 .hint{color:var(--mut);font-size:.9rem}
 footer{text-align:center;color:var(--mut);font-size:.8rem;padding:20px}
@@ -72,7 +74,7 @@ summary{cursor:pointer;display:flex;justify-content:space-between;gap:10px}
 <header>
 <svg class="logo" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="44" height="44" rx="11" fill="#e3a008"/><rect x="6" y="30" width="36" height="8" rx="4" fill="#fde68a"/><text x="24" y="25" font-size="24" font-weight="700" text-anchor="middle" fill="#14213d" font-family="Arial">מ</text><circle cx="37" cy="12" r="4" fill="#fde68a"/></svg>
 <div><h1>מבזקים עם תרגום</h1></div>
-<button id="themeBtn" class="btn tts" style="margin-inline-start:auto;color:#fff;font-size:1.15rem" title="الوضع الليلي">🌙</button>
+<button id="installBtn" class="btn tts" style="margin-inline-start:auto;display:none;color:#fff;font-size:1.15rem" title="نزّل التطبيق">📲</button><button id="themeBtn" class="btn tts" style="color:#fff;font-size:1.15rem" title="الوضع الليلي">🌙</button>
 </header>
 <nav class="tabs"><button id="tabNews" class="on">📰 الأخبار</button><button id="tabSaved">📖 كلماتي (<span id="n">0</span>)</button></nav>
 <main>
@@ -112,10 +114,12 @@ function when(s){try{return new Date(s).toLocaleString('ar-EG',{dateStyle:'mediu
 function chip(it){return `<span class="chip ${esc(it.src||'')}">${SRC[it.src]||esc(it.src||'')}</span>`}
 function wordBox(k,sv){const g=ALL()[k];const mine=fix()[k]?' <span class="chip cnt">تصحيحك</span>':'';
  const meta=[g.root?`<span class="k">الجذر</span> <span class="he">${g.root}</span>`:'',g.inf?`<span class="k">المصدر</span> <span class="he">${g.inf}</span>`:''].filter(Boolean).join(' · ');
+ const rel=g.root?Object.keys(ALL()).filter(x=>x!==k&&ALL()[x].root&&ALL()[x].root===g.root).slice(0,6):[];
  return `<div class="w${g.expr?' ex':''}" data-box="${esc(k)}"><b class="h he">${esc(k)}</b>${g.expr?'<span class="tag">ביטוי</span>':''}${mine}
 <div class="ar">${g.ar}</div><div class="en">${g.en}</div>
 ${g.parts?`<div class="parts"><span class="k">كل كلمة لوحدها</span>${g.parts.map(p=>`<div><b class="he">${p[0]}</b> = ${p[1]} · ${p[2]}</div>`).join('')}</div>`:''}
 ${meta?`<div class="meta2">${meta}</div>`:''}
+${rel.length?`<div class="meta2"><span class="k">كلمات من نفس الجذر</span> ${rel.map(r=>`<b class="he">${esc(r)}</b> <span>${esc(ALL()[r].ar||'')}</span>`).join(' · ')}</div>`:''}
 <div class="row"><button class="btn" data-save="${esc(k)}">${sv[k]?'✓ محفوظة':'احفظ الكلمة'}</button><button class="btn" data-edit="${esc(k)}">صحّح / ضيف ترجمة</button></div>
 <div class="fixform" data-form="${esc(k)}" style="display:none"><input data-f-ar placeholder="المعنى بالعربي" value="${esc(g.ar||'')}"><input data-f-en placeholder="English" value="${esc(g.en||'')}"><div class="meta2">التصحيح بيتحفظ على موبايلك فورا · "ابعت للموقع" بيفتح بلاغ على GitHub عشان التصحيح يوصل لكل الناس بعد المراجعة</div><div class="row"><button class="btn" data-fix-save="${esc(k)}">احفظ عندي</button><button class="btn" data-fix-send="${esc(k)}">ابعت للموقع</button></div></div></div>`}
 function card(it,ix,sv){
@@ -124,7 +128,7 @@ function card(it,ix,sv){
   const ann=paras.map(p=>annotate(p));
   const found=[...at.found];for(const a of ann)for(const k of a.found)if(!found.includes(k))found.push(k);
   return `<article class="card" id="c${ix}"><a class="btn" href="#/" style="display:inline-block;margin-bottom:8px">← رجوع للعناوين</a>
-<div class="meta">${chip(it)}<span>${when(it.time)}</span><a class="btn p" href="${it.url}" target="_blank" rel="noopener" style="margin-inline-start:auto">المصدر</a>${'speechSynthesis' in window?`<button class="btn tts" data-tts="${ix}" title="اسمع الخبر">🔊</button>`:''}</div>
+<div class="meta">${chip(it)}<span>${when(it.time)}</span><a class="btn p" href="${it.url}" target="_blank" rel="noopener" style="margin-inline-start:auto">المصدر</a><button class="btn tts" data-star="${esc(it.id)}" title="نجمة">${stars().includes(it.id)?'⭐':'☆'}</button>${'speechSynthesis' in window?`<button class="btn tts" data-tts="${ix}" title="اسمع الخبر">🔊</button>`:''}</div>
 <h2 class="he">${at.html}</h2>
 ${ann.map(a=>`<p class="he">${a.html}</p>`).join('')}
 ${found.length?`<div class="words">${found.map(k=>wordBox(k,sv)).join('')}</div>`:'<div class="hint">مفيش كلمات صعبة معلّمة هنا لسه.</div>'}
@@ -135,9 +139,9 @@ ${found.length?`<div class="words">${found.map(k=>wordBox(k,sv)).join('')}</div>
 const norm=s=>(s||'').replace(/[\u0591-\u05C7]/g,'');
 function strip1(w){return (w.length>=4&&/^[והבלמשכ]/.test(w))?w.slice(1):w}
 function forms(w){const a=[w];const s=strip1(w);if(s!==w)a.push(s);return a}
-function matchItem(it,q){const qs=norm(q).trim().split(/\s+/).filter(w=>w.length>=2);if(!qs.length)return true;const toks=it._t||(it._t=(norm(it.title)+' '+norm(it.text||'')).match(/[\u0590-\u05ff]+/g)||[]);return qs.every(q=>{const qf=forms(q);return toks.some(t=>qf.some(x=>forms(t).includes(x)))})}
+function matchItem(it,q){const qs=norm(q).trim().split(/\s+/).filter(w=>w.length>=2);if(!qs.length)return true;const toks=it._t||(it._t=(norm(it.title)+' '+norm(it.text||'')).match(/[\u0590-\u05ff]+/g)||[]);return qs.every(q=>toks.some(t=>forms(t).includes(q)||forms(q).includes(t)))}
 function qTerms(){return norm(SQ).trim().split(/\s+/).filter(w=>w.length>=2)}
-function hitW(w,terms){const tf=forms(norm(w));return terms.some(q=>forms(q).some(x=>tf.includes(x)))}
+function hitW(w,terms){const tf=forms(norm(w));return terms.some(q=>tf.includes(q)||forms(q).includes(norm(w)))}
 function hlMark(t){const terms=qTerms();if(!terms.length)return esc(t);return esc(t).replace(/[\u0590-\u05ff]+/g,w=>hitW(w,terms)?'<mark class="s">'+w+'</mark>':w)}
 function snipHtml(it){const t=it.text||'';if(!t)return '';const terms=qTerms();if(!terms.length)return '';const toks=t.match(/[\u0590-\u05ff]+|[^\u0590-\u05ff]+/g)||[];let pos=0,hit=-1;for(const w of toks){if(/^[\u0590-\u05ff]+$/.test(w)&&hitW(w,terms)){hit=pos;break}pos+=w.length}
  if(hit<0)return '';const s=Math.max(0,hit-30);const e=Math.min(t.length,hit+90);return `<div class="meta2 he" style="margin-top:4px">…${hlMark(t.slice(s,e))}…</div>`}
@@ -220,7 +224,7 @@ function render(){
   const m=location.hash.match(/^#\/i\/(.+)$/);
   const ix=m?DATA.items.findIndex(i=>i.id===decodeURIComponent(m[1])):-1;
   if(ix>=0){$('#feed').innerHTML=card(DATA.items[ix],ix,sv);window.scrollTo(0,0);return}
-  $('#feed').innerHTML=`<div class="card" style="padding:10px 14px"><input id="sq" type="search" placeholder="🔍 ابحث بكلمة في الأرشيف كله (עברית)" value="${esc(SQ)}"><div class="meta" style="margin-top:6px"><span id="smeta"></span> <button class="btn tts" id="refreshBtn" title="حدّث الأخبار">🔄 حدّث</button></div><div id="fb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="newbar" style="margin-top:6px"></div></div><div id="res"></div>`;
+  $('#feed').innerHTML=`<div class="card" style="padding:10px 14px"><input id="sq" type="search" placeholder="🔍 ابحث بكلمة في الأرشيف كله (עברית)" value="${esc(SQ)}"><div class="meta" style="margin-top:6px"><span id="smeta"></span> <button class="btn tts" id="refreshBtn" title="حدّث الأخبار">🔄 حدّث</button> <button class="btn tts" id="randBtn" title="كلمة عشوائية">🎲 كلمة</button></div><div id="fb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="newbar" style="margin-top:6px"></div></div><div id="res"></div>`;
   renderList();
 }
 let PAGE=1;
@@ -228,22 +232,28 @@ function renderFilters(){
   const f=$('#fb');if(!f)return;
   const srcs=[...new Set(DATA.items.map(i=>i.src))];
   const tops=TOPICS.map(x=>x[0]).filter(n=>DATA.items.some(it=>topicOf(it).includes(n)));
-  f.innerHTML=`<button class="btn pgn${!FILT?' on':''}" data-f="">الكل</button>`+srcs.map(s=>`<button class="btn pgn${FILT==='s:'+s?' on':''}" data-f="s:${esc(s)}">${esc(SRC[s]||s)}</button>`).join('')+tops.map(n=>`<button class="btn pgn${FILT==='t:'+n?' on':''}" data-f="t:${esc(n)}">${esc(n)}</button>`).join('');
+  f.innerHTML=`<button class="btn pgn${!FILT?' on':''}" data-f="">الكل</button><button class="btn pgn${FILT==='st'?' on':''}" data-f="st">⭐ المهم</button>`+srcs.map(s=>`<button class="btn pgn${FILT==='s:'+s?' on':''}" data-f="s:${esc(s)}">${esc(SRC[s]||s)}</button>`).join('')+tops.map(n=>`<button class="btn pgn${FILT==='t:'+n?' on':''}" data-f="t:${esc(n)}">${esc(n)}</button>`).join('');
 }
 function renderList(){
   const el=$('#res');if(!el)return;
   renderFilters();
   let list=DATA.items.filter(it=>matchItem(it,SQ));
-  if(FILT){const ty=FILT[0],v=FILT.slice(2);if(ty==='s')list=list.filter(it=>it.src===v);else list=list.filter(it=>topicOf(it).includes(v))}
-  $('#smeta').textContent=SQ?list.length+' نتيجة من '+DATA.items.length+' خبر':'أرشيف '+DATA.items.length+' خبر · آخرهم فوق';
-  const per=15;const pages=Math.max(1,Math.ceil(list.length/per));if(PAGE>pages)PAGE=pages;
-  const slice=list.slice((PAGE-1)*per,PAGE*per);
+  if(FILT==='st'){const st2=stars();list=list.filter(it=>st2.includes(it.id))}
+  else if(FILT){const ty=FILT[0],v=FILT.slice(2);if(ty==='s')list=list.filter(it=>it.src===v);else list=list.filter(it=>topicOf(it).includes(v))}
+  $('#smeta').textContent=SQ?list.length+' نتيجة من '+DATA.items.length+' خبر':(FILT?list.length+' خبر':'أرشيف '+DATA.items.length+' خبر · آخرهم فوق');
+  const stop=['של','על','את','לא','كل','אחרי','נגד','אומר','הيום','היום','תוך','גם','אל','עם','זה','מה','כי'];
+  const sig=it=>{const ws=norm(it.title||'').match(/[\u0590-\u05ff]{3,}/g)||[];return [...new Set(ws.map(w=>w.replace(/^[הבלמשכו]{1,2}/,'')).filter(w=>w.length>=3&&!stop.includes(w)))].sort().join('|')};
+  const groups=[];const seen={};
+  list.forEach(it=>{const s=sig(it);if(s&&s.includes('|')&&seen[s]!==undefined)groups[seen[s]].push(it);else{seen[s]=groups.length;groups.push([it])}});
+  const per=15;const pages=Math.max(1,Math.ceil(groups.length/per));if(PAGE>pages)PAGE=pages;
+  const slice=groups.slice((PAGE-1)*per,PAGE*per);
+  const st=stars();
   const QT=QUOTES[Math.floor(Date.now()/864e5)%QUOTES.length];const qan=annotate(QT.q);const svq=saved();
-  const wotd=(PAGE===1&&!SQ&&!FILT)?`<div class="card" style="background:linear-gradient(135deg,#fff8e1,#ffe3b8);border-color:#f2d591"><div class="meta"><span class="chip" style="background:var(--gold)">✨ حكمة اليوم</span></div><div class="he" dir="rtl" style="font-size:1.12rem;font-weight:600;margin-top:6px;line-height:1.8">${qan.html}</div><div class="meta" style="margin-top:2px">— ${esc(QT.a)}</div><div style="margin-top:6px;font-size:.95rem">💡 ${esc(QT.ar)}</div>${qan.found.length?`<div class="words">${qan.found.map(k=>wordBox(k,svq)).join('')}</div>`:''}</div>`:'';
+  const wotd=(PAGE===1&&!SQ&&!FILT)?`<div class="card wotd"><div class="meta"><span class="chip" style="background:var(--gold)">✨ حكمة اليوم</span></div><div class="he" dir="rtl" style="font-size:1.12rem;font-weight:600;margin-top:6px;line-height:1.8">${qan.html}</div><div class="meta" style="margin-top:2px">— ${esc(QT.a)}</div><div style="margin-top:6px;font-size:.95rem">💡 ${esc(QT.ar)}</div>${qan.found.length?`<div class="words">${qan.found.map(k=>wordBox(k,svq)).join('')}</div>`:''}</div>`:'';
   let pg='';
   if(pages>1){let nums='';for(let i=1;i<=pages;i++){if(pages>12&&Math.abs(i-PAGE)>3&&i>1&&i<pages){if(nums.slice(-3)!=='… ')nums+='… ';continue}nums+=`<button class="btn pgn${i===PAGE?' on':''}" data-pg="${i}">${i}</button>`}pg=`<div class="card" style="padding:8px 14px;display:flex;gap:6px;justify-content:center;align-items:center;flex-wrap:wrap"><button class="btn" data-pg="${PAGE-1}" ${PAGE<=1?'disabled':''}>‹ السابق</button><span>${nums}</span><button class="btn" data-pg="${PAGE+1}" ${PAGE>=pages?'disabled':''}>التالي ›</button></div>`}
-  el.innerHTML=wotd+slice.map(it=>{const n=annotate(it.title+' '+(it.text||'')).found.length;
-    return `<a class="card he" href="#/i/${encodeURIComponent(it.id)}"><div class="meta">${chip(it)}<span>${when(it.time)}</span>${n?`<span class="chip cnt">${n} كلمة</span>`:''}</div><div style="font-size:1.08rem;font-weight:600;margin-top:4px">${hlMark(it.title)}</div>${snipHtml(it)}</a>`}).join('')+pg;
+  el.innerHTML=wotd+slice.map(g=>{const it=g[0];const n=annotate(it.title+' '+(it.text||'')).found.length;const others=g.slice(1);
+    return `<a class="card he" href="#/i/${encodeURIComponent(it.id)}"><div class="meta">${chip(it)}<span>${when(it.time)}</span>${n?`<span class="chip cnt">${n} كلمة</span>`:''}<button class="btn tts" data-star="${esc(it.id)}" title="نجمة" style="margin-inline-start:auto">${st.includes(it.id)?'⭐':'☆'}</button></div><div style="font-size:1.08rem;font-weight:600;margin-top:4px">${hlMark(it.title)}</div>${snipHtml(it)}</a>`+(others.length?`<div class="meta" style="margin:-6px 4px 12px;display:flex;gap:5px;align-items:center;flex-wrap:wrap">نفس الخبر: ${others.map(o=>`<a class="chip ${esc(o.src)}" href="#/i/${encodeURIComponent(o.id)}" style="text-decoration:none">${esc(SRC[o.src]||o.src)}</a>`).join(' ')}</div>`:'')}).join('')+pg;
 }
 window.addEventListener('hashchange',()=>{if(DATA){showTab('news');render()}});
 function box(k,g){const meta=[g.root?`<span class="k">الجذر</span> <span class="he">${g.root}</span>`:'',g.inf?`<span class="k">المصدر</span> <span class="he">${g.inf}</span>`:''].filter(Boolean).join(' · ');
@@ -267,7 +277,7 @@ function showTab(t){
 }
 document.addEventListener('input',e=>{if(e.target.id==='q')renderSaved();if(e.target.id==='sq'){SQ=e.target.value;PAGE=1;clearTimeout(window._sqT);window._sqT=setTimeout(renderList,250)}});
 document.addEventListener('click',e=>{
-  const t=e.target.closest('[data-save],[data-save-all],[data-rep],[data-tts],[data-del],[data-edit],[data-fix-save],[data-fix-send],[data-add-word],[data-pg],[data-f],#copy,#clr,#tabNews,#tabSaved,#exp,#imp,#refreshBtn,#themeBtn,mark,.tap');if(!t)return;
+  const t=e.target.closest('[data-save],[data-save-all],[data-rep],[data-tts],[data-del],[data-edit],[data-fix-save],[data-fix-send],[data-add-word],[data-pg],[data-f],[data-star],#copy,#clr,#tabNews,#tabSaved,#exp,#imp,#refreshBtn,#themeBtn,#randBtn,#installBtn,mark,.tap');if(!t)return;
   const sv=saved();
   if(t.dataset.save){const k=t.dataset.save;if(sv[k])delete sv[k];else sv[k]=Object.assign({},GL[k],{src:curSrc(),d:new Date().toDateString()});setSaved(sv);t.textContent=sv[k]?'✓ محفوظة':'احفظ الكلمة';}
   else if(t.dataset.tts!==undefined){const it=DATA.items[+t.dataset.tts];
@@ -285,6 +295,9 @@ document.addEventListener('click',e=>{
    fetch('data.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{const seen={};DATA.items.forEach(i=>seen[i.id]=1);const fresh=d.items.filter(i=>!seen[i.id]).length;DATA.items=d.items.slice();DATA.items.forEach(i=>{delete i._n;delete i._t});renderList();t.textContent=fresh?'🔄 وصل '+fresh+' خبر جديد':'🔄 مفيش جديد لسه';setTimeout(()=>{if(t.textContent.startsWith('🔄'))t.textContent='🔄 حدّث'},4000)}).catch(()=>{t.textContent='⚠️ جرّب تاني';setTimeout(()=>{t.textContent='🔄 حدّث'},3000)})}
   else if(t.id==='themeBtn'){document.body.classList.toggle('dark');const dk=document.body.classList.contains('dark');localStorage.setItem('theme',dk?'dark':'light');t.textContent=dk?'☀️':'🌙'}
   else if(t.dataset.f!==undefined){FILT=t.dataset.f;PAGE=1;renderList()}
+  else if(t.dataset.star!==undefined){const id=t.dataset.star;let st2=stars();if(st2.includes(id))st2=st2.filter(x=>x!==id);else st2.push(id);setStars(st2);document.querySelectorAll(`[data-star="${id}"]`).forEach(b=>b.textContent=st2.includes(id)?'⭐':'☆');if(FILT==='st')renderList()}
+  else if(t.id==='randBtn'){const ks=Object.keys(ALL());const k=ks[Math.floor(Math.random()*ks.length)];const el=$('#res');if(el){const d=document.createElement('div');d.innerHTML=`<div class="card wotd"><div class="meta"><span class="chip" style="background:var(--gold)">🎲 كلمة عشوائية</span></div>${wordBox(k,saved())}</div>`;const c=d.firstChild;el.prepend(c);c.scrollIntoView({behavior:'smooth',block:'center'})}}
+  else if(t.id==='installBtn'){if(window._pwaPrompt){window._pwaPrompt.prompt();window._pwaPrompt=null;t.style.display='none'}}
   else if(t.dataset.pg!==undefined){PAGE=Math.max(1,+t.dataset.pg);renderList();$('#res').scrollIntoView({behavior:'smooth',block:'start'})}
   else if(t.dataset.saveAll!==undefined){const c=$('#c'+t.dataset.saveAll);const td=new Date().toDateString();c.querySelectorAll('[data-box]').forEach(b=>{sv[b.dataset.box]=Object.assign({},GL[b.dataset.box],{src:curSrc(),d:td})});setSaved(sv);c.querySelectorAll('[data-save]').forEach(b=>b.textContent='✓ محفوظة');t.textContent='اتحفظت ✓'}
   else if(t.dataset.del){const k=t.dataset.del;if(sv[k]){delete sv[k];setSaved(sv);renderSaved()}}
@@ -305,9 +318,12 @@ document.addEventListener('click',e=>{
   else if(t.tagName==='MARK'){document.querySelectorAll('mark.on').forEach(m=>m.classList.remove('on'));const w=t.dataset.w;document.querySelectorAll(`mark[data-w="${w}"]`).forEach(m=>m.classList.add('on'));
     const b=document.querySelector(`[data-box="${w}"]`);if(b)b.scrollIntoView({behavior:'smooth',block:'center'})}
 });
+const stars=()=>{try{return JSON.parse(localStorage.getItem('stars')||'[]')}catch(e){return[]}};
+const setStars=a=>localStorage.setItem('stars',JSON.stringify(a));
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();window._pwaPrompt=e;const b=$('#installBtn');if(b)b.style.display=''});
 if(localStorage.getItem('theme')==='dark'){document.body.classList.add('dark')}
 if('speechSynthesis' in window){speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>speechSynthesis.getVoices()}
-Promise.all([fetch('data.json?v=11').then(r=>r.json()),fetch('glossary.json?v=11').then(r=>r.json())]).then(([d,g])=>{DATA=d;GL=g;setSaved(saved());render()});
+Promise.all([fetch('data.json?v=12').then(r=>r.json()),fetch('glossary.json?v=12').then(r=>r.json())]).then(([d,g])=>{DATA=d;GL=g;setSaved(saved());render()});
 setInterval(()=>{if(document.hidden||!DATA||!$('#newbar'))return;
  fetch('data.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{const seen={};DATA.items.forEach(i=>seen[i.id]=1);const fresh=d.items.filter(i=>!seen[i.id]).length;const b=$('#newbar');b.innerHTML=fresh?`<button class="btn p" id="loadNew">يتوفر ${fresh} خبر جديد · حدّث الآن</button>`:''}).catch(()=>{})},60000);
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
