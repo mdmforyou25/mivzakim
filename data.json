@@ -8,7 +8,8 @@
    "time": "Thu, 03 Dec 2026 13:56:00 GMT",
    "ts": 1796306160.0,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3878414",
@@ -18,7 +19,8 @@
    "time": "Thu, 03 Dec 2026 12:58:00 GMT",
    "ts": 1796302680.0,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "maariv-article-1395032",
@@ -27,7 +29,8 @@
    "url": "https://www.maariv.co.il/news/health/article-1395032",
    "time": "Thu, 03 Dec 2026 12:15:25 GMT",
    "ts": 1796300125.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-h1cqir0k7e",
@@ -36,7 +39,8 @@
    "url": "https://www.ynet.co.il/news/article/h1cqir0k7e",
    "time": "Thu, 03 Dec 2026 14:13:32 +0200",
    "ts": 1796300012.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383964436",
@@ -45,7 +49,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964436",
    "time": "Thu, 03 Dec 2026 12:11:33 GMT",
    "ts": 1796299893.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101017826-טיולים-באילת-כל-מה-שיש-לעשרות-בעיר-השמש",
@@ -64,7 +69,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1395028",
    "time": "Thu, 03 Dec 2026 12:08:18 GMT",
    "ts": 1796299698.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383964434",
@@ -73,7 +79,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964434",
    "time": "Thu, 03 Dec 2026 12:06:23 GMT",
    "ts": 1796299583.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1395027",
@@ -82,7 +89,8 @@
    "url": "https://www.maariv.co.il/news/military/article-1395027",
    "time": "Thu, 03 Dec 2026 12:05:24 GMT",
    "ts": 1796299524.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-3878407",
@@ -92,7 +100,8 @@
    "time": "Thu, 03 Dec 2026 12:05:00 GMT",
    "ts": 1796299500.0,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "i24-amos-lavie-shot-abergil-son-suspected",
@@ -101,7 +110,8 @@
    "url": "https://www.i24news.co.il/news/news/criminal/amos-lavie-shot-abergil-son-suspected",
    "time": "Thu, 03 Dec 2026 12:04:25 GMT",
    "ts": 1796299465.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "ynet-byc2trak7x",
@@ -111,7 +121,8 @@
    "time": "Thu, 03 Dec 2026 14:04:16 +0200",
    "ts": 1796299456.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "maariv-article-1395019",
@@ -120,7 +131,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1395019",
    "time": "Thu, 03 Dec 2026 12:01:51 GMT",
    "ts": 1796299311.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-rynh41ck7l",
@@ -129,7 +141,8 @@
    "url": "https://www.ynet.co.il/news/article/rynh41ck7l",
    "time": "Thu, 03 Dec 2026 14:00:49 +0200",
    "ts": 1796299249.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-bky4w0ajqx",
@@ -138,7 +151,8 @@
    "url": "https://www.ynet.co.il/news/article/bky4w0ajqx",
    "time": "Thu, 03 Dec 2026 13:59:26 +0200",
    "ts": 1796299166.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101017833-מקורבו-של-בנט-רומז-על-הצעדים-הבאים",
@@ -187,7 +201,8 @@
    "url": "https://www.maariv.co.il/news/law/article-1395023",
    "time": "Thu, 03 Dec 2026 11:52:51 GMT",
    "ts": 1796298771.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101017827-מיכאל-שמש-אני-עדיין-בהלם-לא-חשבתי-שזה",
@@ -216,7 +231,8 @@
    "url": "https://www.i24news.co.il/news/science-and-technology/google-new-ai-feature-syncs-gmail-docs-drive",
    "time": "Thu, 03 Dec 2026 11:47:25 GMT",
    "ts": 1796298445.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "walla-383964431",
@@ -225,7 +241,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964431",
    "time": "Thu, 03 Dec 2026 11:46:46 GMT",
    "ts": 1796298406.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-bjkzvcajml",
@@ -234,7 +251,8 @@
    "url": "https://www.ynet.co.il/news/article/bjkzvcajml",
    "time": "Thu, 03 Dec 2026 13:41:52 +0200",
    "ts": 1796298112.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-bjbnvr0kml",
@@ -243,7 +261,8 @@
    "url": "https://www.ynet.co.il/news/article/bjbnvr0kml",
    "time": "Thu, 03 Dec 2026 13:41:47 +0200",
    "ts": 1796298107.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101017828-אחרי-השבת-וכיסוי-הראש-ההחלטה-המפתיעה-של",
@@ -282,7 +301,8 @@
    "url": "https://www.i24news.co.il/news/news/politics/bennett-six-mks-profiles",
    "time": "Thu, 03 Dec 2026 11:38:00 GMT",
    "ts": 1796297880.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "maariv-article-1395018",
@@ -291,7 +311,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395018",
    "time": "Thu, 03 Dec 2026 11:36:42 GMT",
    "ts": 1796297802.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1395015",
@@ -300,7 +321,8 @@
    "url": "https://www.maariv.co.il/news/viral/article-1395015",
    "time": "Thu, 03 Dec 2026 11:36:02 GMT",
    "ts": 1796297762.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-rkeifacyxx",
@@ -309,7 +331,8 @@
    "url": "https://www.ynet.co.il/news/article/rkeifacyxx",
    "time": "Thu, 03 Dec 2026 13:35:19 +0200",
    "ts": 1796297719.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101017824-מעיין-אדם-חושפת-זו-דעתי-על-הצעד-הדרמטי",
@@ -328,7 +351,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964428",
    "time": "Thu, 03 Dec 2026 11:31:05 GMT",
    "ts": 1796297465.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-rkvokcr17x",
@@ -337,7 +361,8 @@
    "url": "https://www.ynet.co.il/news/article/rkvokcr17x",
    "time": "Thu, 03 Dec 2026 13:30:35 +0200",
    "ts": 1796297435.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-3878392",
@@ -347,7 +372,8 @@
    "time": "Thu, 03 Dec 2026 11:29:00 GMT",
    "ts": 1796297340.0,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "maariv-article-1395016",
@@ -356,7 +382,8 @@
    "url": "https://www.maariv.co.il/news/health/article-1395016",
    "time": "Thu, 03 Dec 2026 11:26:48 GMT",
    "ts": 1796297208.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101017823-מגיש-ערוץ-14-מתפוצץ-על-החכ-מהימין-שלא",
@@ -385,7 +412,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395013",
    "time": "Thu, 03 Dec 2026 11:21:36 GMT",
    "ts": 1796296896.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1395000",
@@ -394,7 +422,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1395000",
    "time": "Thu, 03 Dec 2026 11:20:42 GMT",
    "ts": 1796296842.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-rjm7xt0y7x",
@@ -403,7 +432,8 @@
    "url": "https://www.ynet.co.il/news/article/rjm7xt0y7x",
    "time": "Thu, 03 Dec 2026 13:20:31 +0200",
    "ts": 1796296831.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1395011",
@@ -412,7 +442,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1395011",
    "time": "Thu, 03 Dec 2026 11:19:34 GMT",
    "ts": 1796296774.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101017822-טיילור-סוויפט-בהיריון-התמונות-שמסעירות",
@@ -431,7 +462,8 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1395009",
    "time": "Thu, 03 Dec 2026 11:17:19 GMT",
    "ts": 1796296639.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-rk1ppta1xe",
@@ -440,7 +472,8 @@
    "url": "https://www.ynet.co.il/news/article/rk1ppta1xe",
    "time": "Thu, 03 Dec 2026 13:15:39 +0200",
    "ts": 1796296539.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-3878399",
@@ -450,7 +483,8 @@
    "time": "Thu, 03 Dec 2026 11:14:00 GMT",
    "ts": 1796296440.0,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-383964423",
@@ -459,7 +493,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964423",
    "time": "Thu, 03 Dec 2026 11:10:25 GMT",
    "ts": 1796296225.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101017820-לה-פן-מבטיחה-אבטל-את-ההכרה-של-צרפת",
@@ -488,7 +523,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1395004",
    "time": "Thu, 03 Dec 2026 11:08:51 GMT",
    "ts": 1796296131.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101017809-5-עצות-למניעת-בחירות-חוזרות-מס-4-לברוח",
@@ -507,7 +543,8 @@
    "url": "https://www.ynet.co.il/news/article/rjuwk6ckqx",
    "time": "Thu, 03 Dec 2026 13:06:12 +0200",
    "ts": 1796295972.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101017818-רביב-דרוקר-נוזף-בגוש-השינוי-זה-לא-בסדר",
@@ -526,7 +563,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1394999",
    "time": "Thu, 03 Dec 2026 11:01:59 GMT",
    "ts": 1796295719.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1394998",
@@ -535,7 +573,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1394998",
    "time": "Thu, 03 Dec 2026 11:01:38 GMT",
    "ts": 1796295698.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "i24-hezbollah-beirut-protest-explosives-case",
@@ -544,7 +583,8 @@
    "url": "https://www.i24news.co.il/news/international/middle-east/hezbollah-beirut-protest-explosives-case",
    "time": "Thu, 03 Dec 2026 10:59:54 GMT",
    "ts": 1796295594.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "walla-383964420",
@@ -553,7 +593,8 @@
    "url": "https://www.walla.co.il/news/israel/383964420",
    "time": "Thu, 03 Dec 2026 10:54:00 GMT",
    "ts": 1796295240.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "i24-global-billionaires-top-3000-israel-41",
@@ -562,7 +603,8 @@
    "url": "https://www.i24news.co.il/news/economic/global-billionaires-top-3000-israel-41",
    "time": "Thu, 03 Dec 2026 10:53:17 GMT",
    "ts": 1796295197.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "i24-live-news-2026-12-03",
