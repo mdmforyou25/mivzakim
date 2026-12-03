@@ -173,11 +173,13 @@ document.addEventListener('click',e=>{
   if(t.dataset.save){const k=t.dataset.save;if(sv[k])delete sv[k];else sv[k]=Object.assign({},GL[k],{src:curSrc()});setSaved(sv);t.textContent=sv[k]?'✓ محفوظة':'احفظ الكلمة';}
   else if(t.dataset.tts!==undefined){const it=DATA.items[+t.dataset.tts];
    if(speechSynthesis.speaking){speechSynthesis.cancel();document.querySelectorAll('.tts').forEach(b=>b.textContent='🔊');return}
-   const u=new SpeechSynthesisUtterance((it.title||'')+'. '+(it.text||''));
-   u.lang='he-IL';const v=speechSynthesis.getVoices().find(v=>v.lang&&v.lang.toLowerCase().startsWith('he'));
-   if(v)u.voice=v;u.rate=.95;
-   u.onend=()=>{document.querySelectorAll('.tts').forEach(b=>b.textContent='🔊')};
-   t.textContent='⏹';speechSynthesis.cancel();speechSynthesis.speak(u)}
+   const v=speechSynthesis.getVoices().find(v=>v.lang&&v.lang.toLowerCase().replace('_','-').startsWith('he'));
+   if(!v){alert('الصوت العبري مش متسطّب على الجهاز ده، عشان كده مش هينفع يقرا الخبر.\n\nعلى ويندوز: الإعدادات ← الوقت واللغة ← الكلام ← إضافة أصوات ← اختار «العبرية Hebrew» ← وبعدها افتح الصفحة تاني.\nعلى أندرويد: الإعدادات ← تحويل النص إلى كلام ← محرك Google ← ثبّت اللغة العبرية.');return}
+   const txt=(it.title||'')+'. '+(it.text||'');
+   const chunks=txt.match(/[^.!?\n]+[.!?\n]*/g)||[txt];let ci=0;
+   const done=()=>{document.querySelectorAll('.tts').forEach(b=>b.textContent='🔊')};
+   const speakNext=()=>{if(ci>=chunks.length){done();return}const u=new SpeechSynthesisUtterance(chunks[ci++]);u.lang='he-IL';u.voice=v;u.rate=.95;u.onend=speakNext;u.onerror=speakNext;speechSynthesis.speak(u)};
+   t.textContent='⏹';speechSynthesis.cancel();speakNext()}
   else if(t.id==='refreshBtn'){t.textContent='⏳';const old=DATA.items.length;
    fetch('data.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{const seen={};DATA.items.forEach(i=>seen[i.id]=1);const fresh=d.items.filter(i=>!seen[i.id]).length;DATA.items=d.items.slice();DATA.items.forEach(i=>{delete i._n});renderList();t.textContent=fresh?'🔄 وصل '+fresh+' خبر جديد':'🔄 مفيش جديد لسه';setTimeout(()=>{if(t.textContent.startsWith('🔄'))t.textContent='🔄 حدّث'},4000)}).catch(()=>{t.textContent='⚠️ جرّب تاني';setTimeout(()=>{t.textContent='🔄 حدّث'},3000)})}
   else if(t.dataset.saveAll!==undefined){const c=$('#c'+t.dataset.saveAll);c.querySelectorAll('[data-box]').forEach(b=>{sv[b.dataset.box]=Object.assign({},GL[b.dataset.box],{src:curSrc()})});setSaved(sv);c.querySelectorAll('[data-save]').forEach(b=>b.textContent='✓ محفوظة');t.textContent='اتحفظت ✓'}
