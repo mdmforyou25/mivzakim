@@ -30,10 +30,20 @@ def body_from_page(u):
         return json.loads(m.group(1)).strip() if m else ''
     except Exception:
         return ''
+old={}
+try:
+    old={o['id']:o for o in json.load(open('data.json',encoding='utf-8')).get('items',[])}
+except Exception:
+    old={}
 SOURCES=[
     ('ynet','https://www.ynet.co.il/Integration/StoryRss1854.xml','page'),
+    ('ynet','https://www.ynet.co.il/Integration/StoryRss2.xml','page'),
     ('walla','https://rss.walla.co.il/feed/22','desc'),
+    ('walla','https://rss.walla.co.il/feed/1','desc'),
+    ('walla','https://rss.walla.co.il/feed/3','desc'),
+    ('walla','https://rss.walla.co.il/feed/4','desc'),
     ('maariv','https://www.maariv.co.il/Rss/RssFeedsMivzakiChadashot','page'),
+    ('maariv','https://www.maariv.co.il/Rss/RssChadashot','page'),
 ]
 out=[]
 for src,url,mode in SOURCES:
@@ -47,22 +57,50 @@ for src,url,mode in SOURCES:
         title=tag(it,'title')
         link=tag(it,'link')
         if not title or not link: continue
+        iid='%s-%s'%(src,link.rstrip('/').rsplit('/',1)[-1])
         if mode=='desc':
             body=clean(tag(it,'description'))
+        elif iid in old and old[iid].get('text'):
+            body=old[iid]['text']
         else:
             body=body_from_page(link); time.sleep(0.2)
         ts=0
         try: ts=parsedate_to_datetime(tag(it,'pubDate')).timestamp()
         except Exception: pass
-        out.append({'id':'%s-%s'%(src,link.rstrip('/').rsplit('/',1)[-1]),'title':title,'text':body,'url':link,'time':tag(it,'pubDate'),'ts':ts,'src':src})
+        out.append({'id':iid,'title':title,'text':body,'url':link,'time':tag(it,'pubDate'),'ts':ts,'src':src})
         ok+=1
     print(src,ok,'items')
-old={}
-try:
-    old={o['id']:o for o in json.load(open('data.json',encoding='utf-8')).get('items',[])}
-except Exception:
-    old={}
 for o in out: old[o['id']]=o
 items=sorted(old.values(),key=lambda o:-o.get('ts',0))[:1500]
+# audio: Hebrew speech (edge-tts) for the newest KEEP items; prune older mp3s.
+# Fully guarded: any audio failure must never break the news refresh.
+try:
+    import os,asyncio
+    os.makedirs('audio',exist_ok=True)
+    KEEP=60
+    recent_ids={o['id'] for o in items[:KEEP]}
+    for fn in os.listdir('audio'):
+        if fn.endswith('.mp3') and fn[:-4] not in recent_ids:
+            os.remove(os.path.join('audio',fn))
+    for o in items:
+        if o['id'] not in recent_ids and 'audio' in o: del o['audio']
+    todo=[o for o in items[:KEEP] if not os.path.exists('audio/%s.mp3'%o['id'])]
+    if todo:
+        import edge_tts
+        async def tts_all():
+            for o in todo:
+                txt=(o.get('title','')+'. '+(o.get('text') or '')).strip()[:3000]
+                if not txt: continue
+                for attempt in (1,2):
+                    try:
+                        await edge_tts.Communicate(txt,'he-IL-AvriNeural').save('audio/%s.mp3'%o['id'])
+                        print('tts ok',o['id']); break
+                    except Exception as e:
+                        print('tts fail',o['id'],attempt,repr(e)); await asyncio.sleep(2)
+        asyncio.run(tts_all())
+    for o in items[:KEEP]:
+        if os.path.exists('audio/%s.mp3'%o['id']): o['audio']=1
+except Exception as e:
+    print('audio section skipped:',repr(e))
 json.dump({'items':items},open('data.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
-print('total',len(items),'withtext',sum(1 for o in items if o['text']))
+print('total',len(items),'withtext',sum(1 for o in items if o['text']),'withaudio',sum(1 for o in items if o.get('audio')))
