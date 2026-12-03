@@ -195,9 +195,16 @@ ${found.length?`<div class="words">${found.map(k=>wordBox(k,sv)).join('')}</div>
 const norm=s=>(s||'').replace(/[\u0591-\u05C7]/g,'');
 function strip1(w){return (w.length>=4&&/^[והבלמשכ]/.test(w))?w.slice(1):w}
 function forms(w){const a=[w];const s=strip1(w);if(s!==w)a.push(s);return a}
-function matchItem(it,q){const qs=norm(q).trim().split(/\s+/).filter(w=>w.length>=2);if(!qs.length)return true;const toks=it._t||(it._t=(norm(it.title)+' '+norm(it.text||'')).match(/[\u0590-\u05ff]+/g)||[]);return qs.every(q=>toks.some(t=>forms(t).includes(q)||forms(q).includes(t)))}
+function mScore(it,qs){const tt=it._tt||(it._tt=norm(it.title).match(/[\u0590-\u05ff]+/g)||[]);const bt=it._tb||(it._tb=norm(it.text||'').match(/[\u0590-\u05ff]+/g)||[]);let worst=0;
+ for(const q of qs){const f=forms(q);let s=99;
+  const tier=(toks,base)=>{let r=99;for(const t of toks){if(forms(t).includes(q)||f.includes(t))return base;if(t.length>q.length&&t.includes(q))r=Math.min(r,base+1)}return r};
+  s=Math.min(tier(tt,0),tier(bt,2));
+  if(s===99)return 99;
+  worst=Math.max(worst,s)}
+ return worst}
+function matchItem(it,q){const qs=norm(q).trim().split(/\s+/).filter(w=>w.length>=2);if(!qs.length)return true;const s=mScore(it,qs);it._ms=s;return s<99}
 function qTerms(){return norm(SQ).trim().split(/\s+/).filter(w=>w.length>=2)}
-function hitW(w,terms){const tf=forms(norm(w));return terms.some(q=>tf.includes(q)||forms(q).includes(norm(w)))}
+function hitW(w,terms){const nw=norm(w);const tf=forms(nw);return terms.some(q=>tf.includes(q)||forms(q).includes(nw)||(nw.length>q.length&&nw.includes(q)))}
 function hlMark(t){const terms=qTerms();if(!terms.length)return esc(t);return esc(t).replace(/[\u0590-\u05ff]+/g,w=>hitW(w,terms)?'<mark class="s">'+w+'</mark>':w)}
 function snipHtml(it){const t=it.text||'';if(!t)return '';const terms=qTerms();if(!terms.length)return '';const toks=t.match(/[\u0590-\u05ff]+|[^\u0590-\u05ff]+/g)||[];let pos=0,hit=-1;for(const w of toks){if(/^[\u0590-\u05ff]+$/.test(w)&&hitW(w,terms)){hit=pos;break}pos+=w.length}
  if(hit<0)return '';const s=Math.max(0,hit-30);const e=Math.min(t.length,hit+90);return `<div class="meta2 he" style="margin-top:4px">…${hlMark(t.slice(s,e))}…</div>`}
@@ -287,7 +294,7 @@ function render(){
   const m=location.hash.match(/^#\/i\/(.+)$/);
   const ix=m?DATA.items.findIndex(i=>i.id===decodeURIComponent(m[1])):-1;
   if(ix>=0){$('#feed').innerHTML=card(DATA.items[ix],ix,sv);window.scrollTo(0,0);return}
-  $('#feed').innerHTML=`<div class="card" style="padding:10px 14px"><input id="sq" type="search" placeholder="🔍 חפש מילה בכל הארכיון" value="${esc(SQ)}"><div class="meta" style="margin-top:6px"><span id="smeta"></span> <button class="btn tts" id="refreshBtn" title="רענן חדשות">🔄 רענן</button><span id="rstat" class="meta2"></span><span class="meta2" style="opacity:.55;font-size:.7rem">v34</span> <button class="btn tts" id="randBtn" title="מילה אקראית">🎲 מילה</button></div><div id="dtb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="fb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="newbar" style="margin-top:6px"></div></div><div id="res"></div>`;
+  $('#feed').innerHTML=`<div class="card" style="padding:10px 14px"><input id="sq" type="search" placeholder="🔍 חפש מילה בכל הארכיון" value="${esc(SQ)}"><div class="meta" style="margin-top:6px"><span id="smeta"></span> <button class="btn tts" id="refreshBtn" title="רענן חדשות">🔄 רענן</button><span id="rstat" class="meta2"></span><span class="meta2" style="opacity:.55;font-size:.7rem">v35</span> <button class="btn tts" id="randBtn" title="מילה אקראית">🎲 מילה</button></div><div id="dtb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="fb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="newbar" style="margin-top:6px"></div></div><div id="res"></div>`;
   renderList();
 }
 let PAGE=1;
@@ -301,6 +308,7 @@ function renderList(){
   const el=$('#res');if(!el)return;
   renderFilters();
   let list=DATA.items.filter(it=>matchItem(it,SQ));
+  if(SQ)list.sort((a,b)=>(a._ms||0)-(b._ms||0));
   if(FILT==='st'){const st2=stars();list=list.filter(it=>st2.includes(it.id))}
   else if(FILT==='most'){const oc=opens();list=list.filter(it=>oc[it.id]);list.sort((a,b)=>(oc[b.id]||0)-(oc[a.id]||0))}
   else if(FILT){const ty=FILT[0],v=FILT.slice(2);if(ty==='s')list=list.filter(it=>it.src===v)}
@@ -322,7 +330,7 @@ function renderList(){
   let pg='';
   if(pages>1){let nums='';for(let i=1;i<=pages;i++){if(pages>12&&Math.abs(i-PAGE)>3&&i>1&&i<pages){if(nums.slice(-3)!=='… ')nums+='… ';continue}nums+=`<button class="btn pgn${i===PAGE?' on':''}" data-pg="${i}">${i}</button>`}pg=`<div class="card" style="padding:8px 14px;display:flex;gap:6px;justify-content:center;align-items:center;flex-wrap:wrap"><button class="btn" data-pg="${PAGE-1}" ${PAGE<=1?'disabled':''}>‹ הקודם</button><span>${nums}</span><button class="btn" data-pg="${PAGE+1}" ${PAGE>=pages?'disabled':''}>הבא ›</button></div>`}
   el.innerHTML=wotd+slice.map(g=>{try{const it=g[0];const n=annotate(it.title+' '+(it.text||'')).found.length;const others=g.slice(1);
-    return `<a class="card he r2" href="#/i/${encodeURIComponent(it.id)}"><span class="ttl">${hlMark(it.title)}</span><span class="rm"><span class="tm">${it.ts?fmtT(it.ts):''}</span>${chip(it)}${it.cat?`<span class="chip cat">${esc(it.cat)}</span>`:''}${n?`<span class="chip cnt">${n}</span>`:''}<span style="flex:1"></span><button class="btn tts ic" data-share="${esc(it.id)}" title="שתף">📤</button><button class="btn tts ic" data-star="${esc(it.id)}" title="כוכב">${st.includes(it.id)?'⭐':'☆'}</button></span></a>`+(others.length?`<div class="meta" style="margin:-6px 4px 12px;display:flex;gap:5px;align-items:center;flex-wrap:wrap">אותה ידיעה: ${others.map(o=>`<a class="chip ${esc(o.src)}" href="#/i/${encodeURIComponent(o.id)}" style="text-decoration:none">${esc(SRC[o.src]||o.src)}</a>`).join(' ')}</div>`:'')}catch(err){return '<div class="card" style="padding:12px"><b>⚠️ שגיאה בפריט הזה</b></div>'}}).join('')+pg;
+    const th=hlMark(it.title);const snip=(SQ&&th.indexOf('<mark')<0)?snipHtml(it):'';return `<a class="card he r2" href="#/i/${encodeURIComponent(it.id)}"><span class="ttl">${th}</span>${snip}<span class="rm"><span class="tm">${it.ts?fmtT(it.ts):''}</span>${chip(it)}${it.cat?`<span class="chip cat">${esc(it.cat)}</span>`:''}${n?`<span class="chip cnt">${n}</span>`:''}<span style="flex:1"></span><button class="btn tts ic" data-share="${esc(it.id)}" title="שתף">📤</button><button class="btn tts ic" data-star="${esc(it.id)}" title="כוכב">${st.includes(it.id)?'⭐':'☆'}</button></span></a>`+(others.length?`<div class="meta" style="margin:-6px 4px 12px;display:flex;gap:5px;align-items:center;flex-wrap:wrap">אותה ידיעה: ${others.map(o=>`<a class="chip ${esc(o.src)}" href="#/i/${encodeURIComponent(o.id)}" style="text-decoration:none">${esc(SRC[o.src]||o.src)}</a>`).join(' ')}</div>`:'')}catch(err){return '<div class="card" style="padding:12px"><b>⚠️ שגיאה בפריט הזה</b></div>'}}).join('')+pg;
 }
 window.addEventListener('hashchange',()=>{if(DATA){showTab('news');render();if(!location.hash.match(/^#\/i\//)){const y=+sessionStorage.getItem('mzk_scroll')||0;if(y)window.scrollTo(0,y)}}});
 function box(k,g){const meta=[g.root?`<span class="k">שורש</span> <span class="he">${g.root}</span>`:'',g.inf?`<span class="k">מקור</span> <span class="he">${g.inf}</span>`:''].filter(Boolean).join(' · ');
@@ -367,7 +375,7 @@ document.addEventListener('click',e=>{
    const to=setTimeout(()=>restore('⚠️ אין חיבור · נסה שוב'),15000);
    const ac=new AbortController();const to2=setTimeout(()=>{try{ac.abort()}catch(e){}},12000);
    fetch('data.json?v='+Date.now(),{cache:'no-store',signal:ac.signal}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
-    const seen={};DATA.items.forEach(i=>seen[i.id]=1);const fresh=(d.items||[]).filter(i=>!seen[i.id]).length;DATA.items=d.items||[];DATA.items.forEach(i=>{delete i._n;delete i._t});renderList();
+    const seen={};DATA.items.forEach(i=>seen[i.id]=1);const fresh=(d.items||[]).filter(i=>!seen[i.id]).length;DATA.items=d.items||[];DATA.items.forEach(i=>{delete i._n;delete i._t;delete i._tt;delete i._tb});renderList();
     const tm=fmtT(Math.floor(Date.now()/1000));restore(fresh?fresh+' חדשות חדשות · עודכן '+tm:'אין חדשות חדשות · עודכן '+tm);
    }).catch(()=>{restore('⚠️ שגיאה ברענון · נסה שוב')}).finally(()=>{clearTimeout(to);clearTimeout(to2)})}
   else if(t.id==='themeBtn'){document.body.classList.toggle('dark');const dk=document.body.classList.contains('dark');localStorage.setItem('theme',dk?'dark':'light');t.textContent=dk?'☀️':'🌙'}
@@ -403,9 +411,9 @@ window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();window._pwa
 if(localStorage.getItem('theme')==='dark'){document.body.classList.add('dark')}
 if('speechSynthesis' in window){speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>speechSynthesis.getVoices()}
 function boot(){const to=setTimeout(()=>{window.__fatal()},15000);
-Promise.all([fetch('data.json?v=34').then(r=>{if(!r.ok)throw 0;return r.json()}),fetch('glossary.json?v=34').then(r=>{if(!r.ok)throw 0;return r.json()})]).then(([d,g])=>{clearTimeout(to);try{DATA=d;GL=g;setSaved(saved());render();window.__bootOk=true;window.__hideFatal()}catch(e){window.__fatal()}}).catch(()=>{clearTimeout(to);window.__fatal();setTimeout(boot,15000)})}
+Promise.all([fetch('data.json?v=35').then(r=>{if(!r.ok)throw 0;return r.json()}),fetch('glossary.json?v=35').then(r=>{if(!r.ok)throw 0;return r.json()})]).then(([d,g])=>{clearTimeout(to);try{DATA=d;GL=g;setSaved(saved());render();window.__bootOk=true;window.__hideFatal()}catch(e){window.__fatal()}}).catch(()=>{clearTimeout(to);window.__fatal();setTimeout(boot,15000)})}
 boot();
 setInterval(()=>{if(document.hidden||!DATA||!$('#newbar'))return;
  fetch('data.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{const seen={};DATA.items.forEach(i=>seen[i.id]=1);const fresh=d.items.filter(i=>!seen[i.id]).length;const b=$('#newbar');b.innerHTML=fresh?`<button class="btn p" id="loadNew">${fresh} חדשות חדשות · לחץ לרענון</button>`:''}).catch(()=>{})},60000);
-if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js?v=34');let re=0;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!re){re=1;location.reload()}})}
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js?v=35');let re=0;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!re){re=1;location.reload()}})}
 </script></body></html>
