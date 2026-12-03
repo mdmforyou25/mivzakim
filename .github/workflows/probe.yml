@@ -1,0 +1,36 @@
+name: feed-probe
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: probe feeds
+        run: |
+          UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36'
+          p(){ out=$(curl -sL --max-time 20 -A "$UA" -o /tmp/p.xml -w '%{http_code} %{size_download}' "$2" 2>&1); n=$(grep -o '<item>' /tmp/p.xml 2>/dev/null | wc -l); d=$(grep -oiE 'pubDate.{0,60}' /tmp/p.xml 2>/dev/null | head -1); echo "$1 | $out | items=$n | $d" >> probe-results.txt; }
+          p israelhayom https://www.israelhayom.co.il/rss.xml
+          p kan https://www.kan.org.il/feed/
+          p calcalist https://www.calcalist.co.il/rss.xml
+          p davar https://www.davar1.co.il/feed/
+          p tv13 https://13tv.co.il/feed/
+          p toi-he https://he.timesofisrael.com/feed/
+          p mako https://www.mako.co.il/rss
+          p sport5 https://www.sport5.co.il/rss.aspx
+          p haaretz https://www.haaretz.co.il/srv/rss
+          p globes "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1725"
+          p arutz7 https://www.inn.co.il/Rss.aspx
+          p i24he https://www.i24news.tv/he/rss
+          p srugim https://www.srugim.co.il/feed/
+          p ynet-sport https://www.ynet.co.il/Integration/StoryRss3.xml
+          p ynet-economy https://www.ynet.co.il/Integration/StoryRss6.xml
+      - name: commit results
+        run: |
+          git config user.name mivzak-bot
+          git config user.email bot@users.noreply.github.com
+          git add probe-results.txt
+          git commit -m 'feed probe results'
+          git push
