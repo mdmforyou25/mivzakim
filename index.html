@@ -2,13 +2,17 @@
 <html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#14213d">
-<title>מבזקים + كلمات</title>
+<title>מבזקים עם תרגום</title>
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon.svg">
 <style>
-:root{--bg1:#f6f2e9;--bg2:#e9eef5;--card:#fff;--ink:#1d2433;--mut:#6b7280;--navy:#14213d;--navy2:#1d3160;--hl:#fde68a;--acc:#2a6f97;--gold:#e3a008}
+:root{--bg1:#fdf6e9;--bg2:#e3edfb;--card:#fff;--ink:#1d2433;--mut:#6b7280;--navy:#14213d;--navy2:#2a5aa8;--hl:#fde68a;--acc:#2a6f97;--gold:#e3a008}
+body.dark{--bg1:#12161f;--bg2:#1a2233;--card:#1f2739;--ink:#e8eaf0;--mut:#9aa3b5;--hl:#7a5c00}
+body.dark .card{border-color:#2c3750}
+body.dark header{box-shadow:0 2px 10px #0008}
+body.dark .chip.cnt{background:#3b4a68;color:#dbe2f0}
 *{box-sizing:border-box}
-body{margin:0;color:var(--ink);font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.6;min-height:100vh;
+body{transition:background .3s ease,color .3s ease;margin:0;color:var(--ink);font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.6;min-height:100vh;
 background:linear-gradient(160deg,var(--bg1) 0%,var(--bg2) 55%,#dfe7f3 100%);background-attachment:fixed}
 body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;
 background-image:radial-gradient(#14213d11 1px,transparent 1px);background-size:22px 22px}
@@ -53,6 +57,9 @@ mark.on{outline:2px solid var(--acc)}
 .row{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
 .btn{border:1px solid #d1d5db;background:#fff;border-radius:999px;padding:7px 16px;font-size:.88rem;color:var(--ink);text-decoration:none;cursor:pointer;transition:all .2s}
 .btn:active{transform:scale(.96)}
+.btn.pgn{padding:3px 11px;font-size:.85rem}
+.btn.pgn.on{background:var(--b600);color:#fff;border-color:var(--b600)}
+.btn:disabled{opacity:.4;cursor:default}
 .btn.p{background:var(--acc);color:#fff;border-color:var(--acc)}
 .hint{color:var(--mut);font-size:.9rem}
 footer{text-align:center;color:var(--mut);font-size:.8rem;padding:20px}
@@ -64,7 +71,8 @@ summary{cursor:pointer;display:flex;justify-content:space-between;gap:10px}
 </style></head><body>
 <header>
 <svg class="logo" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="44" height="44" rx="11" fill="#e3a008"/><rect x="6" y="30" width="36" height="8" rx="4" fill="#fde68a"/><text x="24" y="25" font-size="24" font-weight="700" text-anchor="middle" fill="#14213d" font-family="Arial">מ</text><circle cx="37" cy="12" r="4" fill="#fde68a"/></svg>
-<div><h1>מבזקים + كلمات</h1><div class="sub">مبزقيم: أخبار عبرية والكلمات الصعبة مترجمة · ynet · וואלה · מעריב</div></div>
+<div><h1>מבזקים עם תרגום</h1></div>
+<button id="themeBtn" class="btn tts" style="margin-inline-start:auto;color:#fff;font-size:1.15rem" title="الوضع الليلي">🌙</button>
 </header>
 <nav class="tabs"><button id="tabNews" class="on">📰 الأخبار</button><button id="tabSaved">📖 كلماتي (<span id="n">0</span>)</button></nav>
 <main>
@@ -136,18 +144,27 @@ function snipHtml(it){const t=it.text||'';if(!t)return '';const terms=qTerms();i
 let SQ='';
 function render(){
   const sv=saved();$('#n').textContent=Object.keys(sv).length;
+  const today=new Date().toDateString();const todayCount=Object.values(sv).filter(v=>v.d===today).length;
+  const tb=$('#tabSaved');if(tb)tb.innerHTML=`📖 كلماتي (${Object.keys(sv).length})${todayCount?` · النهارده +${todayCount}`:''}`;
   const m=location.hash.match(/^#\/i\/(.+)$/);
   const ix=m?DATA.items.findIndex(i=>i.id===decodeURIComponent(m[1])):-1;
   if(ix>=0){$('#feed').innerHTML=card(DATA.items[ix],ix,sv);window.scrollTo(0,0);return}
   $('#feed').innerHTML=`<div class="card" style="padding:10px 14px"><input id="sq" type="search" placeholder="🔍 ابحث بكلمة في الأرشيف كله (עברית)" value="${esc(SQ)}"><div class="meta" style="margin-top:6px"><span id="smeta"></span> <button class="btn tts" id="refreshBtn" title="حدّث الأخبار">🔄 حدّث</button></div><div id="newbar" style="margin-top:6px"></div></div><div id="res"></div>`;
   renderList();
 }
+let PAGE=1;
 function renderList(){
   const el=$('#res');if(!el)return;
   const list=DATA.items.filter(it=>matchItem(it,SQ));
   $('#smeta').textContent=SQ?list.length+' نتيجة من '+DATA.items.length+' خبر':'أرشيف '+DATA.items.length+' خبر · آخرهم فوق';
-  el.innerHTML=list.slice(0,80).map(it=>{const n=annotate(it.title+' '+(it.text||'')).found.length;
-    return `<a class="card he" href="#/i/${encodeURIComponent(it.id)}"><div class="meta">${chip(it)}<span>${when(it.time)}</span>${n?`<span class="chip cnt">${n} كلمة</span>`:''}</div><div style="font-size:1.08rem;font-weight:600;margin-top:4px">${hlMark(it.title)}</div>${snipHtml(it)}</a>`}).join('');
+  const per=15;const pages=Math.max(1,Math.ceil(list.length/per));if(PAGE>pages)PAGE=pages;
+  const slice=list.slice((PAGE-1)*per,PAGE*per);
+  const keys=Object.keys(ALL());const wk=keys[Math.floor(Date.now()/864e5)%keys.length];const wg=ALL()[wk];
+  const wotd=(PAGE===1&&!SQ)?`<div class="card" style="background:linear-gradient(135deg,#fff8e1,#ffe3b8);border-color:#f2d591"><div class="meta"><span class="chip" style="background:var(--gold)">✨ كلمة اليوم</span></div><div class="he" style="font-size:1.25rem;font-weight:700;margin-top:4px">${esc(wk)}</div><div style="font-size:1rem">${esc(wg.ar)} · ${esc(wg.en)}</div></div>`:'';
+  let pg='';
+  if(pages>1){let nums='';for(let i=1;i<=pages;i++){if(pages>12&&Math.abs(i-PAGE)>3&&i>1&&i<pages){if(nums.slice(-3)!=='… ')nums+='… ';continue}nums+=`<button class="btn pgn${i===PAGE?' on':''}" data-pg="${i}">${i}</button>`}pg=`<div class="card" style="padding:8px 14px;display:flex;gap:6px;justify-content:center;align-items:center;flex-wrap:wrap"><button class="btn" data-pg="${PAGE-1}" ${PAGE<=1?'disabled':''}>‹ السابق</button><span>${nums}</span><button class="btn" data-pg="${PAGE+1}" ${PAGE>=pages?'disabled':''}>التالي ›</button></div>`}
+  el.innerHTML=wotd+slice.map(it=>{const n=annotate(it.title+' '+(it.text||'')).found.length;
+    return `<a class="card he" href="#/i/${encodeURIComponent(it.id)}"><div class="meta">${chip(it)}<span>${when(it.time)}</span>${n?`<span class="chip cnt">${n} كلمة</span>`:''}</div><div style="font-size:1.08rem;font-weight:600;margin-top:4px">${hlMark(it.title)}</div>${snipHtml(it)}</a>`}).join('')+pg;
 }
 window.addEventListener('hashchange',()=>{if(DATA){showTab('news');render()}});
 function box(k,g){const meta=[g.root?`<span class="k">الجذر</span> <span class="he">${g.root}</span>`:'',g.inf?`<span class="k">المصدر</span> <span class="he">${g.inf}</span>`:''].filter(Boolean).join(' · ');
@@ -169,7 +186,7 @@ function showTab(t){
   $('#tabNews').classList.toggle('on',!s);$('#tabSaved').classList.toggle('on',s);
   if(s)renderSaved();
 }
-document.addEventListener('input',e=>{if(e.target.id==='q')renderSaved();if(e.target.id==='sq'){SQ=e.target.value;clearTimeout(window._sqT);window._sqT=setTimeout(renderList,250)}});
+document.addEventListener('input',e=>{if(e.target.id==='q')renderSaved();if(e.target.id==='sq'){SQ=e.target.value;PAGE=1;clearTimeout(window._sqT);window._sqT=setTimeout(renderList,250)}});
 document.addEventListener('click',e=>{
   const t=e.target.closest('[data-save],[data-save-all],[data-rep],[data-tts],[data-del],[data-edit],[data-fix-save],[data-fix-send],[data-add-word],[data-pg],#copy,#clr,#tabNews,#tabSaved,#exp,#imp,#refreshBtn,mark,.tap');if(!t)return;
   const sv=saved();
@@ -187,6 +204,8 @@ document.addEventListener('click',e=>{
    fetch('data.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{DATA.items=d.items;DATA.items.forEach(i=>{delete i._t;delete i._n});renderList();$('#newbar').innerHTML='';window.scrollTo(0,y+(document.body.scrollHeight-h))}).catch(()=>{})}
   else if(t.id==='refreshBtn'){t.textContent='⏳';const old=DATA.items.length;
    fetch('data.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{const seen={};DATA.items.forEach(i=>seen[i.id]=1);const fresh=d.items.filter(i=>!seen[i.id]).length;DATA.items=d.items.slice();DATA.items.forEach(i=>{delete i._n;delete i._t});renderList();t.textContent=fresh?'🔄 وصل '+fresh+' خبر جديد':'🔄 مفيش جديد لسه';setTimeout(()=>{if(t.textContent.startsWith('🔄'))t.textContent='🔄 حدّث'},4000)}).catch(()=>{t.textContent='⚠️ جرّب تاني';setTimeout(()=>{t.textContent='🔄 حدّث'},3000)})}
+  else if(t.id==='themeBtn'){document.body.classList.toggle('dark');const dk=document.body.classList.contains('dark');localStorage.setItem('theme',dk?'dark':'light');t.textContent=dk?'☀️':'🌙'}
+  else if(t.dataset.pg!==undefined){PAGE=Math.max(1,+t.dataset.pg);renderList();$('#res').scrollIntoView({behavior:'smooth',block:'start'})}
   else if(t.dataset.saveAll!==undefined){const c=$('#c'+t.dataset.saveAll);c.querySelectorAll('[data-box]').forEach(b=>{sv[b.dataset.box]=Object.assign({},GL[b.dataset.box],{src:curSrc()})});setSaved(sv);c.querySelectorAll('[data-save]').forEach(b=>b.textContent='✓ محفوظة');t.textContent='اتحفظت ✓'}
   else if(t.dataset.del){const k=t.dataset.del;if(sv[k]){delete sv[k];setSaved(sv);renderSaved()}}
   else if(t.dataset.edit){const f=document.querySelector(`[data-form="${t.dataset.edit}"]`);if(f)f.style.display=f.style.display==='none'?'block':'none'}
@@ -206,8 +225,9 @@ document.addEventListener('click',e=>{
   else if(t.tagName==='MARK'){document.querySelectorAll('mark.on').forEach(m=>m.classList.remove('on'));const w=t.dataset.w;document.querySelectorAll(`mark[data-w="${w}"]`).forEach(m=>m.classList.add('on'));
     const b=document.querySelector(`[data-box="${w}"]`);if(b)b.scrollIntoView({behavior:'smooth',block:'center'})}
 });
+if(localStorage.getItem('theme')==='dark'){document.body.classList.add('dark')}
 if('speechSynthesis' in window){speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>speechSynthesis.getVoices()}
-Promise.all([fetch('data.json?v=9').then(r=>r.json()),fetch('glossary.json?v=9').then(r=>r.json())]).then(([d,g])=>{DATA=d;GL=g;setSaved(saved());render()});
+Promise.all([fetch('data.json?v=10').then(r=>r.json()),fetch('glossary.json?v=10').then(r=>r.json())]).then(([d,g])=>{DATA=d;GL=g;setSaved(saved());render()});
 setInterval(()=>{if(document.hidden||!DATA||!$('#newbar'))return;
  fetch('data.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{const seen={};DATA.items.forEach(i=>seen[i.id]=1);const fresh=d.items.filter(i=>!seen[i.id]).length;const b=$('#newbar');b.innerHTML=fresh?`<button class="btn p" id="loadNew">يتوفر ${fresh} خبر جديد · حدّث الآن</button>`:''}).catch(()=>{})},60000);
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
