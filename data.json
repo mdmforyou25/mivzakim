@@ -8,8 +8,7 @@
    "time": "Thu, 03 Dec 2026 15:21:00 GMT",
    "ts": 1796311260.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-3878430",
@@ -19,8 +18,7 @@
    "time": "Thu, 03 Dec 2026 13:56:00 GMT",
    "ts": 1796306160.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-3878414",
@@ -30,8 +28,16 @@
    "time": "Thu, 03 Dec 2026 12:58:00 GMT",
    "ts": 1796302680.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
+  },
+  {
+   "id": "walla-383964441",
+   "title": "\"בונים להראל חיים\": המרוץ נגד הזמן להצלת הנער בן ה־16 מחדרה",
+   "text": "הראל יהודה, נער בן 16 מחדרה, נלחם על חייו מדי יום. הראל מתמודד עם מחלת MPS II – מחלה נדירה ופרוגרסיבית סופנית שפוגעת בהדרגה במערכות גופו וגוזלת ממנו יכולות שכבר רכש.\n\n במשך 16 שנים הוריו, אורטל ושניר, נלחמים עבורו מסביב לשעון. העירוי השבועי שהוא מקבל, מקל רק במעט על התסמינים, אך לא עוצר את ההידרדרות. כעת, לראשונה, נפתח פתח של תקווה אמיתית: תרופה מהפכנית שאושרה בארה\"ב בפברואר 2026 ומסוגלת לבלום את המחלה. אבל השעון מתקתק – חלון ההזדמנויות לקבלת התרופה ייסגר כשהראל יגיע לגיל 17.",
+   "url": "https://www.walla.co.il/news/israel/383964441",
+   "time": "Thu, 03 Dec 2026 12:53:13 GMT",
+   "ts": 1796302393.0,
+   "src": "walla"
   },
   {
    "id": "maariv-article-1395050",
@@ -40,8 +46,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395050",
    "time": "Thu, 03 Dec 2026 12:49:04 GMT",
    "ts": 1796302144.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1395049",
@@ -50,8 +55,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1395049",
    "time": "Thu, 03 Dec 2026 12:47:12 GMT",
    "ts": 1796302032.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101017840-רעמ-הבאים-שר-הביטחון-הכריז-על-זרוע-האחים",
@@ -60,8 +64,7 @@
    "url": "https://www.srugim.co.il/101017840-רעמ-הבאים-שר-הביטחון-הכריז-על-זרוע-האחים",
    "time": "Thu, 03 Dec 2026 12:43:03 GMT",
    "ts": 1796301783.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1395046",
@@ -70,8 +73,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395046",
    "time": "Thu, 03 Dec 2026 12:40:52 GMT",
    "ts": 1796301652.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sjc100rcyxg",
@@ -81,8 +83,7 @@
    "time": "Thu, 03 Dec 2026 14:39:22 +0200",
    "ts": 1796301562.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "i24-le-pen-vows-reverse-france-palestinian-state",
@@ -101,8 +102,7 @@
    "url": "https://www.i24news.co.il/news/international/europe/le-pen-vows-reverse-palestine-recognition",
    "time": "Thu, 03 Dec 2026 12:36:13 GMT",
    "ts": 1796301373.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101017837-מפקד-הכוח-הבינלאומי-בעזה-פירוק-חמאס-מנשק",
@@ -111,8 +111,7 @@
    "url": "https://www.srugim.co.il/101017837-מפקד-הכוח-הבינלאומי-בעזה-פירוק-חמאס-מנשק",
    "time": "Thu, 03 Dec 2026 12:35:45 GMT",
    "ts": 1796301345.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-ryzqir01xx",
@@ -121,8 +120,7 @@
    "url": "https://www.ynet.co.il/news/article/ryzqir01xx",
    "time": "Thu, 03 Dec 2026 14:34:38 +0200",
    "ts": 1796301278.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101017839-היועץ-הסרוג-מתפוצץ-אין-צביעות-רוע-ורשע",
@@ -131,8 +129,7 @@
    "url": "https://www.srugim.co.il/101017839-היועץ-הסרוג-מתפוצץ-אין-צביעות-רוע-ורשע",
    "time": "Thu, 03 Dec 2026 12:34:12 GMT",
    "ts": 1796301252.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1395041",
@@ -141,8 +138,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1395041",
    "time": "Thu, 03 Dec 2026 12:31:51 GMT",
    "ts": 1796301111.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383964439",
@@ -151,8 +147,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964439",
    "time": "Thu, 03 Dec 2026 12:31:17 GMT",
    "ts": 1796301077.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1395031",
@@ -161,8 +156,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1395031",
    "time": "Thu, 03 Dec 2026 12:30:13 GMT",
    "ts": 1796301013.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sknbeaakmx",
@@ -172,8 +166,7 @@
    "time": "Thu, 03 Dec 2026 14:27:36 +0200",
    "ts": 1796300856.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-hk8pj1kemg",
@@ -182,8 +175,7 @@
    "url": "https://www.ynet.co.il/news/article/hk8pj1kemg",
    "time": "Thu, 03 Dec 2026 14:27:29 +0200",
    "ts": 1796300849.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sjfyaaayxg",
@@ -192,8 +184,7 @@
    "url": "https://www.ynet.co.il/news/article/sjfyaaayxg",
    "time": "Thu, 03 Dec 2026 14:26:30 +0200",
    "ts": 1796300790.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383964438",
@@ -202,8 +193,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964438",
    "time": "Thu, 03 Dec 2026 12:26:25 GMT",
    "ts": 1796300785.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101017838-הדרישה-של-בנט-הדהימה-את-גוש-השינוי-אתה",
@@ -212,8 +202,7 @@
    "url": "https://www.srugim.co.il/101017838-הדרישה-של-בנט-הדהימה-את-גוש-השינוי-אתה",
    "time": "Thu, 03 Dec 2026 12:25:06 GMT",
    "ts": 1796300706.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1395036",
@@ -222,8 +211,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395036",
    "time": "Thu, 03 Dec 2026 12:20:12 GMT",
    "ts": 1796300412.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1395035",
@@ -232,8 +220,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1395035",
    "time": "Thu, 03 Dec 2026 12:18:05 GMT",
    "ts": 1796300285.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1395032",
@@ -242,8 +229,7 @@
    "url": "https://www.maariv.co.il/news/health/article-1395032",
    "time": "Thu, 03 Dec 2026 12:15:25 GMT",
    "ts": 1796300125.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101017831-בגץ-מבטל-את-העתירות-לא-יועברו-כספים",
@@ -252,8 +238,7 @@
    "url": "https://www.srugim.co.il/101017831-בגץ-מבטל-את-העתירות-לא-יועברו-כספים",
    "time": "Thu, 03 Dec 2026 12:14:44 GMT",
    "ts": 1796300084.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-h1cqir0k7e",
@@ -262,8 +247,7 @@
    "url": "https://www.ynet.co.il/news/article/h1cqir0k7e",
    "time": "Thu, 03 Dec 2026 14:13:32 +0200",
    "ts": 1796300012.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383964436",
@@ -272,8 +256,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964436",
    "time": "Thu, 03 Dec 2026 12:11:33 GMT",
    "ts": 1796299893.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101017836-היועץ-הבכיר-מעריך-דרמה-פוליטית-נוספת",
@@ -282,8 +265,7 @@
    "url": "https://www.srugim.co.il/101017836-היועץ-הבכיר-מעריך-דרמה-פוליטית-נוספת",
    "time": "Thu, 03 Dec 2026 12:10:46 GMT",
    "ts": 1796299846.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101017826-טיולים-באילת-כל-מה-שיש-לעשרות-בעיר-השמש",
@@ -292,8 +274,7 @@
    "url": "https://www.srugim.co.il/101017826-טיולים-באילת-כל-מה-שיש-לעשרות-בעיר-השמש",
    "time": "Thu, 03 Dec 2026 12:09:00 GMT",
    "ts": 1796299740.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1395028",
@@ -302,8 +283,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1395028",
    "time": "Thu, 03 Dec 2026 12:08:18 GMT",
    "ts": 1796299698.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383964434",
@@ -312,8 +292,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964434",
    "time": "Thu, 03 Dec 2026 12:06:23 GMT",
    "ts": 1796299583.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1395027",
@@ -322,8 +301,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1395027",
    "time": "Thu, 03 Dec 2026 12:05:24 GMT",
    "ts": 1796299524.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-3878407",
@@ -333,8 +311,7 @@
    "time": "Thu, 03 Dec 2026 12:05:00 GMT",
    "ts": 1796299500.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "i24-amos-lavie-shot-abergil-son-suspected",
@@ -343,8 +320,7 @@
    "url": "https://www.i24news.co.il/news/news/criminal/amos-lavie-shot-abergil-son-suspected",
    "time": "Thu, 03 Dec 2026 12:04:25 GMT",
    "ts": 1796299465.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-byc2trak7x",
@@ -354,8 +330,7 @@
    "time": "Thu, 03 Dec 2026 14:04:16 +0200",
    "ts": 1796299456.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1395019",
@@ -364,8 +339,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1395019",
    "time": "Thu, 03 Dec 2026 12:01:51 GMT",
    "ts": 1796299311.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rynh41ck7l",
@@ -374,18 +348,16 @@
    "url": "https://www.ynet.co.il/news/article/rynh41ck7l",
    "time": "Thu, 03 Dec 2026 14:00:49 +0200",
    "ts": 1796299249.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bky4w0ajqx",
-   "title": "לה פן: \"אם אבחר לנשיאות צרפת - נחזור בנו בהכרה במדינה פלסטינית\"",
+   "title": "לה פן: \"אם איבחר, אתנגד להכרת צרפת במדינה פלסטינית - זו מדינת טרור\"",
    "text": "מרין לה פן, המועמדת לנשיאות מטעם מפלגת האיחוד הלאומי, הודיעה כי אם תיבחר לנשיאות בשנת 2027, תחזור בה מההכרה במדינה פלסטינית, שהוכרה רשמית כמדינה על ידי נשיא צרפת עמנואל מקרון בשנה שעברה, תוך שהיא מכנה אותה \"מדינת חמאס\". \"אהיה הראשונה להגן בלהט על פתרון שתי מדינות, וההכרה בפלסטין, כאשר מדינה זו כבר לא תהיה מדינת טרור הנשלטת על ידי חמאס\", היא הצהירה במהלך פגישה עם תא העיתונאים הצרפתים  לענייני חוץ.",
    "url": "https://www.ynet.co.il/news/article/bky4w0ajqx",
    "time": "Thu, 03 Dec 2026 13:59:26 +0200",
    "ts": 1796299166.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101017833-מקורבו-של-בנט-רומז-על-הצעדים-הבאים",
@@ -394,8 +366,7 @@
    "url": "https://www.srugim.co.il/101017833-מקורבו-של-בנט-רומז-על-הצעדים-הבאים",
    "time": "Thu, 03 Dec 2026 11:59:15 GMT",
    "ts": 1796299155.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101017834-לחץ-בגוש-השינוי-היועץ-המשפטי-במפלגת",
@@ -404,8 +375,7 @@
    "url": "https://www.srugim.co.il/101017834-לחץ-בגוש-השינוי-היועץ-המשפטי-במפלגת",
    "time": "Thu, 03 Dec 2026 11:56:37 GMT",
    "ts": 1796298997.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1395024",
@@ -424,8 +394,7 @@
    "url": "https://www.srugim.co.il/101017832-אחרי-רשת-13-הרכישה-המפתיעה-של-אסף-רפפורט",
    "time": "Thu, 03 Dec 2026 11:53:32 GMT",
    "ts": 1796298812.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1395023",
@@ -434,8 +403,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1395023",
    "time": "Thu, 03 Dec 2026 11:52:51 GMT",
    "ts": 1796298771.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101017827-מיכאל-שמש-אני-עדיין-בהלם-לא-חשבתי-שזה",
@@ -444,8 +412,7 @@
    "url": "https://www.srugim.co.il/101017827-מיכאל-שמש-אני-עדיין-בהלם-לא-חשבתי-שזה",
    "time": "Thu, 03 Dec 2026 11:50:56 GMT",
    "ts": 1796298656.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101017830-החכ-שפרש-מהליכוד-במסר-לחברי-מפלגת-ביחד",
@@ -454,8 +421,7 @@
    "url": "https://www.srugim.co.il/101017830-החכ-שפרש-מהליכוד-במסר-לחברי-מפלגת-ביחד",
    "time": "Thu, 03 Dec 2026 11:49:32 GMT",
    "ts": 1796298572.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-google-new-ai-feature-syncs-gmail-docs-drive",
@@ -464,8 +430,7 @@
    "url": "https://www.i24news.co.il/news/science-and-technology/google-new-ai-feature-syncs-gmail-docs-drive",
    "time": "Thu, 03 Dec 2026 11:47:25 GMT",
    "ts": 1796298445.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383964431",
@@ -474,18 +439,16 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964431",
    "time": "Thu, 03 Dec 2026 11:46:46 GMT",
    "ts": 1796298406.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bjkzvcajml",
-   "title": "סוריה: קצינים נהרגו באימון ימי בסעודיה",
+   "title": "סוריה: לפחות 4 קצינים נהרגו באימון ימי בסעודיה",
    "text": "משרד ההגנה הסורי עדכן על הרוגים ופצועים במהלך אימון ימי בבסיס סעודי. בהודעה נמסר כי \"בעקבות חתימה לאחרונה על הסכם לשיתוף פעולה צבאי עם סעודיה, התקיימו פעילויות והכשרות שונות עבור צוות ממשרד ההגנה הסורי על אדמת סעודיה. בזמן שמשלחת סורית רשמית שהתה בבסיס ימי בממלכה כדי לעקוב אחר התקדמות האימונים, אירעה תקרית בלתי מכוונת במהלך תרגיל צבאי, שהובילה למותם של מספר קצינים ולפציעתם של אחרים\".",
    "url": "https://www.ynet.co.il/news/article/bjkzvcajml",
    "time": "Thu, 03 Dec 2026 13:41:52 +0200",
    "ts": 1796298112.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjbnvr0kml",
@@ -494,8 +457,7 @@
    "url": "https://www.ynet.co.il/news/article/bjbnvr0kml",
    "time": "Thu, 03 Dec 2026 13:41:47 +0200",
    "ts": 1796298107.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101017828-אחרי-השבת-וכיסוי-הראש-ההחלטה-המפתיעה-של",
@@ -504,8 +466,7 @@
    "url": "https://www.srugim.co.il/101017828-אחרי-השבת-וכיסוי-הראש-ההחלטה-המפתיעה-של",
    "time": "Thu, 03 Dec 2026 11:39:30 GMT",
    "ts": 1796297970.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101014184-פרשת-וישב-לילדים-הסיפור-של-יוסף-ממש-לא",
@@ -514,8 +475,7 @@
    "url": "https://www.srugim.co.il/101014184-פרשת-וישב-לילדים-הסיפור-של-יוסף-ממש-לא",
    "time": "Thu, 03 Dec 2026 11:39:21 GMT",
    "ts": 1796297961.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101017825-מחבר-הביוגרפיה-על-בנט-זה-הרגע-בו-התחילה",
@@ -524,8 +484,7 @@
    "url": "https://www.srugim.co.il/101017825-מחבר-הביוגרפיה-על-בנט-זה-הרגע-בו-התחילה",
    "time": "Thu, 03 Dec 2026 11:39:02 GMT",
    "ts": 1796297942.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-bennett-six-mks-profiles",
@@ -534,8 +493,7 @@
    "url": "https://www.i24news.co.il/news/news/politics/bennett-six-mks-profiles",
    "time": "Thu, 03 Dec 2026 11:38:00 GMT",
    "ts": 1796297880.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1395018",
@@ -544,8 +502,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395018",
    "time": "Thu, 03 Dec 2026 11:36:42 GMT",
    "ts": 1796297802.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1395015",
@@ -554,8 +511,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1395015",
    "time": "Thu, 03 Dec 2026 11:36:02 GMT",
    "ts": 1796297762.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rkeifacyxx",
@@ -564,8 +520,7 @@
    "url": "https://www.ynet.co.il/news/article/rkeifacyxx",
    "time": "Thu, 03 Dec 2026 13:35:19 +0200",
    "ts": 1796297719.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101017824-מעיין-אדם-חושפת-זו-דעתי-על-הצעד-הדרמטי",
@@ -574,8 +529,7 @@
    "url": "https://www.srugim.co.il/101017824-מעיין-אדם-חושפת-זו-דעתי-על-הצעד-הדרמטי",
    "time": "Thu, 03 Dec 2026 11:34:12 GMT",
    "ts": 1796297652.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383964428",
@@ -584,8 +538,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964428",
    "time": "Thu, 03 Dec 2026 11:31:05 GMT",
    "ts": 1796297465.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rkvokcr17x",
@@ -594,8 +547,7 @@
    "url": "https://www.ynet.co.il/news/article/rkvokcr17x",
    "time": "Thu, 03 Dec 2026 13:30:35 +0200",
    "ts": 1796297435.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-3878392",
@@ -605,8 +557,7 @@
    "time": "Thu, 03 Dec 2026 11:29:00 GMT",
    "ts": 1796297340.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1395016",
@@ -800,7 +751,7 @@
   },
   {
    "id": "walla-383964420",
-   "title": "בדרך לממשלה? מתווה הגיוס השלישי ממתין להכרעת הרבנים",
+   "title": "רגע האמת במגעים עם החרדים: נציגי יהדות התורה נחשפים למתווה",
    "text": "נציגי יהדות התורה הגיעו היום (היום) לפגישה עם עורך הדין בן צור, המייצג את מפלגת ישר, על מנת לקבל את פרטי המתווה לפני שהם יציגו אותו לרבניהם.\n\n אולם, למרות האופטימיות בקרב צוותי המשא ומתן להקמת ממשלה בראשות גדי איזנקוט, גורמים המעורים במגעים עם החרדים ביקשו לצנן את ההתלהבות והבהירו כי הדרך להסכמות עדיין לא הושלמה. מתווה הגיוס שהתגבש במהלך הלילה ולפנות בוקר הוא השלישי שמועבר לאישור הרבנים, לאחר ששתי הגרסאות הקודמות נפסלו והוחזרו לחדר המשא ומתן.",
    "url": "https://www.walla.co.il/news/israel/383964420",
    "time": "Thu, 03 Dec 2026 10:54:00 GMT",
