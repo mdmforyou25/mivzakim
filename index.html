@@ -139,7 +139,7 @@ const saved=()=>{if(_svC)return _svC;return _svC=JSON.parse(localStorage.getItem
 const opens=()=>{if(_ocC)return _ocC;return _ocC=JSON.parse(localStorage.getItem('opens')||'{}')};
 const setOpens=o=>{_ocC=o;localStorage.setItem('opens',JSON.stringify(o))};
 const dayStart=o=>{const d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()-o);return d.getTime()/1000};
-const fmtT=ts=>{const d=new Date(ts*1000);return String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')};
+const fmtT=ts=>{ts=Math.min(ts,Date.now()/1000);const d=new Date(ts*1000);let h=d.getHours();const ap=h<12?'AM':'PM';h=h%12||12;return h+':'+String(d.getMinutes()).padStart(2,'0')+' '+ap};
 let DAY=0,dayInit=false;
 const setSaved=o=>{_svC=o;localStorage.setItem('saved',JSON.stringify(o));setN(Object.keys(o).length)};
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -167,7 +167,7 @@ function annotate(text){
   }
   const r={html,found};if(_annC.size>4000)_annC.clear();_annC.set(text,r);return r;
 }
-function when(s){try{return new Date(s).toLocaleString('ar-EG',{dateStyle:'medium',timeStyle:'short'})}catch(e){return s}}
+function when(s){try{const t=Math.min(new Date(s).getTime(),Date.now());return new Date(t).toLocaleString('ar-EG',{dateStyle:'medium',timeStyle:'short',hour12:true})}catch(e){return s}}
 const LOGO={'ynet':'https://www.ynet.co.il/images/favicon/favicon_1.ico','walla':'https://www.walla.co.il/favicon.ico','maariv':'https://www.maariv.co.il/favicon.png','i24':'https://www.i24news.co.il/images/favicon.png','srugim':'https://www.srugim.co.il/assets/images/logo/apple-touch-icon.png'};
 function chip(it){const k=esc(it.src||'');const u=LOGO[it.src];const logo=u?`<img class="slogo" src="${u}" alt="" loading="lazy" onerror="this.remove()">`:'';return `<span class="chip ${k}">${logo}${SRC[it.src]||k}</span>`}
 function wordBox(k,sv){const g=ALL()[k];const mine=fix()[k]?' <span class="chip cnt">התיקון שלך</span>':'';
@@ -294,7 +294,7 @@ function render(){
   const m=location.hash.match(/^#\/i\/(.+)$/);
   const ix=m?DATA.items.findIndex(i=>i.id===decodeURIComponent(m[1])):-1;
   if(ix>=0){$('#feed').innerHTML=card(DATA.items[ix],ix,sv);window.scrollTo(0,0);return}
-  $('#feed').innerHTML=`<div class="card" style="padding:10px 14px"><input id="sq" type="search" placeholder="🔍 חפש מילה בכל הארכיון" value="${esc(SQ)}"><div class="meta" style="margin-top:6px"><span id="smeta"></span> <button class="btn tts" id="refreshBtn" title="רענן חדשות">🔄 רענן</button><span id="rstat" class="meta2"></span><span class="meta2" style="opacity:.55;font-size:.7rem">v36</span> <button class="btn tts" id="randBtn" title="מילה אקראית">🎲 מילה</button></div><div id="dtb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="fb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="newbar" style="margin-top:6px"></div></div><div id="res"></div>`;
+  $('#feed').innerHTML=`<div class="card" style="padding:10px 14px"><input id="sq" type="search" placeholder="🔍 חפש מילה בכל הארכיון" value="${esc(SQ)}"><div class="meta" style="margin-top:6px"><span id="smeta"></span> <button class="btn tts" id="refreshBtn" title="רענן חדשות">🔄 רענן</button><span id="rstat" class="meta2"></span><span class="meta2" style="opacity:.55;font-size:.7rem">v37</span> <button class="btn tts" id="randBtn" title="מילה אקראית">🎲 מילה</button></div><div id="dtb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="fb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="newbar" style="margin-top:6px"></div></div><div id="res"></div>`;
   renderList();
 }
 let PAGE=1;
@@ -411,12 +411,12 @@ window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();window._pwa
 if(localStorage.getItem('theme')==='dark'){document.body.classList.add('dark')}
 if('speechSynthesis' in window){speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>speechSynthesis.getVoices()}
 function boot(){const to=setTimeout(()=>{window.__fatal()},15000);
-Promise.all([fetch('data.json?v=36').then(r=>{if(!r.ok)throw 0;return r.json()}),fetch('glossary.json?v=36').then(r=>{if(!r.ok)throw 0;return r.json()})]).then(([d,g])=>{clearTimeout(to);try{DATA=d;GL=g;setSaved(saved());render();window.__bootOk=true;window.__hideFatal()}catch(e){window.__fatal()}}).catch(()=>{clearTimeout(to);window.__fatal();setTimeout(boot,15000)})}
+Promise.all([fetch('data.json?v=37').then(r=>{if(!r.ok)throw 0;return r.json()}),fetch('glossary.json?v=37').then(r=>{if(!r.ok)throw 0;return r.json()})]).then(([d,g])=>{clearTimeout(to);try{DATA=d;GL=g;setSaved(saved());render();window.__bootOk=true;window.__hideFatal()}catch(e){window.__fatal()}}).catch(()=>{clearTimeout(to);window.__fatal();setTimeout(boot,15000)})}
 boot();
 let _pendD=null;
 function applyNew(d){DATA.items=d.items||[];DATA.items.forEach(i=>{delete i._n;delete i._t;delete i._tt;delete i._tb});const b=$('#newbar');if(b)b.innerHTML='';renderList();const rs=$('#rstat');if(rs)rs.textContent='עודכן אוטומטית ✓'}
 function checkNew(){if(document.hidden||!DATA)return;fetch('data.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{const seen={};DATA.items.forEach(i=>seen[i.id]=1);const fresh=(d.items||[]).filter(i=>!seen[i.id]).length;const atTop=window.scrollY<80&&!location.hash.startsWith('#/i/');if(!fresh)return;if(atTop){_pendD=null;applyNew(d);window.scrollTo(0,0)}else{_pendD=d;const b=$('#newbar');if(b)b.innerHTML=`<button class="btn p" id="loadNew">${fresh} חדשות חדשות · לחץ לרענון</button>`}}).catch(()=>{})}
 setInterval(checkNew,60000);
 window.addEventListener('scroll',()=>{if(_pendD&&window.scrollY<80&&!location.hash.startsWith('#/i/')){const d=_pendD;_pendD=null;applyNew(d);window.scrollTo(0,0)}},{passive:true});
-if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js?v=36');let re=0;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!re){re=1;location.reload()}})}
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js?v=37');let re=0;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!re){re=1;location.reload()}})}
 </script></body></html>

@@ -71,6 +71,7 @@ for src,url,mode,cat in SOURCES:
         ts=0
         try: ts=parsedate_to_datetime(tag(it,'pubDate')).timestamp()
         except Exception: pass
+        if ts>time.time(): ts=time.time()
         o={'id':iid,'title':title,'text':body,'url':link,'time':tag(it,'pubDate'),'ts':ts,'src':src}
         if cat: o['cat']=cat
         out.append(o)
@@ -78,6 +79,7 @@ for src,url,mode,cat in SOURCES:
     print(src,cat or '',ok,'items')
 for o in out:
     if o['id'] in old and 'cat' not in o and 'cat' in old[o['id']]: o['cat']=old[o['id']]['cat']
+    if o.get('ts',0)>time.time(): o['ts']=time.time()
     old[o['id']]=o
 items=sorted(old.values(),key=lambda o:-o.get('ts',0))[:1500]
 json.dump({'items':items},open('data.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
