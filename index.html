@@ -119,6 +119,7 @@ function card(it,ix,sv){
 <p class="he">${a.html}</p>
 ${found.length?`<div class="words">${found.map(k=>wordBox(k,sv)).join('')}</div>`:'<div class="hint">مفيش كلمات صعبة معلّمة هنا لسه.</div>'}
 <div class="row"><a class="btn p" href="${it.url}" target="_blank" rel="noopener">المصدر</a>
+${'speechSynthesis' in window?`<button class="btn" data-tts="${ix}">🔊 اسمع الخبر</button>`:''}
 <button class="btn" data-save-all="${ix}">احفظ الكلمات</button>
 <button class="btn" data-rep="${ix}">بلّغ عن غلط</button></div>
 <details id="addw" style="margin-top:10px"><summary style="cursor:pointer">➕ ضيف كلمة من عندك (أو دوس على أي كلمة في الخبر)</summary><div class="fixform" style="display:block"><input data-nw-h class="he" placeholder="המילה بالعبري"><input data-nw-a placeholder="المعنى بالعربي"><input data-nw-e placeholder="English"><div class="row"><button class="btn" data-add-word="${ix}">ضيفها</button></div></div></details></article>`}
@@ -167,9 +168,16 @@ function showTab(t){
 }
 document.addEventListener('input',e=>{if(e.target.id==='q')renderSaved();if(e.target.id==='sq'){SQ=e.target.value;clearTimeout(window._sqT);window._sqT=setTimeout(renderList,250)}});
 document.addEventListener('click',e=>{
-  const t=e.target.closest('[data-save],[data-save-all],[data-rep],[data-del],[data-edit],[data-fix-save],[data-fix-send],[data-add-word],#copy,#clr,#tabNews,#tabSaved,#exp,#imp,mark,.tap');if(!t)return;
+  const t=e.target.closest('[data-save],[data-save-all],[data-rep],[data-tts],[data-del],[data-edit],[data-fix-save],[data-fix-send],[data-add-word],#copy,#clr,#tabNews,#tabSaved,#exp,#imp,mark,.tap');if(!t)return;
   const sv=saved();
   if(t.dataset.save){const k=t.dataset.save;if(sv[k])delete sv[k];else sv[k]=Object.assign({},GL[k],{src:curSrc()});setSaved(sv);t.textContent=sv[k]?'✓ محفوظة':'احفظ الكلمة';}
+  else if(t.dataset.tts!==undefined){const it=DATA.items[+t.dataset.tts];
+   if(speechSynthesis.speaking){speechSynthesis.cancel();t.textContent='🔊 اسمع الخبر';return}
+   const u=new SpeechSynthesisUtterance((it.title||'')+'. '+(it.text||''));
+   u.lang='he-IL';const v=speechSynthesis.getVoices().find(v=>v.lang&&v.lang.toLowerCase().startsWith('he'));
+   if(v)u.voice=v;u.rate=.95;
+   u.onend=()=>{t.textContent='🔊 اسمع الخبر'};
+   t.textContent='⏹ وقّف';speechSynthesis.cancel();speechSynthesis.speak(u)}
   else if(t.dataset.saveAll!==undefined){const c=$('#c'+t.dataset.saveAll);c.querySelectorAll('[data-box]').forEach(b=>{sv[b.dataset.box]=Object.assign({},GL[b.dataset.box],{src:curSrc()})});setSaved(sv);c.querySelectorAll('[data-save]').forEach(b=>b.textContent='✓ محفوظة');t.textContent='اتحفظت ✓'}
   else if(t.dataset.del){const k=t.dataset.del;if(sv[k]){delete sv[k];setSaved(sv);renderSaved()}}
   else if(t.dataset.edit){const f=document.querySelector(`[data-form="${t.dataset.edit}"]`);if(f)f.style.display=f.style.display==='none'?'block':'none'}
@@ -189,6 +197,7 @@ document.addEventListener('click',e=>{
   else if(t.tagName==='MARK'){document.querySelectorAll('mark.on').forEach(m=>m.classList.remove('on'));const w=t.dataset.w;document.querySelectorAll(`mark[data-w="${w}"]`).forEach(m=>m.classList.add('on'));
     const b=document.querySelector(`[data-box="${w}"]`);if(b)b.scrollIntoView({behavior:'smooth',block:'center'})}
 });
-Promise.all([fetch('data.json?v=5').then(r=>r.json()),fetch('glossary.json?v=5').then(r=>r.json())]).then(([d,g])=>{DATA=d;GL=g;setSaved(saved());render()});
+if('speechSynthesis' in window){speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>speechSynthesis.getVoices()}
+Promise.all([fetch('data.json?v=6').then(r=>r.json()),fetch('glossary.json?v=6').then(r=>r.json())]).then(([d,g])=>{DATA=d;GL=g;setSaved(saved());render()});
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
 </script></body></html>
