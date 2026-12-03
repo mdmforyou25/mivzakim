@@ -114,12 +114,10 @@ function when(s){try{return new Date(s).toLocaleString('ar-EG',{dateStyle:'mediu
 function chip(it){return `<span class="chip ${esc(it.src||'')}">${SRC[it.src]||esc(it.src||'')}</span>`}
 function wordBox(k,sv){const g=ALL()[k];const mine=fix()[k]?' <span class="chip cnt">تصحيحك</span>':'';
  const meta=[g.root?`<span class="k">الجذر</span> <span class="he">${g.root}</span>`:'',g.inf?`<span class="k">المصدر</span> <span class="he">${g.inf}</span>`:''].filter(Boolean).join(' · ');
- const rel=g.root?Object.keys(ALL()).filter(x=>x!==k&&ALL()[x].root&&ALL()[x].root===g.root).slice(0,6):[];
  return `<div class="w${g.expr?' ex':''}" data-box="${esc(k)}"><b class="h he">${esc(k)}</b>${g.expr?'<span class="tag">ביטוי</span>':''}${mine}
 <div class="ar">${g.ar}</div><div class="en">${g.en}</div>
 ${g.parts?`<div class="parts"><span class="k">كل كلمة لوحدها</span>${g.parts.map(p=>`<div><b class="he">${p[0]}</b> = ${p[1]} · ${p[2]}</div>`).join('')}</div>`:''}
 ${meta?`<div class="meta2">${meta}</div>`:''}
-${rel.length?`<div class="meta2"><span class="k">كلمات من نفس الجذر</span> ${rel.map(r=>`<b class="he">${esc(r)}</b> <span>${esc(ALL()[r].ar||'')}</span>`).join(' · ')}</div>`:''}
 <div class="row"><button class="btn" data-save="${esc(k)}">${sv[k]?'✓ محفوظة':'احفظ الكلمة'}</button><button class="btn" data-edit="${esc(k)}">صحّح / ضيف ترجمة</button></div>
 <div class="fixform" data-form="${esc(k)}" style="display:none"><input data-f-ar placeholder="المعنى بالعربي" value="${esc(g.ar||'')}"><input data-f-en placeholder="English" value="${esc(g.en||'')}"><div class="meta2">التصحيح بيتحفظ على موبايلك فورا · "ابعت للموقع" بيفتح بلاغ على GitHub عشان التصحيح يوصل لكل الناس بعد المراجعة</div><div class="row"><button class="btn" data-fix-save="${esc(k)}">احفظ عندي</button><button class="btn" data-fix-send="${esc(k)}">ابعت للموقع</button></div></div></div>`}
 function card(it,ix,sv){
@@ -145,73 +143,80 @@ function hitW(w,terms){const tf=forms(norm(w));return terms.some(q=>tf.includes(
 function hlMark(t){const terms=qTerms();if(!terms.length)return esc(t);return esc(t).replace(/[\u0590-\u05ff]+/g,w=>hitW(w,terms)?'<mark class="s">'+w+'</mark>':w)}
 function snipHtml(it){const t=it.text||'';if(!t)return '';const terms=qTerms();if(!terms.length)return '';const toks=t.match(/[\u0590-\u05ff]+|[^\u0590-\u05ff]+/g)||[];let pos=0,hit=-1;for(const w of toks){if(/^[\u0590-\u05ff]+$/.test(w)&&hitW(w,terms)){hit=pos;break}pos+=w.length}
  if(hit<0)return '';const s=Math.max(0,hit-30);const e=Math.min(t.length,hit+90);return `<div class="meta2 he" style="margin-top:4px">…${hlMark(t.slice(s,e))}…</div>`}
-const QUOTES=[
-{q:'רוב האנשים זקוקים ליותר אהבה מכפי שהם יכולים להשיג',a:'עמוס עוז',ar:'معظم الناس محتاجة حب أكتر مما تقدر توصله'},
-{q:'מי שמנסה להגשים את חלומותיו כדאי שידע שמחיר ההגשמה הוא פשרה',a:'עמוס עוז',ar:'اللي بيحاول يحقق أحلامه لازم يعرف إن تمن التحقيق هو التنازل'},
-{q:'התרבות אינה מוזיאון, מותר לגעת!',a:'עמוס עוז',ar:'الثقافة مش متحف، مسموح تلمسها وتغير فيها'},
-{q:'אהבה צריכה ידידים כדי לשרוד את עצמה',a:'עמוס עוז',ar:'الحب محتاج أصحاب عشان يعيش'},
-{q:'אנשים מפתיעים כל הזמן. מפתיעים אחד את השני, מפתיעים גם את עצמם',a:'עמוס עוז',ar:'الناس بيفاجئوا بعض وبيفاجئوا نفسهم طول الوقت'},
-{q:'הבחירה היא בין לעבור את החיים האלה בערנות או בנמנום',a:'עמוס עוז',ar:'الاختيار إنك تعيش حياتك صاحي أو نايم'},
-{q:'שוויון אמיתי פירושו: זכותו השווה של כל אדם להיות שונה',a:'עמוס עוז',ar:'المساواة الحقيقية إن كل واحد ليه نفس الحق يكون مختلف'},
-{q:'אני לא צריך שכולם יאהבו אותי כל הזמן',a:'עמוס עוז',ar:'مش لازم كل الناس تحبني طول الوقت'},
-{q:'אילו יכולתי לכתוב מוזיקה, בכלל לא הייתי כותב ספרים. אבל אינני יכול, אז אני כותב',a:'עמוס עוז',ar:'لو كنت أعرف ألحن موسيقى، ما كنتش هكتب كتب خالص. بس مش بعرف، فبكتب'},
-{q:'משפחה איננה מירוץ שליחים, ומקצוע אינו לפיד',a:'עמוס עוז, מיכאל שלי',ar:'العيلة مش سباق تتابع، والمهنة مش مشعل'},
-{q:'רוב האנשים לא חיים בשביל. הם חיים. נקודה.',a:'עמוס עוז, מיכאל שלי',ar:'معظم الناس مش عايشة عشان هدف. هما بيعيشوا وبس'},
-{q:'הנורמליות היא בריחה מהחיים',a:'עמוס עוז, קופסה שחורה',ar:'العادية هروب من الحياة'},
-{q:'אופיו של אדם נוצר בידי ההרגל',a:'עמוס עוז, קופסה שחורה',ar:'شخصية الإنسان بتتكون من العادة'},
-{q:'חייתי חיים ארוכים מאוד ופעם אחר פעם, ראיתי כבר שכמעט את הכל אפשר לשנות חזרה',a:'עמוס עוז',ar:'عشت حياة طويلة وشفت مرة ورا مرة إن تقريبًا كل حاجة ممكن تتصلح'},
-{q:'המבחן של להצליח הוא לא מספר העותקים שנמכר, אלא הקורא הבודד שקורא לבד ושקוע בספר',a:'עמוס עוז',ar:'مقياس النجاح مش عدد النسخ اللي اتباعت، لكن القارئ اللي قاعد لوحده وغارق في الكتاب'},
-{q:'בארץ הלוהטת הזאת, מילים צריכות להיות צל',a:'יהודה עמיחי',ar:'في البلد الحارة دي، الكلام لازم يبقى ظل'},
-{q:'הבדידות היא דלת, חשבתי קיר',a:'יהודה עמיחי',ar:'الوحدة باب، كنت فاكرها حيطة'},
-{q:'האנשים בחושך תמיד רואים את אלה שבאור',a:'יהודה עמיחי',ar:'الناس اللي في الضلمة دايمًا شايفة اللي في النور'},
-{q:'שמחות הן בלי הורים. אף שמחה אחת לא תלמד מן הקודמת',a:'יהודה עמיחי',ar:'الأفراح مالهاش أهل، ولا فرحة بتتعلم من اللي قبلها'},
-{q:'גם האגרוף היה פעם כף יד פתוחה ואצבעות',a:'יהודה עמיחי',ar:'حتى القبضة كانت يوم كف مفتوح وصوابع'},
-{q:'מן המקום שבו אנו צודקים לא יצמחו לעולם פרחים באביב',a:'יהודה עמיחי',ar:'من المكان اللي احنا على حق فيه، العمر ما هيطلع ورد في الربيع'},
-{q:'אני רוצה להיות שוב כתוב בספר החיים, כל יום להיות כתוב, עד שהיד הכותבת תכאב',a:'יהודה עמיחי',ar:'عايز أفضل مكتوب في كتاب الحياة، كل يوم أكون مكتوب، لحد ما إيد اللي بتكتب توجع'},
-{q:'והנחל עדיין נקרא נחל גם כשאין בו מים, והשמחה עדיין נקראת שמחה',a:'יהודה עמיחי',ar:'والوادي لسه اسمه وادي حتى لو مفيهوش مية، والفرحة لسه اسمها فرحة'},
-{q:'אני מבוגר מרוב הבתים בארץ ומרוב יערותיה הגבוהים ממני',a:'יהודה עמיחי',ar:'أنا أكبر من معظم بيوت البلد ومن غاباتها اللي أطول مني'},
-{q:'מרחוק כל דבר נראה נס — אבל מקרוב גם נס לא נראה כך',a:'יהודה עמיחי',ar:'من بعيد كل حاجة بتبان معجزة، بس من قريب حتى المعجزة مش بتبان كده'},
-{q:'אבני ירושלים מלאות בהיסטוריה',a:'יהודה עמיחי',ar:'حجارة القدس مليانة تاريخ'},
-{q:'כך נוסע הזמן. הוא יקר ושביר. הובילוהו לאט',a:'נתן אלתרמן',ar:'كده الوقت بيعدي. هو غالي وهش، سوقه على مهلك'},
-{q:'כל יצירה היא מזון לנפש',a:'נתן אלתרמן',ar:'كل عمل فني أكل للروح'},
-{q:'היכולת המפליאה לראות דברים שגרתיים ביותר בעיניים אחרות, בעיניים חדשות',a:'נתן אלתרמן',ar:'القدرة العجيبة إنك تشوف الحاجات العادية جدًا بعيون تانية، بعيون جديدة'},
-{q:'לאור החשמל מתהלכים אנשים ונשים, כמו בתוך ספרים פתוחים',a:'נתן אלתרמן',ar:'على نور الكهربا ماشيين رجالة وستات، كأنهم جوه كتب مفتوحة'},
-{q:'אינם שוכחים את החסד של מילת אהבה אחת',a:'נתן אלתרמן',ar:'بينسيوش جميل كلمة حب واحدة'},
-{q:'גם למראה נושן יש רגע של הולדת',a:'נתן אלתרמן',ar:'حتى المنظر القديم ليه لحظة ميلاد'},
-{q:'רק מילה בעברית חודרת אל עורקיי, אל נשמתי',a:'אהוד מנור, אין לי ארץ אחרת',ar:'بس كلمة بالعبرية بتوصل لعروقي، لروحي'},
-{q:'עוד תראה, עוד תראה כמה טוב יהיה בשנה, בשנה הבאה',a:'אהוד מנור, בשנה הבאה',ar:'هتشوف، هتشوف قد إيه هيبقى حلو السنة الجاية'},
-{q:'איתך אני יודע שרק איתך אני חופשי',a:'אהוד מנור',ar:'معاك أنا عارف إني بس معاك حر'},
-{q:'כשנתתי לך שעה, לי נתת את חייך. כשנתתי לך דמעה, את נתת לי חיוך',a:'אהוד מנור, אח מילת מפתח',ar:'لما أديتك ساعة، أديتيني عمرك. لما أديتك دمعة، أديتيني ابتسامة'},
-{q:'אדם הוא רק אדם ורוב ימיו לילות ואין אדם מושלם בכל המעלות',a:'אהוד מנור, בן אדם',ar:'الإنسان بس إنسان ومعظم أيامه ليالي، ومفيش إنسان كامل في كل الفضايل'},
-{q:'הימים היחפים של בנימינה – כן, אני זוכר, הכול זרם לאט, השמש לא מיהר, אנשים אמרו שלום, חבר היה חבר',a:'אהוד מנור, ימי בנימינה',ar:'أيام بنيامينا الحافية، أيوه فاكر، كل حاجة كانت ماشية على مهلا، الشمس ما كانتش مستعجلة، الناس كانت بتسلم، والصاحب كان صاحب'},
-{q:'ארץ אוחזת הריה ומימיה באצבעות קשות',a:'דוד גרוסמן',ar:'بلد ماسكة جبالها وميّتها بصوابع قاسية'},
-{q:'חיוך שכזה היה לו לפליקס שמי שהסתכל בו התחיל גם הוא לחייך',a:'דוד גרוסמן',ar:'فليكس كان عنده ابتسامة كده، إن اللي يبصلها يبدأ يبتسم هو كمان'},
-{q:'אם תרצו, אין זו אגדה',a:'בנימין זאב הרצל',ar:'لو عايزين، مش خرافة، يعني الحلم ممكن يتحقق'},
-{q:'יהיה בסדר',a:'מיוחס לדוד בן־גוריון',ar:'هيبقى كويس'},
-{q:'אל תהיה צנוע, אתה לא כזה גדול',a:'מיוחס לגולדה מאיר',ar:'ماتبقاش متواضع، انت مش عظيم قد كده'},
-{q:'סבבה',a:'סלנג עברי, מהערבית',ar:'تمام، كل حاجة كويسة (من العربية)'},
-{q:'אחלה',a:'סלנג עברי',ar:'جامد، ممتاز'},
-{q:'יאללה',a:'סלנג עברי, מהערבית',ar:'يلا بينا (من العربية)'},
-{q:'חלאס',a:'סלנג עברי, מהערבית',ar:'خلاص، كفاية (من العربية)'},
-{q:'בלגן',a:'מילה עברית מיידיש',ar:'كركبة، فوضى'},
-{q:'חבל על הזמן',a:'ביטוי עברי מדובר',ar:'حاجة جامدة أوي (بالمعنى الكويس)'},
-{q:'לא נורא',a:'ביטוי עברי מדובר',ar:'معلش، مش مشكلة'},
-{q:'אין בעיה',a:'ביטוי עברי מדובר',ar:'مفيش مشكلة'},
-{q:'כל הכבוד',a:'ביטוי עברי מדובר',ar:'برافو عليك'},
-{q:'לאט לאט',a:'ביטוי עברי מדובר',ar:'واحدة واحدة، على مهلك'},
-{q:'מה לעשות',a:'ביטוי עברי מדובר',ar:'نعمل إيه بس، دي الدنيا'},
-{q:'בלי لחץ',a:'ביטוי עברי מדובר',ar:'من غير قلق، بهدوء'},
-{q:'בדיוק',a:'מילה עברית',ar:'بالظبط'},
-{q:'מה נשמע?',a:'ביטוי עברי מדובר',ar:'إيه الأخبار؟'},
-{q:'נודניק',a:'מילה עברית מיידיש',ar:'شخص تقيل بيلح'},
-{q:'פרחח',a:'סלנג עברי',ar:'شاب طايش خفيف'},
-{q:'אלוף',a:'סלנג עברי',ar:'بطل، ممتاز (مجاملة)'},
-{q:'גיבור',a:'סלנג עברי',ar:'بطل (مجاملة)'},
-{q:'בטח',a:'ביטוי עברי מדובר',ar:'أكيد، طبعًا'},
-{q:'תודה רבה',a:'ביטוי עברי',ar:'شكرًا جدًا'},
-{q:'בבקשה',a:'ביטוי עברי',ar:'اتفضل، العفو'}
+const WORDS=[
+{q:'חבל על הזמן',a:'حاجة جامدة أوي',e:'awesome, amazing (lit. a waste of time)'},
+{q:'על הפנים',a:'وحش جدًا',e:'terrible, awful (lit. on the face)'},
+{q:'בלי לחץ',a:'من غير قلق',e:'no pressure, take it easy'},
+{q:'לא נורא',a:'معلش، مش مشكلة',e:'never mind, it is OK'},
+{q:'אין בעיה',a:'مفيش مشكلة',e:'no problem'},
+{q:'כל הכבוד',a:'برافو عليك',e:'well done (lit. all the honor)'},
+{q:'לאט לאט',a:'على مهلك',e:'slowly, take it easy'},
+{q:'מה לעשות',a:'نعمل إيه بس',e:'what can you do'},
+{q:'בדיוק',a:'بالظبط',e:'exactly'},
+{q:'מה נשמע',a:'إيه الأخبار',e:'what is up'},
+{q:'סבבה',a:'تمام',e:'cool, fine'},
+{q:'אחלה',a:'جامد، ممتاز',e:'great'},
+{q:'יאללה',a:'يلا بينا',e:'let us go'},
+{q:'חלאס',a:'خلاص، كفاية',e:'enough, that is it'},
+{q:'בלגן',a:'كركبة، فوضى',e:'a mess, chaos'},
+{q:'אלוף',a:'بطل، ممتاز',e:'champion, great'},
+{q:'גיבור',a:'بطل',e:'hero, way to go'},
+{q:'בטח',a:'أكيد، طبعًا',e:'sure, of course'},
+{q:'סתם',a:'كده وخلاص، عادي',e:'just because, no special reason'},
+{q:'דווקא',a:'بالعكس، تحديدًا',e:'actually, on the contrary'},
+{q:'בערך',a:'تقريبًا',e:'approximately'},
+{q:'אולי',a:'يمكن',e:'maybe'},
+{q:'תכלס',a:'في الصميم، بصراحة',e:'bottom line, honestly'},
+{q:'ממש',a:'جدًا، على طول',e:'really, totally'},
+{q:'סוף סוף',a:'أخيرًا',e:'finally'},
+{q:'קודם כל',a:'الأول',e:'first of all'},
+{q:'נו באמת',a:'بجد؟',e:'really? oh come on'},
+{q:'תודה רבה',a:'شكرًا جدًا',e:'thank you very much'},
+{q:'בבקשה',a:'اتفضل، العفو',e:'please, you are welcome'},
+{q:'סליחה',a:'آسف، لو سمحت',e:'sorry, excuse me'},
+{q:'בהצלחה',a:'بالتوفيق',e:'good luck'},
+{q:'מזל טוב',a:'مبروك',e:'congratulations'},
+{q:'לחיים',a:'في صحتك',e:'cheers'},
+{q:'ברוך הבא',a:'أهلا وسهلا',e:'welcome'},
+{q:'בשעה טובה',a:'في ساعة سعيدة',e:'at a good hour (congrats)'},
+{q:'חג שמח',a:'عيد سعيد',e:'happy holiday'},
+{q:'נתראה',a:'نشوفك',e:'see you'},
+{q:'יוצא דופן',a:'استثنائي',e:'exceptional (lit. goes out of the rule)'},
+{q:'בין השורות',a:'بين السطور',e:'between the lines'},
+{q:'שובר את הראש',a:'بيكسر دماغي',e:'mind-bending (lit. breaks the head)'},
+{q:'תלוי באוויר',a:'معلق في الهوا',e:'up in the air'},
+{q:'פתח תקווה',a:'بصيص أمل',e:'a ray of hope (lit. opening of hope)'},
+{q:'בראש מורם',a:'برأس مرفوع',e:'with head held high'},
+{q:'עין הרע',a:'العين الحاسدة',e:'the evil eye'},
+{q:'בלי עין הרע',a:'من غير عين',e:'no evil eye (knock on wood)'},
+{q:'קו אדום',a:'خط أحمر',e:'a red line'},
+{q:'מילה במילה',a:'كلمة بكلمة',e:'word for word'},
+{q:'סוף הדרך',a:'نهاية الطريق',e:'end of the road'},
+{q:'עולם כמנהגו נוהג',a:'الدنيا ماشية زي المعتاد',e:'the world goes on as usual'},
+{q:'נגמר הסיפור',a:'خلصت الحكاية',e:'end of story'},
+{q:'פספס את הרכבת',a:'فاته القطر',e:'missed the boat'},
+{q:'מחוץ לקופסה',a:'بره الصندوق',e:'out of the box'},
+{q:'על הגל',a:'على الموجة',e:'on a roll'},
+{q:'בעננים',a:'في السما، شارد',e:'head in the clouds'},
+{q:'ראש קטן',a:'ضيق الأفق',e:'narrow-minded (lit. small head)'},
+{q:'לב רחב',a:'قلب كبير، كريم',e:'generous (lit. wide heart)'},
+{q:'פה גדול',a:'بوق كبير',e:'a big mouth'},
+{q:'אוזן קשבת',a:'ودن صاغية',e:'an attentive ear'},
+{q:'שם עין',a:'حط عينه على',e:'set his eyes on, coveted'},
+{q:'יד על הדופק',a:'ايده على النبض',e:'finger on the pulse'},
+{q:'מציאה',a:'صفقة، بلاش',e:'a bargain (lit. a find)'},
+{q:'ירד לו האסימון',a:'فهم متأخر',e:'the penny dropped (lit. the token fell)'},
+{q:'דבר בעלמה',a:'كلام في الهوا',e:'idle talk (lit. speak into thin air)'},
+{q:'נעלם כמו צל',a:'اختفى زي الظل',e:'disappeared like a shadow'},
+{q:'שיחק אותה',a:'عملها صح، نجح',e:'nailed it'},
+{q:'טוב מספיק',a:'كفاية كده',e:'good enough'},
+{q:'אין מה לעשות',a:'مفيش حل',e:'nothing can be done'},
+{q:'נו טוב',a:'طيب يلا',e:'oh well'},
+{q:'הכל טוב',a:'كل حاجة كويسة',e:'all good'},
+{q:'הכל בסדר',a:'كل حاجة تمام',e:'everything is fine'},
+{q:'אין עליו',a:'مفيهوش منافس',e:'unbeatable (lit. nothing above him)'}
 ];
-const TOPICS=[['ביטחון',/צה"ל|חמאס|רקט|חיזבאללה|מלחמה|חטוף|חטופים|טיל|טילים|פיגוע|גבול|עזה|لبنون|لبنان|לבנון|איראן|צבא|כוחות/],['פוליטיקה',/נתניהו|כנסת|ממשלה|بחירות|בחירות|מפלגה|קואליציה|אופוזיציה|بית המשפט|בית המשפט|עליון|שר |שרה |לביא|טרמפ/],['כלכלה',/שקל|דולר|בורסה|משכורת|מחירים|מחיר|ריבית|משק|כלכלה|دלק|דלק/],['ספורט',/כדורגל|ליגה|מכבי|הפועל|שחקן|אליפות|ספורט|כדורסל|אולימפי/],['תרבות',/סרט|סדרה|مוזיקה|מוזיקה|זמר|תרבות|תיאטרון|פסטיבל|אוסקר|יורוויזיון|שיר /],['מזג אוויר',/גשם|חום|קור|סופה|מזג|טמפרטור|שלג/],['בריאות',/קורונה|חולים|בית חולים|רופא|תרופה|בריאות|חיסון/]];
+const TOPICS=[['ביטחון',/צה"ל|חמאס|רקט|חיזבאללה|מלחמה|חטוף|חטופים|טיל|טילים|פיגוע|גבול|עזה|לבנון|איראן|צבא|כוחות/],['פוליטיקה',/נתניהו|כנסת|ממשלה|בחירות|מפלגה|קואליציה|אופוזיציה|בית המשפט|עליון|שר |שרה |לביא|טרמפ/],['כלכלה',/שקל|דולר|בורסה|משכורת|מחירים|מחיר|ריבית|משק|כלכלה|דלק/],['ספורט',/כדורגל|ליגה|מכבי|הפועל|שחקן|אליפות|ספורט|כדורסל|אולימפי/],['תרבות',/סרט|סדרה|מוזיקה|זמר|תרבות|תיאטרון|פסטיבל|אוסקר|יורוויזיון|שיר /],['מזג אוויר',/גשם|חום|קור|סופה|מזג|טמפרטור|שלג/],['בריאות',/קורונה|חולים|בית חולים|רופא|תרופה|בריאות|חיסון/]];
 function topicOf(it){const t=(it.title||'')+' '+(it.text||'');return TOPICS.filter(x=>x[1].test(t)).map(x=>x[0])}
 let FILT='';
 function streakOf(sv){const days=new Set(Object.values(sv).map(v=>v.d).filter(Boolean));let s=0;const d=new Date();if(!days.has(d.toDateString()))d.setDate(d.getDate()-1);while(days.has(d.toDateString())){s++;d.setDate(d.getDate()-1)}return s}
@@ -248,8 +253,8 @@ function renderList(){
   const per=15;const pages=Math.max(1,Math.ceil(groups.length/per));if(PAGE>pages)PAGE=pages;
   const slice=groups.slice((PAGE-1)*per,PAGE*per);
   const st=stars();
-  const QT=QUOTES[Math.floor(Date.now()/864e5)%QUOTES.length];const qan=annotate(QT.q);const svq=saved();
-  const wotd=(PAGE===1&&!SQ&&!FILT)?`<div class="card wotd"><div class="meta"><span class="chip" style="background:var(--gold)">✨ حكمة اليوم</span></div><div class="he" dir="rtl" style="font-size:1.12rem;font-weight:600;margin-top:6px;line-height:1.8">${qan.html}</div><div class="meta" style="margin-top:2px">— ${esc(QT.a)}</div><div style="margin-top:6px;font-size:.95rem">💡 ${esc(QT.ar)}</div>${qan.found.length?`<div class="words">${qan.found.map(k=>wordBox(k,svq)).join('')}</div>`:''}</div>`:'';
+  const QT=WORDS[Math.floor(Date.now()/864e5)%WORDS.length];const qan=annotate(QT.q);const svq=saved();
+  const wotd=(PAGE===1&&!SQ&&!FILT)?`<div class="card wotd"><div class="meta"><span class="chip" style="background:var(--gold)">✨ ביטוי היום</span></div><div class="he" dir="rtl" style="font-size:1.25rem;font-weight:700;margin-top:6px;line-height:1.8">${qan.html}</div><div style="margin-top:6px;font-size:.98rem">💡 ${esc(QT.a)}</div><div class="meta2" dir="ltr" style="margin-top:2px;text-align:left">${esc(QT.e)}</div>${qan.found.length?`<div class="words">${qan.found.map(k=>wordBox(k,svq)).join('')}</div>`:''}</div>`:'';
   let pg='';
   if(pages>1){let nums='';for(let i=1;i<=pages;i++){if(pages>12&&Math.abs(i-PAGE)>3&&i>1&&i<pages){if(nums.slice(-3)!=='… ')nums+='… ';continue}nums+=`<button class="btn pgn${i===PAGE?' on':''}" data-pg="${i}">${i}</button>`}pg=`<div class="card" style="padding:8px 14px;display:flex;gap:6px;justify-content:center;align-items:center;flex-wrap:wrap"><button class="btn" data-pg="${PAGE-1}" ${PAGE<=1?'disabled':''}>‹ السابق</button><span>${nums}</span><button class="btn" data-pg="${PAGE+1}" ${PAGE>=pages?'disabled':''}>التالي ›</button></div>`}
   el.innerHTML=wotd+slice.map(g=>{const it=g[0];const n=annotate(it.title+' '+(it.text||'')).found.length;const others=g.slice(1);
@@ -323,7 +328,7 @@ const setStars=a=>localStorage.setItem('stars',JSON.stringify(a));
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();window._pwaPrompt=e;const b=$('#installBtn');if(b)b.style.display=''});
 if(localStorage.getItem('theme')==='dark'){document.body.classList.add('dark')}
 if('speechSynthesis' in window){speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>speechSynthesis.getVoices()}
-Promise.all([fetch('data.json?v=12').then(r=>r.json()),fetch('glossary.json?v=12').then(r=>r.json())]).then(([d,g])=>{DATA=d;GL=g;setSaved(saved());render()});
+Promise.all([fetch('data.json?v=13').then(r=>r.json()),fetch('glossary.json?v=13').then(r=>r.json())]).then(([d,g])=>{DATA=d;GL=g;setSaved(saved());render()});
 setInterval(()=>{if(document.hidden||!DATA||!$('#newbar'))return;
  fetch('data.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{const seen={};DATA.items.forEach(i=>seen[i.id]=1);const fresh=d.items.filter(i=>!seen[i.id]).length;const b=$('#newbar');b.innerHTML=fresh?`<button class="btn p" id="loadNew">يتوفر ${fresh} خبر جديد · حدّث الآن</button>`:''}).catch(()=>{})},60000);
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
