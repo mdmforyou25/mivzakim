@@ -171,7 +171,7 @@ function showTab(t){
 }
 document.addEventListener('input',e=>{if(e.target.id==='q')renderSaved();if(e.target.id==='sq'){SQ=e.target.value;clearTimeout(window._sqT);window._sqT=setTimeout(renderList,250)}});
 document.addEventListener('click',e=>{
-  const t=e.target.closest('[data-save],[data-save-all],[data-rep],[data-tts],[data-del],[data-edit],[data-fix-save],[data-fix-send],[data-add-word],#copy,#clr,#tabNews,#tabSaved,#exp,#imp,#refreshBtn,mark,.tap');if(!t)return;
+  const t=e.target.closest('[data-save],[data-save-all],[data-rep],[data-tts],[data-del],[data-edit],[data-fix-save],[data-fix-send],[data-add-word],[data-pg],#copy,#clr,#tabNews,#tabSaved,#exp,#imp,#refreshBtn,mark,.tap');if(!t)return;
   const sv=saved();
   if(t.dataset.save){const k=t.dataset.save;if(sv[k])delete sv[k];else sv[k]=Object.assign({},GL[k],{src:curSrc()});setSaved(sv);t.textContent=sv[k]?'✓ محفوظة':'احفظ الكلمة';}
   else if(t.dataset.tts!==undefined){const it=DATA.items[+t.dataset.tts];
@@ -207,7 +207,7 @@ document.addEventListener('click',e=>{
     const b=document.querySelector(`[data-box="${w}"]`);if(b)b.scrollIntoView({behavior:'smooth',block:'center'})}
 });
 if('speechSynthesis' in window){speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>speechSynthesis.getVoices()}
-Promise.all([fetch('data.json?v=8').then(r=>r.json()),fetch('glossary.json?v=8').then(r=>r.json())]).then(([d,g])=>{DATA=d;GL=g;setSaved(saved());render()});
+Promise.all([fetch('data.json?v=9').then(r=>r.json()),fetch('glossary.json?v=9').then(r=>r.json())]).then(([d,g])=>{DATA=d;GL=g;setSaved(saved());render()});
 setInterval(()=>{if(document.hidden||!DATA||!$('#newbar'))return;
  fetch('data.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{const seen={};DATA.items.forEach(i=>seen[i.id]=1);const fresh=d.items.filter(i=>!seen[i.id]).length;const b=$('#newbar');b.innerHTML=fresh?`<button class="btn p" id="loadNew">يتوفر ${fresh} خبر جديد · حدّث الآن</button>`:''}).catch(()=>{})},60000);
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
