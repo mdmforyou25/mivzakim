@@ -98,7 +98,7 @@ summary{cursor:pointer;display:flex;justify-content:space-between;gap:10px}
 <div><h1>מבזקים עם תרגום</h1></div>
 <button id="installBtn" class="btn tts" style="margin-inline-start:auto;display:none;color:#fff;font-size:1.15rem" title="نزّل التطبيق">📲</button><button id="themeBtn" class="btn tts" style="color:#fff;font-size:1.15rem" title="الوضع الليلي">🌙</button>
 </header>
-<nav class="tabs"><button id="tabNews" class="on">📰 الأخبار</button><button id="tabSaved">📖 كلماتي (<span id="n">0</span>)</button></nav>
+<nav class="tabs"><button id="tabNews" class="on">📰 חדשות</button><button id="tabSaved">📖 המילים שלי (<span id="n">0</span>)</button></nav>
 <main>
 <div id="feed" class="view"></div>
 <div id="saved" class="view" style="display:none"></div>
@@ -108,7 +108,7 @@ summary{cursor:pointer;display:flex;justify-content:space-between;gap:10px}
 const REPO="mdmforyou25/mivzakim";
 const SRC={'ynet':'ynet','walla':'וואלה','maariv':'מעריב','i24':'i24NEWS','srugim':'סרוגים'};
 const $=s=>document.querySelector(s);
-const setN=v=>{let n=$('#n');if(!n){const b=$('#tabSaved');if(b){b.innerHTML='📖 كلماتي (<span id="n">0</span>)';n=$('#n')}}if(n)n.textContent=v};
+const setN=v=>{let n=$('#n');if(!n){const b=$('#tabSaved');if(b){b.innerHTML='📖 המילים שלי (<span id="n">0</span>)';n=$('#n')}}if(n)n.textContent=v};
 let DATA,GL;
 const curSrc=()=>{const m=location.hash.match(/^#\/i\/(.+)$/);if(!m)return null;const id=decodeURIComponent(m[1]);const it=DATA.items.find(i=>i.id===id);return it?{id,title:it.title}:null};
 const saved=()=>JSON.parse(localStorage.getItem('saved')||'{}');
@@ -155,7 +155,7 @@ function card(it,ix,sv){
   const ann=paras.map(p=>annotate(p));
   const found=[...at.found];for(const a of ann)for(const k of a.found)if(!found.includes(k))found.push(k);
   return `<article class="card" id="c${ix}"><a class="btn" href="#/" style="display:inline-block;margin-bottom:8px">← رجوع للعناوين</a>
-<div class="meta">${chip(it)}<span>${when(it.time)}</span><a class="btn p" href="${it.url}" target="_blank" rel="noopener" style="margin-inline-start:auto">المصدر</a><button class="btn tts" data-star="${esc(it.id)}" title="نجمة">${stars().includes(it.id)?'⭐':'☆'}</button>${(it.audio||'speechSynthesis' in window)?`<button class="btn tts" data-tts="${ix}" title="اسمع الخبر">🔊</button>`:''}</div>
+<div class="meta">${chip(it)}<span>${when(it.time)}</span><a class="btn p" href="${it.url}" target="_blank" rel="noopener" style="margin-inline-start:auto">المصدر</a><button class="btn tts" data-star="${esc(it.id)}" title="כוכב">${stars().includes(it.id)?'⭐':'☆'}</button>${(it.audio||'speechSynthesis' in window)?`<button class="btn tts" data-tts="${ix}" title="اسمع الخبر">🔊</button>`:''}</div>
 <h2 class="he">${at.html}</h2>
 ${ann.map(a=>`<p class="he">${a.html}</p>`).join('')}
 ${found.length?`<div class="words">${found.map(k=>wordBox(k,sv)).join('')}</div>`:'<div class="hint">مفيش كلمات صعبة معلّمة هنا لسه.</div>'}
@@ -258,7 +258,7 @@ function render(){
   const m=location.hash.match(/^#\/i\/(.+)$/);
   const ix=m?DATA.items.findIndex(i=>i.id===decodeURIComponent(m[1])):-1;
   if(ix>=0){$('#feed').innerHTML=card(DATA.items[ix],ix,sv);window.scrollTo(0,0);return}
-  $('#feed').innerHTML=`<div class="card" style="padding:10px 14px"><input id="sq" type="search" placeholder="🔍 ابحث بكلمة في الأرشيف كله (עברית)" value="${esc(SQ)}"><div class="meta" style="margin-top:6px"><span id="smeta"></span> <button class="btn tts" id="refreshBtn" title="حدّث الأخبار">🔄 حدّث</button> <button class="btn tts" id="randBtn" title="كلمة عشوائية">🎲 كلمة</button></div><div id="dtb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="fb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="newbar" style="margin-top:6px"></div></div><div id="res"></div>`;
+  $('#feed').innerHTML=`<div class="card" style="padding:10px 14px"><input id="sq" type="search" placeholder="🔍 חפש מילה בכל הארכיון" value="${esc(SQ)}"><div class="meta" style="margin-top:6px"><span id="smeta"></span> <button class="btn tts" id="refreshBtn" title="רענן חדשות">🔄 רענן</button> <button class="btn tts" id="randBtn" title="מילה אקראית">🎲 מילה</button></div><div id="dtb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="fb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="newbar" style="margin-top:6px"></div></div><div id="res"></div>`;
   renderList();
 }
 let PAGE=1;
@@ -266,7 +266,7 @@ function renderFilters(){
   const dt=$('#dtb');if(dt){const days=[['היום',0],['אתמול',1],['שלשום',2],['ארכיון',-1]];dt.innerHTML=days.map(x=>`<button class="btn pgn${DAY===x[1]?' on':''}" data-day="${x[1]}">${x[0]}</button>`).join('')}
   const f=$('#fb');if(!f)return;
   const srcs=[...new Set(DATA.items.map(i=>i.src))];
-  f.innerHTML=`<button class="btn pgn${!FILT?' on':''}" data-f="">الكل</button><button class="btn pgn${FILT==='st'?' on':''}" data-f="st">⭐ المهم</button><button class="btn pgn${FILT==='most'?' on':''}" data-f="most">👀 الأكثر فتحًا</button>`+srcs.map(s=>`<button class="btn pgn${FILT==='s:'+s?' on':''}" data-f="s:${esc(s)}">${esc(SRC[s]||s)}</button>`).join('');
+  f.innerHTML=`<button class="btn pgn${!FILT?' on':''}" data-f="">הכל</button><button class="btn pgn${FILT==='st'?' on':''}" data-f="st">⭐ מסומן</button><button class="btn pgn${FILT==='most'?' on':''}" data-f="most">👀 הכי נפתח</button>`+srcs.map(s=>`<button class="btn pgn${FILT==='s:'+s?' on':''}" data-f="s:${esc(s)}">${esc(SRC[s]||s)}</button>`).join('');
 }
 function renderList(){
   const el=$('#res');if(!el)return;
@@ -276,11 +276,11 @@ function renderList(){
   else if(FILT==='most'){const oc=opens();list=list.filter(it=>oc[it.id]);list.sort((a,b)=>(oc[b.id]||0)-(oc[a.id]||0))}
   else if(FILT){const ty=FILT[0],v=FILT.slice(2);if(ty==='s')list=list.filter(it=>it.src===v)}
   if(!SQ&&FILT!=='most'&&DAY>=0){const lo=dayStart(DAY),hi=dayStart(DAY-1);list=list.filter(it=>it.ts>=lo&&it.ts<hi)}
-  if(!SQ&&!FILT&&DAY>=0&&!list.length){if(!dayInit){DAY=DAY<2?DAY+1:-1;PAGE=1;renderList();return}el.innerHTML='<div class="card" style="padding:16px;text-align:center"><b>אין חדשות ביום זה</b><br>مفيش أخبار في اليوم ده</div>';return}
+  if(!SQ&&!FILT&&DAY>=0&&!list.length){if(!dayInit){DAY=DAY<2?DAY+1:-1;PAGE=1;renderList();return}el.innerHTML='<div class="card" style="padding:16px;text-align:center"><b>אין חדשות ביום זה</b></div>';return}
   dayInit=true;
   const todayN=DATA.items.filter(it=>it.ts>=dayStart(0)).length;
   const srcN=new Set(DATA.items.filter(it=>it.ts>=dayStart(2)).map(it=>it.src)).size;
-  $('#smeta').textContent=SQ?list.length+' نتيجة من '+DATA.items.length+' خبر':('اليوم: '+todayN+' خبر · '+srcN+' مصادر'+(FILT||DAY>=0?' · المعروض '+list.length:''));
+  $('#smeta').textContent=SQ?list.length+' תוצאות מתוך '+DATA.items.length+' חדשות':('היום: '+todayN+' חדשות · '+srcN+' מקורות'+(FILT||DAY>=0?' · מוצג '+list.length:''));
   const stop=['של','על','את','לא','كل','אחרי','נגד','אומר','הيום','היום','תוך','גם','אל','עם','זה','מה','כי'];
   const sig=it=>{const ws=norm(it.title||'').match(/[\u0590-\u05ff]{3,}/g)||[];return [...new Set(ws.map(w=>w.replace(/^[הבלמשכו]{1,2}/,'')).filter(w=>w.length>=3&&!stop.includes(w)))].sort().join('|')};
   const groups=[];const seen={};
@@ -291,9 +291,9 @@ function renderList(){
   const QT=WORDS[Math.floor(Date.now()/864e5)%WORDS.length];const qan=annotate(QT.q);const svq=saved();
   const wotd=(PAGE===1&&!SQ&&!FILT)?`<div class="card wotd"><div class="meta"><span class="chip" style="background:var(--gold)">✨ ביטוי היום</span></div><div class="he" dir="rtl" style="font-size:1.25rem;font-weight:700;margin-top:6px;line-height:1.8">${qan.html}</div><div style="margin-top:6px;font-size:.98rem">💡 ${esc(QT.a)}</div><div class="meta2" dir="ltr" style="margin-top:2px;text-align:left">${esc(QT.e)}</div>${qan.found.length?`<div class="words">${qan.found.map(k=>wordBox(k,svq)).join('')}</div>`:''}</div>`:'';
   let pg='';
-  if(pages>1){let nums='';for(let i=1;i<=pages;i++){if(pages>12&&Math.abs(i-PAGE)>3&&i>1&&i<pages){if(nums.slice(-3)!=='… ')nums+='… ';continue}nums+=`<button class="btn pgn${i===PAGE?' on':''}" data-pg="${i}">${i}</button>`}pg=`<div class="card" style="padding:8px 14px;display:flex;gap:6px;justify-content:center;align-items:center;flex-wrap:wrap"><button class="btn" data-pg="${PAGE-1}" ${PAGE<=1?'disabled':''}>‹ السابق</button><span>${nums}</span><button class="btn" data-pg="${PAGE+1}" ${PAGE>=pages?'disabled':''}>التالي ›</button></div>`}
+  if(pages>1){let nums='';for(let i=1;i<=pages;i++){if(pages>12&&Math.abs(i-PAGE)>3&&i>1&&i<pages){if(nums.slice(-3)!=='… ')nums+='… ';continue}nums+=`<button class="btn pgn${i===PAGE?' on':''}" data-pg="${i}">${i}</button>`}pg=`<div class="card" style="padding:8px 14px;display:flex;gap:6px;justify-content:center;align-items:center;flex-wrap:wrap"><button class="btn" data-pg="${PAGE-1}" ${PAGE<=1?'disabled':''}>‹ הקודם</button><span>${nums}</span><button class="btn" data-pg="${PAGE+1}" ${PAGE>=pages?'disabled':''}>הבא ›</button></div>`}
   el.innerHTML=wotd+slice.map(g=>{const it=g[0];const n=annotate(it.title+' '+(it.text||'')).found.length;const others=g.slice(1);
-    return `<a class="card he r2" href="#/i/${encodeURIComponent(it.id)}"><span class="tm">${it.ts?fmtT(it.ts):''}</span>${chip(it)}${it.cat?`<span class="chip cat">${esc(it.cat)}</span>`:''}<span class="ttl">${hlMark(it.title)}</span>${n?`<span class="chip cnt">${n}</span>`:''}<button class="btn tts ic" data-share="${esc(it.id)}" title="شارك واتساب">📤</button><button class="btn tts ic" data-star="${esc(it.id)}" title="نجمة">${st.includes(it.id)?'⭐':'☆'}</button></a>`+(others.length?`<div class="meta" style="margin:-6px 4px 12px;display:flex;gap:5px;align-items:center;flex-wrap:wrap">نفس الخبر: ${others.map(o=>`<a class="chip ${esc(o.src)}" href="#/i/${encodeURIComponent(o.id)}" style="text-decoration:none">${esc(SRC[o.src]||o.src)}</a>`).join(' ')}</div>`:'')}).join('')+pg;
+    return `<a class="card he r2" href="#/i/${encodeURIComponent(it.id)}"><span class="tm">${it.ts?fmtT(it.ts):''}</span>${chip(it)}${it.cat?`<span class="chip cat">${esc(it.cat)}</span>`:''}<span class="ttl">${hlMark(it.title)}</span>${n?`<span class="chip cnt">${n}</span>`:''}<button class="btn tts ic" data-share="${esc(it.id)}" title="שתף בוואטסאפ">📤</button><button class="btn tts ic" data-star="${esc(it.id)}" title="כוכב">${st.includes(it.id)?'⭐':'☆'}</button></a>`+(others.length?`<div class="meta" style="margin:-6px 4px 12px;display:flex;gap:5px;align-items:center;flex-wrap:wrap">אותה ידיעה: ${others.map(o=>`<a class="chip ${esc(o.src)}" href="#/i/${encodeURIComponent(o.id)}" style="text-decoration:none">${esc(SRC[o.src]||o.src)}</a>`).join(' ')}</div>`:'')}).join('')+pg;
 }
 window.addEventListener('hashchange',()=>{if(DATA){showTab('news');render()}});
 function box(k,g){const meta=[g.root?`<span class="k">الجذر</span> <span class="he">${g.root}</span>`:'',g.inf?`<span class="k">المصدر</span> <span class="he">${g.inf}</span>`:''].filter(Boolean).join(' · ');
@@ -368,8 +368,8 @@ const setStars=a=>localStorage.setItem('stars',JSON.stringify(a));
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();window._pwaPrompt=e;const b=$('#installBtn');if(b)b.style.display=''});
 if(localStorage.getItem('theme')==='dark'){document.body.classList.add('dark')}
 if('speechSynthesis' in window){speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>speechSynthesis.getVoices()}
-Promise.all([fetch('data.json?v=23').then(r=>r.json()),fetch('glossary.json?v=23').then(r=>r.json())]).then(([d,g])=>{DATA=d;GL=g;setSaved(saved());render()});
+Promise.all([fetch('data.json?v=24').then(r=>r.json()),fetch('glossary.json?v=24').then(r=>r.json())]).then(([d,g])=>{DATA=d;GL=g;setSaved(saved());render()});
 setInterval(()=>{if(document.hidden||!DATA||!$('#newbar'))return;
  fetch('data.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{const seen={};DATA.items.forEach(i=>seen[i.id]=1);const fresh=d.items.filter(i=>!seen[i.id]).length;const b=$('#newbar');b.innerHTML=fresh?`<button class="btn p" id="loadNew">يتوفر ${fresh} خبر جديد · حدّث الآن</button>`:''}).catch(()=>{})},60000);
-if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js?v=23');
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js?v=24');
 </script></body></html>
