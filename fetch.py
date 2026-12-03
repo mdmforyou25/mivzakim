@@ -20,7 +20,9 @@ def tag(it,t):
     c=re.match(r'\s*<!\[CDATA\[(.*)\]\]>\s*$',s,re.S)
     if c: s=c.group(1)
     return html.unescape(s).strip()
-def clean(s): return re.sub(r'<[^>]+>',' ',s).replace('&nbsp;',' ').strip()
+def clean(s):
+    s=re.sub(r'(?i)<br\s*/?>','\n',s); s=re.sub(r'(?i)</p\s*>','\n\n',s)
+    return re.sub(r'[ \t]+',' ',re.sub(r'<[^>]+>',' ',s).replace('&nbsp;',' ')).strip()
 def body_from_page(u):
     try:
         h=get(u)
