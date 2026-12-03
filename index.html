@@ -125,9 +125,11 @@ ${found.length?`<div class="words">${found.map(k=>wordBox(k,sv)).join('')}</div>
 <button class="btn" data-rep="${ix}">بلّغ عن غلط</button></div>
 <details id="addw" style="margin-top:10px"><summary style="cursor:pointer">➕ ضيف كلمة من عندك (أو دوس على أي كلمة في الخبر)</summary><div class="fixform" style="display:block"><input data-nw-h class="he" placeholder="המילה بالعبري"><input data-nw-a placeholder="المعنى بالعربي"><input data-nw-e placeholder="English"><div class="row"><button class="btn" data-add-word="${ix}">ضيفها</button></div></div></details></article>`}
 const norm=s=>(s||'').replace(/[\u0591-\u05C7]/g,'');
-function matchItem(it,q){const nq=norm(q).trim();if(!nq)return true;const hay=it._n||(it._n=norm(it.title+' '+(it.text||'')));if(hay.includes(nq))return true;const sq=nq.replace(/^[והבלמשכ]{1,2}/,'');if(sq.length<2)return false;const toks=hay.match(/[\u0590-\u05ff]+/g)||[];return toks.some(t=>{const b=t.replace(/^[והבלמשכ]{1,2}/,'');return b===sq||b.includes(sq)})}
-function qTerms(){const t=norm(SQ).trim().split(/\s+/).map(w=>w.replace(/^[והבלמשכ]{1,2}/,'')||w).filter(w=>w.length>=2);return t.length?t:norm(SQ).trim().split(/\s+/).filter(Boolean)}
-function hitW(w,terms){const nw=norm(w);const b=nw.replace(/^[והבלמשכ]{1,2}/,'');return terms.some(q=>nw.includes(q)||b.includes(q))}
+function strip1(w){return (w.length>=4&&/^[והבלמשכ]/.test(w))?w.slice(1):w}
+function forms(w){const a=[w];const s=strip1(w);if(s!==w)a.push(s);return a}
+function matchItem(it,q){const qs=norm(q).trim().split(/\s+/).filter(w=>w.length>=2);if(!qs.length)return true;const toks=it._t||(it._t=(norm(it.title)+' '+norm(it.text||'')).match(/[\u0590-\u05ff]+/g)||[]);return qs.every(q=>{const qf=forms(q);return toks.some(t=>qf.some(x=>forms(t).includes(x)))})}
+function qTerms(){return norm(SQ).trim().split(/\s+/).filter(w=>w.length>=2)}
+function hitW(w,terms){const tf=forms(norm(w));return terms.some(q=>forms(q).some(x=>tf.includes(x)))}
 function hlMark(t){const terms=qTerms();if(!terms.length)return esc(t);return esc(t).replace(/[\u0590-\u05ff]+/g,w=>hitW(w,terms)?'<mark class="s">'+w+'</mark>':w)}
 function snipHtml(it){const t=it.text||'';if(!t)return '';const terms=qTerms();if(!terms.length)return '';const toks=t.match(/[\u0590-\u05ff]+|[^\u0590-\u05ff]+/g)||[];let pos=0,hit=-1;for(const w of toks){if(/^[\u0590-\u05ff]+$/.test(w)&&hitW(w,terms)){hit=pos;break}pos+=w.length}
  if(hit<0)return '';const s=Math.max(0,hit-30);const e=Math.min(t.length,hit+90);return `<div class="meta2 he" style="margin-top:4px">…${hlMark(t.slice(s,e))}…</div>`}
@@ -137,7 +139,7 @@ function render(){
   const m=location.hash.match(/^#\/i\/(.+)$/);
   const ix=m?DATA.items.findIndex(i=>i.id===decodeURIComponent(m[1])):-1;
   if(ix>=0){$('#feed').innerHTML=card(DATA.items[ix],ix,sv);window.scrollTo(0,0);return}
-  $('#feed').innerHTML=`<div class="card" style="padding:10px 14px"><input id="sq" type="search" placeholder="🔍 ابحث بكلمة في الأرشيف كله (עברית)" value="${esc(SQ)}"><div class="meta" style="margin-top:6px"><span id="smeta"></span> <button class="btn tts" id="refreshBtn" title="حدّث الأخبار">🔄 حدّث</button></div></div><div id="res"></div>`;
+  $('#feed').innerHTML=`<div class="card" style="padding:10px 14px"><input id="sq" type="search" placeholder="🔍 ابحث بكلمة في الأرشيف كله (עברית)" value="${esc(SQ)}"><div class="meta" style="margin-top:6px"><span id="smeta"></span> <button class="btn tts" id="refreshBtn" title="حدّث الأخبار">🔄 حدّث</button></div><div id="newbar" style="margin-top:6px"></div></div><div id="res"></div>`;
   renderList();
 }
 function renderList(){
@@ -181,8 +183,10 @@ document.addEventListener('click',e=>{
    const done=()=>{document.querySelectorAll('.tts').forEach(b=>b.textContent='🔊')};
    const speakNext=()=>{if(ci>=chunks.length){done();return}const u=new SpeechSynthesisUtterance(chunks[ci++]);u.lang='he-IL';u.voice=v;u.rate=.95;u.onend=speakNext;u.onerror=speakNext;speechSynthesis.speak(u)};
    t.textContent='⏹';speechSynthesis.cancel();speakNext()}
+  else if(t.id==='loadNew'){const y=window.scrollY,h=document.body.scrollHeight;
+   fetch('data.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{DATA.items=d.items;DATA.items.forEach(i=>{delete i._t;delete i._n});renderList();$('#newbar').innerHTML='';window.scrollTo(0,y+(document.body.scrollHeight-h))}).catch(()=>{})}
   else if(t.id==='refreshBtn'){t.textContent='⏳';const old=DATA.items.length;
-   fetch('data.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{const seen={};DATA.items.forEach(i=>seen[i.id]=1);const fresh=d.items.filter(i=>!seen[i.id]).length;DATA.items=d.items.slice();DATA.items.forEach(i=>{delete i._n});renderList();t.textContent=fresh?'🔄 وصل '+fresh+' خبر جديد':'🔄 مفيش جديد لسه';setTimeout(()=>{if(t.textContent.startsWith('🔄'))t.textContent='🔄 حدّث'},4000)}).catch(()=>{t.textContent='⚠️ جرّب تاني';setTimeout(()=>{t.textContent='🔄 حدّث'},3000)})}
+   fetch('data.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{const seen={};DATA.items.forEach(i=>seen[i.id]=1);const fresh=d.items.filter(i=>!seen[i.id]).length;DATA.items=d.items.slice();DATA.items.forEach(i=>{delete i._n;delete i._t});renderList();t.textContent=fresh?'🔄 وصل '+fresh+' خبر جديد':'🔄 مفيش جديد لسه';setTimeout(()=>{if(t.textContent.startsWith('🔄'))t.textContent='🔄 حدّث'},4000)}).catch(()=>{t.textContent='⚠️ جرّب تاني';setTimeout(()=>{t.textContent='🔄 حدّث'},3000)})}
   else if(t.dataset.saveAll!==undefined){const c=$('#c'+t.dataset.saveAll);c.querySelectorAll('[data-box]').forEach(b=>{sv[b.dataset.box]=Object.assign({},GL[b.dataset.box],{src:curSrc()})});setSaved(sv);c.querySelectorAll('[data-save]').forEach(b=>b.textContent='✓ محفوظة');t.textContent='اتحفظت ✓'}
   else if(t.dataset.del){const k=t.dataset.del;if(sv[k]){delete sv[k];setSaved(sv);renderSaved()}}
   else if(t.dataset.edit){const f=document.querySelector(`[data-form="${t.dataset.edit}"]`);if(f)f.style.display=f.style.display==='none'?'block':'none'}
@@ -203,6 +207,8 @@ document.addEventListener('click',e=>{
     const b=document.querySelector(`[data-box="${w}"]`);if(b)b.scrollIntoView({behavior:'smooth',block:'center'})}
 });
 if('speechSynthesis' in window){speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>speechSynthesis.getVoices()}
-Promise.all([fetch('data.json?v=7').then(r=>r.json()),fetch('glossary.json?v=7').then(r=>r.json())]).then(([d,g])=>{DATA=d;GL=g;setSaved(saved());render()});
+Promise.all([fetch('data.json?v=8').then(r=>r.json()),fetch('glossary.json?v=8').then(r=>r.json())]).then(([d,g])=>{DATA=d;GL=g;setSaved(saved());render()});
+setInterval(()=>{if(document.hidden||!DATA||!$('#newbar'))return;
+ fetch('data.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{const seen={};DATA.items.forEach(i=>seen[i.id]=1);const fresh=d.items.filter(i=>!seen[i.id]).length;const b=$('#newbar');b.innerHTML=fresh?`<button class="btn p" id="loadNew">يتوفر ${fresh} خبر جديد · حدّث الآن</button>`:''}).catch(()=>{})},60000);
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
 </script></body></html>
