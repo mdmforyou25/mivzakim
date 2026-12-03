@@ -46,6 +46,7 @@ mark.on{outline:2px solid var(--acc)}
 .w .ar{font-size:1.05rem;margin-top:2px;font-weight:600}
 .w .en{color:#374151;direction:ltr;text-align:right;font-size:.85rem}
 .w .parts{font-size:.8rem;color:#555;margin-top:4px;border-top:1px dashed #e5d78a;padding-top:4px}
+.card mark.s{background:#fde68a;border-radius:3px;padding:0 1px}
 .w .k{color:#92400e;font-size:.75rem}
 .meta2{font-size:.78rem;color:var(--mut);margin-top:4px}
 .row{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
@@ -86,7 +87,7 @@ const PRE=['','ה','ו','ב','ל','מ','ש','כ','וה','וב','ול','מה','ש
 function lookup(tok){const A=ALL();for(const p of PRE){if(p&&!tok.startsWith(p))continue;const b=tok.slice(p.length);if(b.length>=2&&A[b])return b}return null}
 function annotate(text){
   const found=[];let html='';
-  const phrases=Object.keys(ALL()).filter(k=>k.includes(' '));
+  const phrases=Object.keys(ALL()).filter(k=>k.includes(' ')).sort((a,b)=>b.split(' ').length-a.split(' ').length||b.length-a.length);
   const re=/[\u0590-\u05ff'"׳״]+|[^\u0590-\u05ff]+/g;
   let t=text;const ph={};let i=0;
   for(const p of phrases){const k=p.split(' ');const rx=new RegExp('(?<![\\u0590-\\u05ff])[והבלמשכ]{0,2}'+k.join('\\s+'));if(rx.test(t)){t=t.replace(rx,m=>{const id='\u0001'+(i++)+'\u0002';ph[id]=[m,p];return id});}}
@@ -122,16 +123,27 @@ ${found.length?`<div class="words">${found.map(k=>wordBox(k,sv)).join('')}</div>
 <button class="btn" data-rep="${ix}">بلّغ عن غلط</button></div>
 <details id="addw" style="margin-top:10px"><summary style="cursor:pointer">➕ ضيف كلمة من عندك (أو دوس على أي كلمة في الخبر)</summary><div class="fixform" style="display:block"><input data-nw-h class="he" placeholder="המילה بالعبري"><input data-nw-a placeholder="المعنى بالعربي"><input data-nw-e placeholder="English"><div class="row"><button class="btn" data-add-word="${ix}">ضيفها</button></div></div></details></article>`}
 const norm=s=>(s||'').replace(/[\u0591-\u05C7]/g,'');
-function matchItem(it,q){const nq=norm(q).trim();if(!nq)return true;const hay=norm(it.title+' '+(it.text||''));if(hay.includes(nq))return true;const sq=nq.replace(/^[והבלמשכ]{1,2}/,'');if(sq.length<2)return false;const toks=hay.match(/[\u0590-\u05ff]+/g)||[];return toks.some(t=>{const b=t.replace(/^[והבלמשכ]{1,2}/,'');return b===sq||b.includes(sq)})}
+function matchItem(it,q){const nq=norm(q).trim();if(!nq)return true;const hay=it._n||(it._n=norm(it.title+' '+(it.text||'')));if(hay.includes(nq))return true;const sq=nq.replace(/^[והבלמשכ]{1,2}/,'');if(sq.length<2)return false;const toks=hay.match(/[\u0590-\u05ff]+/g)||[];return toks.some(t=>{const b=t.replace(/^[והבלמשכ]{1,2}/,'');return b===sq||b.includes(sq)})}
+function qTerms(){const t=norm(SQ).trim().split(/\s+/).map(w=>w.replace(/^[והבלמשכ]{1,2}/,'')||w).filter(w=>w.length>=2);return t.length?t:norm(SQ).trim().split(/\s+/).filter(Boolean)}
+function hitW(w,terms){const nw=norm(w);const b=nw.replace(/^[והבלמשכ]{1,2}/,'');return terms.some(q=>nw.includes(q)||b.includes(q))}
+function hlMark(t){const terms=qTerms();if(!terms.length)return esc(t);return esc(t).replace(/[\u0590-\u05ff]+/g,w=>hitW(w,terms)?'<mark class="s">'+w+'</mark>':w)}
+function snipHtml(it){const t=it.text||'';if(!t)return '';const terms=qTerms();if(!terms.length)return '';const toks=t.match(/[\u0590-\u05ff]+|[^\u0590-\u05ff]+/g)||[];let pos=0,hit=-1;for(const w of toks){if(/^[\u0590-\u05ff]+$/.test(w)&&hitW(w,terms)){hit=pos;break}pos+=w.length}
+ if(hit<0)return '';const s=Math.max(0,hit-30);const e=Math.min(t.length,hit+90);return `<div class="meta2 he" style="margin-top:4px">…${hlMark(t.slice(s,e))}…</div>`}
 let SQ='';
 function render(){
   const sv=saved();$('#n').textContent=Object.keys(sv).length;
   const m=location.hash.match(/^#\/i\/(.+)$/);
   const ix=m?DATA.items.findIndex(i=>i.id===decodeURIComponent(m[1])):-1;
   if(ix>=0){$('#feed').innerHTML=card(DATA.items[ix],ix,sv);window.scrollTo(0,0);return}
+  $('#feed').innerHTML=`<div class="card" style="padding:10px 14px"><input id="sq" type="search" placeholder="🔍 ابحث بكلمة في الأرشيف كله (עברית)" value="${esc(SQ)}"><div class="meta" style="margin-top:6px" id="smeta"></div></div><div id="res"></div>`;
+  renderList();
+}
+function renderList(){
+  const el=$('#res');if(!el)return;
   const list=DATA.items.filter(it=>matchItem(it,SQ));
-  $('#feed').innerHTML=`<div class="card" style="padding:10px 14px"><input id="sq" type="search" placeholder="🔍 ابحث بكلمة في الأرشيف كله (עברית)" value="${esc(SQ)}"><div class="meta" style="margin-top:6px">${SQ?list.length+' نتيجة من '+DATA.items.length+' خبر':'أرشيف '+DATA.items.length+' خبر · آخرهم فوق'}</div></div>`+list.slice(0,80).map(it=>{const n=annotate(it.title+' '+(it.text||'')).found.length;
-    return `<a class="card he" href="#/i/${encodeURIComponent(it.id)}"><div class="meta">${chip(it)}<span>${when(it.time)}</span>${n?`<span class="chip cnt">${n} كلمة</span>`:''}</div><div style="font-size:1.08rem;font-weight:600;margin-top:4px">${esc(it.title)}</div></a>`}).join('');
+  $('#smeta').textContent=SQ?list.length+' نتيجة من '+DATA.items.length+' خبر':'أرشيف '+DATA.items.length+' خبر · آخرهم فوق';
+  el.innerHTML=list.slice(0,80).map(it=>{const n=annotate(it.title+' '+(it.text||'')).found.length;
+    return `<a class="card he" href="#/i/${encodeURIComponent(it.id)}"><div class="meta">${chip(it)}<span>${when(it.time)}</span>${n?`<span class="chip cnt">${n} كلمة</span>`:''}</div><div style="font-size:1.08rem;font-weight:600;margin-top:4px">${hlMark(it.title)}</div>${snipHtml(it)}</a>`}).join('');
 }
 window.addEventListener('hashchange',()=>{if(DATA){showTab('news');render()}});
 function box(k,g){const meta=[g.root?`<span class="k">الجذر</span> <span class="he">${g.root}</span>`:'',g.inf?`<span class="k">المصدر</span> <span class="he">${g.inf}</span>`:''].filter(Boolean).join(' · ');
@@ -153,7 +165,7 @@ function showTab(t){
   $('#tabNews').classList.toggle('on',!s);$('#tabSaved').classList.toggle('on',s);
   if(s)renderSaved();
 }
-document.addEventListener('input',e=>{if(e.target.id==='q')renderSaved();if(e.target.id==='sq'){SQ=e.target.value;render()}});
+document.addEventListener('input',e=>{if(e.target.id==='q')renderSaved();if(e.target.id==='sq'){SQ=e.target.value;clearTimeout(window._sqT);window._sqT=setTimeout(renderList,250)}});
 document.addEventListener('click',e=>{
   const t=e.target.closest('[data-save],[data-save-all],[data-rep],[data-del],[data-edit],[data-fix-save],[data-fix-send],[data-add-word],#copy,#clr,#tabNews,#tabSaved,#exp,#imp,mark,.tap');if(!t)return;
   const sv=saved();
@@ -177,6 +189,6 @@ document.addEventListener('click',e=>{
   else if(t.tagName==='MARK'){document.querySelectorAll('mark.on').forEach(m=>m.classList.remove('on'));const w=t.dataset.w;document.querySelectorAll(`mark[data-w="${w}"]`).forEach(m=>m.classList.add('on'));
     const b=document.querySelector(`[data-box="${w}"]`);if(b)b.scrollIntoView({behavior:'smooth',block:'center'})}
 });
-Promise.all([fetch('data.json?v=3').then(r=>r.json()),fetch('glossary.json?v=3').then(r=>r.json())]).then(([d,g])=>{DATA=d;GL=g;setSaved(saved());render()});
+Promise.all([fetch('data.json?v=5').then(r=>r.json()),fetch('glossary.json?v=5').then(r=>r.json())]).then(([d,g])=>{DATA=d;GL=g;setSaved(saved());render()});
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
 </script></body></html>
