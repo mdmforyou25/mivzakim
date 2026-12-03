@@ -10,8 +10,9 @@ jobs:
       - uses: actions/checkout@v4
       - name: probe feeds
         run: |
+          set +e
           UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36'
-          p(){ out=$(curl -sL --max-time 20 -A "$UA" -o /tmp/p.xml -w '%{http_code} %{size_download}' "$2" 2>&1); n=$(grep -o '<item>' /tmp/p.xml 2>/dev/null | wc -l); d=$(grep -oiE 'pubDate.{0,60}' /tmp/p.xml 2>/dev/null | head -1); echo "$1 | $out | items=$n | $d" >> probe-results.txt; }
+          p(){ out=$(curl -sL --max-time 20 -A "$UA" -o /tmp/p.xml --connect-timeout 10 -w '%{http_code} %{size_download}' "$2" 2>&1); n=$(grep -o '<item>' /tmp/p.xml 2>/dev/null | wc -l); d=$(grep -oiE 'pubDate.{0,60}' /tmp/p.xml 2>/dev/null | head -1); echo "$1 | $out | items=$n | $d" >> probe-results.txt; }
           p israelhayom https://www.israelhayom.co.il/rss.xml
           p kan https://www.kan.org.il/feed/
           p calcalist https://www.calcalist.co.il/rss.xml
