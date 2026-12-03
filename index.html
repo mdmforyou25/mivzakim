@@ -14,7 +14,7 @@ body.dark .chip.cnt{background:#3b4a68;color:#dbe2f0}
 body.dark nav.tabs button{background:#232c42;color:#dbe2f0;border-color:#3a4763}
 body.dark nav.tabs button.on{background:#e3a008;color:#14213d;border-color:#e3a008;box-shadow:0 3px 8px #0007}
 body.dark .btn{background:#232c42;color:#e8eaf0;border-color:#46536f}
-body.dark .btn.pgn.on{background:#2a6f97;color:#fff;border-color:#2a6f97}
+body.dark .btn.pgn.on{background:#e53935;color:#fff;border-color:#e53935;opacity:1!important;display:inline-block!important}
 body.dark #q,body.dark #sq{background:#12161f;color:#e8eaf0;border-color:#46536f}
 body.dark #q::placeholder,body.dark #sq::placeholder{color:#8b96ac}
 body.dark .w{background:#2a2413;border-color:#6b5d2a;color:#e8eaf0;box-shadow:none}
@@ -79,7 +79,8 @@ mark.on{outline:2px solid var(--acc)}
 .btn{border:1px solid #d1d5db;background:#fff;border-radius:999px;padding:7px 16px;font-size:.88rem;color:var(--ink);text-decoration:none;cursor:pointer;transition:all .2s}
 .btn:active{transform:scale(.96)}
 .btn.pgn{padding:3px 11px;font-size:.85rem}
-.btn.pgn.on{background:var(--b600);color:#fff;border-color:var(--b600)}
+.slogo{width:16px;height:16px;border-radius:3px;vertical-align:-3px;margin-inline-end:3px;background:#fff}
+.btn.pgn.on{background:#d32f2f;color:#fff;border-color:#d32f2f;opacity:1!important;display:inline-block!important;font-weight:700;box-shadow:0 2px 6px #d32f2f55}
 .btn:disabled{opacity:.4;cursor:default}
 .wotd{background:linear-gradient(135deg,#fff8e1,#ffe3b8);border-color:#f2d591}
 body.dark .wotd{background:linear-gradient(135deg,#3d3416,#2a2413);border-color:#6b5d2a}
@@ -105,7 +106,7 @@ summary{cursor:pointer;display:flex;justify-content:space-between;gap:10px}
 <footer>مبزقيم · مجاني ومن غير إعلانات · الكلمات المحفوظة بتفضل على موبايلك بس</footer>
 <script>
 const REPO="mdmforyou25/mivzakim";
-const SRC={'ynet':'ynet','walla':'וואלה','maariv':'מעריב'};
+const SRC={'ynet':'ynet','walla':'וואלה','maariv':'מעריב','i24':'i24NEWS','srugim':'סרוגים'};
 const $=s=>document.querySelector(s);
 const setN=v=>{let n=$('#n');if(!n){const b=$('#tabSaved');if(b){b.innerHTML='📖 كلماتي (<span id="n">0</span>)';n=$('#n')}}if(n)n.textContent=v};
 let DATA,GL;
@@ -138,7 +139,8 @@ function annotate(text){
   return {html,found};
 }
 function when(s){try{return new Date(s).toLocaleString('ar-EG',{dateStyle:'medium',timeStyle:'short'})}catch(e){return s}}
-function chip(it){return `<span class="chip ${esc(it.src||'')}">${SRC[it.src]||esc(it.src||'')}</span>`}
+const LOGO={'ynet':'https://www.ynet.co.il/images/favicon/favicon_1.ico','walla':'https://www.walla.co.il/favicon.ico','maariv':'https://www.maariv.co.il/favicon.png','i24':'https://www.i24news.co.il/images/favicon.png','srugim':'https://www.srugim.co.il/assets/images/logo/apple-touch-icon.png'};
+function chip(it){const k=esc(it.src||'');const u=LOGO[it.src];const logo=u?`<img class="slogo" src="${u}" alt="" loading="lazy" onerror="this.remove()">`:'';return `<span class="chip ${k}">${logo}${SRC[it.src]||k}</span>`}
 function wordBox(k,sv){const g=ALL()[k];const mine=fix()[k]?' <span class="chip cnt">تصحيحك</span>':'';
  const meta=[g.root?`<span class="k">الجذر</span> <span class="he">${g.root}</span>`:'',g.inf?`<span class="k">المصدر</span> <span class="he">${g.inf}</span>`:''].filter(Boolean).join(' · ');
  return `<div class="w${g.expr?' ex':''}" data-box="${esc(k)}"><b class="h he">${esc(k)}</b>${g.expr?'<span class="tag">ביטוי</span>':''}${mine}
@@ -261,7 +263,7 @@ function render(){
 }
 let PAGE=1;
 function renderFilters(){
-  const dt=$('#dtb');if(dt){const days=[['اليوم',0],['إمبارح',1],['أول إمبارح',2],['الأرشيف',-1]];dt.innerHTML=days.map(x=>`<button class="btn pgn${DAY===x[1]?' on':''}" data-day="${x[1]}">${x[0]}</button>`).join('')}
+  const dt=$('#dtb');if(dt){const days=[['היום',0],['אתמול',1],['שלשום',2],['ארכיון',-1]];dt.innerHTML=days.map(x=>`<button class="btn pgn${DAY===x[1]?' on':''}" data-day="${x[1]}">${x[0]}</button>`).join('')}
   const f=$('#fb');if(!f)return;
   const srcs=[...new Set(DATA.items.map(i=>i.src))];
   f.innerHTML=`<button class="btn pgn${!FILT?' on':''}" data-f="">الكل</button><button class="btn pgn${FILT==='st'?' on':''}" data-f="st">⭐ المهم</button><button class="btn pgn${FILT==='most'?' on':''}" data-f="most">👀 الأكثر فتحًا</button>`+srcs.map(s=>`<button class="btn pgn${FILT==='s:'+s?' on':''}" data-f="s:${esc(s)}">${esc(SRC[s]||s)}</button>`).join('');
@@ -365,8 +367,8 @@ const setStars=a=>localStorage.setItem('stars',JSON.stringify(a));
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();window._pwaPrompt=e;const b=$('#installBtn');if(b)b.style.display=''});
 if(localStorage.getItem('theme')==='dark'){document.body.classList.add('dark')}
 if('speechSynthesis' in window){speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>speechSynthesis.getVoices()}
-Promise.all([fetch('data.json?v=20').then(r=>r.json()),fetch('glossary.json?v=20').then(r=>r.json())]).then(([d,g])=>{DATA=d;GL=g;setSaved(saved());render()});
+Promise.all([fetch('data.json?v=21').then(r=>r.json()),fetch('glossary.json?v=21').then(r=>r.json())]).then(([d,g])=>{DATA=d;GL=g;setSaved(saved());render()});
 setInterval(()=>{if(document.hidden||!DATA||!$('#newbar'))return;
  fetch('data.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{const seen={};DATA.items.forEach(i=>seen[i.id]=1);const fresh=d.items.filter(i=>!seen[i.id]).length;const b=$('#newbar');b.innerHTML=fresh?`<button class="btn p" id="loadNew">يتوفر ${fresh} خبر جديد · حدّث الآن</button>`:''}).catch(()=>{})},60000);
-if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js?v=20');
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js?v=21');
 </script></body></html>
