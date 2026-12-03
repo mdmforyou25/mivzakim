@@ -116,7 +116,7 @@ const opens=()=>JSON.parse(localStorage.getItem('opens')||'{}');
 const setOpens=o=>localStorage.setItem('opens',JSON.stringify(o));
 const dayStart=o=>{const d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()-o);return d.getTime()/1000};
 const fmtT=ts=>{const d=new Date(ts*1000);return String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')};
-let DAY=0;
+let DAY=0,dayInit=false;
 const setSaved=o=>{localStorage.setItem('saved',JSON.stringify(o));setN(Object.keys(o).length)};
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const fix=()=>JSON.parse(localStorage.getItem('fix')||'{}');
@@ -276,7 +276,8 @@ function renderList(){
   else if(FILT==='most'){const oc=opens();list=list.filter(it=>oc[it.id]);list.sort((a,b)=>(oc[b.id]||0)-(oc[a.id]||0))}
   else if(FILT){const ty=FILT[0],v=FILT.slice(2);if(ty==='s')list=list.filter(it=>it.src===v)}
   if(!SQ&&FILT!=='most'&&DAY>=0){const lo=dayStart(DAY),hi=dayStart(DAY-1);list=list.filter(it=>it.ts>=lo&&it.ts<hi)}
-  if(!SQ&&!FILT&&DAY>=0&&!list.length){DAY=DAY<2?DAY+1:-1;PAGE=1;renderList();return}
+  if(!SQ&&!FILT&&DAY>=0&&!list.length){if(!dayInit){DAY=DAY<2?DAY+1:-1;PAGE=1;renderList();return}el.innerHTML='<div class="card" style="padding:16px;text-align:center"><b>אין חדשות ביום זה</b><br>مفيش أخبار في اليوم ده</div>';return}
+  dayInit=true;
   const todayN=DATA.items.filter(it=>it.ts>=dayStart(0)).length;
   const srcN=new Set(DATA.items.filter(it=>it.ts>=dayStart(2)).map(it=>it.src)).size;
   $('#smeta').textContent=SQ?list.length+' نتيجة من '+DATA.items.length+' خبر':('اليوم: '+todayN+' خبر · '+srcN+' مصادر'+(FILT||DAY>=0?' · المعروض '+list.length:''));
@@ -341,7 +342,7 @@ document.addEventListener('click',e=>{
   else if(t.id==='randBtn'){const ks=Object.keys(ALL());const k=ks[Math.floor(Math.random()*ks.length)];const el=$('#res');if(el){const d=document.createElement('div');d.innerHTML=`<div class="card wotd"><div class="meta"><span class="chip" style="background:var(--gold)">🎲 كلمة عشوائية</span></div>${wordBox(k,saved())}</div>`;const c=d.firstChild;el.prepend(c);c.scrollIntoView({behavior:'smooth',block:'center'})}}
   else if(t.id==='installBtn'){if(window._pwaPrompt){window._pwaPrompt.prompt();window._pwaPrompt=null;t.style.display='none'}}
   else if(t.dataset.share){e.preventDefault();e.stopPropagation();const it=DATA.items.find(i=>i.id===t.dataset.share);if(it)window.open('https://wa.me/?text='+encodeURIComponent(it.title+'\n'+it.url),'_blank','noopener')}
-  else if(t.dataset.day!==undefined){DAY=+t.dataset.day;PAGE=1;renderList()}
+  else if(t.dataset.day!==undefined){DAY=+t.dataset.day;dayInit=true;PAGE=1;renderList()}
   else if(t.dataset.pg!==undefined){PAGE=Math.max(1,+t.dataset.pg);renderList();$('#res').scrollIntoView({behavior:'smooth',block:'start'})}
   else if(t.dataset.saveAll!==undefined){const c=$('#c'+t.dataset.saveAll);const td=new Date().toDateString();c.querySelectorAll('[data-box]').forEach(b=>{sv[b.dataset.box]=Object.assign({},GL[b.dataset.box],{src:curSrc(),d:td})});setSaved(sv);c.querySelectorAll('[data-save]').forEach(b=>b.textContent='✓ محفوظة');t.textContent='اتحفظت ✓'}
   else if(t.dataset.del){const k=t.dataset.del;if(sv[k]){delete sv[k];setSaved(sv);renderSaved()}}
@@ -367,8 +368,8 @@ const setStars=a=>localStorage.setItem('stars',JSON.stringify(a));
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();window._pwaPrompt=e;const b=$('#installBtn');if(b)b.style.display=''});
 if(localStorage.getItem('theme')==='dark'){document.body.classList.add('dark')}
 if('speechSynthesis' in window){speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>speechSynthesis.getVoices()}
-Promise.all([fetch('data.json?v=22').then(r=>r.json()),fetch('glossary.json?v=22').then(r=>r.json())]).then(([d,g])=>{DATA=d;GL=g;setSaved(saved());render()});
+Promise.all([fetch('data.json?v=23').then(r=>r.json()),fetch('glossary.json?v=23').then(r=>r.json())]).then(([d,g])=>{DATA=d;GL=g;setSaved(saved());render()});
 setInterval(()=>{if(document.hidden||!DATA||!$('#newbar'))return;
  fetch('data.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{const seen={};DATA.items.forEach(i=>seen[i.id]=1);const fresh=d.items.filter(i=>!seen[i.id]).length;const b=$('#newbar');b.innerHTML=fresh?`<button class="btn p" id="loadNew">يتوفر ${fresh} خبر جديد · حدّث الآن</button>`:''}).catch(()=>{})},60000);
-if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js?v=22');
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js?v=23');
 </script></body></html>
