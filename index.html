@@ -24,6 +24,8 @@ body.dark .chip.cnt{background:#3b4a68;color:#dbe2f0}
 body.dark nav.tabs button{background:#232c42;color:#dbe2f0;border-color:#3a4763}
 body.dark nav.tabs button.on{background:#e3a008;color:#14213d;border-color:#e3a008;box-shadow:0 3px 8px #0007}
 body.dark .btn{background:#232c42;color:#e8eaf0;border-color:#46536f}
+.btn{min-height:26px;min-width:26px}
+.btn.tts{min-height:28px;min-width:28px}
 body.dark .btn.pgn.on{background:#e53935;color:#fff;border-color:#e53935;opacity:1!important;display:inline-block!important}
 body.dark #q,body.dark #sq{background:#12161f;color:#e8eaf0;border-color:#46536f}
 body.dark #q::placeholder,body.dark #sq::placeholder{color:#8b96ac}
@@ -185,7 +187,7 @@ function card(it,ix,sv){
   const ann=paras.map(p=>annotate(p));
   const found=[...at.found];for(const a of ann)for(const k of a.found)if(!found.includes(k))found.push(k);
   return `<article class="card" id="c${ix}"><a class="btn" href="#/" style="display:inline-block;margin-bottom:8px">→ חזרה לכותרות</a>
-<div class="meta">${chip(it)}<span>${when(it.time)}</span><a class="btn p" href="${it.url}" target="_blank" rel="noopener" style="margin-inline-start:auto">מקור</a><button class="btn tts" data-star="${esc(it.id)}" title="כוכב">${stars().includes(it.id)?'⭐':'☆'}</button>${(it.audio||'speechSynthesis' in window)?`<button class="btn tts" data-tts="${ix}" title="השמע ידיעה">🔊</button>`:''}<button class="btn${NKS[it.id]==='on'?' p':''}" data-nak="${ix}" title="נקוד הידיעה">${NKS[it.id]==='on'?'נקוד ✓':(NKS[it.id]==='wait'?'מנקד…':'נקוד')}</button></div>
+<div class="meta">${chip(it)}<span>${when(it.time)}</span><a class="btn p" href="${it.url}" target="_blank" rel="noopener" style="margin-inline-start:auto">מקור</a><button class="btn tts" data-star="${esc(it.id)}" title="כוכב">${stars().includes(it.id)?'⭐':'☆'}</button>${(it.audio||'speechSynthesis' in window)?`<button class="btn tts" data-tts="${ix}" title="השמע ידיעה">🔊</button>`:''}<button class="btn${NKS[it.id]==='on'?' p':''}" data-nak="${esc(it.id)}" title="נקוד הידיעה">${NKS[it.id]==='on'?'נקוד ✓':(NKS[it.id]==='wait'?'מנקד…':'נקוד')}</button></div>
 <h2 class="he">${(NKS[it.id]==='on'&&NKC[it.id])?markPointed(NKC[it.id].title):at.html}</h2>
 ${(NKS[it.id]==='on'&&NKC[it.id])?NKC[it.id].paras.map(p=>`<p class="he">${markPointed(p)}</p>`).join(''):ann.map(a=>`<p class="he">${a.html}</p>`).join('')}${NKS[it.id]==='err'?'<div class="hint">הניקוד לא זמין כרגע. אפשר לנסות שוב בעוד רגע, ההודעה עצמה לא השתנתה.</div>':''}
 ${found.length?`<div class="words">${found.map(k=>wordBox(k,sv)).join('')}</div>`:'<div class="hint">אין כאן מילים קשות מסומנות עדיין.</div>'}
@@ -295,7 +297,7 @@ function render(){
   const m=location.hash.match(/^#\/i\/(.+)$/);
   const ix=m?DATA.items.findIndex(i=>i.id===decodeURIComponent(m[1])):-1;
   if(ix>=0){$('#feed').innerHTML=card(DATA.items[ix],ix,sv);window.scrollTo(0,0);return}
-  $('#feed').innerHTML=`<div class="card" style="padding:10px 14px"><input id="sq" type="search" placeholder="🔍 חפש מילה בכל הארכיון" value="${esc(SQ)}"><div class="meta" style="margin-top:6px"><span id="smeta"></span> <button class="btn tts" id="refreshBtn" title="רענן חדשות">🔄 רענן</button><span id="rstat" class="meta2"></span><span class="meta2" style="opacity:.55;font-size:.7rem">v43</span> <button class="btn tts" id="randBtn" title="מילה אקראית">🎲 מילה</button></div><div id="dtb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="fb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="newbar" style="margin-top:6px"></div></div><div id="res"></div>`;
+  $('#feed').innerHTML=`<div class="card" style="padding:10px 14px"><input id="sq" type="search" placeholder="🔍 חפש מילה בכל הארכיון" value="${esc(SQ)}"><div class="meta" style="margin-top:6px"><span id="smeta"></span> <button class="btn tts" id="refreshBtn" title="רענן חדשות">🔄 רענן</button><span id="rstat" class="meta2"></span><span class="meta2" style="opacity:.55;font-size:.7rem">v44</span> <button class="btn tts" id="randBtn" title="מילה אקראית">🎲 מילה</button></div><div id="dtb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="fb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="newbar" style="margin-top:6px"></div></div><div id="res"></div>`;
   renderList();
 }
 let PAGE=1;
@@ -419,7 +421,7 @@ if(localStorage.getItem('theme')==='dark'){document.body.classList.add('dark')}
 if('speechSynthesis' in window){speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>speechSynthesis.getVoices()}
 function boot(){const to=setTimeout(()=>{window.__fatal()},15000);
 
-Promise.all([fetch('data.json?v=42').then(r=>{if(!r.ok)throw 0;return r.json()}),fetch('glossary.json?v=42').then(r=>{if(!r.ok)throw 0;return r.json()}),fetch('nikud.json?v=42').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>({}))]).then(([d,g,n])=>{clearTimeout(to);try{DATA=d;GL=g;window.NK=n||{};setSaved(saved());render();window.__bootOk=true;window.__hideFatal()}catch(e){window.__fatal()}})
+Promise.all([fetch('data.json?v=42').then(r=>{if(!r.ok)throw 0;return r.json()}),fetch('glossary.json?v=42').then(r=>{if(!r.ok)throw 0;return r.json()}),fetch('nikud.json?v=42').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>({}))]).then(([d,g,n])=>{clearTimeout(to);try{DATA=d;try{(d.items||[]).forEach(i=>{i.title=bareOf(i.title||'');i.text=bareOf(i.text||'')})}catch(e){}GL=g;window.NK=n||{};setSaved(saved());render();window.__bootOk=true;window.__hideFatal()}catch(e){window.__fatal()}})
 
 .catch(()=>{clearTimeout(to);window.__fatal();setTimeout(boot,15000)})}
 const NKS={},NKC={};
@@ -427,9 +429,9 @@ function nkf(w){try{return (window.NK&&window.NK[w])||w}catch(e){return w}}
 function nkfAll(w){try{const parts=String(w||'').split(/\s+/).filter(Boolean);if(parts.length<2)return nkf(w);if(!window.NK)return w;return parts.every(p=>window.NK[p])?parts.map(p=>window.NK[p]).join(' '):w}catch(e){return w}}
 function bareOf(w){return String(w||'').replace(/[\u0591-\u05C7]/g,'')}
 function markPointed(txt){const t=String(txt||'');return t.split(/(\s+)/).map(tok=>{if(!tok.trim())return tok;const b=bareOf(tok).replace(/[^\u05D0-\u05EA]/g,'');if(b&&ALL()[b])return '<mark class="s">'+tok+'</mark>';return tok}).join('')}
-function dictaPoint(txt){return fetch('https://nakdan-u2-1a.loadbalancer.dicta.org.il/api',{method:'POST',headers:{'Content-Type':'text/plain'},body:JSON.stringify({data:txt,genre:'modern',addmorph:false})}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(list=>{if(!Array.isArray(list)||!list.length)throw 0;return list.map(t=>(t.sep||!t.options||!t.options.length)?t.word:t.options[0]).join('').replace(/\|/g,'')})}
-async function toggleNak(ix){const it=DATA.items[ix];if(!it)return;if(NKS[it.id]==='on'){NKS[it.id]='off';renderList();return}if(NKC[it.id]){NKS[it.id]='on';renderList();return}NKS[it.id]='wait';renderList();try{const title=await dictaPoint(it.title||'');const paras=(it.text||'').split(/\n+/).filter(p=>p.trim());const out=[];for(const p of paras)out.push(await dictaPoint(p));NKC[it.id]={title,paras:out};NKS[it.id]='on'}catch(e){NKS[it.id]='err'}renderList()}
-document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-nak]');if(!b)return;e.preventDefault();toggleNak(+b.dataset.nak)});
+function dictaPoint(txt){return fetch('https://nakdan-u2-1a.loadbalancer.dicta.org.il/api',{method:'POST',headers:{'Content-Type':'text/plain'},body:JSON.stringify({data:txt,genre:'modern',addmorph:false})}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(list=>{if(!Array.isArray(list)||!list.length)throw 0;return list.map(t=>{const w=t.word||'';if(t.sep||!t.options||!t.options.length)return w;const bare=bareOf(w).replace(/[^\u05D0-\u05EA]/g,'');const known=window.NK&&window.NK[bare];if(t.options.length===1)return t.options[0];if(known&&t.options.indexOf(known)>-1)return known;return bare||w}).join('').replace(/\|/g,'')})}
+async function toggleNak(id){const it=(DATA.items||[]).find(x=>x.id===id);if(!it)return;if(NKS[it.id]==='on'){NKS[it.id]='off';renderList();return}if(NKC[it.id]){NKS[it.id]='on';renderList();return}NKS[it.id]='wait';renderList();try{const title=await dictaPoint(it.title||'');const paras=(it.text||'').split(/\n+/).filter(p=>p.trim());const out=[];for(const p of paras)out.push(await dictaPoint(p));NKC[it.id]={title,paras:out};NKS[it.id]='on'}catch(e){NKS[it.id]='err'}renderList()}
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-nak]');if(!b)return;e.preventDefault();toggleNak(b.dataset.nak)});
 
 boot();
 let _pendD=null;

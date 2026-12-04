@@ -22,7 +22,9 @@ def tag(it,t):
     return html.unescape(s).strip()
 def clean(s):
     s=re.sub(r'(?i)<br\s*/?>','\n',s); s=re.sub(r'(?i)</p\s*>','\n\n',s)
-    return re.sub(r'[ \t]+',' ',re.sub(r'<[^>]+>',' ',s).replace('&nbsp;',' ')).strip()
+    s=re.sub(r'<[^>]+>',' ',s).replace('&nbsp;',' ')
+    s=re.sub(r'[\u0591-\u05C7]','',s)
+    return re.sub(r'[ \t]+',' ',s).strip()
 def body_from_page(u):
     try:
         h=get(u)
