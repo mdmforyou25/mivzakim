@@ -1,14 +1,22 @@
 {
  "items": [
   {
+   "id": "ynet-s1wsqbxexx",
+   "title": "ישר טוענים: \"נתניהו מטריד טלפונית את הוריהם של חברי הכנסת\"; בליכוד מכחישים",
+   "text": "מפלגת ישר מסרה כי \"ראש הממשלה בנימין נתניהו מפעיל בשעות האחרונות לחץ היסטרי וחסר מעצורים כנגד חברי הכנסת של ישר ובני ובנות משפחותיהם, בכלל זאת הוריהם המבוגרים - באמצעות הטרדה טלפונית ישירה, שליחת מפגינים ואנשי לשכתו לבתיהם באישון לילה. נתניהו, ההתנהגות ההיסטרית וחסרת הרסן שלך היא הוכחה מדוע נדרש להחליף אותך במנהיגות אחראית, קרת רוח ומחויבת למען כלל אזרחי ישראל\". בליכוד מכחישים את הטענה.",
+   "url": "https://www.ynet.co.il/news/article/s1wsqbxexx",
+   "time": "Fri, 04 Dec 2026 15:48:04 +0200",
+   "ts": 1796392084.0,
+   "src": "ynet"
+  },
+  {
    "id": "srugim-101017915-איזנקוט-מגיב-לנתניהו-התנהגות-היסטרית",
    "title": "איזנקוט מגיב לנתניהו: \"התנהגות היסטרית וחסרת רסן\"",
-   "text": "",
+   "text": "יו\"ר \"ישר!\" גדי איזנקוט הגיב להצעתו החדשה של ראש הממשלה בנימין נתניהו לממשלת אחדות, כשחשף כי במקביל לקריאתו נתניהו גם הפעיל לחצים על בני משפחותיהם של חברי מפלגתו",
    "url": "https://www.srugim.co.il/101017915-איזנקוט-מגיב-לנתניהו-התנהגות-היסטרית",
    "time": "Fri, 04 Dec 2026 13:47:09 GMT",
    "ts": 1796392029.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1395373",
@@ -17,8 +25,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395373",
    "time": "Fri, 04 Dec 2026 13:43:53 GMT",
    "ts": 1796391833.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rygi11heemg",
@@ -27,8 +34,7 @@
    "url": "https://www.ynet.co.il/news/article/rygi11heemg",
    "time": "Fri, 04 Dec 2026 15:40:57 +0200",
    "ts": 1796391657.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1395371",
@@ -37,8 +43,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395371",
    "time": "Fri, 04 Dec 2026 13:39:32 GMT",
    "ts": 1796391572.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101017914-אחרי-שנטשו-את-בנט-זה-היור-החדש-של-ביחד",
@@ -47,8 +52,7 @@
    "url": "https://www.srugim.co.il/101017914-אחרי-שנטשו-את-בנט-זה-היור-החדש-של-ביחד",
    "time": "Fri, 04 Dec 2026 13:38:36 GMT",
    "ts": 1796391516.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1395370",
@@ -57,8 +61,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395370",
    "time": "Fri, 04 Dec 2026 13:36:52 GMT",
    "ts": 1796391412.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hjgocnglxx",
@@ -67,8 +70,7 @@
    "url": "https://www.ynet.co.il/news/article/hjgocnglxx",
    "time": "Fri, 04 Dec 2026 15:36:45 +0200",
    "ts": 1796391405.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1395369",
@@ -77,8 +79,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1395369",
    "time": "Fri, 04 Dec 2026 13:33:18 GMT",
    "ts": 1796391198.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1395368",
@@ -87,8 +88,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395368",
    "time": "Fri, 04 Dec 2026 13:31:54 GMT",
    "ts": 1796391114.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-writing-on-wall-year-since-sydney-hanukkah-party-a",
@@ -97,8 +97,7 @@
    "url": "https://www.i24news.co.il/news/international/writing-on-wall-year-since-sydney-hanukkah-party-a",
    "time": "Fri, 04 Dec 2026 13:25:54 GMT",
    "ts": 1796390754.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-bkk06ngxqe",
@@ -107,8 +106,7 @@
    "url": "https://www.ynet.co.il/news/article/bkk06ngxqe",
    "time": "Fri, 04 Dec 2026 15:24:31 +0200",
    "ts": 1796390671.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101017913-שקמה-ברסלר-בתגובה-ראשונה-להתפתחות",
@@ -117,8 +115,7 @@
    "url": "https://www.srugim.co.il/101017913-שקמה-ברסלר-בתגובה-ראשונה-להתפתחות",
    "time": "Fri, 04 Dec 2026 13:20:54 GMT",
    "ts": 1796390454.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-skyvyblxmg",
@@ -128,8 +125,7 @@
    "time": "Fri, 04 Dec 2026 15:19:57 +0200",
    "ts": 1796390397.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "i24-gallant-slams-eisenkot-over-government-formation",
@@ -138,8 +134,7 @@
    "url": "https://www.i24news.co.il/news/news/politics/gallant-slams-eisenkot-over-government-formation",
    "time": "Fri, 04 Dec 2026 13:19:26 GMT",
    "ts": 1796390366.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1395364",
@@ -148,19 +143,17 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395364",
    "time": "Fri, 04 Dec 2026 13:12:21 GMT",
    "ts": 1796389941.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-one540701",
-   "title": "דקה 41: מ.ס אשדוד - אחי נצרת 0:0",
+   "title": "מחצית: מ.ס אשדוד - אחי נצרת 0:0",
    "text": "המחזור ה-15 של הליגה הלאומית יוצא לדרך בשעה זו עם חמישה משחקים מסקרנים. במוקד, המוליכה מ.ס אשדוד מארחת את מכבי אחי נצרת במטרה לבסס את מעמדה בפסגה, הפועל ראשון לציון מתארחת אצל מכבי הרצליה, הפועל עפולה יוצאת למשחק חוץ מול מ.ס קריית ים, הפועל רעננה תנסה להתאושש אצל עירוני מודיעין, והפועל כפר סבא תארח את נועלת הטבלה, הפועל עכו. מ.ס אשדוד - מכבי אחי נצרת 0:0 החבורה של גיא ויזינגר מגיעה להתמודדות מהמקום הראשון בטבלה עם 34 נקודות ומאזן מרשים של 11 ניצחונות, תיקו אחד ושני הפסדים. הקבוצה מעיר הנמל מעודדת מהניצחון המרשים 0:3 על הפועל רעננה במחזור הקודם, שסייע לה להתאושש מהתבוסה לקריית ים, ותנסה להמשיך במומנטום ולשמור על הפסגה. מנגד, האורחת של אדהם האידה ניצבת במקום התשיעי עם 17 נקודות ומגיעה עם רוח גבית משלה לאחר הניצחון הביתי היקר 0:2 על מ.ס קריית ים, כשהיא תקווה להפתיע גם את המוליכה. מ.ס קריית ים - הפועל עפולה 0:0 מפגש מעניין בין שתי קבוצות שמחפשות לחזור למסלול הניצחונות. המארחת נמצאת במקום השמיני עם 22 נקודות ומאזן של שבעה ניצחונות, תיקו אחד ושישה הפסדים. קריית ים, שהרשימה לפני שני מחזורים עם 0:4 על אשדוד, נעצרה במחזור הקודם עם הפסד 2:0 למכבי אחי נצרת ותקווה להשיב את המומנטום בבית. מנגד, הצפוניים ניצבים במקום השישי ומגיעים לאחר תיקו 3:3 דרמטי ורב-שערים מול בני יהודה, שבו כבר הוליכו פעמיים ביתרון של שני שערים. עירוני מודיעין - הפועל רעננה 0:0 קרב קצוות שבו שתי הקבוצות חייבות התאוששות מיידית. המארחת שקועה במקום ה-14, כשהיא מגיעה אחרי תבוסה כואבת של 5:0 מול הפועל ראשון לציון וזקוקה נואשות לנקודות בתחתית. מנגד, הקבוצה מהשרון מגיעה לאחר שראתה את רצף שלושת הניצחונות שלה נקטע עם הפסד 3:0 למ.ס אשדוד, במשחק שבו רועי הר הורחק בכרטיס אדום, וכעת תנסה לחזור למסלול הפועל כפר סבא - הפועל עכו 0:0 שתי קבוצות שמגיעות למשחק במצב לא פשוט כלל. המארחת מהשרון נמצאת במקום העשירי, ללא אף תוצאת תיקו העונה, כשהיא ספגה במחזור הקודם הפסד 3:0 מול הפועל כפר שלם ותחפש להתאושש מול הקהל הביתי. מנגד, האורחת מהצפון היא נועלת הטבלה, כשהיא עדיין מחפשת ניצחון ליגה ראשון העונה ומגיעה אחרי הפסד ביתי מתסכל של 3:2 למכבי הרצליה למרות מהפך זמני שביצעה",
    "url": "https://www.ynet.co.il/sport/article/one540701",
    "time": "Fri, 04 Dec 2026 15:10:15 +0200",
    "ts": 1796389815.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "i24-surprising-hanukkah-customs-jewish-communities",
@@ -169,8 +162,7 @@
    "url": "https://www.i24news.co.il/news/weekend-magazine/surprising-hanukkah-customs-jewish-communities",
    "time": "Fri, 04 Dec 2026 13:09:36 GMT",
    "ts": 1796389776.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101017912-גלנט-נגד-איזנקוט-בושה-לכל-אזרח-ציוני",
@@ -179,8 +171,7 @@
    "url": "https://www.srugim.co.il/101017912-גלנט-נגד-איזנקוט-בושה-לכל-אזרח-ציוני",
    "time": "Fri, 04 Dec 2026 13:06:01 GMT",
    "ts": 1796389561.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1395362",
@@ -200,8 +191,7 @@
    "time": "Fri, 04 Dec 2026 15:00:00 +0200",
    "ts": 1796389200.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-byfv1r1eql",
@@ -211,8 +201,7 @@
    "time": "Fri, 04 Dec 2026 15:00:00 +0200",
    "ts": 1796389200.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-sywq00nle7l",
@@ -221,8 +210,7 @@
    "url": "https://www.ynet.co.il/news/article/sywq00nle7l",
    "time": "Fri, 04 Dec 2026 14:59:05 +0200",
    "ts": 1796389145.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-3878428",
@@ -232,8 +220,7 @@
    "time": "Fri, 04 Dec 2026 12:58:00 GMT",
    "ts": 1796389080.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-hjirvngx7g",
@@ -242,8 +229,7 @@
    "url": "https://www.ynet.co.il/news/article/hjirvngx7g",
    "time": "Fri, 04 Dec 2026 14:54:26 +0200",
    "ts": 1796388866.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1395360",
@@ -252,8 +238,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1395360",
    "time": "Fri, 04 Dec 2026 12:41:58 GMT",
    "ts": 1796388118.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383964567",
@@ -262,8 +247,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964567",
    "time": "Fri, 04 Dec 2026 12:38:43 GMT",
    "ts": 1796387923.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-ryrzcyyl7g",
@@ -273,8 +257,7 @@
    "time": "Fri, 04 Dec 2026 14:38:22 +0200",
    "ts": 1796387902.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1395356",
@@ -283,8 +266,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1395356",
    "time": "Fri, 04 Dec 2026 12:36:26 GMT",
    "ts": 1796387786.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1395359",
@@ -293,18 +275,16 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395359",
    "time": "Fri, 04 Dec 2026 12:35:36 GMT",
    "ts": 1796387736.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hkuagnxeqe",
-   "title": "נתניהו: \"מוכנים לוועדת חקירה ממלכתית - עם שופט מוסכם\"",
+   "title": "נתניהו קרא לאחדות: \"ועדה ממלכתית? עם שופט מוסכם\". בישר טוענים: הוא מטריד הורי ח\"כים",
    "text": "ראש הממשלה בנימין נתניהו שוב קורא לאחדות, יומיים לפני פקיעת המנדט של גדי איזנקוט - ולראשונה מביע הסכמה לוועדת חקירה ממלכתית. \"אנחנו מוכנים לוועדת חקירה ממלכתית עם שופט מוסכם\", אמר נתניהו בהודעה שפרסם היום (שישי) בצהריים. \"אנחנו מוכנים להקפיא את הרפורמה המשפטית כדי להגיע להבנה. אנחנו מוכנים גם להגיע לחוק גיוס מוסכם שיעבור בג״ץ, יחד עם אחינו החרדים\". \"אנחנו צריכים בזמן הזה דבר אחד - אחדות, משום שסביבנו גם היום מתקבצים אויבים שרוצים לכלותנו, ויש בכוחנו, בכוחות משותפים, להדוף אותם ולהבטיח את נצח ישראל\", אמר ראש הממשלה בפתח דבריו. \"ידי מושטת לאחדות. כל מה שהצענו שריר וקיים\". לדבריו, \"שני ברוטציה זה ויתור לא קל. עשיתי אותו מתוך ההבנה שזו האחריות שלנו כרגע, כדי להבטיח באמת את ביטחון ישראל. מה שצריך לעשות כרגע זה לא לנסות להקים ממשלה עם אויבי ישראל, תומכי טרור, דבר שיביא אסון למדינה שלנו, יביא אותנו לתהומות שלא נצא מהם. צריך ללכת לאחדות. כל מי שעיניו בראשו מבין את זה, ואני מבקש מכל מי שיכול לתרום לדבר הזה לתרום מיד\".",
    "url": "https://www.ynet.co.il/news/article/hkuagnxeqe",
    "time": "Fri, 04 Dec 2026 14:35:26 +0200",
    "ts": 1796387726.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101017911-נתניהו-מציע-מוכנים-לוועדת-חקירה-ממלכתית",
@@ -313,8 +293,7 @@
    "url": "https://www.srugim.co.il/101017911-נתניהו-מציע-מוכנים-לוועדת-חקירה-ממלכתית",
    "time": "Fri, 04 Dec 2026 12:35:07 GMT",
    "ts": 1796387707.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-b1qcg4ggxx",
@@ -323,8 +302,7 @@
    "url": "https://www.ynet.co.il/news/article/b1qcg4ggxx",
    "time": "Fri, 04 Dec 2026 14:34:49 +0200",
    "ts": 1796387689.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1395357",
@@ -333,8 +311,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395357",
    "time": "Fri, 04 Dec 2026 12:32:06 GMT",
    "ts": 1796387526.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1395355",
@@ -343,8 +320,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395355",
    "time": "Fri, 04 Dec 2026 12:31:32 GMT",
    "ts": 1796387492.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1395354",
@@ -353,8 +329,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395354",
    "time": "Fri, 04 Dec 2026 12:30:40 GMT",
    "ts": 1796387440.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-r1c2z4glqe",
@@ -363,8 +338,7 @@
    "url": "https://www.ynet.co.il/news/article/r1c2z4glqe",
    "time": "Fri, 04 Dec 2026 14:28:29 +0200",
    "ts": 1796387309.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383964566",
@@ -373,8 +347,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964566",
    "time": "Fri, 04 Dec 2026 12:27:47 GMT",
    "ts": 1796387267.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-ryzxbeegqe",
@@ -383,8 +356,7 @@
    "url": "https://www.ynet.co.il/news/article/ryzxbeegqe",
    "time": "Fri, 04 Dec 2026 14:27:10 +0200",
    "ts": 1796387230.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383964565",
@@ -393,8 +365,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964565",
    "time": "Fri, 04 Dec 2026 12:24:58 GMT",
    "ts": 1796387098.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1395352",
@@ -403,8 +374,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395352",
    "time": "Fri, 04 Dec 2026 12:22:56 GMT",
    "ts": 1796386976.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bj0vxyleqx",
@@ -413,8 +383,7 @@
    "url": "https://www.ynet.co.il/news/article/bj0vxyleqx",
    "time": "Fri, 04 Dec 2026 14:20:48 +0200",
    "ts": 1796386848.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101017910-ריקול-למוצר-הסילאן-שברי-זכוכית-נמצאו",
@@ -423,8 +392,7 @@
    "url": "https://www.srugim.co.il/101017910-ריקול-למוצר-הסילאן-שברי-זכוכית-נמצאו",
    "time": "Fri, 04 Dec 2026 12:20:17 GMT",
    "ts": 1796386817.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bjyyjvxxqg",
@@ -433,8 +401,7 @@
    "url": "https://www.ynet.co.il/news/article/bjyyjvxxqg",
    "time": "Fri, 04 Dec 2026 14:17:38 +0200",
    "ts": 1796386658.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1lo11qxlmg",
@@ -443,8 +410,7 @@
    "url": "https://www.ynet.co.il/news/article/r1lo11qxlmg",
    "time": "Fri, 04 Dec 2026 14:14:54 +0200",
    "ts": 1796386494.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101017908-חרדים-רעולי-פנים-התפרעו-באוהל-מחאה-של",
@@ -453,8 +419,7 @@
    "url": "https://www.srugim.co.il/101017908-חרדים-רעולי-פנים-התפרעו-באוהל-מחאה-של",
    "time": "Fri, 04 Dec 2026 12:09:37 GMT",
    "ts": 1796386177.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bjagjmlemx",
@@ -463,8 +428,7 @@
    "url": "https://www.ynet.co.il/news/article/bjagjmlemx",
    "time": "Fri, 04 Dec 2026 14:03:38 +0200",
    "ts": 1796385818.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1395348",
@@ -473,8 +437,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395348",
    "time": "Fri, 04 Dec 2026 11:59:04 GMT",
    "ts": 1796385544.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101017909-אירוע-ביטחוני-חריג-חשודים-חמושים-זוהו",
@@ -483,8 +446,7 @@
    "url": "https://www.srugim.co.il/101017909-אירוע-ביטחוני-חריג-חשודים-חמושים-זוהו",
    "time": "Fri, 04 Dec 2026 11:56:51 GMT",
    "ts": 1796385411.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-by3qlmelxx",
@@ -493,8 +455,7 @@
    "url": "https://www.ynet.co.il/news/article/by3qlmelxx",
    "time": "Fri, 04 Dec 2026 13:56:49 +0200",
    "ts": 1796385409.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r12qyxll7l",
@@ -504,8 +465,7 @@
    "time": "Fri, 04 Dec 2026 13:56:46 +0200",
    "ts": 1796385406.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "i24-suspicious-packages-sent-to-mossad-officials-homes",
@@ -514,8 +474,7 @@
    "url": "https://www.i24news.co.il/news/news/defense-news/suspicious-packages-sent-to-mossad-officials-homes",
    "time": "Fri, 04 Dec 2026 11:56:09 GMT",
    "ts": 1796385369.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383964560",
@@ -524,8 +483,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964560",
    "time": "Fri, 04 Dec 2026 11:54:43 GMT",
    "ts": 1796385283.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101017907-הכתב-המדיני-מסביר-זו-השאלה-המרכזית",
@@ -534,18 +492,16 @@
    "url": "https://www.srugim.co.il/101017907-הכתב-המדיני-מסביר-זו-השאלה-המרכזית",
    "time": "Fri, 04 Dec 2026 11:51:24 GMT",
    "ts": 1796385084.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-five-suspects-identified-near-syrian-golan-fence",
-   "title": "שישה מחבלים זוהו והותקפו במרחב הגבול עם סוריה, בצה\"ל מנסים לוודא שכולם חוסלו",
-   "text": "מסוק קרב ירה לעבר החמושים לאחר שפתחו באש לעבר רחפן צה\"לי • בצבא עדכנו גורמים אזרחיים: חלק מהמחבלים נפגעו • פרסום ראשון: במהלך חילופי האש בדרום סוריה שוגר לעבר אמצעים צבאיים טיל דמוי RPG, אין נפגעים ונזק •בסוריה מדווחים: החוליה זוהתה מבעוד מועד ונעשה ניסיון ליצור איתה מגע באזור החיץ",
+   "title": "דובר צה\"ל על התקרית בגבול סוריה: \"האירוע עודנו מתנהל, כוח עתודה מטכ\"לי הוקפץ למרחב\"",
+   "text": "מסוק קרב ירה לעבר שישה חמושים לאחר שפתחו באש לעבר רחפן צה\"לי • בצבא עדכנו גורמים אזרחיים: חלק מהמחבלים נפגעו • פרסום ראשון: במהלך חילופי האש בדרום סוריה שוגר לעבר אמצעים צבאיים טיל דמוי RPG, אין נפגעים ונזק • בסוריה מדווחים: החוליה זוהתה מבעוד מועד ונעשה ניסיון ליצור איתה מגע באזור החיץ",
    "url": "https://www.i24news.co.il/news/news/defense-news/five-suspects-identified-near-syrian-golan-fence",
    "time": "Fri, 04 Dec 2026 11:50:01 GMT",
    "ts": 1796385001.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1395345",
@@ -554,8 +510,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395345",
    "time": "Fri, 04 Dec 2026 11:41:27 GMT",
    "ts": 1796384487.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bjiwmqlgml",
@@ -564,8 +519,7 @@
    "url": "https://www.ynet.co.il/news/article/bjiwmqlgml",
    "time": "Fri, 04 Dec 2026 13:39:59 +0200",
    "ts": 1796384399.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383964558",
@@ -574,8 +528,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964558",
    "time": "Fri, 04 Dec 2026 11:37:17 GMT",
    "ts": 1796384237.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-hanukkah-traditional-foods-worldwide",
@@ -584,8 +537,7 @@
    "url": "https://www.i24news.co.il/news/jewish-holidays/hanukkah/hanukkah-traditional-foods-worldwide",
    "time": "Fri, 04 Dec 2026 11:37:00 GMT",
    "ts": 1796384220.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-bjucnmge7x",
@@ -594,8 +546,7 @@
    "url": "https://www.ynet.co.il/news/article/bjucnmge7x",
    "time": "Fri, 04 Dec 2026 13:35:45 +0200",
    "ts": 1796384145.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1395341",
@@ -604,8 +555,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1395341",
    "time": "Fri, 04 Dec 2026 11:32:01 GMT",
    "ts": 1796383921.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1395342",
