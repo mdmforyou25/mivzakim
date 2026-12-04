@@ -173,7 +173,7 @@ const LOGO={'ynet':'https://www.ynet.co.il/images/favicon/favicon_1.ico','walla'
 function chip(it){const k=esc(it.src||'');const u=LOGO[it.src];const logo=u?`<img class="slogo" src="${u}" alt="" loading="lazy" onerror="this.remove()">`:'';return `<span class="chip ${k}">${logo}${SRC[it.src]||k}</span>`}
 function wordBox(k,sv){const g=ALL()[k];const mine=fix()[k]?' <span class="chip cnt">התיקון שלך</span>':'';
  const meta=[g.root?`<span class="k">שורש</span> <span class="he">${g.root}</span>`:'',g.inf?`<span class="k">מקור</span> <span class="he">${g.inf}</span>`:'',(window.NK&&(window.NK[k]||(g.parts||[]).some(pp=>window.NK[pp[0]])))?`<span class="k">מקור</span> <span class="he">אבן שושן</span>`:''].filter(Boolean).join(' · ');
- return `<div class="w${g.expr?' ex':''}" data-box="${esc(k)}"><b class="h he">${esc(nkf(k))}</b>${g.expr?'<span class="tag">ביטוי</span>':''}${mine}
+ return `<div class="w${g.expr?' ex':''}" data-box="${esc(k)}"><b class="h he">${esc(nkfAll(k))}</b>${g.expr?'<span class="tag">ביטוי</span>':''}${mine}
 <div class="ar">${g.ar}</div><div class="en">${g.en}</div>
 ${g.parts?(()=>{const rows=g.parts.map(p=>{const v=partOf(p[0]);const ar=p[1]||(v&&v.ar)||'';const en=p[2]||(v&&v.en)||'';return ar?`<div><b class="he">${esc(nkf(p[0]))}</b> = ${esc(ar)}${en?' · '+esc(en):''}</div>`:''}).filter(Boolean).join('');return rows?`<div class="parts"><span class="k">כל מילה בפני עצמה</span>${rows}</div>`:''})():''}
 ${meta?`<div class="meta2">${meta}</div>`:''}
@@ -295,7 +295,7 @@ function render(){
   const m=location.hash.match(/^#\/i\/(.+)$/);
   const ix=m?DATA.items.findIndex(i=>i.id===decodeURIComponent(m[1])):-1;
   if(ix>=0){$('#feed').innerHTML=card(DATA.items[ix],ix,sv);window.scrollTo(0,0);return}
-  $('#feed').innerHTML=`<div class="card" style="padding:10px 14px"><input id="sq" type="search" placeholder="🔍 חפש מילה בכל הארכיון" value="${esc(SQ)}"><div class="meta" style="margin-top:6px"><span id="smeta"></span> <button class="btn tts" id="refreshBtn" title="רענן חדשות">🔄 רענן</button><span id="rstat" class="meta2"></span><span class="meta2" style="opacity:.55;font-size:.7rem">v42</span> <button class="btn tts" id="randBtn" title="מילה אקראית">🎲 מילה</button></div><div id="dtb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="fb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="newbar" style="margin-top:6px"></div></div><div id="res"></div>`;
+  $('#feed').innerHTML=`<div class="card" style="padding:10px 14px"><input id="sq" type="search" placeholder="🔍 חפש מילה בכל הארכיון" value="${esc(SQ)}"><div class="meta" style="margin-top:6px"><span id="smeta"></span> <button class="btn tts" id="refreshBtn" title="רענן חדשות">🔄 רענן</button><span id="rstat" class="meta2"></span><span class="meta2" style="opacity:.55;font-size:.7rem">v43</span> <button class="btn tts" id="randBtn" title="מילה אקראית">🎲 מילה</button></div><div id="dtb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="fb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="newbar" style="margin-top:6px"></div></div><div id="res"></div>`;
   renderList();
 }
 let PAGE=1;
@@ -327,7 +327,7 @@ function renderList(){
   const slice=groups.slice((PAGE-1)*per,PAGE*per);
   const st=stars();
   const QT=WORDS[Math.floor(Date.now()/864e5)%WORDS.length];const qan=annotate(QT.q);const svq=saved();
-  const wotd=(PAGE===1&&!SQ&&!FILT)?`<div class="card wotd"><div class="meta"><span class="chip" style="background:var(--gold)">✨ ביטוי היום</span></div><div class="he" dir="rtl" style="font-size:1.25rem;font-weight:700;margin-top:6px;line-height:1.8">${qan.html}</div><div style="margin-top:6px;font-size:.98rem">💡 ${esc((GL[QT.q]||{}).ar||QT.a)}</div><div class="meta2" dir="ltr" style="margin-top:2px;text-align:left">${esc(QT.e)}</div>${qan.found.length?`<div class="words">${qan.found.map(k=>wordBox(k,svq)).join('')}</div>`:''}</div>`:'';
+  const wotd=(PAGE===1&&!SQ&&!FILT)?`<div class="card wotd"><div class="meta"><span class="chip" style="background:var(--gold)">✨ ביטוי היום</span></div><div class="he" dir="rtl" style="font-size:1.25rem;font-weight:700;margin-top:6px;line-height:1.8">${nkfAll(QT.q)===QT.q?qan.html:esc(nkfAll(QT.q))}</div><div style="margin-top:6px;font-size:.98rem">💡 ${esc((GL[QT.q]||{}).ar||QT.a)}</div><div class="meta2" dir="ltr" style="margin-top:2px;text-align:left">${esc(QT.e)}</div>${qan.found.length?`<div class="words">${qan.found.map(k=>wordBox(k,svq)).join('')}</div>`:''}</div>`:'';
   let pg='';
   if(pages>1){const win=new Set([1,pages]);for(let i=PAGE-2;i<=PAGE+2;i++)if(i>1&&i<pages)win.add(i);const arr=[...win].sort((a,b)=>a-b);let nums='',prev=0;for(const i of arr){if(i-prev>1)nums+='<span class="meta2" style="padding:0 3px">…</span>';nums+=`<button class="btn pgn${i===PAGE?' on':''}" data-pg="${i}">${i}</button>`;prev=i}pg=`<div class="card" style="padding:8px 14px;display:flex;gap:6px;justify-content:center;align-items:center;flex-wrap:wrap"><button class="btn" data-pg="${PAGE-1}" ${PAGE<=1?'disabled':''}>‹ הקודם</button>${nums}<button class="btn" data-pg="${PAGE+1}" ${PAGE>=pages?'disabled':''}>הבא ›</button></div>`}
   el.innerHTML=wotd+slice.map(g=>{try{const it=g[0];const n=annotate(it.title+' '+(it.text||'')).found.length;const others=g.slice(1);
@@ -424,6 +424,7 @@ Promise.all([fetch('data.json?v=42').then(r=>{if(!r.ok)throw 0;return r.json()})
 .catch(()=>{clearTimeout(to);window.__fatal();setTimeout(boot,15000)})}
 const NKS={},NKC={};
 function nkf(w){try{return (window.NK&&window.NK[w])||w}catch(e){return w}}
+function nkfAll(w){try{const parts=String(w||'').split(/\s+/).filter(Boolean);if(parts.length<2)return nkf(w);if(!window.NK)return w;return parts.every(p=>window.NK[p])?parts.map(p=>window.NK[p]).join(' '):w}catch(e){return w}}
 function bareOf(w){return String(w||'').replace(/[\u0591-\u05C7]/g,'')}
 function markPointed(txt){const t=String(txt||'');return t.split(/(\s+)/).map(tok=>{if(!tok.trim())return tok;const b=bareOf(tok).replace(/[^\u05D0-\u05EA]/g,'');if(b&&ALL()[b])return '<mark class="s">'+tok+'</mark>';return tok}).join('')}
 function dictaPoint(txt){return fetch('https://nakdan-u2-1a.loadbalancer.dicta.org.il/api',{method:'POST',headers:{'Content-Type':'text/plain'},body:JSON.stringify({data:txt,genre:'modern',addmorph:false})}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(list=>{if(!Array.isArray(list)||!list.length)throw 0;return list.map(t=>(t.sep||!t.options||!t.options.length)?t.word:t.options[0]).join('').replace(/\|/g,'')})}
