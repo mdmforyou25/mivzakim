@@ -23,7 +23,7 @@ def tag(it,t):
 def clean(s):
     s=re.sub(r'(?i)<br\s*/?>','\n',s); s=re.sub(r'(?i)</p\s*>','\n\n',s)
     s=re.sub(r'<[^>]+>',' ',s).replace('&nbsp;',' ')
-    s=re.sub(r'[\u0591-\u05C7]','',s)
+    s=re.sub(r'[\u0591-\u05BD\u05BF\u05C1\u05C2\u05C4\u05C5\u05C7]','',s)
     return re.sub(r'[ \t]+',' ',s).strip()
 def body_from_page(u):
     try:
