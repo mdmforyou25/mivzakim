@@ -172,7 +172,7 @@ function when(s){try{const t=Math.min(new Date(s).getTime(),Date.now());return n
 const LOGO={'ynet':'https://www.ynet.co.il/images/favicon/favicon_1.ico','walla':'https://www.walla.co.il/favicon.ico','maariv':'https://www.maariv.co.il/favicon.png','i24':'https://www.i24news.co.il/images/favicon.png','srugim':'https://www.srugim.co.il/assets/images/logo/apple-touch-icon.png'};
 function chip(it){const k=esc(it.src||'');const u=LOGO[it.src];const logo=u?`<img class="slogo" src="${u}" alt="" loading="lazy" onerror="this.remove()">`:'';return `<span class="chip ${k}">${logo}${SRC[it.src]||k}</span>`}
 function wordBox(k,sv){const g=ALL()[k];const mine=fix()[k]?' <span class="chip cnt">התיקון שלך</span>':'';
- const meta=[g.root?`<span class="k">שורש</span> <span class="he">${g.root}</span>`:'',g.inf?`<span class="k">מקור</span> <span class="he">${g.inf}</span>`:'',(window.NK&&window.NK[k])?`<span class="k">מקור</span> <span class="he">אבן שושן</span>`:''].filter(Boolean).join(' · ');
+ const meta=[g.root?`<span class="k">שורש</span> <span class="he">${g.root}</span>`:'',g.inf?`<span class="k">מקור</span> <span class="he">${g.inf}</span>`:'',(window.NK&&(window.NK[k]||(g.parts||[]).some(pp=>window.NK[pp[0]])))?`<span class="k">מקור</span> <span class="he">אבן שושן</span>`:''].filter(Boolean).join(' · ');
  return `<div class="w${g.expr?' ex':''}" data-box="${esc(k)}"><b class="h he">${esc(nkf(k))}</b>${g.expr?'<span class="tag">ביטוי</span>':''}${mine}
 <div class="ar">${g.ar}</div><div class="en">${g.en}</div>
 ${g.parts?(()=>{const rows=g.parts.map(p=>{const v=partOf(p[0]);const ar=p[1]||(v&&v.ar)||'';const en=p[2]||(v&&v.en)||'';return ar?`<div><b class="he">${esc(nkf(p[0]))}</b> = ${esc(ar)}${en?' · '+esc(en):''}</div>`:''}).filter(Boolean).join('');return rows?`<div class="parts"><span class="k">כל מילה בפני עצמה</span>${rows}</div>`:''})():''}
@@ -335,7 +335,7 @@ function renderList(){
 }
 window.addEventListener('hashchange',()=>{if(DATA){showTab('news');render();if(!location.hash.match(/^#\/i\//)){const y=+sessionStorage.getItem('mzk_scroll')||0;if(y)window.scrollTo(0,y)}}});
 function partOf(w){try{const k=lookup(w)||lookup(strip1(w));if(k&&GL[k])return GL[k]}catch(e){}return null}
-function box(k,g){const meta=[g.root?`<span class="k">שורש</span> <span class="he">${g.root}</span>`:'',g.inf?`<span class="k">מקור</span> <span class="he">${g.inf}</span>`:'',(window.NK&&window.NK[k])?`<span class="k">מקור</span> <span class="he">אבן שושן</span>`:''].filter(Boolean).join(' · ');
+function box(k,g){const meta=[g.root?`<span class="k">שורש</span> <span class="he">${g.root}</span>`:'',g.inf?`<span class="k">מקור</span> <span class="he">${g.inf}</span>`:'',(window.NK&&(window.NK[k]||(g.parts||[]).some(pp=>window.NK[pp[0]])))?`<span class="k">מקור</span> <span class="he">אבן שושן</span>`:''].filter(Boolean).join(' · ');
  return `<div class="w${g.expr?' ex':''}" style="margin-top:6px"><div class="ar">${g.ar}</div><div class="en">${g.en}</div>
 ${g.parts?(()=>{const rows=g.parts.map(p=>{const v=partOf(p[0]);const ar=p[1]||(v&&v.ar)||'';const en=p[2]||(v&&v.en)||'';return ar?`<div><b class="he">${esc(nkf(p[0]))}</b> = ${esc(ar)}${en?' · '+esc(en):''}</div>`:''}).filter(Boolean).join('');return rows?`<div class="parts"><span class="k">כל מילה בפני עצמה</span>${rows}</div>`:''})():''}
 ${meta?`<div class="meta2">${meta}</div>`:''}</div>`}
