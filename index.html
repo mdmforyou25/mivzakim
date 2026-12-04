@@ -297,7 +297,7 @@ function render(){
   const m=location.hash.match(/^#\/i\/(.+)$/);
   const ix=m?DATA.items.findIndex(i=>i.id===decodeURIComponent(m[1])):-1;
   if(ix>=0){$('#feed').innerHTML=card(DATA.items[ix],ix,sv);window.scrollTo(0,0);return}
-  $('#feed').innerHTML=`<div class="card" style="padding:10px 14px"><input id="sq" type="search" placeholder="🔍 חפש מילה בכל הארכיון" value="${esc(SQ)}"><div class="meta" style="margin-top:6px"><span id="smeta"></span> <button class="btn tts" id="refreshBtn" title="רענן חדשות">🔄 רענן</button><span id="rstat" class="meta2"></span><span class="meta2" style="opacity:.55;font-size:.7rem">v57</span> <button class="btn tts" id="randBtn" title="מילה אקראית">🎲 מילה</button></div><div id="dtb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="fb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="newbar" style="margin-top:6px"></div></div><div id="res"></div>`;
+  $('#feed').innerHTML=`<div class="card" style="padding:10px 14px"><input id="sq" type="search" placeholder="🔍 חפש מילה בכל הארכיון" value="${esc(SQ)}"><div class="meta" style="margin-top:6px"><span id="smeta"></span> <button class="btn tts" id="refreshBtn" title="רענן חדשות">🔄 רענן</button><span id="rstat" class="meta2"></span><span class="meta2" style="opacity:.55;font-size:.7rem">v58</span> <button class="btn tts" id="randBtn" title="מילה אקראית">🎲 מילה</button></div><div id="dtb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="fb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="newbar" style="margin-top:6px"></div></div><div id="res"></div>`;
   renderList();
 }
 let PAGE=1;
@@ -421,7 +421,7 @@ if(localStorage.getItem('theme')==='dark'){document.body.classList.add('dark')}
 if('speechSynthesis' in window){speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>speechSynthesis.getVoices()}
 function boot(){const to=setTimeout(()=>{window.__fatal()},15000);
 
-Promise.all([fetch('data.json?v=57').then(r=>{if(!r.ok)throw 0;return r.json()}),fetch('glossary.json?v=57').then(r=>{if(!r.ok)throw 0;return r.json()}),fetch('nikud.json?v=57').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>({}))]).then(([d,g,n])=>{clearTimeout(to);try{DATA=d;try{(d.items||[]).forEach(i=>{i.title=bareOf(i.title||'');i.text=bareOf(i.text||'')})}catch(e){}GL=g;window.NK=n||{};setSaved(saved());render();window.__bootOk=true;window.__hideFatal()}catch(e){window.__fatal()}})
+Promise.all([fetch('data.json?v=58').then(r=>{if(!r.ok)throw 0;return r.json()}),fetch('glossary.json?v=58').then(r=>{if(!r.ok)throw 0;return r.json()}),fetch('nikud.json?v=58').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>({}))]).then(([d,g,n])=>{clearTimeout(to);try{DATA=d;try{(d.items||[]).forEach(i=>{i.title=bareOf(i.title||'');i.text=bareOf(i.text||'')})}catch(e){}GL=g;window.NK=n||{};setSaved(saved());render();window.__bootOk=true;window.__hideFatal()}catch(e){window.__fatal()}})
 
 .catch(()=>{clearTimeout(to);window.__fatal();setTimeout(boot,15000)})}
 const NKS={},NKC={};
@@ -431,7 +431,7 @@ function pnSet(){if(_PN)return _PN;_PN=new Set();try{const g=GL||{};for(const k 
 function normC(x){return String(x||'').replace(/[\u0591-\u05C7]/g,'').replace(/[^\u05D0-\u05EA]/g,'').replace(/[וי]/g,'')}
 function nkf(w){try{const b=bareOf(w);if(pnSet().has(String(b).trim()))return b;const n=(window.NK&&window.NK[w])||null;if(!n)return w;if(normC(b)!==normC(n))return b;return n}catch(e){return w}}
 function nkHead(w){return nkfAll(w)}
-function nkFull(w){try{const parts=String(w||'').split(/\s+/).filter(Boolean);const P=pnSet();if(P.has(String(bareOf(w)).trim()))return false;if(parts.some(pp=>P.has(pp)))return false;return parts.every(pp=>nkf(pp)!==bareOf(pp))}catch(e){return false}}
+function nkFull(w){try{const b=String(bareOf(w)).trim();const parts=b.split(/\s+/).filter(Boolean);const P=pnSet();if(P.has(b))return false;if(parts.some(pp=>P.has(pp)))return false;const whole=window.NK&&window.NK[b];if(parts.length>1&&whole&&normC(whole)===normC(b))return true;return parts.every(pp=>nkf(pp)!==bareOf(pp))}catch(e){return false}}
 function nkfAll(w){try{const b=String(bareOf(w)).trim();const parts=b.split(/\s+/).filter(Boolean);if(parts.length<2)return nkf(w);if(!window.NK)return w;const P=pnSet();if(P.has(b))return bareOf(w);if(parts.some(pp=>P.has(pp)))return bareOf(w);const whole=window.NK[b];if(whole&&normC(whole)===normC(b))return whole;return parts.every(pp=>window.NK[pp])?parts.map(pp=>nkf(pp)).join(' '):w}catch(e){return w}}
 function bareOf(w){return String(w||'').replace(/[\u0591-\u05BD\u05BF\u05C1\u05C2\u05C4\u05C5\u05C7]/g,'')}
 function markPointed(txt){const t=String(txt||'');return t.split(/(\s+)/).map(tok=>{if(!tok.trim())return tok;const b=bareOf(tok).replace(/[^\u05D0-\u05EA]/g,'');if(b&&ALL()[b])return '<mark class="s">'+tok+'</mark>';return tok}).join('')}
@@ -446,7 +446,7 @@ function applyNew(d){DATA.items=d.items||[];DATA.items.forEach(i=>{delete i._n;d
 function checkNew(){if(document.hidden||!DATA)return;fetch('data.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{const seen={};DATA.items.forEach(i=>seen[i.id]=1);const fresh=(d.items||[]).filter(i=>!seen[i.id]).length;const atTop=window.scrollY<80&&!location.hash.startsWith('#/i/');if(!fresh)return;if(atTop){_pendD=null;applyNew(d);window.scrollTo(0,0)}else{_pendD=d;const b=$('#newbar');if(b)b.innerHTML=`<button class="btn p" id="loadNew">${fresh} חדשות חדשות · לחץ לרענון</button>`}}).catch(()=>{})}
 setInterval(checkNew,60000);
 window.addEventListener('scroll',()=>{if(_pendD&&window.scrollY<80&&!location.hash.startsWith('#/i/')){const d=_pendD;_pendD=null;applyNew(d);window.scrollTo(0,0)}},{passive:true});
-if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js?v=57');let re=0;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!re){re=1;location.reload()}})}
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js?v=58');let re=0;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!re){re=1;location.reload()}})}
 
 /* ===== v38: learn hub ===== */
 let LM='phrases',TRQ='';
