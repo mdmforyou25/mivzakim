@@ -262,16 +262,16 @@ const WORDS=[
 {q:'נגמר הסיפור',a:'خلصت الحكاية',e:'end of story'},
 {q:'פספס את הרכבת',a:'فاته القطر',e:'missed the boat'},
 {q:'מחוץ לקופסה',a:'بره الصندوق',e:'out of the box'},
-{q:'על הגל',a:'على الموجة',e:'on a roll'},
+{q:'על הגל',a:'ماشي مع الموجة، في قمة نشاطه',e:'on a roll'},
 {q:'בעננים',a:'في السما، شارد',e:'head in the clouds'},
-{q:'ראש קטן',a:'ضيق الأفق',e:'narrow-minded (lit. small head)'},
+{q:'ראש קטן',a:'بيمشي بالحرف، من غير مبادرة ولا مسؤولية',e:'narrow-minded (lit. small head)'},
 {q:'לב רחב',a:'قلب كبير، كريم',e:'generous (lit. wide heart)'},
-{q:'פה גדול',a:'بوق كبير',e:'a big mouth'},
+{q:'פה גדול',a:'بقه كبير، مش بيعرف يسكت',e:'a big mouth'},
 {q:'אוזן קשבת',a:'ودن صاغية',e:'an attentive ear'},
 {q:'שם עין',a:'يراقب، يخلي باله من، يهتم بـ',e:'to watch over, keep track of, take special interest in'},
-{q:'יד על הדופק',a:'ايده على النبض',e:'finger on the pulse'},
+{q:'יד על הדופק',a:'متابع الوضع أول بأول، عينه على كل حاجة',e:'finger on the pulse'},
 {q:'מציאה',a:'صفقة، بلاش',e:'a bargain (lit. a find)'},
-{q:'ירד לו האסימון',a:'فهم متأخر',e:'the penny dropped (lit. the token fell)'},
+{q:'ירד לו האסימון',a:'أخيرًا فهم (حرفيًا: وقعت العملة)',e:'the penny dropped (lit. the token fell)'},
 {q:'דבר בעלמה',a:'كلام في الهوا',e:'idle talk (lit. speak into thin air)'},
 {q:'נעלם כמו צל',a:'اختفى زي الظل',e:'disappeared like a shadow'},
 {q:'שיחק אותה',a:'عملها صح، نجح',e:'nailed it'},
@@ -295,7 +295,7 @@ function render(){
   const m=location.hash.match(/^#\/i\/(.+)$/);
   const ix=m?DATA.items.findIndex(i=>i.id===decodeURIComponent(m[1])):-1;
   if(ix>=0){$('#feed').innerHTML=card(DATA.items[ix],ix,sv);window.scrollTo(0,0);return}
-  $('#feed').innerHTML=`<div class="card" style="padding:10px 14px"><input id="sq" type="search" placeholder="🔍 חפש מילה בכל הארכיון" value="${esc(SQ)}"><div class="meta" style="margin-top:6px"><span id="smeta"></span> <button class="btn tts" id="refreshBtn" title="רענן חדשות">🔄 רענן</button><span id="rstat" class="meta2"></span><span class="meta2" style="opacity:.55;font-size:.7rem">v40</span> <button class="btn tts" id="randBtn" title="מילה אקראית">🎲 מילה</button></div><div id="dtb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="fb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="newbar" style="margin-top:6px"></div></div><div id="res"></div>`;
+  $('#feed').innerHTML=`<div class="card" style="padding:10px 14px"><input id="sq" type="search" placeholder="🔍 חפש מילה בכל הארכיון" value="${esc(SQ)}"><div class="meta" style="margin-top:6px"><span id="smeta"></span> <button class="btn tts" id="refreshBtn" title="רענן חדשות">🔄 רענן</button><span id="rstat" class="meta2"></span><span class="meta2" style="opacity:.55;font-size:.7rem">v41</span> <button class="btn tts" id="randBtn" title="מילה אקראית">🎲 מילה</button></div><div id="dtb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="fb" style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap"></div><div id="newbar" style="margin-top:6px"></div></div><div id="res"></div>`;
   renderList();
 }
 let PAGE=1;
@@ -327,7 +327,7 @@ function renderList(){
   const slice=groups.slice((PAGE-1)*per,PAGE*per);
   const st=stars();
   const QT=WORDS[Math.floor(Date.now()/864e5)%WORDS.length];const qan=annotate(QT.q);const svq=saved();
-  const wotd=(PAGE===1&&!SQ&&!FILT)?`<div class="card wotd"><div class="meta"><span class="chip" style="background:var(--gold)">✨ ביטוי היום</span></div><div class="he" dir="rtl" style="font-size:1.25rem;font-weight:700;margin-top:6px;line-height:1.8">${qan.html}</div><div style="margin-top:6px;font-size:.98rem">💡 ${esc(QT.a)}</div><div class="meta2" dir="ltr" style="margin-top:2px;text-align:left">${esc(QT.e)}</div>${qan.found.length?`<div class="words">${qan.found.map(k=>wordBox(k,svq)).join('')}</div>`:''}</div>`:'';
+  const wotd=(PAGE===1&&!SQ&&!FILT)?`<div class="card wotd"><div class="meta"><span class="chip" style="background:var(--gold)">✨ ביטוי היום</span></div><div class="he" dir="rtl" style="font-size:1.25rem;font-weight:700;margin-top:6px;line-height:1.8">${qan.html}</div><div style="margin-top:6px;font-size:.98rem">💡 ${esc((GL[QT.q]||{}).ar||QT.a)}</div><div class="meta2" dir="ltr" style="margin-top:2px;text-align:left">${esc(QT.e)}</div>${qan.found.length?`<div class="words">${qan.found.map(k=>wordBox(k,svq)).join('')}</div>`:''}</div>`:'';
   let pg='';
   if(pages>1){const win=new Set([1,pages]);for(let i=PAGE-2;i<=PAGE+2;i++)if(i>1&&i<pages)win.add(i);const arr=[...win].sort((a,b)=>a-b);let nums='',prev=0;for(const i of arr){if(i-prev>1)nums+='<span class="meta2" style="padding:0 3px">…</span>';nums+=`<button class="btn pgn${i===PAGE?' on':''}" data-pg="${i}">${i}</button>`;prev=i}pg=`<div class="card" style="padding:8px 14px;display:flex;gap:6px;justify-content:center;align-items:center;flex-wrap:wrap"><button class="btn" data-pg="${PAGE-1}" ${PAGE<=1?'disabled':''}>‹ הקודם</button>${nums}<button class="btn" data-pg="${PAGE+1}" ${PAGE>=pages?'disabled':''}>הבא ›</button></div>`}
   el.innerHTML=wotd+slice.map(g=>{try{const it=g[0];const n=annotate(it.title+' '+(it.text||'')).found.length;const others=g.slice(1);
@@ -419,14 +419,14 @@ if(localStorage.getItem('theme')==='dark'){document.body.classList.add('dark')}
 if('speechSynthesis' in window){speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>speechSynthesis.getVoices()}
 function boot(){const to=setTimeout(()=>{window.__fatal()},15000);
 
-Promise.all([fetch('data.json?v=40').then(r=>{if(!r.ok)throw 0;return r.json()}),fetch('glossary.json?v=40').then(r=>{if(!r.ok)throw 0;return r.json()})]).then(([d,g])=>{clearTimeout(to);try{DATA=d;GL=g;setSaved(saved());render();window.__bootOk=true;window.__hideFatal()}catch(e){window.__fatal()}}).catch(()=>{clearTimeout(to);window.__fatal();setTimeout(boot,15000)})}
+Promise.all([fetch('data.json?v=41').then(r=>{if(!r.ok)throw 0;return r.json()}),fetch('glossary.json?v=41').then(r=>{if(!r.ok)throw 0;return r.json()})]).then(([d,g])=>{clearTimeout(to);try{DATA=d;GL=g;setSaved(saved());render();window.__bootOk=true;window.__hideFatal()}catch(e){window.__fatal()}}).catch(()=>{clearTimeout(to);window.__fatal();setTimeout(boot,15000)})}
 boot();
 let _pendD=null;
 function applyNew(d){DATA.items=d.items||[];DATA.items.forEach(i=>{delete i._n;delete i._t;delete i._tt;delete i._tb});const b=$('#newbar');if(b)b.innerHTML='';renderList();const rs=$('#rstat');if(rs)rs.textContent='עודכן אוטומטית ✓'}
 function checkNew(){if(document.hidden||!DATA)return;fetch('data.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{const seen={};DATA.items.forEach(i=>seen[i.id]=1);const fresh=(d.items||[]).filter(i=>!seen[i.id]).length;const atTop=window.scrollY<80&&!location.hash.startsWith('#/i/');if(!fresh)return;if(atTop){_pendD=null;applyNew(d);window.scrollTo(0,0)}else{_pendD=d;const b=$('#newbar');if(b)b.innerHTML=`<button class="btn p" id="loadNew">${fresh} חדשות חדשות · לחץ לרענון</button>`}}).catch(()=>{})}
 setInterval(checkNew,60000);
 window.addEventListener('scroll',()=>{if(_pendD&&window.scrollY<80&&!location.hash.startsWith('#/i/')){const d=_pendD;_pendD=null;applyNew(d);window.scrollTo(0,0)}},{passive:true});
-if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js?v=40');let re=0;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!re){re=1;location.reload()}})}
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js?v=41');let re=0;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!re){re=1;location.reload()}})}
 
 /* ===== v38: learn hub ===== */
 let LM='phrases',TRQ='';
