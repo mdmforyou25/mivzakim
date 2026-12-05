@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "id": "maariv-article-1395655",
+   "title": "ששת חברי סיעת ביחד סיכמו כי בכוונתם להתמזג בהקדם עם סיעת ישר! עם איזנקוט",
+   "text": "מפלגת ישר! עם איזנקוט: ששת חברי סיעת ביחד סיכמו כי בכוונתם להתמזג בהקדם עם סיעת ישר! עם איזנקוט. סיעת ישר! תמנה 27 חברי כנסת ותפעל יחד מתוך מחויבות לציבור שבחר בשינוי, תייצג אותו ותפעל למימוש רצונו.",
+   "url": "https://www.maariv.co.il/breaking-news/article-1395655",
+   "time": "Sat, 05 Dec 2026 21:24:35 GMT",
+   "ts": 1796505875.0,
+   "src": "maariv"
+  },
+  {
    "id": "walla-3878618",
    "title": "ביטקוין צולל לכ-42 אלף דולר: האזהרה שהכניסה את שוק הקריפטו לפאניקה",
    "text": "שוק הקריפטו עובר סוף שבוע של מפולת, כשהפחד נוגע לאחת ההבטחות הבסיסיות של ביטקוין - הביטחון שאיש אינו יכול לקחת את המטבעות שלכם בלי המפתח הסודי. אזהרות אמריקניות על התקדמות הבינה המלאכותית הציתו חשש לעתיד האבטחה הדיגיטלית, וגל המכירות הפך במהירות לשרשרת של סגירות כפויות.\r\n\r\nנכון לבדיקה היום (שבת), 5 בדצמבר, ביטקוין נסחר סביב 42,200 דולר, לאחר ירידה של כ-18% ביממה וכ-29% בשבוע, לפי CoinGecko. בשפל היומי התקרב המחיר ל-41 אלף דולר. ETH, המטבע של רשת אתריום, ירד בכ-17% ביממה לכ-1,290 דולר, וסולאנה איבדה כ-16% ונסחרה סביב 54 דולר. שווי שוק הקריפטו כולו התכווץ לכ-1.68 טריליון דולר, ירידה של כ-13% ביממה.",
@@ -8,8 +17,7 @@
    "time": "Sat, 05 Dec 2026 21:22:00 GMT",
    "ts": 1796505720.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1395653",
@@ -18,8 +26,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395653",
    "time": "Sat, 05 Dec 2026 21:15:22 GMT",
    "ts": 1796505322.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383964686",
@@ -28,8 +35,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964686",
    "time": "Sat, 05 Dec 2026 20:59:42 GMT",
    "ts": 1796504382.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hykz9egeqx",
@@ -38,8 +44,7 @@
    "url": "https://www.ynet.co.il/news/article/hykz9egeqx",
    "time": "Sat, 05 Dec 2026 22:56:50 +0200",
    "ts": 1796504210.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-utj-leaders-visit-rabbis-eisenkot-decision",
@@ -48,8 +53,7 @@
    "url": "https://www.i24news.co.il/news/news/politics/utj-leaders-visit-rabbis-eisenkot-decision",
    "time": "Sat, 05 Dec 2026 20:56:44 GMT",
    "ts": 1796504204.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1395650",
@@ -58,8 +62,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395650",
    "time": "Sat, 05 Dec 2026 20:33:06 GMT",
    "ts": 1796502786.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1395648",
@@ -68,8 +71,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395648",
    "time": "Sat, 05 Dec 2026 20:30:21 GMT",
    "ts": 1796502621.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383964680",
@@ -78,8 +80,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964680",
    "time": "Sat, 05 Dec 2026 20:24:45 GMT",
    "ts": 1796502285.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383964679",
@@ -88,8 +89,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964679",
    "time": "Sat, 05 Dec 2026 20:22:35 GMT",
    "ts": 1796502155.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hjqowgmxxl",
@@ -98,8 +98,7 @@
    "url": "https://www.ynet.co.il/news/article/hjqowgmxxl",
    "time": "Sat, 05 Dec 2026 22:21:33 +0200",
    "ts": 1796502093.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1395641",
@@ -108,8 +107,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395641",
    "time": "Sat, 05 Dec 2026 20:20:01 GMT",
    "ts": 1796502001.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101017945-כך-מתאמנים-בלוטר-לתרחיש-7-באוקטובר-ביוש",
@@ -118,8 +116,7 @@
    "url": "https://www.srugim.co.il/101017945-כך-מתאמנים-בלוטר-לתרחיש-7-באוקטובר-ביוש",
    "time": "Sat, 05 Dec 2026 20:19:50 GMT",
    "ts": 1796501990.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383964678",
@@ -128,8 +125,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964678",
    "time": "Sat, 05 Dec 2026 20:13:44 GMT",
    "ts": 1796501624.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-byy50ygl7g",
@@ -139,8 +135,7 @@
    "time": "Sat, 05 Dec 2026 22:13:37 +0200",
    "ts": 1796501617.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-ryb73jmg7g",
@@ -149,19 +144,17 @@
    "url": "https://www.ynet.co.il/news/article/ryb73jmg7g",
    "time": "Sat, 05 Dec 2026 22:05:45 +0200",
    "ts": 1796501145.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-540799",
-   "title": "דקה 50: ברצלונה - סלטה 0:1",
+   "title": "דקה 56: ברצלונה - סלטה 0:1",
    "text": "",
    "url": "https://livegame.ynet.co.il/games/540799",
    "time": "Sat, 05 Dec 2026 22:05:29 +0200",
    "ts": 1796501129.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101017944-איזנקוט-במתח-הרב-הירש-עוד-לא-קיבל-החלטה",
@@ -170,8 +163,7 @@
    "url": "https://www.srugim.co.il/101017944-איזנקוט-במתח-הרב-הירש-עוד-לא-קיבל-החלטה",
    "time": "Sat, 05 Dec 2026 20:04:40 GMT",
    "ts": 1796501080.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101017943-אמיר-אטינגר-גם-בלי-ממשלה-גוש-השינוי-גרם",
@@ -180,8 +172,7 @@
    "url": "https://www.srugim.co.il/101017943-אמיר-אטינגר-גם-בלי-ממשלה-גוש-השינוי-גרם",
    "time": "Sat, 05 Dec 2026 19:59:26 GMT",
    "ts": 1796500766.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-amos-lavie-shooting-underworld-flare-up",
@@ -190,8 +181,7 @@
    "url": "https://www.i24news.co.il/news/news/criminal/amos-lavie-shooting-underworld-flare-up",
    "time": "Sat, 05 Dec 2026 19:59:05 GMT",
    "ts": 1796500745.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-bkf6cymgmx",
@@ -201,8 +191,7 @@
    "time": "Sat, 05 Dec 2026 21:52:42 +0200",
    "ts": 1796500362.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1395629",
@@ -211,8 +200,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395629",
    "time": "Sat, 05 Dec 2026 19:48:46 GMT",
    "ts": 1796500126.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1vbekfxmg",
@@ -221,8 +209,7 @@
    "url": "https://www.ynet.co.il/news/article/b1vbekfxmg",
    "time": "Sat, 05 Dec 2026 21:32:34 +0200",
    "ts": 1796499154.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1395625",
@@ -231,8 +218,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395625",
    "time": "Sat, 05 Dec 2026 19:30:02 GMT",
    "ts": 1796499002.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-palestinian-origin-soldier-faces-firing-squad",
@@ -241,8 +227,7 @@
    "url": "https://www.i24news.co.il/news/international/usa-canada/palestinian-origin-soldier-faces-firing-squad",
    "time": "Sat, 05 Dec 2026 19:29:07 GMT",
    "ts": 1796498947.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hj9c4jflme",
@@ -251,8 +236,7 @@
    "url": "https://www.ynet.co.il/news/article/hj9c4jflme",
    "time": "Sat, 05 Dec 2026 21:29:00 +0200",
    "ts": 1796498940.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjofvb11e7e",
@@ -261,8 +245,7 @@
    "url": "https://www.ynet.co.il/news/article/bjofvb11e7e",
    "time": "Sat, 05 Dec 2026 21:24:06 +0200",
    "ts": 1796498646.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-police-official-alleges-idf-lau-missiles-stolen",
@@ -271,8 +254,7 @@
    "url": "https://www.i24news.co.il/news/news/defense-news/police-official-alleges-idf-lau-missiles-stolen",
    "time": "Sat, 05 Dec 2026 19:19:13 GMT",
    "ts": 1796498353.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101017942-יונתן-שלו-בתגובה-ראשונה-לדרמה-הפוליטית",
@@ -281,8 +263,7 @@
    "url": "https://www.srugim.co.il/101017942-יונתן-שלו-בתגובה-ראשונה-לדרמה-הפוליטית",
    "time": "Sat, 05 Dec 2026 19:10:37 GMT",
    "ts": 1796497837.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383964673",
@@ -291,8 +272,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964673",
    "time": "Sat, 05 Dec 2026 19:09:24 GMT",
    "ts": 1796497764.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-r1gti3zgme",
@@ -301,8 +281,7 @@
    "url": "https://www.ynet.co.il/news/article/r1gti3zgme",
    "time": "Sat, 05 Dec 2026 21:01:35 +0200",
    "ts": 1796497295.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101016203-עושים-אחדות-המפגש-המפתיע-של-הדתיות-האלה",
@@ -311,8 +290,7 @@
    "url": "https://www.srugim.co.il/101016203-עושים-אחדות-המפגש-המפתיע-של-הדתיות-האלה",
    "time": "Sat, 05 Dec 2026 19:00:09 GMT",
    "ts": 1796497209.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383964672",
@@ -321,8 +299,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964672",
    "time": "Sat, 05 Dec 2026 18:59:14 GMT",
    "ts": 1796497154.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101017941-הרכב-של-השומר-נשרף-וכל-בית-הספר-התגייס",
@@ -331,8 +308,7 @@
    "url": "https://www.srugim.co.il/101017941-הרכב-של-השומר-נשרף-וכל-בית-הספר-התגייס",
    "time": "Sat, 05 Dec 2026 18:39:13 GMT",
    "ts": 1796495953.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hjr8wrzlmx",
@@ -342,8 +318,7 @@
    "time": "Sat, 05 Dec 2026 20:34:04 +0200",
    "ts": 1796495644.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-skfbb5wlqg",
@@ -352,8 +327,7 @@
    "url": "https://www.ynet.co.il/news/article/skfbb5wlqg",
    "time": "Sat, 05 Dec 2026 20:31:19 +0200",
    "ts": 1796495479.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383964669",
@@ -362,8 +336,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964669",
    "time": "Sat, 05 Dec 2026 18:30:47 GMT",
    "ts": 1796495447.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-eisenkot-designated-ministers-security-unit",
@@ -372,8 +345,7 @@
    "url": "https://www.i24news.co.il/news/news/politics/eisenkot-designated-ministers-security-unit",
    "time": "Sat, 05 Dec 2026 18:28:20 GMT",
    "ts": 1796495300.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-rkrzbrze7x",
@@ -382,8 +354,7 @@
    "url": "https://www.ynet.co.il/news/article/rkrzbrze7x",
    "time": "Sat, 05 Dec 2026 20:22:13 +0200",
    "ts": 1796494933.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101017939-קובי-אוז-תופס-צד-בסערה-הפוליטית-מאמין-לו",
@@ -392,8 +363,7 @@
    "url": "https://www.srugim.co.il/101017939-קובי-אוז-תופס-צד-בסערה-הפוליטית-מאמין-לו",
    "time": "Sat, 05 Dec 2026 18:22:04 GMT",
    "ts": 1796494924.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101017940-גבארין-11-האצבעות-של-המשותפת-יחליפו-את",
@@ -402,8 +372,7 @@
    "url": "https://www.srugim.co.il/101017940-גבארין-11-האצבעות-של-המשותפת-יחליפו-את",
    "time": "Sat, 05 Dec 2026 18:21:41 GMT",
    "ts": 1796494901.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383964667",
@@ -412,8 +381,7 @@
    "url": "https://www.walla.co.il/news/israel/383964667",
    "time": "Sat, 05 Dec 2026 18:14:24 GMT",
    "ts": 1796494464.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101017938-דיווח-רבני-יהדות-התורה-פועלים-לצרף-את-שס",
@@ -422,8 +390,7 @@
    "url": "https://www.srugim.co.il/101017938-דיווח-רבני-יהדות-התורה-פועלים-לצרף-את-שס",
    "time": "Sat, 05 Dec 2026 18:14:18 GMT",
    "ts": 1796494458.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-utj-envoy-landau-grandson-draft-talks",
@@ -432,8 +399,7 @@
    "url": "https://www.i24news.co.il/news/news/law/utj-envoy-landau-grandson-draft-talks",
    "time": "Sat, 05 Dec 2026 18:10:46 GMT",
    "ts": 1796494246.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1395596",
@@ -442,8 +408,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1395596",
    "time": "Sat, 05 Dec 2026 18:09:33 GMT",
    "ts": 1796494173.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rk3omrzgmx",
@@ -452,8 +417,7 @@
    "url": "https://www.ynet.co.il/news/article/rk3omrzgmx",
    "time": "Sat, 05 Dec 2026 20:09:29 +0200",
    "ts": 1796494169.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101017937-הנשיא-יצחק-עמית-בתגובה-ראשונה-לפרסום",
@@ -462,8 +426,7 @@
    "url": "https://www.srugim.co.il/101017937-הנשיא-יצחק-עמית-בתגובה-ראשונה-לפרסום",
    "time": "Sat, 05 Dec 2026 18:06:30 GMT",
    "ts": 1796493990.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-sysmotblql",
@@ -472,8 +435,7 @@
    "url": "https://www.ynet.co.il/news/article/sysmotblql",
    "time": "Sat, 05 Dec 2026 20:06:19 +0200",
    "ts": 1796493979.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383964666",
@@ -482,8 +444,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964666",
    "time": "Sat, 05 Dec 2026 18:01:29 GMT",
    "ts": 1796493689.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1395597",
@@ -492,8 +453,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1395597",
    "time": "Sat, 05 Dec 2026 17:56:01 GMT",
    "ts": 1796493361.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hjpijczgml",
@@ -502,8 +462,7 @@
    "url": "https://www.ynet.co.il/news/article/hjpijczgml",
    "time": "Sat, 05 Dec 2026 19:55:26 +0200",
    "ts": 1796493326.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-48ltoc90u",
@@ -512,8 +471,7 @@
    "url": "https://www.ynet.co.il/news/article/48ltoc90u",
    "time": "Sat, 05 Dec 2026 19:45:20 +0200",
    "ts": 1796492720.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-live-news-2026-12-05",
@@ -522,8 +480,7 @@
    "url": "https://www.i24news.co.il/news/real-time-news/live-news-2026-12-05",
    "time": "Sat, 05 Dec 2026 17:45:14 GMT",
    "ts": 1796492714.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1395595",
@@ -532,8 +489,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395595",
    "time": "Sat, 05 Dec 2026 17:45:10 GMT",
    "ts": 1796492710.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-r18k4pzlxx",
@@ -542,8 +498,7 @@
    "url": "https://www.ynet.co.il/news/article/r18k4pzlxx",
    "time": "Sat, 05 Dec 2026 19:45:00 +0200",
    "ts": 1796492700.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1395593",
@@ -552,8 +507,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1395593",
    "time": "Sat, 05 Dec 2026 17:41:49 GMT",
    "ts": 1796492509.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1395592",
@@ -572,8 +526,7 @@
    "url": "https://www.ynet.co.il/news/article/hybghp11lxx",
    "time": "Sat, 05 Dec 2026 19:40:09 +0200",
    "ts": 1796492409.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101017936-בנט-חושף-את-השיחות-עם-איזנקוט-הוא-לא",
@@ -582,8 +535,7 @@
    "url": "https://www.srugim.co.il/101017936-בנט-חושף-את-השיחות-עם-איזנקוט-הוא-לא",
    "time": "Sat, 05 Dec 2026 17:37:56 GMT",
    "ts": 1796492276.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-bennett-admits-tactical-error-eisenkot-unity",
@@ -592,8 +544,7 @@
    "url": "https://www.i24news.co.il/news/news/politics/bennett-admits-tactical-error-eisenkot-unity",
    "time": "Sat, 05 Dec 2026 17:37:47 GMT",
    "ts": 1796492267.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hjgdot11xxx",
@@ -602,8 +553,7 @@
    "url": "https://www.ynet.co.il/news/article/hjgdot11xxx",
    "time": "Sat, 05 Dec 2026 19:37:03 +0200",
    "ts": 1796492223.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1395587",
@@ -13750,16 +13700,6 @@
    "time": "Wed, 02 Dec 2026 07:12:01 GMT",
    "ts": 1796195521.0,
    "src": "walla"
-  },
-  {
-   "id": "ynet-ryn4net17g",
-   "title": "אבדיה התאושש מהפציעה עם דאבל-דאבל, פורטלנד הפסידה למינסוטה",
-   "text": "דני אבדיה התגבר על הפציעה וסיפק דאבל-דאבל מרשים, אבל הפעם זה לא הספיק לפורטלנד. הישראלי סיים הבוקר (רביעי) עם 20 נקודות, 15 ריבאונדים ושבעה אסיסטים בהפסד הביתי 113:104 למינסוטה, שעצר את המומנטום של הבלייזרס אחרי ארבעה ניצחונות רצופים.  הבשורה המעודדת מבחינת אבדיה הייתה עצם החזרה לפרקט. יומיים קודם לכן הוא נפגע במהלך המחצית הראשונה בניצחון על ניו אורלינס, ירד לחדר ההלבשה ולא חזר לשחק. בהמשך אובחנה אצלו חבלה בשריר הארבע-ראשי ברגל ימין, והוא הוגדר בספק למפגש עם הטימברוולבס. למרות החשש, הישראלי הצליח לעמוד לרשות קבוצתו ולסיים במרחק שלושה אסיסטים מטריפל-דאבל.    טומאני קמארה היה הקלע הבולט של פורטלנד עם 26 נקודות, לצד ארבעה ריבאונדים. דונובן קלינגן סיפק דאבל-דאבל נוסף עם 17 נקודות ו-13 כדורים חוזרים. יחד עם אבדיה, השלושה היו אחראים ל-63 מתוך 104 הנקודות של המארחת, אך גם התרומה שלהם לא הספיקה כדי להשאיר את הניצחון במודה סנטר.   אצל מינסוטה קלע ג'ונתן קומינגה 20 נקודות, ג'יידן מקדניאלס הוסיף 17 ובונס היילנד תרם 16. הטימברוולבס הגיעו להתמודדות ללא אנתוני אדוארדס ולאמלו בול הפצועים, אך הצליחו להשיג ניצחון נוסף על הבלייזרס. עבור פורטלנד זה היה הפסד שלישי בשלושה מפגשים עם מינסוטה העונה, אחרי שנכנעה לה גם בשני משחקי החוץ בחודש שעבר. כעת תנסה הקבוצה של מייקה נורי לחזור למסלול הניצחונות במשחק מול יוטה, בלילה שבין חמישי לשישי.",
-   "url": "https://www.ynet.co.il/sport/worldbasketball/article/ryn4net17g",
-   "time": "Wed, 02 Dec 2026 08:39:24 +0200",
-   "ts": 1796193564.0,
-   "src": "ynet",
-   "cat": "ספורט"
   }
  ]
 }
