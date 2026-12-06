@@ -1,14 +1,22 @@
 {
  "items": [
   {
+   "id": "walla-383964696",
+   "title": "ראש ה-CIA: פוטין לא צפוי לשקול הסכם לסיום המלחמה עד האביב",
+   "text": "ראש ה-CIA, ג'ון רטקליף, אמר הלילה (ראשון) כי נשיא רוסיה ולדימיר פוטין לא צפוי לשקול פתרון דיפלומטי לסיום המלחמה באוקראינה לפחות עד האביב הקרוב. לדבריו, המודיעין האמריקני מעריך כי אוקראינה תצליח לשמור על עמדותיה במהלך החורף, וכי התמשכות הלחימה והתקיפות האוקראיניות במוסקבה ובסנט פטרסבורג עשויות לאלץ את פוטין לשוב לשולחן המשא ומתן. כך דווח ברויטרס.",
+   "url": "https://www.walla.co.il/news/breaking-news/383964696",
+   "time": "Sun, 06 Dec 2026 02:15:53 GMT",
+   "ts": 1796523353.0,
+   "src": "walla"
+  },
+  {
    "id": "ynet-bkadlrglmg",
    "title": "ארה\"ב: 16 חודשי מאסר לפלסטיני ששהה במדינת לואיזיאנה בניגוד לחוק",
    "text": "בית המשפט בלואיזיאנה גזר 16 חודשי מאסר על מוחמד זידאן, פלסטיני בן 33 ששהה בארה”ב שלא כחוק והחזיק בדירתו רובה ואקדח חצי-אוטומטיים. לפי משרד המשפטים האמריקני, זידאן השתמש גם בשני שמות אחרים, סבסטיאן מרצ’לו וסבסטיאן יורק, ונכנס לארה”ב בדרכון ירדני ובאשרת תייר, אך נשאר במדינה לאחר שפג תוקפה. כלי הנשק התגלו כבר באוגוסט 2023 בדירתו בעיר קנר, הסמוכה לניו אורלינס. זידאן הודה בעבירות אך הרשויות לא מסרו לשם מה החזיק בכלי הנשק, ולא ייחסו לו עבירות טרור.",
    "url": "https://www.ynet.co.il/news/article/bkadlrglmg",
    "time": "Sun, 06 Dec 2026 03:56:09 +0200",
    "ts": 1796522169.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14980033",
@@ -17,8 +25,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14980033",
    "time": "Sun, 06 Dec 2026 03:31:00 +0200",
    "ts": 1796520660.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383964695",
@@ -27,8 +34,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964695",
    "time": "Sun, 06 Dec 2026 01:16:26 GMT",
    "ts": 1796519786.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hjjs11vze7l",
@@ -37,8 +43,7 @@
    "url": "https://www.ynet.co.il/news/article/hjjs11vze7l",
    "time": "Sun, 06 Dec 2026 02:55:38 +0200",
    "ts": 1796518538.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383964694",
@@ -47,8 +52,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964694",
    "time": "Sun, 06 Dec 2026 00:44:20 GMT",
    "ts": 1796517860.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-live-news-2026-12-06",
@@ -57,8 +61,7 @@
    "url": "https://www.i24news.co.il/news/real-time-news/live-news-2026-12-06",
    "time": "Sat, 05 Dec 2026 23:54:56 GMT",
    "ts": 1796514896.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-byxhzxzx7l",
@@ -67,8 +70,7 @@
    "url": "https://www.ynet.co.il/news/article/byxhzxzx7l",
    "time": "Sun, 06 Dec 2026 01:44:56 +0200",
    "ts": 1796514296.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1395666",
@@ -77,8 +79,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395666",
    "time": "Sat, 05 Dec 2026 23:34:52 GMT",
    "ts": 1796513692.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1tf2xmg7l",
@@ -88,8 +89,7 @@
    "time": "Sun, 06 Dec 2026 01:30:00 +0200",
    "ts": 1796513400.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-bjr0wgzxxg",
@@ -99,8 +99,7 @@
    "time": "Sun, 06 Dec 2026 01:30:00 +0200",
    "ts": 1796513400.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-s1b5jlzxqx",
@@ -110,8 +109,7 @@
    "time": "Sun, 06 Dec 2026 01:30:00 +0200",
    "ts": 1796513400.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1395665",
@@ -120,8 +118,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1395665",
    "time": "Sat, 05 Dec 2026 23:29:46 GMT",
    "ts": 1796513386.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383964693",
@@ -130,8 +127,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964693",
    "time": "Sat, 05 Dec 2026 23:22:35 GMT",
    "ts": 1796512955.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjvswzfg7x",
@@ -140,8 +136,7 @@
    "url": "https://www.ynet.co.il/news/article/rjvswzfg7x",
    "time": "Sun, 06 Dec 2026 01:04:34 +0200",
    "ts": 1796511874.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hypxybzgxe",
@@ -150,8 +145,7 @@
    "url": "https://www.ynet.co.il/news/article/hypxybzgxe",
    "time": "Sun, 06 Dec 2026 01:02:45 +0200",
    "ts": 1796511765.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-ryb11qlggxl",
@@ -160,8 +154,7 @@
    "url": "https://www.ynet.co.il/news/article/ryb11qlggxl",
    "time": "Sun, 06 Dec 2026 00:58:52 +0200",
    "ts": 1796511532.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-live-politics-2026-12-06",
@@ -170,8 +163,7 @@
    "url": "https://www.i24news.co.il/news/real-time-news/live-politics-2026-12-06",
    "time": "Sat, 05 Dec 2026 22:31:32 GMT",
    "ts": 1796509892.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-h1vkc11fgml",
@@ -180,8 +172,7 @@
    "url": "https://www.ynet.co.il/news/article/h1vkc11fgml",
    "time": "Sun, 06 Dec 2026 00:25:07 +0200",
    "ts": 1796509507.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383964692",
@@ -190,8 +181,7 @@
    "url": "https://www.walla.co.il/news/israel/383964692",
    "time": "Sat, 05 Dec 2026 22:22:59 GMT",
    "ts": 1796509379.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1395663",
@@ -200,8 +190,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395663",
    "time": "Sat, 05 Dec 2026 22:19:45 GMT",
    "ts": 1796509185.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383964691",
@@ -210,8 +199,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964691",
    "time": "Sat, 05 Dec 2026 22:18:04 GMT",
    "ts": 1796509084.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-yokra14980581",
@@ -220,8 +208,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14980581",
    "time": "Sun, 06 Dec 2026 00:04:00 +0200",
    "ts": 1796508240.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14980474",
@@ -230,8 +217,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14980474",
    "time": "Sun, 06 Dec 2026 00:04:00 +0200",
    "ts": 1796508240.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14979929",
@@ -240,8 +226,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14979929",
    "time": "Sun, 06 Dec 2026 00:04:00 +0200",
    "ts": 1796508240.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14980526",
@@ -250,8 +235,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14980526",
    "time": "Sun, 06 Dec 2026 00:03:00 +0200",
    "ts": 1796508180.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1395662",
@@ -260,8 +244,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395662",
    "time": "Sat, 05 Dec 2026 22:01:15 GMT",
    "ts": 1796508075.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1395660",
@@ -270,8 +253,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395660",
    "time": "Sat, 05 Dec 2026 21:58:48 GMT",
    "ts": 1796507928.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rjcn00wmeql",
@@ -280,8 +262,7 @@
    "url": "https://www.ynet.co.il/news/article/rjcn00wmeql",
    "time": "Sat, 05 Dec 2026 23:58:29 +0200",
    "ts": 1796507909.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-B1maubzeQe",
@@ -290,8 +271,7 @@
    "url": "https://www.ynet.co.il/news/article/B1maubzeQe",
    "time": "Sat, 05 Dec 2026 23:57:15 +0200",
    "ts": 1796507835.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1gti3zgme",
@@ -300,8 +280,7 @@
    "url": "https://www.ynet.co.il/news/article/r1gti3zgme",
    "time": "Sat, 05 Dec 2026 23:56:19 +0200",
    "ts": 1796507779.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1395657",
@@ -310,8 +289,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395657",
    "time": "Sat, 05 Dec 2026 21:32:03 GMT",
    "ts": 1796506323.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rkzqb11fg7x",
@@ -320,8 +298,7 @@
    "url": "https://www.ynet.co.il/news/article/rkzqb11fg7x",
    "time": "Sat, 05 Dec 2026 23:30:38 +0200",
    "ts": 1796506238.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383964687",
@@ -330,8 +307,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964687",
    "time": "Sat, 05 Dec 2026 21:26:08 GMT",
    "ts": 1796505968.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-ryd411WzeXx",
@@ -340,8 +316,7 @@
    "url": "https://www.ynet.co.il/news/article/ryd411WzeXx",
    "time": "Sat, 05 Dec 2026 23:25:04 +0200",
    "ts": 1796505904.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-six-together-defectors-merge-with-yashar",
@@ -350,8 +325,7 @@
    "url": "https://www.i24news.co.il/news/news/politics/six-together-defectors-merge-with-yashar",
    "time": "Sat, 05 Dec 2026 21:24:50 GMT",
    "ts": 1796505890.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1395655",
@@ -360,8 +334,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395655",
    "time": "Sat, 05 Dec 2026 21:24:35 GMT",
    "ts": 1796505875.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rjc5cezxmx",
@@ -370,8 +343,7 @@
    "url": "https://www.ynet.co.il/news/article/rjc5cezxmx",
    "time": "Sat, 05 Dec 2026 23:24:24 +0200",
    "ts": 1796505864.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-3878618",
@@ -381,8 +353,7 @@
    "time": "Sat, 05 Dec 2026 21:22:00 GMT",
    "ts": 1796505720.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1395653",
@@ -391,8 +362,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395653",
    "time": "Sat, 05 Dec 2026 21:15:22 GMT",
    "ts": 1796505322.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383964686",
@@ -401,8 +371,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964686",
    "time": "Sat, 05 Dec 2026 20:59:42 GMT",
    "ts": 1796504382.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hykz9egeqx",
@@ -411,8 +380,7 @@
    "url": "https://www.ynet.co.il/news/article/hykz9egeqx",
    "time": "Sat, 05 Dec 2026 22:56:50 +0200",
    "ts": 1796504210.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-utj-leaders-visit-rabbis-eisenkot-decision",
@@ -421,8 +389,7 @@
    "url": "https://www.i24news.co.il/news/news/politics/utj-leaders-visit-rabbis-eisenkot-decision",
    "time": "Sat, 05 Dec 2026 20:56:44 GMT",
    "ts": 1796504204.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1395650",
@@ -431,8 +398,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395650",
    "time": "Sat, 05 Dec 2026 20:33:06 GMT",
    "ts": 1796502786.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1395648",
@@ -441,8 +407,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395648",
    "time": "Sat, 05 Dec 2026 20:30:21 GMT",
    "ts": 1796502621.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383964680",
@@ -451,8 +416,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964680",
    "time": "Sat, 05 Dec 2026 20:24:45 GMT",
    "ts": 1796502285.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383964679",
@@ -461,8 +425,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964679",
    "time": "Sat, 05 Dec 2026 20:22:35 GMT",
    "ts": 1796502155.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hjqowgmxxl",
@@ -471,8 +434,7 @@
    "url": "https://www.ynet.co.il/news/article/hjqowgmxxl",
    "time": "Sat, 05 Dec 2026 22:21:33 +0200",
    "ts": 1796502093.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1395641",
@@ -481,8 +443,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395641",
    "time": "Sat, 05 Dec 2026 20:20:01 GMT",
    "ts": 1796502001.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101017945-כך-מתאמנים-בלוטר-לתרחיש-7-באוקטובר-ביוש",
@@ -491,8 +452,7 @@
    "url": "https://www.srugim.co.il/101017945-כך-מתאמנים-בלוטר-לתרחיש-7-באוקטובר-ביוש",
    "time": "Sat, 05 Dec 2026 20:19:50 GMT",
    "ts": 1796501990.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383964678",
@@ -501,8 +461,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964678",
    "time": "Sat, 05 Dec 2026 20:13:44 GMT",
    "ts": 1796501624.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-byy50ygl7g",
@@ -512,8 +471,7 @@
    "time": "Sat, 05 Dec 2026 22:13:37 +0200",
    "ts": 1796501617.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-ryb73jmg7g",
@@ -522,8 +480,7 @@
    "url": "https://www.ynet.co.il/news/article/ryb73jmg7g",
    "time": "Sat, 05 Dec 2026 22:05:45 +0200",
    "ts": 1796501145.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-540799",
@@ -533,8 +490,7 @@
    "time": "Sat, 05 Dec 2026 22:05:29 +0200",
    "ts": 1796501129.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101017944-איזנקוט-במתח-הרב-הירש-עוד-לא-קיבל-החלטה",
@@ -543,8 +499,7 @@
    "url": "https://www.srugim.co.il/101017944-איזנקוט-במתח-הרב-הירש-עוד-לא-קיבל-החלטה",
    "time": "Sat, 05 Dec 2026 20:04:40 GMT",
    "ts": 1796501080.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101017943-אמיר-אטינגר-גם-בלי-ממשלה-גוש-השינוי-גרם",
@@ -553,8 +508,7 @@
    "url": "https://www.srugim.co.il/101017943-אמיר-אטינגר-גם-בלי-ממשלה-גוש-השינוי-גרם",
    "time": "Sat, 05 Dec 2026 19:59:26 GMT",
    "ts": 1796500766.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-amos-lavie-shooting-underworld-flare-up",
@@ -563,8 +517,7 @@
    "url": "https://www.i24news.co.il/news/news/criminal/amos-lavie-shooting-underworld-flare-up",
    "time": "Sat, 05 Dec 2026 19:59:05 GMT",
    "ts": 1796500745.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-bkf6cymgmx",
@@ -574,8 +527,7 @@
    "time": "Sat, 05 Dec 2026 21:52:42 +0200",
    "ts": 1796500362.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1395629",
@@ -584,8 +536,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395629",
    "time": "Sat, 05 Dec 2026 19:48:46 GMT",
    "ts": 1796500126.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1vbekfxmg",
@@ -594,8 +545,7 @@
    "url": "https://www.ynet.co.il/news/article/b1vbekfxmg",
    "time": "Sat, 05 Dec 2026 21:32:34 +0200",
    "ts": 1796499154.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1395625",
@@ -604,8 +554,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395625",
    "time": "Sat, 05 Dec 2026 19:30:02 GMT",
    "ts": 1796499002.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-palestinian-origin-soldier-faces-firing-squad",
@@ -13736,16 +13685,6 @@
    "time": "Wed, 02 Dec 2026 14:58:30 +0200",
    "ts": 1796216310.0,
    "src": "ynet"
-  },
-  {
-   "id": "ynet-h1uipuajqx",
-   "title": "\"תוך שנתיים נראה כאן אנשים טסים במוניות מעופפות\"",
-   "text": "מה יקרה לנהגי המוניות כשהרכב האוטונומי יהפוך לחלק מחיי היומיום, ומתי נוכל להזמין מונית מעופפת? בפאנל שנערך בוועידת התחבורה, התשתיות והאנרגיה של ynet ו\"ידיעות אחרונות\" התייחסו המשתתפים להתקדמות הטכנולוגית, לאתגרים הבטיחותיים ולהשלכות על ענף המוניות.   בפאנל, בהנחיית כתב הטכנולוגיה טל שחף, השתתפו יו\"ר ארגון נהגי המוניות יהודה בר אור, מנכ\"ל דרונרי פליי שי פרי וסמנכ\"ל ישראל ופיתוח עסקי בקבוצת מר, עמית ליבני. בין המשתתפים התגלעו חילוקי דעות בנוגע לבטיחות הטכנולוגיות החדשות ולקצב כניסתן לישראל.   עמית, אילו תשתיות נדרשות כדי להפעיל מוניות אוטונומיות? \"רכב אוטונומי עם כל החיישנים והמכ\"מים שלו הוא כמו אדם תבוני שנמצא בג'ונגל. הוא יכול להסתדר, אבל הסביבה לא מותאמת. צריך תקשורת בין מכוניות, חיישנים ורמזורים, מערכת שליטה ובקרה שתקלוט נתונים מהמשטרה, ממכבי האש ומגורמים נוספים. כל זה צורך הרבה חשמל, וצריך גם הגנת סייבר. לזה אנחנו קוראים מרחב תבוני\". איך זה בא לידי ביטוי בפרויקט שלכם בחיפה? \"חברת נתיבי איילון מקדמת פיילוט של תקשורת בין כלי רכב לתשתיות, בשיתוף סופרבוס. קבוצת מר נבחרה לשלב את המערכות: תחנות אוטובוס, רמזורים ומרכז שליטה ובקרה. הניסוי יבדוק אם המרחב יודע לתקשר ללא מגע יד אדם, למשל להתריע לנהג אוטובוס על נוסע עם מוגבלות שממתין בתחנה. הוא צפוי להתחיל לפעול בחודשים הקרובים, ויוכל לשמש בסיס גם לתחבורה אוטונומית\". שי, עד כמה המוניות המעופפות כבר קרובות להפעלה בישראל? \"אנחנו משתתפים במיזם הרחפנים הלאומי. הרעיון הוא להעביר תחבורה למרחב האווירי הנמוך ולטוס מעל הפקקים. יש כבר כלי שיודע לקחת שני אנשים ללא טייס, נשלט מרחוק וטס בצורה אוטונומית. בישראל כבר הטסנו מונית כזאת ללא נוסעים. מה שמעכב אותנו הוא רגולציה ופסיכולוגיה. צריך לצבור ניסיון ולהוכיח בטיחות, וגם לשכנע אנשים לעלות לכלי כזה\". יהודה, אתה חושש מההשפעה על נהגי המוניות? \"לא התנגדנו לרכב האוטונומי. אמרנו שזה בסדר, אבל שהוא יופעל עם זכות ציבורית. אנחנו קנינו את הזכות הזאת בהרבה כסף, וצריך לאפשר לנו לעבוד או שהמדינה תחזיר לנו את הכסף. בסוף עבר בכנסת חוק שמאפשר להפעיל רכב אוטונומי רק עם זכות ציבורית. אי אפשר לעצור את הקדמה, אבל אי אפשר לקחת לנהג המונית את הזכות שהוא קנה בלי פיצוי מלא\". מה לגבי הסיכונים הביטחוניים? \"אנחנו לא בשבדיה. יש פה אויב מבחוץ ואויב מבפנים. אפשר להכניס חומר נפץ למונית אוטונומית ולשלוח אותה לכל מקום בלי לסכן את המפעיל. אנחנו רואים בסייבר איך משתלטים על דברים. אני רואה בזה סכנה לביטחון ישראל\". עמית, עד כמה החשש מהשתלטות על כלי רכב אוטונומיים מוצדק? \"יש סכנה של חדירת סייבר, השתלטות ויצירת חבלה. תמיד יהיה מרוץ בין המתקיפים למגינים, אבל אנחנו חשופים לסייבר גם במכוניות שאנחנו נוהגים בהן היום, כי הן מקושרות. האדם הוא החוליה החלשה ביותר במערכת תחבורתית. הוא יכול להיות עייף, שיכור או עצבני, והמחשב לא\". שי, מתי נראה נוסעים במוניות מעופפות בישראל, וכמה זה יעלה? \"אנחנו מעריכים שתוך שנתיים אפשר יהיה לראות כאן אנשים טסים במוניות. טכנולוגית אנחנו כבר שם. לפני 7 באוקטובר תכננו לבצע טיסה עם נוסעים מרמון לאילת, אבל המלחמה שינתה את התוכניות. אנחנו מכוונים למחיר של מונית ספיישל, כ-400-350 שקל לנסיעה מתל אביב לירושלים\". יהודה, זה נשמע לך מציאותי? \"לעולם לא. אני לא מאמין שזה יהיה במחיר שמתאים לאדם רגיל. הרכב האוטונומי לא מפריע לי אם יפצו אותנו, אבל במצב הביטחוני של היום אני לא חושב שהטכנולוגיות האלה מתאימות. אולי כשיהיה שקט במדינה אפשר יהיה להכניס יותר דברים\".",
-   "url": "https://www.ynet.co.il/economy/article/h1uipuajqx",
-   "time": "Wed, 02 Dec 2026 14:49:02 +0200",
-   "ts": 1796215742.0,
-   "src": "ynet",
-   "cat": "כלכלה"
   }
  ]
 }
