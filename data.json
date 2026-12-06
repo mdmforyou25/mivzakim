@@ -8,7 +8,8 @@
    "time": "Sun, 06 Dec 2026 10:09:00 GMT",
    "ts": 1796551209.5379536,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3878664",
@@ -18,7 +19,8 @@
    "time": "Sun, 06 Dec 2026 10:43:00 GMT",
    "ts": 1796551209.5379307,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3878673",
@@ -28,7 +30,8 @@
    "time": "Sun, 06 Dec 2026 12:03:00 GMT",
    "ts": 1796551209.5379016,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-383964738",
@@ -37,7 +40,8 @@
    "url": "https://www.walla.co.il/news/israel/383964738",
    "time": "Sun, 06 Dec 2026 09:54:24 GMT",
    "ts": 1796550864.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1395785",
@@ -46,7 +50,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395785",
    "time": "Sun, 06 Dec 2026 09:52:42 GMT",
    "ts": 1796550762.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101017990-אחרי-ערב-אומלל-דני-אבדיה-בעימות-סוער",
@@ -55,7 +60,8 @@
    "url": "https://www.srugim.co.il/101017990-אחרי-ערב-אומלל-דני-אבדיה-בעימות-סוער",
    "time": "Sun, 06 Dec 2026 09:44:12 GMT",
    "ts": 1796550252.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101017989-הרב-קלמנזון-מרגיש-אידיוט-סמוטריץ-צדק",
@@ -64,7 +70,8 @@
    "url": "https://www.srugim.co.il/101017989-הרב-קלמנזון-מרגיש-אידיוט-סמוטריץ-צדק",
    "time": "Sun, 06 Dec 2026 09:40:28 GMT",
    "ts": 1796550028.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1395781",
@@ -73,7 +80,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1395781",
    "time": "Sun, 06 Dec 2026 09:40:02 GMT",
    "ts": 1796550002.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-bylbniggqe",
@@ -83,7 +91,8 @@
    "time": "Sun, 06 Dec 2026 11:39:02 +0200",
    "ts": 1796549942.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "maariv-article-1395776",
@@ -92,7 +101,8 @@
    "url": "https://www.maariv.co.il/news/viral/article-1395776",
    "time": "Sun, 06 Dec 2026 09:36:15 GMT",
    "ts": 1796549775.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-hjjbiigeml",
@@ -101,7 +111,8 @@
    "url": "https://www.ynet.co.il/news/article/hjjbiigeml",
    "time": "Sun, 06 Dec 2026 11:32:51 +0200",
    "ts": 1796549571.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1395780",
@@ -110,7 +121,8 @@
    "url": "https://www.maariv.co.il/news/military/article-1395780",
    "time": "Sun, 06 Dec 2026 09:30:49 GMT",
    "ts": 1796549449.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101017988-דיווח-המלכודת-הפוליטית-שמחכה-לגדי",
@@ -119,7 +131,8 @@
    "url": "https://www.srugim.co.il/101017988-דיווח-המלכודת-הפוליטית-שמחכה-לגדי",
    "time": "Sun, 06 Dec 2026 09:29:29 GMT",
    "ts": 1796549369.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101017987-אייל-ברקוביץ-מתהפך-הוא-השקרן-הכי-גדול",
@@ -128,7 +141,8 @@
    "url": "https://www.srugim.co.il/101017987-אייל-ברקוביץ-מתהפך-הוא-השקרן-הכי-גדול",
    "time": "Sun, 06 Dec 2026 09:28:04 GMT",
    "ts": 1796549284.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-rjh9xifg7l",
@@ -137,7 +151,8 @@
    "url": "https://www.ynet.co.il/news/article/rjh9xifg7l",
    "time": "Sun, 06 Dec 2026 11:27:16 +0200",
    "ts": 1796549236.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-rkxaroggqx",
@@ -146,7 +161,8 @@
    "url": "https://www.ynet.co.il/news/article/rkxaroggqx",
    "time": "Sun, 06 Dec 2026 11:22:48 +0200",
    "ts": 1796548968.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383964735",
@@ -156,7 +172,8 @@
    "time": "Sun, 06 Dec 2026 09:20:43 GMT",
    "ts": 1796548843.0,
    "src": "walla",
-   "cat": "תרבות"
+   "cat": "תרבות",
+   "audio": 1
   },
   {
    "id": "maariv-article-1395774",
@@ -165,7 +182,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1395774",
    "time": "Sun, 06 Dec 2026 09:19:58 GMT",
    "ts": 1796548798.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1395775",
@@ -174,7 +192,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395775",
    "time": "Sun, 06 Dec 2026 09:19:22 GMT",
    "ts": 1796548762.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383964734",
@@ -183,7 +202,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964734",
    "time": "Sun, 06 Dec 2026 09:17:48 GMT",
    "ts": 1796548668.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101017985-השר-מהליכוד-מגיב-לראשונה-לבגידה-בבנט",
@@ -192,7 +212,8 @@
    "url": "https://www.srugim.co.il/101017985-השר-מהליכוד-מגיב-לראשונה-לבגידה-בבנט",
    "time": "Sun, 06 Dec 2026 09:10:21 GMT",
    "ts": 1796548221.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101017984-נס-חנוכה-נער-מצא-בבקעת-הירדן-אוצר",
@@ -201,7 +222,8 @@
    "url": "https://www.srugim.co.il/101017984-נס-חנוכה-נער-מצא-בבקעת-הירדן-אוצר",
    "time": "Sun, 06 Dec 2026 09:07:51 GMT",
    "ts": 1796548071.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "i24-train-track-rescue",
@@ -210,7 +232,8 @@
    "url": "https://www.i24news.co.il/news/international/asia/train-track-rescue",
    "time": "Sun, 06 Dec 2026 09:06:35 GMT",
    "ts": 1796547995.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "srugim-101017986-גיא-לרר-נגד-ממשלת-השינוי-ההתעקשות-הזו",
@@ -219,7 +242,8 @@
    "url": "https://www.srugim.co.il/101017986-גיא-לרר-נגד-ממשלת-השינוי-ההתעקשות-הזו",
    "time": "Sun, 06 Dec 2026 09:06:15 GMT",
    "ts": 1796547975.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-hkw9fsfl7e",
@@ -228,7 +252,8 @@
    "url": "https://www.ynet.co.il/news/article/hkw9fsfl7e",
    "time": "Sun, 06 Dec 2026 11:01:11 +0200",
    "ts": 1796547671.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101017983-אבישי-בן-חיים-יש-2-סיבות-למה-הם-רוצים",
@@ -237,7 +262,8 @@
    "url": "https://www.srugim.co.il/101017983-אבישי-בן-חיים-יש-2-סיבות-למה-הם-רוצים",
    "time": "Sun, 06 Dec 2026 09:00:49 GMT",
    "ts": 1796547649.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-s1b5jlzxqx",
@@ -247,7 +273,8 @@
    "time": "Sun, 06 Dec 2026 11:00:43 +0200",
    "ts": 1796547643.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "i24-post-quantum-encryption",
@@ -256,7 +283,8 @@
    "url": "https://www.i24news.co.il/news/science-and-technology/post-quantum-encryption",
    "time": "Sun, 06 Dec 2026 09:00:24 GMT",
    "ts": 1796547624.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "ynet-sy7rbigx7e",
@@ -266,7 +294,8 @@
    "time": "Sun, 06 Dec 2026 10:57:34 +0200",
    "ts": 1796547454.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "srugim-101017522-45-דקות-של-כיף-ספיישל-חנוכה-לילדים",
@@ -275,7 +304,8 @@
    "url": "https://www.srugim.co.il/101017522-45-דקות-של-כיף-ספיישל-חנוכה-לילדים",
    "time": "Sun, 06 Dec 2026 08:56:59 GMT",
    "ts": 1796547419.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101017980-השירים-של-שנות-ה-90-מופע-החג-שהחזיר-אותי",
@@ -284,7 +314,8 @@
    "url": "https://www.srugim.co.il/101017980-השירים-של-שנות-ה-90-מופע-החג-שהחזיר-אותי",
    "time": "Sun, 06 Dec 2026 08:52:32 GMT",
    "ts": 1796547152.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1395768",
@@ -293,7 +324,8 @@
    "url": "https://www.maariv.co.il/news/health/article-1395768",
    "time": "Sun, 06 Dec 2026 08:49:33 GMT",
    "ts": 1796546973.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-rjwuu9fg7g",
@@ -302,7 +334,8 @@
    "url": "https://www.ynet.co.il/news/article/rjwuu9fg7g",
    "time": "Sun, 06 Dec 2026 10:48:11 +0200",
    "ts": 1796546891.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1395767",
@@ -311,7 +344,8 @@
    "url": "https://www.maariv.co.il/news/israel/article-1395767",
    "time": "Sun, 06 Dec 2026 08:47:16 GMT",
    "ts": 1796546836.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "i24-live-news-2026-12-06",
@@ -320,7 +354,8 @@
    "url": "https://www.i24news.co.il/news/real-time-news/live-news-2026-12-06",
    "time": "Sun, 06 Dec 2026 08:47:02 GMT",
    "ts": 1796546822.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "srugim-101017982-אורי-זכי-מנסור-עבאס-הוא-אחד-המנהיגים",
@@ -329,7 +364,8 @@
    "url": "https://www.srugim.co.il/101017982-אורי-זכי-מנסור-עבאס-הוא-אחד-המנהיגים",
    "time": "Sun, 06 Dec 2026 08:44:59 GMT",
    "ts": 1796546699.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "i24-temple-mount-arrests",
@@ -338,7 +374,8 @@
    "url": "https://www.i24news.co.il/news/news/law/temple-mount-arrests",
    "time": "Sun, 06 Dec 2026 08:43:45 GMT",
    "ts": 1796546625.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "srugim-101017979-אחרי-פקיעת-הצו-טל-ינון-דרדיק-שוחרר-וחזר",
@@ -347,7 +384,8 @@
    "url": "https://www.srugim.co.il/101017979-אחרי-פקיעת-הצו-טל-ינון-דרדיק-שוחרר-וחזר",
    "time": "Sun, 06 Dec 2026 08:40:37 GMT",
    "ts": 1796546437.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101017981-הפגישה-עם-הרב-הירש-חשפה-זה-החשש-הגדול-של",
@@ -356,7 +394,8 @@
    "url": "https://www.srugim.co.il/101017981-הפגישה-עם-הרב-הירש-חשפה-זה-החשש-הגדול-של",
    "time": "Sun, 06 Dec 2026 08:40:04 GMT",
    "ts": 1796546404.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "i24-six-together-defectors-merge-with-yashar",
@@ -365,7 +404,8 @@
    "url": "https://www.i24news.co.il/news/news/politics/six-together-defectors-merge-with-yashar",
    "time": "Sun, 06 Dec 2026 08:39:46 GMT",
    "ts": 1796546386.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "walla-383964726",
@@ -374,7 +414,8 @@
    "url": "https://www.walla.co.il/news/israel/383964726",
    "time": "Sun, 06 Dec 2026 08:39:14 GMT",
    "ts": 1796546354.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1395756",
@@ -383,7 +424,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1395756",
    "time": "Sun, 06 Dec 2026 08:37:15 GMT",
    "ts": 1796546235.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-sjuscfze7g",
@@ -392,7 +434,8 @@
    "url": "https://www.ynet.co.il/news/article/sjuscfze7g",
    "time": "Sun, 06 Dec 2026 10:35:07 +0200",
    "ts": 1796546107.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1395764",
@@ -401,7 +444,8 @@
    "url": "https://www.maariv.co.il/news/military/article-1395764",
    "time": "Sun, 06 Dec 2026 08:32:54 GMT",
    "ts": 1796545974.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101017977-מקורבת-לבנט-תופסת-את-הראש-לא-ראיתי-דבר",
@@ -410,7 +454,8 @@
    "url": "https://www.srugim.co.il/101017977-מקורבת-לבנט-תופסת-את-הראש-לא-ראיתי-דבר",
    "time": "Sun, 06 Dec 2026 08:31:49 GMT",
    "ts": 1796545909.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1395763",
@@ -419,7 +464,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1395763",
    "time": "Sun, 06 Dec 2026 08:31:43 GMT",
    "ts": 1796545903.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1395760",
@@ -428,7 +474,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395760",
    "time": "Sun, 06 Dec 2026 08:28:57 GMT",
    "ts": 1796545737.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1395759",
@@ -437,7 +484,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395759",
    "time": "Sun, 06 Dec 2026 08:28:50 GMT",
    "ts": 1796545730.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101017978-בעקבות-הדיווחים-יהדות-התורה-בהודעה-רשמית",
@@ -446,7 +494,8 @@
    "url": "https://www.srugim.co.il/101017978-בעקבות-הדיווחים-יהדות-התורה-בהודעה-רשמית",
    "time": "Sun, 06 Dec 2026 08:26:06 GMT",
    "ts": 1796545566.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1395758",
@@ -455,7 +504,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395758",
    "time": "Sun, 06 Dec 2026 08:25:25 GMT",
    "ts": 1796545525.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-skyiu9glmg",
@@ -465,7 +515,8 @@
    "time": "Sun, 06 Dec 2026 10:25:06 +0200",
    "ts": 1796545506.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "i24-eisenkot-government",
@@ -474,7 +525,8 @@
    "url": "https://www.i24news.co.il/news/news/politics/eisenkot-government",
    "time": "Sun, 06 Dec 2026 08:23:11 GMT",
    "ts": 1796545391.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "maariv-article-1395755",
@@ -483,7 +535,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395755",
    "time": "Sun, 06 Dec 2026 08:22:23 GMT",
    "ts": 1796545343.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1395754",
@@ -492,7 +545,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395754",
    "time": "Sun, 06 Dec 2026 08:22:00 GMT",
    "ts": 1796545320.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383964723",
@@ -501,7 +555,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964723",
    "time": "Sun, 06 Dec 2026 08:21:52 GMT",
    "ts": 1796545312.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101017976-יונתן-שלו-בעימות-חריף-בכנסת-אתה-איש-קטן",
@@ -510,7 +565,8 @@
    "url": "https://www.srugim.co.il/101017976-יונתן-שלו-בעימות-חריף-בכנסת-אתה-איש-קטן",
    "time": "Sun, 06 Dec 2026 08:20:36 GMT",
    "ts": 1796545236.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-rkskdczgxe",
@@ -519,7 +575,8 @@
    "url": "https://www.ynet.co.il/news/article/rkskdczgxe",
    "time": "Sun, 06 Dec 2026 10:19:58 +0200",
    "ts": 1796545198.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1395751",
@@ -528,7 +585,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395751",
    "time": "Sun, 06 Dec 2026 08:16:37 GMT",
    "ts": 1796544997.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101017974-מנדלבליט-מבהיר-בעדותו-לא-יכול-לקרות-דבר",
@@ -537,7 +595,8 @@
    "url": "https://www.srugim.co.il/101017974-מנדלבליט-מבהיר-בעדותו-לא-יכול-לקרות-דבר",
    "time": "Sun, 06 Dec 2026 08:15:41 GMT",
    "ts": 1796544941.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1395747",
@@ -546,7 +605,8 @@
    "url": "https://www.maariv.co.il/news/viral/article-1395747",
    "time": "Sun, 06 Dec 2026 08:11:43 GMT",
    "ts": 1796544703.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101017975-מזל-טוב-רוני-דלומי-בבשורה-מרגשת",
