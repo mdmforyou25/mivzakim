@@ -1,14 +1,22 @@
 {
  "items": [
   {
+   "id": "i24-live-news-2026-12-06",
+   "title": "דיווח: ארה\"ב בוחנת - האם מטוס ה-F16 שנפל ליד מצר הורמוז הופל מאש כוחות ידידותיים",
+   "text": "ארה\"ב בוחנת את האפשרות שמטוס ה-F-16, שהתרסק ליד מצר הורמוז, הופל כתוצאה מאש הכוחות עצמן - כך מסרו גורמים אמריקנ לוול סטריט ג'ורנל • האירוע עדיין נמצא בחקירה, והטייס בריא ושלם לאחר שחולץ על ידי כלי שיט בלתי מאויש אמריקני",
+   "url": "https://www.i24news.co.il/news/real-time-news/live-news-2026-12-06",
+   "time": "Sat, 05 Dec 2026 23:54:56 GMT",
+   "ts": 1796514896.0,
+   "src": "i24"
+  },
+  {
    "id": "ynet-byxhzxzx7l",
    "title": "שלושה תושבי מזרח י-ם נעצרו בחשד למעורבות ברצח בכפר פלסטיני",
    "text": "המשטרה עצרה שלושה תושבי מזרח ירושלים בשנות ה-40 וה-50 לחייהם בחשד למעורבות ברצח שהתרחש בכפר הפלסטיני סוואחרה שבאזור ירושלים.",
    "url": "https://www.ynet.co.il/news/article/byxhzxzx7l",
    "time": "Sun, 06 Dec 2026 01:44:56 +0200",
    "ts": 1796514296.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1395666",
@@ -17,8 +25,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395666",
    "time": "Sat, 05 Dec 2026 23:34:52 GMT",
    "ts": 1796513692.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1tf2xmg7l",
@@ -28,8 +35,7 @@
    "time": "Sun, 06 Dec 2026 01:30:00 +0200",
    "ts": 1796513400.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-bjr0wgzxxg",
@@ -39,8 +45,7 @@
    "time": "Sun, 06 Dec 2026 01:30:00 +0200",
    "ts": 1796513400.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-s1b5jlzxqx",
@@ -50,8 +55,7 @@
    "time": "Sun, 06 Dec 2026 01:30:00 +0200",
    "ts": 1796513400.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1395665",
@@ -60,8 +64,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1395665",
    "time": "Sat, 05 Dec 2026 23:29:46 GMT",
    "ts": 1796513386.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383964693",
@@ -70,8 +73,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964693",
    "time": "Sat, 05 Dec 2026 23:22:35 GMT",
    "ts": 1796512955.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjvswzfg7x",
@@ -80,8 +82,7 @@
    "url": "https://www.ynet.co.il/news/article/rjvswzfg7x",
    "time": "Sun, 06 Dec 2026 01:04:34 +0200",
    "ts": 1796511874.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hypxybzgxe",
@@ -90,8 +91,7 @@
    "url": "https://www.ynet.co.il/news/article/hypxybzgxe",
    "time": "Sun, 06 Dec 2026 01:02:45 +0200",
    "ts": 1796511765.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-ryb11qlggxl",
@@ -100,8 +100,7 @@
    "url": "https://www.ynet.co.il/news/article/ryb11qlggxl",
    "time": "Sun, 06 Dec 2026 00:58:52 +0200",
    "ts": 1796511532.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-live-politics-2026-12-06",
@@ -110,8 +109,7 @@
    "url": "https://www.i24news.co.il/news/real-time-news/live-politics-2026-12-06",
    "time": "Sat, 05 Dec 2026 22:31:32 GMT",
    "ts": 1796509892.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-h1vkc11fgml",
@@ -120,8 +118,7 @@
    "url": "https://www.ynet.co.il/news/article/h1vkc11fgml",
    "time": "Sun, 06 Dec 2026 00:25:07 +0200",
    "ts": 1796509507.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383964692",
@@ -130,8 +127,7 @@
    "url": "https://www.walla.co.il/news/israel/383964692",
    "time": "Sat, 05 Dec 2026 22:22:59 GMT",
    "ts": 1796509379.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1395663",
@@ -140,8 +136,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395663",
    "time": "Sat, 05 Dec 2026 22:19:45 GMT",
    "ts": 1796509185.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383964691",
@@ -150,8 +145,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964691",
    "time": "Sat, 05 Dec 2026 22:18:04 GMT",
    "ts": 1796509084.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-yokra14980581",
@@ -160,8 +154,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14980581",
    "time": "Sun, 06 Dec 2026 00:04:00 +0200",
    "ts": 1796508240.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14980474",
@@ -170,8 +163,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14980474",
    "time": "Sun, 06 Dec 2026 00:04:00 +0200",
    "ts": 1796508240.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14979929",
@@ -180,8 +172,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14979929",
    "time": "Sun, 06 Dec 2026 00:04:00 +0200",
    "ts": 1796508240.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14980526",
@@ -190,8 +181,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14980526",
    "time": "Sun, 06 Dec 2026 00:03:00 +0200",
    "ts": 1796508180.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1395662",
@@ -200,8 +190,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395662",
    "time": "Sat, 05 Dec 2026 22:01:15 GMT",
    "ts": 1796508075.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1395660",
@@ -210,8 +199,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395660",
    "time": "Sat, 05 Dec 2026 21:58:48 GMT",
    "ts": 1796507928.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rjcn00wmeql",
@@ -220,8 +208,7 @@
    "url": "https://www.ynet.co.il/news/article/rjcn00wmeql",
    "time": "Sat, 05 Dec 2026 23:58:29 +0200",
    "ts": 1796507909.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-B1maubzeQe",
@@ -230,8 +217,7 @@
    "url": "https://www.ynet.co.il/news/article/B1maubzeQe",
    "time": "Sat, 05 Dec 2026 23:57:15 +0200",
    "ts": 1796507835.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1gti3zgme",
@@ -240,8 +226,7 @@
    "url": "https://www.ynet.co.il/news/article/r1gti3zgme",
    "time": "Sat, 05 Dec 2026 23:56:19 +0200",
    "ts": 1796507779.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1395657",
@@ -250,8 +235,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395657",
    "time": "Sat, 05 Dec 2026 21:32:03 GMT",
    "ts": 1796506323.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rkzqb11fg7x",
@@ -260,8 +244,7 @@
    "url": "https://www.ynet.co.il/news/article/rkzqb11fg7x",
    "time": "Sat, 05 Dec 2026 23:30:38 +0200",
    "ts": 1796506238.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383964687",
@@ -270,8 +253,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964687",
    "time": "Sat, 05 Dec 2026 21:26:08 GMT",
    "ts": 1796505968.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-ryd411WzeXx",
@@ -280,8 +262,7 @@
    "url": "https://www.ynet.co.il/news/article/ryd411WzeXx",
    "time": "Sat, 05 Dec 2026 23:25:04 +0200",
    "ts": 1796505904.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-six-together-defectors-merge-with-yashar",
@@ -290,8 +271,7 @@
    "url": "https://www.i24news.co.il/news/news/politics/six-together-defectors-merge-with-yashar",
    "time": "Sat, 05 Dec 2026 21:24:50 GMT",
    "ts": 1796505890.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1395655",
@@ -300,8 +280,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395655",
    "time": "Sat, 05 Dec 2026 21:24:35 GMT",
    "ts": 1796505875.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rjc5cezxmx",
@@ -310,8 +289,7 @@
    "url": "https://www.ynet.co.il/news/article/rjc5cezxmx",
    "time": "Sat, 05 Dec 2026 23:24:24 +0200",
    "ts": 1796505864.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-3878618",
@@ -321,8 +299,7 @@
    "time": "Sat, 05 Dec 2026 21:22:00 GMT",
    "ts": 1796505720.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1395653",
@@ -331,8 +308,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395653",
    "time": "Sat, 05 Dec 2026 21:15:22 GMT",
    "ts": 1796505322.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383964686",
@@ -341,8 +317,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964686",
    "time": "Sat, 05 Dec 2026 20:59:42 GMT",
    "ts": 1796504382.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hykz9egeqx",
@@ -351,8 +326,7 @@
    "url": "https://www.ynet.co.il/news/article/hykz9egeqx",
    "time": "Sat, 05 Dec 2026 22:56:50 +0200",
    "ts": 1796504210.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-utj-leaders-visit-rabbis-eisenkot-decision",
@@ -361,8 +335,7 @@
    "url": "https://www.i24news.co.il/news/news/politics/utj-leaders-visit-rabbis-eisenkot-decision",
    "time": "Sat, 05 Dec 2026 20:56:44 GMT",
    "ts": 1796504204.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1395650",
@@ -371,8 +344,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395650",
    "time": "Sat, 05 Dec 2026 20:33:06 GMT",
    "ts": 1796502786.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1395648",
@@ -381,8 +353,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395648",
    "time": "Sat, 05 Dec 2026 20:30:21 GMT",
    "ts": 1796502621.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383964680",
@@ -391,8 +362,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964680",
    "time": "Sat, 05 Dec 2026 20:24:45 GMT",
    "ts": 1796502285.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383964679",
@@ -401,8 +371,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964679",
    "time": "Sat, 05 Dec 2026 20:22:35 GMT",
    "ts": 1796502155.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hjqowgmxxl",
@@ -411,8 +380,7 @@
    "url": "https://www.ynet.co.il/news/article/hjqowgmxxl",
    "time": "Sat, 05 Dec 2026 22:21:33 +0200",
    "ts": 1796502093.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1395641",
@@ -421,8 +389,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395641",
    "time": "Sat, 05 Dec 2026 20:20:01 GMT",
    "ts": 1796502001.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101017945-כך-מתאמנים-בלוטר-לתרחיש-7-באוקטובר-ביוש",
@@ -431,8 +398,7 @@
    "url": "https://www.srugim.co.il/101017945-כך-מתאמנים-בלוטר-לתרחיש-7-באוקטובר-ביוש",
    "time": "Sat, 05 Dec 2026 20:19:50 GMT",
    "ts": 1796501990.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383964678",
@@ -441,8 +407,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964678",
    "time": "Sat, 05 Dec 2026 20:13:44 GMT",
    "ts": 1796501624.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-byy50ygl7g",
@@ -452,8 +417,7 @@
    "time": "Sat, 05 Dec 2026 22:13:37 +0200",
    "ts": 1796501617.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-ryb73jmg7g",
@@ -462,8 +426,7 @@
    "url": "https://www.ynet.co.il/news/article/ryb73jmg7g",
    "time": "Sat, 05 Dec 2026 22:05:45 +0200",
    "ts": 1796501145.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-540799",
@@ -473,8 +436,7 @@
    "time": "Sat, 05 Dec 2026 22:05:29 +0200",
    "ts": 1796501129.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101017944-איזנקוט-במתח-הרב-הירש-עוד-לא-קיבל-החלטה",
@@ -483,8 +445,7 @@
    "url": "https://www.srugim.co.il/101017944-איזנקוט-במתח-הרב-הירש-עוד-לא-קיבל-החלטה",
    "time": "Sat, 05 Dec 2026 20:04:40 GMT",
    "ts": 1796501080.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101017943-אמיר-אטינגר-גם-בלי-ממשלה-גוש-השינוי-גרם",
@@ -493,8 +454,7 @@
    "url": "https://www.srugim.co.il/101017943-אמיר-אטינגר-גם-בלי-ממשלה-גוש-השינוי-גרם",
    "time": "Sat, 05 Dec 2026 19:59:26 GMT",
    "ts": 1796500766.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-amos-lavie-shooting-underworld-flare-up",
@@ -503,8 +463,7 @@
    "url": "https://www.i24news.co.il/news/news/criminal/amos-lavie-shooting-underworld-flare-up",
    "time": "Sat, 05 Dec 2026 19:59:05 GMT",
    "ts": 1796500745.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-bkf6cymgmx",
@@ -514,8 +473,7 @@
    "time": "Sat, 05 Dec 2026 21:52:42 +0200",
    "ts": 1796500362.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1395629",
@@ -524,8 +482,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395629",
    "time": "Sat, 05 Dec 2026 19:48:46 GMT",
    "ts": 1796500126.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1vbekfxmg",
@@ -534,8 +491,7 @@
    "url": "https://www.ynet.co.il/news/article/b1vbekfxmg",
    "time": "Sat, 05 Dec 2026 21:32:34 +0200",
    "ts": 1796499154.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1395625",
@@ -544,8 +500,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1395625",
    "time": "Sat, 05 Dec 2026 19:30:02 GMT",
    "ts": 1796499002.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-palestinian-origin-soldier-faces-firing-squad",
@@ -554,8 +509,7 @@
    "url": "https://www.i24news.co.il/news/international/usa-canada/palestinian-origin-soldier-faces-firing-squad",
    "time": "Sat, 05 Dec 2026 19:29:07 GMT",
    "ts": 1796498947.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hj9c4jflme",
@@ -564,8 +518,7 @@
    "url": "https://www.ynet.co.il/news/article/hj9c4jflme",
    "time": "Sat, 05 Dec 2026 21:29:00 +0200",
    "ts": 1796498940.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjofvb11e7e",
@@ -574,8 +527,7 @@
    "url": "https://www.ynet.co.il/news/article/bjofvb11e7e",
    "time": "Sat, 05 Dec 2026 21:24:06 +0200",
    "ts": 1796498646.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-police-official-alleges-idf-lau-missiles-stolen",
@@ -584,8 +536,7 @@
    "url": "https://www.i24news.co.il/news/news/defense-news/police-official-alleges-idf-lau-missiles-stolen",
    "time": "Sat, 05 Dec 2026 19:19:13 GMT",
    "ts": 1796498353.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101017942-יונתן-שלו-בתגובה-ראשונה-לדרמה-הפוליטית",
@@ -594,8 +545,7 @@
    "url": "https://www.srugim.co.il/101017942-יונתן-שלו-בתגובה-ראשונה-לדרמה-הפוליטית",
    "time": "Sat, 05 Dec 2026 19:10:37 GMT",
    "ts": 1796497837.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383964673",
@@ -604,8 +554,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964673",
    "time": "Sat, 05 Dec 2026 19:09:24 GMT",
    "ts": 1796497764.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101016203-עושים-אחדות-המפגש-המפתיע-של-הדתיות-האלה",
@@ -13738,16 +13687,6 @@
    "time": "Wed, 02 Dec 2026 11:56:05 GMT",
    "ts": 1796212565.0,
    "src": "i24"
-  },
-  {
-   "id": "ynet-s1c6ly6kqx",
-   "title": "סבב פיטורים שני השנה בפלייטיקה: 375 עובדים ברחבי העולם יעזבו, גם בישראל",
-   "text": "חברת הגיימינג פלייטיקה מפטרת 15% מעובדיה בכל העולם, כולל בישראל. החברה מעסיקה 2,500 עובדים, ובישראל מספר המפוטרים עומד על כמה עשרות. מדובר בסבב פיטורים שני השנה, שלפי הערכות פוטרו במהלכו 500 עובדים. אתמול שלח מנכ\"ל החברה, רוברט אנטיקול, השוהה כעת בארה\"ב, מכתב לעובדים: \"עם סיום שנת 2026 ובמבט קדימה לשנת 2027, אנו מיישירים מבט למציאות העסקית ב-Playtika ונוקטים בצעדים שמציאות זו מחייבת אותנו.    \"הבינה המלאכותית משנה את העולם ואת הזירה העסקית שלנו. כלי וסוכני AI הבשילו ומשנים את הדרך שבה אנו פועלים. כמעט כל עובד ועובדת בחברה משתמשים כיום בכלי AI על בסיס יומיומי. באמצעות שילוב יכולות מתקדמות בתהליכי העבודה שלנו, אנו מתפתחים לעבודה בצוותים קטנים יותר, גמישים ואוטונומיים. \"במקביל, היתרון שלנו כחברה הפועלת בקנה מידה גדול הוא הפורטפוליו המגוון שלנו, שבו לכל משחק יש תפקיד שונה. SuperPlay ממשיכה לצמוח בקצב מרשים, ו-June's Journey מוסיף להיות אחד ממשחקי הקזואל המצליחים והיציבים ביותר שלנו לאורך זמן. עם זאת, עדיין קיימים אתגרים בחלקים נרחבים בפורטפוליו המשחקים האורגני שלנו, מה שמכביד על התוצאות הכוללות של החברה. \"לכן, עלינו להתאים את מבנה העלויות שלנו לביצועים העסקיים, לשפר את מודל ההפעלה שלנו ולתמוך ביציבותה הפיננסית של Playtika לטווח הארוך. משתי הסיבות הללו, אנו מקבלים החלטה קשה לצמצם את מספר העובדים שלנו ב-Playtika בכ-15%. \"העובדות והעובדים שלנו הם הנכס המשמעותי ביותר של החברה. אתם חשובים לנו ואנו נמשיך להתמקד בצמיחה ובהתפתחות שלכם. אנו מודעים להשלכות השינויים הללו על העובדים המושפעים מהם, כמו גם על משפחותיהם ועל הצוותים שלהם. אנו מחויבים לנהל את התהליך ברגישות, בהוגנות ובכבוד. זה הזמן לפעול יחד, לגלות אחריות ולהתמקד בהשגת תוצאות\".",
-   "url": "https://www.ynet.co.il/economy/article/s1c6ly6kqx",
-   "time": "Wed, 02 Dec 2026 13:54:16 +0200",
-   "ts": 1796212456.0,
-   "src": "ynet",
-   "cat": "כלכלה"
   }
  ]
 }
