@@ -8,7 +8,8 @@
    "time": "Mon, 07 Dec 2026 09:05:00 GMT",
    "ts": 1796628943.56432,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3878754",
@@ -18,7 +19,8 @@
    "time": "Mon, 07 Dec 2026 09:17:00 GMT",
    "ts": 1796628943.5643003,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3878756",
@@ -28,7 +30,8 @@
    "time": "Mon, 07 Dec 2026 09:29:00 GMT",
    "ts": 1796628943.5642765,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3878760",
@@ -38,7 +41,8 @@
    "time": "Mon, 07 Dec 2026 09:47:00 GMT",
    "ts": 1796628943.564247,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-383964878",
@@ -47,7 +51,8 @@
    "url": "https://www.walla.co.il/news/israel/383964878",
    "time": "Mon, 07 Dec 2026 07:32:46 GMT",
    "ts": 1796628766.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396103",
@@ -56,7 +61,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396103",
    "time": "Mon, 07 Dec 2026 07:32:33 GMT",
    "ts": 1796628753.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-sjreuh7x7x",
@@ -66,7 +72,8 @@
    "time": "Mon, 07 Dec 2026 09:28:14 +0200",
    "ts": 1796628494.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "srugim-101018084-השדרן-החרדי-מעריך-ממשלת-איזנקוט-לא-תאריך",
@@ -75,7 +82,8 @@
    "url": "https://www.srugim.co.il/101018084-השדרן-החרדי-מעריך-ממשלת-איזנקוט-לא-תאריך",
    "time": "Mon, 07 Dec 2026 07:25:58 GMT",
    "ts": 1796628358.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396101",
@@ -84,7 +92,8 @@
    "url": "https://www.maariv.co.il/news/viral/article-1396101",
    "time": "Mon, 07 Dec 2026 07:25:34 GMT",
    "ts": 1796628334.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "i24-nvidia-ceo-mistress-under-investigation",
@@ -93,7 +102,8 @@
    "url": "https://www.i24news.co.il/news/international/usa-canada/nvidia-ceo-mistress-under-investigation",
    "time": "Mon, 07 Dec 2026 07:22:21 GMT",
    "ts": 1796628141.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396098",
@@ -102,7 +112,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396098",
    "time": "Mon, 07 Dec 2026 07:19:49 GMT",
    "ts": 1796627989.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-sjep00cxl7g",
@@ -111,7 +122,8 @@
    "url": "https://www.ynet.co.il/news/article/sjep00cxl7g",
    "time": "Mon, 07 Dec 2026 09:19:29 +0200",
    "ts": 1796627969.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383964875",
@@ -120,7 +132,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964875",
    "time": "Mon, 07 Dec 2026 07:19:26 GMT",
    "ts": 1796627966.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396096",
@@ -129,7 +142,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1396096",
    "time": "Mon, 07 Dec 2026 07:18:39 GMT",
    "ts": 1796627919.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "i24-live-politics-2026-12-07",
@@ -138,7 +152,8 @@
    "url": "https://www.i24news.co.il/news/real-time-news/live-politics-2026-12-07",
    "time": "Mon, 07 Dec 2026 07:17:01 GMT",
    "ts": 1796627821.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "srugim-101018083-היועץ-הפוליטי-מעריך-זה-יקרה-תוך-שנה",
@@ -147,7 +162,8 @@
    "url": "https://www.srugim.co.il/101018083-היועץ-הפוליטי-מעריך-זה-יקרה-תוך-שנה",
    "time": "Mon, 07 Dec 2026 07:16:12 GMT",
    "ts": 1796627772.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396097",
@@ -156,7 +172,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396097",
    "time": "Mon, 07 Dec 2026 07:15:51 GMT",
    "ts": 1796627751.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101018082-ינון-מגל-מעריך-החרדים-לא-יצטרפו-לממשלת",
@@ -165,7 +182,8 @@
    "url": "https://www.srugim.co.il/101018082-ינון-מגל-מעריך-החרדים-לא-יצטרפו-לממשלת",
    "time": "Mon, 07 Dec 2026 07:12:57 GMT",
    "ts": 1796627577.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101018081-מסתמן-השבעת-הממשלה-לא-לפני-יום-חמישי",
@@ -174,7 +192,8 @@
    "url": "https://www.srugim.co.il/101018081-מסתמן-השבעת-הממשלה-לא-לפני-יום-חמישי",
    "time": "Mon, 07 Dec 2026 07:12:22 GMT",
    "ts": 1796627542.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396094",
@@ -183,7 +202,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396094",
    "time": "Mon, 07 Dec 2026 07:11:36 GMT",
    "ts": 1796627496.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396093",
@@ -192,7 +212,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1396093",
    "time": "Mon, 07 Dec 2026 07:11:04 GMT",
    "ts": 1796627464.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383964873",
@@ -201,7 +222,8 @@
    "url": "https://www.walla.co.il/news/israel/383964873",
    "time": "Mon, 07 Dec 2026 07:11:01 GMT",
    "ts": 1796627461.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-b1spc0xl7x",
@@ -211,7 +233,8 @@
    "time": "Mon, 07 Dec 2026 09:11:00 +0200",
    "ts": 1796627460.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "ynet-rylfo0qemg",
@@ -220,7 +243,8 @@
    "url": "https://www.ynet.co.il/news/article/rylfo0qemg",
    "time": "Mon, 07 Dec 2026 09:09:24 +0200",
    "ts": 1796627364.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "i24-next-national-security-adviser-eisenkot-candidate",
@@ -229,7 +253,8 @@
    "url": "https://www.i24news.co.il/news/news/defense-news/next-national-security-adviser-eisenkot-candidate",
    "time": "Mon, 07 Dec 2026 07:08:47 GMT",
    "ts": 1796627327.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396091",
@@ -238,7 +263,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396091",
    "time": "Mon, 07 Dec 2026 07:08:14 GMT",
    "ts": 1796627294.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-BkQXoCXxXx",
@@ -247,7 +273,8 @@
    "url": "https://www.ynet.co.il/news/article/BkQXoCXxXx",
    "time": "Mon, 07 Dec 2026 09:07:07 +0200",
    "ts": 1796627227.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383964871",
@@ -256,7 +283,8 @@
    "url": "https://www.walla.co.il/news/israel/383964871",
    "time": "Mon, 07 Dec 2026 07:06:53 GMT",
    "ts": 1796627213.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396090",
@@ -265,7 +293,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396090",
    "time": "Mon, 07 Dec 2026 07:06:28 GMT",
    "ts": 1796627188.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101018079-דיווח-זה-המועמד-של-איזנקוט-לראשות-המלל",
@@ -274,7 +303,8 @@
    "url": "https://www.srugim.co.il/101018079-דיווח-זה-המועמד-של-איזנקוט-לראשות-המלל",
    "time": "Mon, 07 Dec 2026 07:04:48 GMT",
    "ts": 1796627088.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101018078-שלמה-פילבר-רומז-הוא-עוד-לא-אמר-את-המילה",
@@ -283,7 +313,8 @@
    "url": "https://www.srugim.co.il/101018078-שלמה-פילבר-רומז-הוא-עוד-לא-אמר-את-המילה",
    "time": "Mon, 07 Dec 2026 07:03:02 GMT",
    "ts": 1796626982.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-hjnto0mgml",
@@ -292,7 +323,8 @@
    "url": "https://www.ynet.co.il/news/article/hjnto0mgml",
    "time": "Mon, 07 Dec 2026 09:01:47 +0200",
    "ts": 1796626907.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396071",
@@ -301,7 +333,8 @@
    "url": "https://www.maariv.co.il/news/health/article-1396071",
    "time": "Mon, 07 Dec 2026 07:00:40 GMT",
    "ts": 1796626840.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-byj400amg7l",
@@ -310,7 +343,8 @@
    "url": "https://www.ynet.co.il/news/article/byj400amg7l",
    "time": "Mon, 07 Dec 2026 09:00:38 +0200",
    "ts": 1796626838.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "i24-haredi-rabbis-battle-over-eisenkot-government",
@@ -319,7 +353,8 @@
    "url": "https://www.i24news.co.il/news/news/politics/haredi-rabbis-battle-over-eisenkot-government",
    "time": "Mon, 07 Dec 2026 07:00:03 GMT",
    "ts": 1796626803.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396087",
@@ -328,7 +363,8 @@
    "url": "https://www.maariv.co.il/news/viral/article-1396087",
    "time": "Mon, 07 Dec 2026 06:59:25 GMT",
    "ts": 1796626765.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396085",
@@ -337,7 +373,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396085",
    "time": "Mon, 07 Dec 2026 06:55:11 GMT",
    "ts": 1796626511.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101018077-שותפו-של-יונתן-שלו-יוצא-במתקפה-נגדו-תהיה",
@@ -346,7 +383,8 @@
    "url": "https://www.srugim.co.il/101018077-שותפו-של-יונתן-שלו-יוצא-במתקפה-נגדו-תהיה",
    "time": "Mon, 07 Dec 2026 06:55:10 GMT",
    "ts": 1796626510.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-h1bch0xgxe",
@@ -356,7 +394,8 @@
    "time": "Mon, 07 Dec 2026 08:48:13 +0200",
    "ts": 1796626093.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "srugim-101018076-הרב-אברהם-סתיו-התרחיש-הזה-מאוד-מפחיד",
@@ -365,7 +404,8 @@
    "url": "https://www.srugim.co.il/101018076-הרב-אברהם-סתיו-התרחיש-הזה-מאוד-מפחיד",
    "time": "Mon, 07 Dec 2026 06:47:56 GMT",
    "ts": 1796626076.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-rkf8rcmlxe",
@@ -375,7 +415,8 @@
    "time": "Mon, 07 Dec 2026 08:46:44 +0200",
    "ts": 1796626004.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "srugim-101018075-יור-הרשימה-המשותפת-כך-נצביע-על-ממשלת",
@@ -384,7 +425,8 @@
    "url": "https://www.srugim.co.il/101018075-יור-הרשימה-המשותפת-כך-נצביע-על-ממשלת",
    "time": "Mon, 07 Dec 2026 06:41:15 GMT",
    "ts": 1796625675.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-hktwma7gql",
@@ -394,7 +436,8 @@
    "time": "Mon, 07 Dec 2026 08:40:14 +0200",
    "ts": 1796625614.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-383964869",
@@ -403,7 +446,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383964869",
    "time": "Mon, 07 Dec 2026 06:37:42 GMT",
    "ts": 1796625462.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101018074-לקראת-דרמה-נוספת-אם-זה-יקרה-אין-לאיזנקוט",
@@ -412,7 +456,8 @@
    "url": "https://www.srugim.co.il/101018074-לקראת-דרמה-נוספת-אם-זה-יקרה-אין-לאיזנקוט",
    "time": "Mon, 07 Dec 2026 06:34:47 GMT",
    "ts": 1796625287.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396078",
@@ -421,7 +466,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1396078",
    "time": "Mon, 07 Dec 2026 06:29:04 GMT",
    "ts": 1796624944.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101018073-גשמי-ברכה-מפלס-הכנרת-ממשיך-לזנק",
@@ -430,7 +476,8 @@
    "url": "https://www.srugim.co.il/101018073-גשמי-ברכה-מפלס-הכנרת-ממשיך-לזנק",
    "time": "Mon, 07 Dec 2026 06:27:47 GMT",
    "ts": 1796624867.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396073",
@@ -439,7 +486,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1396073",
    "time": "Mon, 07 Dec 2026 06:18:45 GMT",
    "ts": 1796624325.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383964866",
@@ -448,7 +496,8 @@
    "url": "https://www.walla.co.il/news/israel/383964866",
    "time": "Mon, 07 Dec 2026 06:18:01 GMT",
    "ts": 1796624281.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101018072-יאיר-לפיד-מפיק-לקחים-לא-אעשה-את-זה-יותר",
@@ -457,7 +506,8 @@
    "url": "https://www.srugim.co.il/101018072-יאיר-לפיד-מפיק-לקחים-לא-אעשה-את-זה-יותר",
    "time": "Mon, 07 Dec 2026 06:17:05 GMT",
    "ts": 1796624225.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-sk40qn7gqe",
@@ -466,7 +516,8 @@
    "url": "https://www.ynet.co.il/news/article/sk40qn7gqe",
    "time": "Mon, 07 Dec 2026 08:12:42 +0200",
    "ts": 1796623962.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396069",
@@ -475,7 +526,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396069",
    "time": "Mon, 07 Dec 2026 06:06:38 GMT",
    "ts": 1796623598.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-yokra14981328",
@@ -485,7 +537,8 @@
    "time": "Mon, 07 Dec 2026 08:06:21 +0200",
    "ts": 1796623581.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396068",
@@ -494,7 +547,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1396068",
    "time": "Mon, 07 Dec 2026 06:06:00 GMT",
    "ts": 1796623560.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-r1811na7x7g",
@@ -504,7 +558,8 @@
    "time": "Mon, 07 Dec 2026 08:05:00 +0200",
    "ts": 1796623500.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "ynet-hyh2np7gqg",
@@ -513,7 +568,8 @@
    "url": "https://www.ynet.co.il/news/article/hyh2np7gqg",
    "time": "Mon, 07 Dec 2026 08:01:00 +0200",
    "ts": 1796623260.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101018071-רגע-לפני-החיסול-המשטרה-סיכלה-ניסיון-רצח",
@@ -522,7 +578,8 @@
    "url": "https://www.srugim.co.il/101018071-רגע-לפני-החיסול-המשטרה-סיכלה-ניסיון-רצח",
    "time": "Mon, 07 Dec 2026 06:00:05 GMT",
    "ts": 1796623205.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396066",
@@ -531,7 +588,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1396066",
    "time": "Mon, 07 Dec 2026 05:58:45 GMT",
    "ts": 1796623125.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396067",
@@ -540,7 +598,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396067",
    "time": "Mon, 07 Dec 2026 05:55:41 GMT",
    "ts": 1796622941.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396065",
@@ -549,7 +608,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1396065",
    "time": "Mon, 07 Dec 2026 05:53:22 GMT",
    "ts": 1796622802.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-ifq21r9mj",
