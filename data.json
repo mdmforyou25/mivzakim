@@ -1,14 +1,22 @@
 {
  "items": [
   {
+   "id": "ynet-rjdtalrgxg",
+   "title": "התחזית: קר מהרגיל, הגשמים יירדו בעיקר במרכז ובנגב. שלג קל בחרמון ובצפון הגולן",
+   "text": "מזג האוויר יהיה קל מהרגיל לעונה. הטמפרטורות יוסיפו לרדת, ושלג קל צפוי בצפון רמת הגולן ובחרמון. גשמים מקומיים יירדו בעיקר במרכז הארץ ובצפון הנגב, ולאורך מישור החוף ינשבו רוחות ערות. הלילה יירד גשם מדי פעם מצפון הארץ ועד צפון הנגב - ובחרמון ימשיך לרדת שלג. הטמפרטורות החזויות היום והלילה: ירושלים 5-8, תל אביב 10-15, חיפה 9-13, צפת 3-7, קצרין 5-11, טבריה 7-13, נצרת 7-12, עפולה 6-13, בית שאן 8-15, לוד 10-14, אשדוד 10-15, עין גדי 12-16, באר שבע 9-14, מצפה רמון 6-9, אילת 12-18.",
+   "url": "https://www.ynet.co.il/news/article/rjdtalrgxg",
+   "time": "Tue, 08 Dec 2026 05:53:40 +0200",
+   "ts": 1796702020.0,
+   "src": "ynet"
+  },
+  {
    "id": "walla-383965029",
    "title": "תחזית מזג האוויר: ירידה בטמפרטורות וסיכוי לשלג בגולן",
    "text": "מזג האוויר היום (שלישי) יהיה קר במידה ניכרת מהרגיל לעונה, וגשמים מקומיים ירדו בעיקר במרכז הארץ ובצפון הנגב. בחרמון צפוי שלג קל וייתכן שלג גם בצפון רמת הגולן. לאורך מישור החוף ינשבו רוחות ערות. בלילה ירדו גשמים מדי פעם מצפון הארץ ועד צפון הנגב, ובחרמון ירד שלג.",
    "url": "https://www.walla.co.il/news/breaking-news/383965029",
    "time": "Tue, 08 Dec 2026 03:32:09 GMT",
    "ts": 1796700729.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjp3tdvxxx",
@@ -17,8 +25,7 @@
    "url": "https://www.ynet.co.il/news/article/rjp3tdvxxx",
    "time": "Tue, 08 Dec 2026 05:23:30 +0200",
    "ts": 1796700210.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-i5i6bflu6",
@@ -27,8 +34,7 @@
    "url": "https://www.ynet.co.il/news/theheadline/article/i5i6bflu6",
    "time": "Tue, 08 Dec 2026 05:00:00 +0200",
    "ts": 1796698800.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r14szlse7e",
@@ -37,8 +43,7 @@
    "url": "https://www.ynet.co.il/news/article/r14szlse7e",
    "time": "Tue, 08 Dec 2026 04:57:14 +0200",
    "ts": 1796698634.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965027",
@@ -47,8 +52,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965027",
    "time": "Tue, 08 Dec 2026 02:30:48 GMT",
    "ts": 1796697048.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-s1emzksgqx",
@@ -57,8 +61,7 @@
    "url": "https://www.ynet.co.il/news/article/s1emzksgqx",
    "time": "Tue, 08 Dec 2026 03:51:59 +0200",
    "ts": 1796694719.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-syaov0vxxx",
@@ -67,8 +70,7 @@
    "url": "https://www.ynet.co.il/news/article/syaov0vxxx",
    "time": "Tue, 08 Dec 2026 03:45:27 +0200",
    "ts": 1796694327.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965026",
@@ -77,8 +79,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965026",
    "time": "Tue, 08 Dec 2026 01:42:01 GMT",
    "ts": 1796694121.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rykqx24gxl",
@@ -87,8 +88,7 @@
    "url": "https://www.ynet.co.il/news/article/rykqx24gxl",
    "time": "Tue, 08 Dec 2026 03:10:06 +0200",
    "ts": 1796692206.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965022",
@@ -97,8 +97,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965022",
    "time": "Tue, 08 Dec 2026 01:01:23 GMT",
    "ts": 1796691683.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-r1w6v0neql",
@@ -107,8 +106,7 @@
    "url": "https://www.ynet.co.il/news/article/r1w6v0neql",
    "time": "Tue, 08 Dec 2026 02:55:47 +0200",
    "ts": 1796691347.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965021",
@@ -117,8 +115,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965021",
    "time": "Tue, 08 Dec 2026 00:32:53 GMT",
    "ts": 1796689973.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-astronaut-hanukkah-post-attacked",
@@ -127,8 +124,7 @@
    "url": "https://www.i24news.co.il/news/international/astronaut-hanukkah-post-attacked",
    "time": "Tue, 08 Dec 2026 00:04:24 GMT",
    "ts": 1796688264.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-sjuafaexml",
@@ -137,8 +133,7 @@
    "url": "https://www.ynet.co.il/news/article/sjuafaexml",
    "time": "Tue, 08 Dec 2026 01:53:06 +0200",
    "ts": 1796687586.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965020",
@@ -147,8 +142,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965020",
    "time": "Mon, 07 Dec 2026 23:43:42 GMT",
    "ts": 1796687022.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1396439",
@@ -157,8 +151,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396439",
    "time": "Mon, 07 Dec 2026 23:32:10 GMT",
    "ts": 1796686330.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sjtwr54x7x",
@@ -168,8 +161,7 @@
    "time": "Tue, 08 Dec 2026 01:30:00 +0200",
    "ts": 1796686200.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383965019",
@@ -178,8 +170,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965019",
    "time": "Mon, 07 Dec 2026 22:49:20 GMT",
    "ts": 1796683760.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1396438",
@@ -188,8 +179,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396438",
    "time": "Mon, 07 Dec 2026 22:44:28 GMT",
    "ts": 1796683468.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rycjeh4gmx",
@@ -198,8 +188,7 @@
    "url": "https://www.ynet.co.il/news/article/rycjeh4gmx",
    "time": "Tue, 08 Dec 2026 00:26:32 +0200",
    "ts": 1796682392.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-us-iran-war-strategy",
@@ -208,8 +197,7 @@
    "url": "https://www.i24news.co.il/news/international/middle-east/us-iran-war-strategy",
    "time": "Mon, 07 Dec 2026 22:21:14 GMT",
    "ts": 1796682074.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1396437",
@@ -218,8 +206,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396437",
    "time": "Mon, 07 Dec 2026 22:11:02 GMT",
    "ts": 1796681462.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-yokra14983180",
@@ -228,8 +215,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14983180",
    "time": "Tue, 08 Dec 2026 00:04:00 +0200",
    "ts": 1796681040.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14983030",
@@ -238,8 +224,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14983030",
    "time": "Tue, 08 Dec 2026 00:03:00 +0200",
    "ts": 1796680980.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14983076",
@@ -248,8 +233,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14983076",
    "time": "Tue, 08 Dec 2026 00:03:00 +0200",
    "ts": 1796680980.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14982524",
@@ -258,8 +242,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14982524",
    "time": "Tue, 08 Dec 2026 00:03:00 +0200",
    "ts": 1796680980.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14982930",
@@ -268,8 +251,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14982930",
    "time": "Tue, 08 Dec 2026 00:03:00 +0200",
    "ts": 1796680980.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hjjra14gql",
@@ -278,8 +260,7 @@
    "url": "https://www.ynet.co.il/news/article/hjjra14gql",
    "time": "Tue, 08 Dec 2026 00:02:52 +0200",
    "ts": 1796680972.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bkbf1yvxmg",
@@ -288,8 +269,7 @@
    "url": "https://www.ynet.co.il/news/article/bkbf1yvxmg",
    "time": "Tue, 08 Dec 2026 00:02:14 +0200",
    "ts": 1796680934.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14982531",
@@ -298,8 +278,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14982531",
    "time": "Tue, 08 Dec 2026 00:02:00 +0200",
    "ts": 1796680920.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14982433",
@@ -309,8 +288,7 @@
    "time": "Tue, 08 Dec 2026 00:00:00 +0200",
    "ts": 1796680800.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-yokra14979083",
@@ -320,8 +298,7 @@
    "time": "Tue, 08 Dec 2026 00:00:00 +0200",
    "ts": 1796680800.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-yokra14982623",
@@ -331,8 +308,7 @@
    "time": "Tue, 08 Dec 2026 00:00:00 +0200",
    "ts": 1796680800.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-yokra14981296",
@@ -341,8 +317,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14981296",
    "time": "Tue, 08 Dec 2026 00:00:00 +0200",
    "ts": 1796680800.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14982916",
@@ -351,8 +326,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14982916",
    "time": "Tue, 08 Dec 2026 00:00:00 +0200",
    "ts": 1796680800.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14981479",
@@ -361,8 +335,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14981479",
    "time": "Tue, 08 Dec 2026 00:00:00 +0200",
    "ts": 1796680800.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14983127",
@@ -371,8 +344,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14983127",
    "time": "Tue, 08 Dec 2026 00:00:00 +0200",
    "ts": 1796680800.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965015",
@@ -381,8 +353,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965015",
    "time": "Mon, 07 Dec 2026 21:52:58 GMT",
    "ts": 1796680378.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-b1ulqseg7l",
@@ -391,8 +362,7 @@
    "url": "https://www.ynet.co.il/news/article/b1ulqseg7l",
    "time": "Mon, 07 Dec 2026 23:52:21 +0200",
    "ts": 1796680341.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-byprlsnlme",
@@ -401,8 +371,7 @@
    "url": "https://www.ynet.co.il/news/article/byprlsnlme",
    "time": "Mon, 07 Dec 2026 23:52:15 +0200",
    "ts": 1796680335.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1396434",
@@ -411,8 +380,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396434",
    "time": "Mon, 07 Dec 2026 21:52:09 GMT",
    "ts": 1796680329.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396430",
@@ -421,8 +389,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396430",
    "time": "Mon, 07 Dec 2026 21:45:09 GMT",
    "ts": 1796679909.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1cgjyexxe",
@@ -432,8 +399,7 @@
    "time": "Mon, 07 Dec 2026 23:45:00 +0200",
    "ts": 1796679900.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1396429",
@@ -442,8 +408,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396429",
    "time": "Mon, 07 Dec 2026 21:41:33 GMT",
    "ts": 1796679693.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383965013",
@@ -452,8 +417,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965013",
    "time": "Mon, 07 Dec 2026 21:37:05 GMT",
    "ts": 1796679425.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1396428",
@@ -462,8 +426,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396428",
    "time": "Mon, 07 Dec 2026 21:35:34 GMT",
    "ts": 1796679334.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383965012",
@@ -472,8 +435,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965012",
    "time": "Mon, 07 Dec 2026 21:27:29 GMT",
    "ts": 1796678849.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1396427",
@@ -482,8 +444,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396427",
    "time": "Mon, 07 Dec 2026 21:21:26 GMT",
    "ts": 1796678486.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-by5zqivgxl",
@@ -492,8 +453,7 @@
    "url": "https://www.ynet.co.il/news/article/by5zqivgxl",
    "time": "Mon, 07 Dec 2026 23:20:55 +0200",
    "ts": 1796678455.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965011",
@@ -502,8 +462,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965011",
    "time": "Mon, 07 Dec 2026 21:20:24 GMT",
    "ts": 1796678424.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-s1wajsee7x",
@@ -512,8 +471,7 @@
    "url": "https://www.ynet.co.il/news/article/s1wajsee7x",
    "time": "Mon, 07 Dec 2026 23:20:12 +0200",
    "ts": 1796678412.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rjrwpqnlxe",
@@ -523,8 +481,7 @@
    "time": "Mon, 07 Dec 2026 22:57:39 +0200",
    "ts": 1796677059.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383965009",
@@ -533,8 +490,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965009",
    "time": "Mon, 07 Dec 2026 20:52:26 GMT",
    "ts": 1796676746.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1396407",
@@ -543,8 +499,7 @@
    "url": "https://www.maariv.co.il/news/health/article-1396407",
    "time": "Mon, 07 Dec 2026 20:49:21 GMT",
    "ts": 1796676561.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-fallen-soldier-berkowitz-mother-eisenkot-lead",
@@ -553,8 +508,7 @@
    "url": "https://www.i24news.co.il/news/news/local/fallen-soldier-berkowitz-mother-eisenkot-lead",
    "time": "Mon, 07 Dec 2026 20:44:56 GMT",
    "ts": 1796676296.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383965008",
@@ -563,8 +517,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965008",
    "time": "Mon, 07 Dec 2026 20:43:39 GMT",
    "ts": 1796676219.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1396416",
@@ -573,8 +526,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1396416",
    "time": "Mon, 07 Dec 2026 20:42:44 GMT",
    "ts": 1796676164.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396417",
@@ -583,8 +535,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1396417",
    "time": "Mon, 07 Dec 2026 20:35:24 GMT",
    "ts": 1796675724.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-nancy-grace-roman-telescope",
@@ -593,8 +544,7 @@
    "url": "https://www.i24news.co.il/news/science-and-technology/nancy-grace-roman-telescope",
    "time": "Mon, 07 Dec 2026 20:30:00 GMT",
    "ts": 1796675400.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1396413",
@@ -603,8 +553,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396413",
    "time": "Mon, 07 Dec 2026 20:29:56 GMT",
    "ts": 1796675396.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-byxv11delme",
@@ -13706,15 +13655,6 @@
    "time": "Sat, 05 Dec 2026 03:33:42 GMT",
    "ts": 1796441622.0,
    "src": "maariv"
-  },
-  {
-   "id": "ynet-ik037qnl1",
-   "title": "עד 100 מ\"מ גשם, חשש להצפות ושלג בחרמון - ואולי גם בגולן | התחזית - והמכ\"ם",
-   "text": "מזג האוויר החורפי ילווה אותנו גם בימים הקרובים: היום (שבת) יוסיפו לרדת מדי פעם גשמים מקומיים מצפון הארץ ועד לצפון הנגב, ומשעות אחר הצהריים הם יתחזקו וילוו בסופות רעמים, בעיקר במרכז הארץ. קיים חשש להצפות לאורך מישור החוף, בדגש על חלקו הדרומי, וכן לשיטפונות בצפון מדבר יהודה וים המלח. יוסיף להיות קר מהרגיל לעונה.   ביממה הקרובה צפויות כמויות משקעים משמעותיות במישור החוף: באזור אשדוד צפויים לרדת בין 50 ל-100 מ\"מ גשם, ובאזור תל אביב ולוד בין 35 ל-50 מ\"מ. בחיפה צפויים לרדת בין 15 ל-25 מ\"מ, ובירושלים, בצפת ובטבריה בין 5 ל-15 מ\"מ. הלילה יוסיף לרדת גשם לפרקים בצפון הארץ ובמרכזה, מלווה בסופות רעמים בודדות. קיים חשש להצפות ולשיטפונות, רוחות ערות ינשבו בעיקר לאורך מישור החוף - ובחרמון יירד שלג.    מחר יירד גשם לפרקים בצפון הארץ ובמרכזה, מלווה בסופות רעמים יחידות. לאורך מישור החוף והשפלה צפויים ממטרים, וקיים צפי להצפות במישור החוף המרכזי והדרומי. בחרמון יוסיף לרדת שלג ובצפון הנגב ייתכנו גשמים מקומיים, ברובם קלים. קיים חשש לשיטפונות בנחלי צפון ים המלח ומדבר יהודה, ורוחות מערביות ערות ינשבו בעיקר לאורך החוף. ביום שני יוסיף לרדת גשם מדי פעם מצפון הארץ ועד לצפון הנגב, וייתכנו סופות רעמים יחידות. עדיין קיים חשש להצפות במישור החוף, בעיקר בחלקו הדרומי, ולשיטפונות בנחלי מדבר יהודה וים המלח. בחרמון יירד שלג ורוחות חזקות ינשבו ברוב אזורי הארץ. הים התיכון יהיה רוגש עד סוער, עם גלים בגובה של עד 4.5 מטרים.   ביום שלישי תחול ירידה קלה נוספת בטמפרטורות. גשמים מקומיים יוסיפו לרדת מצפון הארץ ועד לצפון הנגב, בדגש על מרכז הארץ. בחרמון צפוי לרדת מדי פעם שלג קל, וייתכן שלג קל גם בצפון רמת הגולן. לאורך מישור החוף ינשבו רוחות צפוניות ערות, ויוסיף להיות קר מהרגיל לעונה. הטמפרטורות החזויות היום והלילה: ירושלים 8-10, תל אביב 12-16, חיפה 12-17, צפת 8-12, קצרין 11-13, טבריה 12-16, נצרת 12-16, עפולה 12-17, בית שאן 14-17, לוד 12-15, אשדוד 12-17, עין גדי 16-20, באר שבע 11-16, מצפה רמון 8-14 ואילת 13-20.",
-   "url": "https://www.ynet.co.il/news/article/ik037qnl1",
-   "time": "Sat, 05 Dec 2026 05:30:28 +0200",
-   "ts": 1796441428.0,
-   "src": "ynet"
   }
  ]
 }
