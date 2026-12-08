@@ -7,8 +7,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965180",
    "time": "Tue, 08 Dec 2026 18:31:00 GMT",
    "ts": 1796754660.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1396737",
@@ -17,8 +16,16 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396737",
    "time": "Tue, 08 Dec 2026 18:30:16 GMT",
    "ts": 1796754616.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
+  },
+  {
+   "id": "i24-hili-tropper",
+   "title": "עזיבה ראשונה ב\"ישר!\": חבר הכנסת חילי טרופר התפטר לפני השבעת הממשלה",
+   "text": "במפלגתו של גדי איזנקוט קיבלו את ההתפטרות והבהירו כי השניים ימשיכו לשתף פעולה בהמשך • יו\"ר המפלגה הביע צער על ההחלטה אך ציין כי טרופר פעל \"באופן ראוי וכפי שסוכם מראש עם מי שלא יקבל את החלטות הסיעה\"",
+   "url": "https://www.i24news.co.il/news/news/politics/hili-tropper",
+   "time": "Tue, 08 Dec 2026 18:29:55 GMT",
+   "ts": 1796754595.0,
+   "src": "i24"
   },
   {
    "id": "walla-383965181",
@@ -27,8 +34,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965181",
    "time": "Tue, 08 Dec 2026 18:29:48 GMT",
    "ts": 1796754588.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101018286-התרגיל-של-איזנקוט-לרבנים-ולראשי-גוש",
@@ -37,18 +43,16 @@
    "url": "https://www.srugim.co.il/101018286-התרגיל-של-איזנקוט-לרבנים-ולראשי-גוש",
    "time": "Tue, 08 Dec 2026 18:29:18 GMT",
    "ts": 1796754558.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101018287-רשמית-חילי-טרופר-התפטר-מהכנסת",
    "title": "רשמית: חילי טרופר התפטר מהכנסת",
-   "text": "",
+   "text": "יו\"ר \"ישר!\" גדי איזנקוט אישר כי קיבל את התפטרותו של חילי טרופר מהכנסת: \"חילי פועל באופן ראוי ומכבד את הסיכום שלנו מראש\"",
    "url": "https://www.srugim.co.il/101018287-רשמית-חילי-טרופר-התפטר-מהכנסת",
    "time": "Tue, 08 Dec 2026 18:29:18 GMT",
    "ts": 1796754558.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-sy4bh6sgqx",
@@ -57,8 +61,7 @@
    "url": "https://www.ynet.co.il/news/article/sy4bh6sgqx",
    "time": "Tue, 08 Dec 2026 20:28:35 +0200",
    "ts": 1796754515.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018285-החכ-לשעבר-מעריך-לא-רואה-שום-סיכוי-שזה",
@@ -67,8 +70,7 @@
    "url": "https://www.srugim.co.il/101018285-החכ-לשעבר-מעריך-לא-רואה-שום-סיכוי-שזה",
    "time": "Tue, 08 Dec 2026 18:28:26 GMT",
    "ts": 1796754506.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bjtf9tbgxx",
@@ -77,8 +79,7 @@
    "url": "https://www.ynet.co.il/news/article/bjtf9tbgxx",
    "time": "Tue, 08 Dec 2026 20:26:58 +0200",
    "ts": 1796754418.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1396734",
@@ -87,8 +88,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396734",
    "time": "Tue, 08 Dec 2026 18:25:13 GMT",
    "ts": 1796754313.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396727",
@@ -97,8 +97,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1396727",
    "time": "Tue, 08 Dec 2026 18:16:56 GMT",
    "ts": 1796753816.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-israel-lebanon-talks",
@@ -107,8 +106,7 @@
    "url": "https://www.i24news.co.il/news/news/defense-news/israel-lebanon-talks",
    "time": "Tue, 08 Dec 2026 18:16:56 GMT",
    "ts": 1796753816.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-3878941",
@@ -117,8 +115,7 @@
    "url": "https://www.walla.co.il/news/israel/3878941",
    "time": "Tue, 08 Dec 2026 18:12:00 GMT",
    "ts": 1796753520.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383965179",
@@ -127,8 +124,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965179",
    "time": "Tue, 08 Dec 2026 18:06:09 GMT",
    "ts": 1796753169.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-eisenkot-democrats-lgbtq-agreements",
@@ -137,8 +133,7 @@
    "url": "https://www.i24news.co.il/news/news/politics/eisenkot-democrats-lgbtq-agreements",
    "time": "Tue, 08 Dec 2026 18:06:02 GMT",
    "ts": 1796753162.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101018283-איזנקוט-נפגש-עם-מרים-פרץ-כדי-להשפיע-על",
@@ -147,8 +142,7 @@
    "url": "https://www.srugim.co.il/101018283-איזנקוט-נפגש-עם-מרים-פרץ-כדי-להשפיע-על",
    "time": "Tue, 08 Dec 2026 18:04:50 GMT",
    "ts": 1796753090.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101018284-דיווח-חכ-חילי-טרופר-התפטר-בחשאי",
@@ -157,8 +151,7 @@
    "url": "https://www.srugim.co.il/101018284-דיווח-חכ-חילי-טרופר-התפטר-בחשאי",
    "time": "Tue, 08 Dec 2026 18:04:32 GMT",
    "ts": 1796753072.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383965178",
@@ -167,8 +160,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965178",
    "time": "Tue, 08 Dec 2026 18:01:57 GMT",
    "ts": 1796752917.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1396724",
@@ -177,8 +169,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396724",
    "time": "Tue, 08 Dec 2026 18:01:25 GMT",
    "ts": 1796752885.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396723",
@@ -187,8 +178,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396723",
    "time": "Tue, 08 Dec 2026 17:57:16 GMT",
    "ts": 1796752636.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383965177",
@@ -197,8 +187,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965177",
    "time": "Tue, 08 Dec 2026 17:57:01 GMT",
    "ts": 1796752621.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101018282-לוחמי-המילואים-מול-ביתו-של-חכ-טרופר",
@@ -207,8 +196,7 @@
    "url": "https://www.srugim.co.il/101018282-לוחמי-המילואים-מול-ביתו-של-חכ-טרופר",
    "time": "Tue, 08 Dec 2026 17:54:31 GMT",
    "ts": 1796752471.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hypvr2re7l",
@@ -218,19 +206,17 @@
    "time": "Tue, 08 Dec 2026 19:50:58 +0200",
    "ts": 1796752258.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-one541084",
-   "title": "דקה 38: ויאריאל - סבאח 1:2",
+   "title": "מחצית: ויאריאל - סבאח 1:2",
    "text": "המחזור השישי בשלב הליגה של ליגת האלופות יוצא לדרך בשעה זו עם שני משחקים מוקדמים, כשוויאריאל מארחת את סבאח מאזרבייג'ן, ובמקביל פיינורד מתארחת אצל ויקינג הנורבגית. ארבע הקבוצות זקוקות לנקודות במאבק על ההעפלה לשלב הבא במפעל.ויאריאל - סבאח 0:0הצוללת הצהובה מגיעה להתמודדות לאחר ניצחון 0:1 על סלביה פראג במחזור הקודם בליגת האלופות, כשבסוף השבוע גברה 1:3 על ריאל סוסיאדד בליגה הספרדית. מנגד, אלופת אזרבייג'ן מגיעה לאחר שלושה הפסדים רצופים במפעל, כשהאחרון שבהם היה 4:1 לברצלונה. מדובר במפגש הראשון בין הקבוצות במסגרת אירופית.ויקינג - פיינורד 0:0הנורבגים מגיעים להתמודדות לאחר הפסד 2:0 לאתלטיקו מדריד במחזור הקודם בליגת האלופות, כשקודם לכן גברו 1:4 על סבאח. מנגד, ההולנדים מגיעים לאחר הפסד 1:0 לפורטו ויקוו לשוב למסלול הניצחונות ולשפר את סיכוייהם להעפיל לשלב הבא במפעל.",
    "url": "https://www.ynet.co.il/sport/article/one541084",
    "time": "Tue, 08 Dec 2026 19:48:36 +0200",
    "ts": 1796752116.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-bjc2wpbx7e",
@@ -240,8 +226,7 @@
    "time": "Tue, 08 Dec 2026 19:48:14 +0200",
    "ts": 1796752094.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1396720",
@@ -250,8 +235,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396720",
    "time": "Tue, 08 Dec 2026 17:47:03 GMT",
    "ts": 1796752023.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-skgokasx7e",
@@ -260,8 +244,7 @@
    "url": "https://www.ynet.co.il/news/article/skgokasx7e",
    "time": "Tue, 08 Dec 2026 19:46:07 +0200",
    "ts": 1796751967.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018281-הרב-אברהם-סתיו-לא-תוכלו-לעולם-לבוא",
@@ -270,8 +253,7 @@
    "url": "https://www.srugim.co.il/101018281-הרב-אברהם-סתיו-לא-תוכלו-לעולם-לבוא",
    "time": "Tue, 08 Dec 2026 17:44:34 GMT",
    "ts": 1796751874.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-r1om116sxxg",
@@ -280,8 +262,7 @@
    "url": "https://www.ynet.co.il/news/article/r1om116sxxg",
    "time": "Tue, 08 Dec 2026 19:43:23 +0200",
    "ts": 1796751803.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-nyc-jewish-councilman-attacked-brooklyn-video",
@@ -290,8 +271,7 @@
    "url": "https://www.i24news.co.il/news/international/usa-canada/nyc-jewish-councilman-attacked-brooklyn-video",
    "time": "Tue, 08 Dec 2026 17:41:33 GMT",
    "ts": 1796751693.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1396719",
@@ -300,8 +280,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396719",
    "time": "Tue, 08 Dec 2026 17:40:35 GMT",
    "ts": 1796751635.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rkcnxasexx",
@@ -310,8 +289,7 @@
    "url": "https://www.ynet.co.il/news/article/rkcnxasexx",
    "time": "Tue, 08 Dec 2026 19:39:27 +0200",
    "ts": 1796751567.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018279-היערכות-למצב-חירום-מדא-בקריאה-דחופה",
@@ -320,8 +298,7 @@
    "url": "https://www.srugim.co.il/101018279-היערכות-למצב-חירום-מדא-בקריאה-דחופה",
    "time": "Tue, 08 Dec 2026 17:37:34 GMT",
    "ts": 1796751454.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383965172",
@@ -330,8 +307,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965172",
    "time": "Tue, 08 Dec 2026 17:36:51 GMT",
    "ts": 1796751411.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rkxgq3reql",
@@ -340,8 +316,7 @@
    "url": "https://www.ynet.co.il/news/article/rkxgq3reql",
    "time": "Tue, 08 Dec 2026 19:35:19 +0200",
    "ts": 1796751319.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1396715",
@@ -350,8 +325,7 @@
    "url": "https://www.maariv.co.il/news/weather/article-1396715",
    "time": "Tue, 08 Dec 2026 17:32:27 GMT",
    "ts": 1796751147.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018277-איזנקוט-על-מתווה-הגיוס-יש-פה-אירוע-מורכב",
@@ -360,8 +334,7 @@
    "url": "https://www.srugim.co.il/101018277-איזנקוט-על-מתווה-הגיוס-יש-פה-אירוע-מורכב",
    "time": "Tue, 08 Dec 2026 17:31:37 GMT",
    "ts": 1796751097.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hyqd63rgmg",
@@ -370,8 +343,7 @@
    "url": "https://www.ynet.co.il/news/article/hyqd63rgmg",
    "time": "Tue, 08 Dec 2026 19:31:11 +0200",
    "ts": 1796751071.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1396714",
@@ -380,8 +352,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396714",
    "time": "Tue, 08 Dec 2026 17:30:05 GMT",
    "ts": 1796751005.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018278-נפתלי-בנט-בתגובה-ראשונה-לסערה-הפוליטית",
@@ -390,8 +361,7 @@
    "url": "https://www.srugim.co.il/101018278-נפתלי-בנט-בתגובה-ראשונה-לסערה-הפוליטית",
    "time": "Tue, 08 Dec 2026 17:29:23 GMT",
    "ts": 1796750963.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383965170",
@@ -400,8 +370,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965170",
    "time": "Tue, 08 Dec 2026 17:28:46 GMT",
    "ts": 1796750926.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1396712",
@@ -410,8 +379,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396712",
    "time": "Tue, 08 Dec 2026 17:28:20 GMT",
    "ts": 1796750900.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396703",
@@ -420,8 +388,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1396703",
    "time": "Tue, 08 Dec 2026 17:28:04 GMT",
    "ts": 1796750884.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-bennett-attacks-eisenkot-draft-outline",
@@ -430,8 +397,7 @@
    "url": "https://www.i24news.co.il/news/news/politics/bennett-attacks-eisenkot-draft-outline",
    "time": "Tue, 08 Dec 2026 17:27:42 GMT",
    "ts": 1796750862.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-sytk63rxxx",
@@ -440,8 +406,7 @@
    "url": "https://www.ynet.co.il/news/article/sytk63rxxx",
    "time": "Tue, 08 Dec 2026 19:27:13 +0200",
    "ts": 1796750833.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018276-ועידת-הדמוקרטים-אישרה-אלה-השרים-של",
@@ -450,8 +415,7 @@
    "url": "https://www.srugim.co.il/101018276-ועידת-הדמוקרטים-אישרה-אלה-השרים-של",
    "time": "Tue, 08 Dec 2026 17:25:43 GMT",
    "ts": 1796750743.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1396695",
@@ -460,8 +424,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1396695",
    "time": "Tue, 08 Dec 2026 17:25:07 GMT",
    "ts": 1796750707.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-s1dhonhx7e",
@@ -470,8 +433,7 @@
    "url": "https://www.ynet.co.il/news/article/s1dhonhx7e",
    "time": "Tue, 08 Dec 2026 19:23:25 +0200",
    "ts": 1796750605.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965169",
@@ -480,8 +442,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965169",
    "time": "Tue, 08 Dec 2026 17:22:55 GMT",
    "ts": 1796750575.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-lebanon-president-aoun-hezbollah-case",
@@ -490,8 +451,7 @@
    "url": "https://www.i24news.co.il/news/international/middle-east/lebanon-president-aoun-hezbollah-case",
    "time": "Tue, 08 Dec 2026 17:16:14 GMT",
    "ts": 1796750174.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1396708",
@@ -500,8 +460,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1396708",
    "time": "Tue, 08 Dec 2026 17:12:45 GMT",
    "ts": 1796749965.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rjkr1nrlxe",
@@ -510,8 +469,7 @@
    "url": "https://www.ynet.co.il/news/article/rjkr1nrlxe",
    "time": "Tue, 08 Dec 2026 19:08:02 +0200",
    "ts": 1796749682.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-byuwi2seql",
@@ -520,8 +478,7 @@
    "url": "https://www.ynet.co.il/news/article/byuwi2seql",
    "time": "Tue, 08 Dec 2026 19:02:01 +0200",
    "ts": 1796749321.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018275-לקראת-החלטה-הוועדה-תתכנס-לקביעת-תאריך",
@@ -530,8 +487,7 @@
    "url": "https://www.srugim.co.il/101018275-לקראת-החלטה-הוועדה-תתכנס-לקביעת-תאריך",
    "time": "Tue, 08 Dec 2026 17:00:40 GMT",
    "ts": 1796749240.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1396702",
@@ -540,8 +496,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396702",
    "time": "Tue, 08 Dec 2026 17:00:30 GMT",
    "ts": 1796749230.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-3878895",
@@ -551,8 +506,7 @@
    "time": "Tue, 08 Dec 2026 17:00:00 GMT",
    "ts": 1796749200.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-ryui82hgqe",
@@ -561,8 +515,7 @@
    "url": "https://www.ynet.co.il/news/article/ryui82hgqe",
    "time": "Tue, 08 Dec 2026 18:58:18 +0200",
    "ts": 1796749098.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965167",
@@ -571,8 +524,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965167",
    "time": "Tue, 08 Dec 2026 16:57:47 GMT",
    "ts": 1796749067.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1396699",
@@ -581,8 +533,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1396699",
    "time": "Tue, 08 Dec 2026 16:55:15 GMT",
    "ts": 1796748915.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-r1g1rnblxg",
@@ -592,8 +543,7 @@
    "time": "Tue, 08 Dec 2026 18:54:02 +0200",
    "ts": 1796748842.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-s1ecv3bx7e",
@@ -602,8 +552,7 @@
    "url": "https://www.ynet.co.il/news/article/s1ecv3bx7e",
    "time": "Tue, 08 Dec 2026 18:51:25 +0200",
    "ts": 1796748685.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965164",
@@ -1280,7 +1229,7 @@
   },
   {
    "id": "maariv-article-1396647",
-   "title": "הדדליין חלף: טרופר ופרץ נשארו בכנסת - ואז הגיעה ההפתעה מכיוונו של ניר ברקת",
+   "title": "הדדליין חלף: טרופר התפטר מהכנסת, פרץ נשאר - ואז הגיעה ההפתעה מכיוונו של ניר ברקת",
    "text": "יומיים לפני המועד המסתמן להשבעת הממשלה בראשות גדי איזנקוט, חברי הכנסת המתלבטים אם לתמוך בהקמתה טרם הגישו את מכתבי התפטרותם מהכנסת. המשמעות היא שככל שהצבעת האמון תתקיים ביום חמישי בשעות הצהריים, חברי הכנסת המכהנים יישארו בתפקידם במועד ההצבעה, ולא ניתן יהיה להכניס במקומם חברי כנסת אחרים באמצעות התפטרותם כעת. על פי סעיף 41 לחוק יסוד: הכנסת, התפטרותו של חבר כנסת נכנסת לתוקף 48 שעות לאחר מסירת מכתב ההתפטרות ליו\"ר הכנסת. לאחר מכן נדרש חבר הכנסת שנכנס במקומו להצהיר אמונים כדי שיוכל להשתתף בהצבעות. לפיכך, כל עוד מועד השבעת הממשלה נותר ללא שינוי, האפשרות להחליף את חברי הכנסת המתנגדים באמצעות התפטרותם הולכת ונסגרת.  במוקד תשומת הלב עומדים חברי הכנסת חילי טרופר, אליסף פרץ ושירה שפירא ממפלגת ישר, שהביעו בתקופה האחרונה הסתייגויות בנוגע להרכב הממשלה המתגבשת ולתלותה במפלגות הערביות. טרופר הבהיר בעבר כי לא יצביע נגד הקמת הממשלה, בעוד פרץ הביע התנגדות להקמת ממשלה הנשענת על תמיכתן או הימנעותן של הסיעות הערביות. אמש דווח כי טרופר צפוי להגיש הבוקר את מכתב התפטרותו מהכנסת, אולם נכון לשעות אחר הצהריים, טרם עשה זאת. עוד דווח כי פרץ צפוי להצביע נגד הקמת הממשלה, למרות הפגישה שקיים עם איזנקוט. באשר לשפירא, בוואלה דווח כי גורמים בכירים בישר מעריכים שתתמוך בהקמת הממשלה ואף תקבל תפקיד במסגרת חלוקת התפקידים המתגבשת. מטעמה של שפירא הכחישו כי הושג סיכום בנוגע לקבלת תפקיד. במקביל, בגוש השינוי קיוו כי שר הכלכלה ניר ברקת יישאר בארצות הברית ולא ישתתף בהצבעת האמון, ובכך יפחת מספר המתנגדים להקמת הממשלה באצבע אחת. אלא שברקת כבר שב לישראל.  בישראל ביתנו מעריכים: שרעבי יצביע בעד ל\"מעריב\" נודע כי ההערכה בישראל ביתנו היא שלאחר חתימת ההסכם הקואליציוני עם יהדות התורה, כלל חברי הסיעה, לרבות ח\"כ שרון שרעבי, יצביעו בעד הקמת הממשלה בראשות איזנקוט. זאת, לאחר שבימים האחרונים עמדתו של שרעבי הייתה אחת מסוגיות המחלוקת בגוש השינוי. גם ביהדות התורה מסתמנת התקדמות לקראת חתימת ההסכם הקואליציוני. לאחר שאתמול דווח על התנגדותם של חברי הכנסת מאיר פרוש ואליקים שטארק למתווה הגיוס, ההערכה במפלגה היא כי השניים יצביעו בעד הקמת הממשלה, יחד עם יתר חברי הסיעה. בגוש השינוי מעריכים כי חברי הכנסת של רע\"ם יצביעו בעד הקמת הממשלה, ואילו חברי הרשימה המשותפת יימנעו. בהצבעת האמון הנדרשת לכינון הממשלה אין חובה להשיג רוב של 61 חברי כנסת, אלא רוב מקרב המצביעים בעד ונגד, כאשר הנמנעים אינם נכללים במניין הקולות.  הלחצים על אליסף פרץ חברת הכנסת אורית פרקש הכהן (ישר) התייחסה הבוקר בריאיון לחדשות 12 ללחצים המופעלים על חברי הכנסת המתלבטים בסיעתה, וחשפה כי בעל הדירה של אליסף פרץ הודיע לו שהוא שוקל שלא להאריך את חוזה השכירות שלו. \"החברה הישראלית הידרדרה לשפל חדש של שנאה בין סוגי האוכלוסייה שלא היה כמותו\", אמרה פרקש הכהן. \"אנשים אצלנו עוברים הטרדות קיצוניות, בעל הדירה של אליסף פרץ הודיע לו שהוא שוקל לא להאריך לו ולמשפחתו את השכירות\". פרץ, בנה של האם השכולה מרים פרץ, נתון בימים האחרונים ללחצים מתוך מפלגתו ומחוצה לה. לאחר הכרזתו של איזנקוט כי עלה בידו להרכיב ממשלה, הביע פרץ התנגדות להקמת ממשלה הנשענת על המפלגות הערביות, וזאת על אף ההבנות בישר שלפיהן חברי הכנסת שאינם יכולים לתמוך בהקמת הממשלה יתפטרו ויפנו את מקומם לבאים אחריהם ברשימה.  בישיבת המפלגה ביום ראשון הציג פרץ חלופה משלו: \"הציבור לא יסלח לנו שהקמנו ממשלה בקולותיהם של אלו שלא מכירים בחמאס ארגון טרור. זה יהיה אסון למדינת ישראל. גדי הוא האדם הראוי ביותר להוביל את הממשלה, אבל צריך להשביע ממשלה כשגדי הוא ראש ממשלה ולצאת מיד לבחירות\". טרופר, מצידו, הבהיר במהלך ישיבת הסיעה: \"אם למישהו לא מתאים המהלך הזה, הוא צריך להחזיר את המנדט ולהתפטר\". ההתלבטות של חברי הכנסת בישר אינה נוגעת רק להסתמכות על המפלגות הערביות, אלא גם למתווה הגיוס המתגבש עם יהדות התורה. חלק מחברי הכנסת בסיעה שנחשפו לפרטי המתווה טענו כי מדובר ב\"כניעה מלאה ליהדות התורה\" וכי ההסדר יפגע במשרתים. במהלך ישיבת הסיעה הציב איזנקוט בפני חברי הכנסת שאינם מרוצים מההסכם שתי אפשרויות: להתפטר או להצביע בעדו. יואב הורוביץ, ממקימי מפלגת ישר ומבכירי צוות המשא ומתן של איזנקוט, פנה במהלך הישיבה ישירות לפרץ: \"כל יום שראש הממשלה בתפקיד, זאת סכנה. אני יודע שיש פה מתנדנדים, ואני מסתכל עליך, אליסף פרץ. ואני אומר לך שראש הממשלה לא רוצה אחדות\".",
    "url": "https://www.maariv.co.il/news/politics/article-1396647",
    "time": "Tue, 08 Dec 2026 14:22:11 GMT",
@@ -13713,15 +13662,6 @@
    "time": "Sun, 06 Dec 2026 10:18:35 GMT",
    "ts": 1796552315.0,
    "src": "maariv"
-  },
-  {
-   "id": "walla-383964742",
-   "title": "דייווח: מכלית פגעה במוקש ימי ממזרח למצר הורמוז",
-   "text": "צבא איראן הודיע היום (ראשון) כי מכלית פגעה במוקש ימי ממזרח למצר הורמוז - כך דווח בסוכנות הידיעות האיראנית ISNA.",
-   "url": "https://www.walla.co.il/news/breaking-news/383964742",
-   "time": "Sun, 06 Dec 2026 10:17:30 GMT",
-   "ts": 1796552250.0,
-   "src": "walla"
   }
  ]
 }
