@@ -1,14 +1,40 @@
 {
  "items": [
   {
+   "id": "i24-nyc-jewish-councilman-attacked-brooklyn-video",
+   "title": "תיעוד מניו יורק: חבר מועצת העיר היהודי הותקף ברחוב - וניצל בידי עובר אורח חרדי",
+   "text": "לינקולן רסטלר סיפר כי התוקף רץ לעברו והכה אותו בגבו: \"המשקפיים שלי עפו והקפה נשפך לכל עבר\" • רכז בארגון \"חברים\" שחלף במקום הבחין במתרחש והפריד ביניהם, והמשטרה מחפשת אחר החשוד שנמלט",
+   "url": "https://www.i24news.co.il/news/international/usa-canada/nyc-jewish-councilman-attacked-brooklyn-video",
+   "time": "Tue, 08 Dec 2026 17:41:33 GMT",
+   "ts": 1796751693.0,
+   "src": "i24"
+  },
+  {
+   "id": "maariv-article-1396719",
+   "title": "רוכב קורקינט בן 15 במצב בינוני לאחר שנפגע מרכב באשדוד",
+   "text": "דיווח התקבל במוקד 101 של מד\"א על רוכב קורקינט שנפגע מרכב בשדרות מנחם בגין באשדוד. צוותי מד\"א העניקו טיפול רפואי ופינו לבי\"ח אסותא באשדוד נער בן 15 במצב בינוני, עם חבלת ראש.",
+   "url": "https://www.maariv.co.il/breaking-news/article-1396719",
+   "time": "Tue, 08 Dec 2026 17:40:35 GMT",
+   "ts": 1796751635.0,
+   "src": "maariv"
+  },
+  {
+   "id": "ynet-rkcnxasexx",
+   "title": "איזנקוט ייפגש עם מרים פרץ, כדי שתשפיע על בנה לתמוך בממשלה",
+   "text": "יו\"ר ישר גדי איזנקוט ייפגש הערב (שלישי) עם מרים פרץ, אימו של ח\"כ אליסף פרץ - ובמקרה שבנה יסרב לתמוך בהקמת הממשלה החדשה הוא יבקש שבנה יתפטר מהכנסת.",
+   "url": "https://www.ynet.co.il/news/article/rkcnxasexx",
+   "time": "Tue, 08 Dec 2026 19:39:27 +0200",
+   "ts": 1796751567.0,
+   "src": "ynet"
+  },
+  {
    "id": "srugim-101018279-היערכות-למצב-חירום-מדא-בקריאה-דחופה",
    "title": "היערכות למצב חירום: מד\"א בקריאה דחופה לציבור",
    "text": "בעקבות תחלואת החורף ומזג האוויר הסוער נרשמה ירידה חדה בתרומות הדם. שירותי הדם קוראים לציבור להגיע ולהציל חיים",
    "url": "https://www.srugim.co.il/101018279-היערכות-למצב-חירום-מדא-בקריאה-דחופה",
    "time": "Tue, 08 Dec 2026 17:37:34 GMT",
    "ts": 1796751454.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383965172",
@@ -17,8 +43,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965172",
    "time": "Tue, 08 Dec 2026 17:36:51 GMT",
    "ts": 1796751411.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rkxgq3reql",
@@ -27,8 +52,7 @@
    "url": "https://www.ynet.co.il/news/article/rkxgq3reql",
    "time": "Tue, 08 Dec 2026 19:35:19 +0200",
    "ts": 1796751319.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1396715",
@@ -37,8 +61,7 @@
    "url": "https://www.maariv.co.il/news/weather/article-1396715",
    "time": "Tue, 08 Dec 2026 17:32:27 GMT",
    "ts": 1796751147.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018277-איזנקוט-על-מתווה-הגיוס-יש-פה-אירוע-מורכב",
@@ -47,8 +70,7 @@
    "url": "https://www.srugim.co.il/101018277-איזנקוט-על-מתווה-הגיוס-יש-פה-אירוע-מורכב",
    "time": "Tue, 08 Dec 2026 17:31:37 GMT",
    "ts": 1796751097.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hyqd63rgmg",
@@ -57,8 +79,7 @@
    "url": "https://www.ynet.co.il/news/article/hyqd63rgmg",
    "time": "Tue, 08 Dec 2026 19:31:11 +0200",
    "ts": 1796751071.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1396714",
@@ -67,8 +88,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396714",
    "time": "Tue, 08 Dec 2026 17:30:05 GMT",
    "ts": 1796751005.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018278-נפתלי-בנט-בתגובה-ראשונה-לסערה-הפוליטית",
@@ -77,8 +97,7 @@
    "url": "https://www.srugim.co.il/101018278-נפתלי-בנט-בתגובה-ראשונה-לסערה-הפוליטית",
    "time": "Tue, 08 Dec 2026 17:29:23 GMT",
    "ts": 1796750963.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383965170",
@@ -87,8 +106,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965170",
    "time": "Tue, 08 Dec 2026 17:28:46 GMT",
    "ts": 1796750926.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1396712",
@@ -97,8 +115,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396712",
    "time": "Tue, 08 Dec 2026 17:28:20 GMT",
    "ts": 1796750900.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396703",
@@ -107,8 +124,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1396703",
    "time": "Tue, 08 Dec 2026 17:28:04 GMT",
    "ts": 1796750884.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-bennett-attacks-eisenkot-draft-outline",
@@ -117,8 +133,7 @@
    "url": "https://www.i24news.co.il/news/news/politics/bennett-attacks-eisenkot-draft-outline",
    "time": "Tue, 08 Dec 2026 17:27:42 GMT",
    "ts": 1796750862.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-sytk63rxxx",
@@ -127,8 +142,7 @@
    "url": "https://www.ynet.co.il/news/article/sytk63rxxx",
    "time": "Tue, 08 Dec 2026 19:27:13 +0200",
    "ts": 1796750833.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018276-ועידת-הדמוקרטים-אישרה-אלה-השרים-של",
@@ -137,8 +151,7 @@
    "url": "https://www.srugim.co.il/101018276-ועידת-הדמוקרטים-אישרה-אלה-השרים-של",
    "time": "Tue, 08 Dec 2026 17:25:43 GMT",
    "ts": 1796750743.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1396695",
@@ -147,8 +160,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1396695",
    "time": "Tue, 08 Dec 2026 17:25:07 GMT",
    "ts": 1796750707.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-s1dhonhx7e",
@@ -157,8 +169,7 @@
    "url": "https://www.ynet.co.il/news/article/s1dhonhx7e",
    "time": "Tue, 08 Dec 2026 19:23:25 +0200",
    "ts": 1796750605.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965169",
@@ -167,8 +178,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965169",
    "time": "Tue, 08 Dec 2026 17:22:55 GMT",
    "ts": 1796750575.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-lebanon-president-aoun-hezbollah-case",
@@ -177,8 +187,7 @@
    "url": "https://www.i24news.co.il/news/international/middle-east/lebanon-president-aoun-hezbollah-case",
    "time": "Tue, 08 Dec 2026 17:16:14 GMT",
    "ts": 1796750174.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1396708",
@@ -187,8 +196,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1396708",
    "time": "Tue, 08 Dec 2026 17:12:45 GMT",
    "ts": 1796749965.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rjkr1nrlxe",
@@ -197,8 +205,7 @@
    "url": "https://www.ynet.co.il/news/article/rjkr1nrlxe",
    "time": "Tue, 08 Dec 2026 19:08:02 +0200",
    "ts": 1796749682.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-byuwi2seql",
@@ -207,8 +214,7 @@
    "url": "https://www.ynet.co.il/news/article/byuwi2seql",
    "time": "Tue, 08 Dec 2026 19:02:01 +0200",
    "ts": 1796749321.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018275-לקראת-החלטה-הוועדה-תתכנס-לקביעת-תאריך",
@@ -217,8 +223,7 @@
    "url": "https://www.srugim.co.il/101018275-לקראת-החלטה-הוועדה-תתכנס-לקביעת-תאריך",
    "time": "Tue, 08 Dec 2026 17:00:40 GMT",
    "ts": 1796749240.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1396702",
@@ -227,8 +232,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396702",
    "time": "Tue, 08 Dec 2026 17:00:30 GMT",
    "ts": 1796749230.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-3878895",
@@ -238,8 +242,7 @@
    "time": "Tue, 08 Dec 2026 17:00:00 GMT",
    "ts": 1796749200.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-ryui82hgqe",
@@ -248,8 +251,7 @@
    "url": "https://www.ynet.co.il/news/article/ryui82hgqe",
    "time": "Tue, 08 Dec 2026 18:58:18 +0200",
    "ts": 1796749098.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965167",
@@ -258,8 +260,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965167",
    "time": "Tue, 08 Dec 2026 16:57:47 GMT",
    "ts": 1796749067.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1396699",
@@ -268,8 +269,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1396699",
    "time": "Tue, 08 Dec 2026 16:55:15 GMT",
    "ts": 1796748915.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-r1g1rnblxg",
@@ -279,8 +279,7 @@
    "time": "Tue, 08 Dec 2026 18:54:02 +0200",
    "ts": 1796748842.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-s1ecv3bx7e",
@@ -289,8 +288,7 @@
    "url": "https://www.ynet.co.il/news/article/s1ecv3bx7e",
    "time": "Tue, 08 Dec 2026 18:51:25 +0200",
    "ts": 1796748685.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965164",
@@ -299,8 +297,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965164",
    "time": "Tue, 08 Dec 2026 16:50:38 GMT",
    "ts": 1796748638.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1396697",
@@ -309,8 +306,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1396697",
    "time": "Tue, 08 Dec 2026 16:47:01 GMT",
    "ts": 1796748421.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bko7issgqe",
@@ -319,8 +315,7 @@
    "url": "https://www.ynet.co.il/news/article/bko7issgqe",
    "time": "Tue, 08 Dec 2026 18:45:29 +0200",
    "ts": 1796748329.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjthe3rlql",
@@ -329,8 +324,7 @@
    "url": "https://www.ynet.co.il/news/article/bjthe3rlql",
    "time": "Tue, 08 Dec 2026 18:44:03 +0200",
    "ts": 1796748243.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965163",
@@ -340,8 +334,7 @@
    "time": "Tue, 08 Dec 2026 16:41:11 GMT",
    "ts": 1796748071.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "walla-383965162",
@@ -350,8 +343,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965162",
    "time": "Tue, 08 Dec 2026 16:36:09 GMT",
    "ts": 1796747769.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hjoy12hlxe",
@@ -360,8 +352,7 @@
    "url": "https://www.ynet.co.il/news/article/hjoy12hlxe",
    "time": "Tue, 08 Dec 2026 18:34:53 +0200",
    "ts": 1796747693.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965161",
@@ -370,8 +361,7 @@
    "url": "https://www.walla.co.il/news/israel/383965161",
    "time": "Tue, 08 Dec 2026 16:33:30 GMT",
    "ts": 1796747610.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1396692",
@@ -380,8 +370,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396692",
    "time": "Tue, 08 Dec 2026 16:30:06 GMT",
    "ts": 1796747406.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hjn1g2rexe",
@@ -390,8 +379,7 @@
    "url": "https://www.ynet.co.il/news/article/hjn1g2rexe",
    "time": "Tue, 08 Dec 2026 18:29:36 +0200",
    "ts": 1796747376.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018274-שוחט-ישראלי-אותר-ללא-רוח-חיים-בארגנטינה",
@@ -400,8 +388,7 @@
    "url": "https://www.srugim.co.il/101018274-שוחט-ישראלי-אותר-ללא-רוח-חיים-בארגנטינה",
    "time": "Tue, 08 Dec 2026 16:27:44 GMT",
    "ts": 1796747264.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hkpfcihgmx",
@@ -411,8 +398,7 @@
    "time": "Tue, 08 Dec 2026 18:26:21 +0200",
    "ts": 1796747181.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383965159",
@@ -421,8 +407,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965159",
    "time": "Tue, 08 Dec 2026 16:25:13 GMT",
    "ts": 1796747113.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hyvy3ibxqg",
@@ -431,8 +416,7 @@
    "url": "https://www.ynet.co.il/news/article/hyvy3ibxqg",
    "time": "Tue, 08 Dec 2026 18:24:34 +0200",
    "ts": 1796747074.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hkoc11sblxg",
@@ -441,8 +425,7 @@
    "url": "https://www.ynet.co.il/news/article/hkoc11sblxg",
    "time": "Tue, 08 Dec 2026 18:23:51 +0200",
    "ts": 1796747031.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018273-בגץ-בהחלטה-לטובת-ארגון-השמאל-נגד",
@@ -451,8 +434,7 @@
    "url": "https://www.srugim.co.il/101018273-בגץ-בהחלטה-לטובת-ארגון-השמאל-נגד",
    "time": "Tue, 08 Dec 2026 16:17:02 GMT",
    "ts": 1796746622.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-b1satqsgqx",
@@ -461,8 +443,7 @@
    "url": "https://www.ynet.co.il/news/article/b1satqsgqx",
    "time": "Tue, 08 Dec 2026 18:10:25 +0200",
    "ts": 1796746225.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965157",
@@ -471,8 +452,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965157",
    "time": "Tue, 08 Dec 2026 16:07:59 GMT",
    "ts": 1796746079.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hyaiwohgqe",
@@ -481,8 +461,7 @@
    "url": "https://www.ynet.co.il/news/article/hyaiwohgqe",
    "time": "Tue, 08 Dec 2026 18:04:29 +0200",
    "ts": 1796745869.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965156",
@@ -491,8 +470,7 @@
    "url": "https://www.walla.co.il/news/israel/383965156",
    "time": "Tue, 08 Dec 2026 16:03:51 GMT",
    "ts": 1796745831.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1396682",
@@ -501,8 +479,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1396682",
    "time": "Tue, 08 Dec 2026 16:01:31 GMT",
    "ts": 1796745691.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-pilotless-planes-ai-revolution",
@@ -511,8 +488,7 @@
    "url": "https://www.i24news.co.il/news/science-and-technology/pilotless-planes-ai-revolution",
    "time": "Tue, 08 Dec 2026 15:59:51 GMT",
    "ts": 1796745591.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101018272-לא-נגמר-גשם-הצפות-שלג-ושטפונות-תחזית-מזג",
@@ -521,8 +497,7 @@
    "url": "https://www.srugim.co.il/101018272-לא-נגמר-גשם-הצפות-שלג-ושטפונות-תחזית-מזג",
    "time": "Tue, 08 Dec 2026 15:58:30 GMT",
    "ts": 1796745510.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-3878870",
@@ -532,8 +507,7 @@
    "time": "Tue, 08 Dec 2026 15:54:00 GMT",
    "ts": 1796745240.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101018271-צעקות-בכותל-כהנא-התקבל-בקריאות-בוז",
@@ -542,8 +516,7 @@
    "url": "https://www.srugim.co.il/101018271-צעקות-בכותל-כהנא-התקבל-בקריאות-בוז",
    "time": "Tue, 08 Dec 2026 15:53:49 GMT",
    "ts": 1796745229.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-skdmqssg7g",
@@ -552,8 +525,7 @@
    "url": "https://www.ynet.co.il/news/article/skdmqssg7g",
    "time": "Tue, 08 Dec 2026 17:51:53 +0200",
    "ts": 1796745113.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965154",
@@ -562,8 +534,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965154",
    "time": "Tue, 08 Dec 2026 15:48:11 GMT",
    "ts": 1796744891.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-3878883",
@@ -573,8 +544,7 @@
    "time": "Tue, 08 Dec 2026 15:46:00 GMT",
    "ts": 1796744760.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "i24-amsterdam-maccabi-fans-attack-sentencing",
@@ -583,8 +553,7 @@
    "url": "https://www.i24news.co.il/news/international/amsterdam-maccabi-fans-attack-sentencing",
    "time": "Tue, 08 Dec 2026 15:45:55 GMT",
    "ts": 1796744755.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-marko-rakonjac-questioned-indecent-act-masseur",
@@ -593,8 +562,7 @@
    "url": "https://www.i24news.co.il/news/news/criminal/marko-rakonjac-questioned-indecent-act-masseur",
    "time": "Tue, 08 Dec 2026 15:40:25 GMT",
    "ts": 1796744425.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1396674",
@@ -603,8 +571,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396674",
    "time": "Tue, 08 Dec 2026 15:39:03 GMT",
    "ts": 1796744343.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rjtnryrlme",
@@ -781,7 +748,7 @@
   },
   {
    "id": "maariv-article-1396662",
-   "title": "רק ראשיהם נותרו מעל הבוץ: מבצע החילוץ יוצא הדופן",
+   "title": "תשעה ענקים נלכדו בביצה טובענית - כך הם ניצלו",
    "text": "מבצע חילוץ יוצא דופן נערך אתמול (שני) במערב פולין, לאחר שעדר של תשעה ביזונים אירופיים נלכד בביצה טובענית ביער סמוך לעיירה מירוסלביץ'. בתיעוד מהזירה נראו ראשיהם העצומים של בעלי החיים מבצבצים מעל פני הבוץ, כשגופם שקוע והם אינם מסוגלים להיחלץ בכוחות עצמם. על פי דיווחים בסוכנות הידיעות AP וב\"גרדיאן\", עובר אורח הבחין בבעלי החיים במצוקה והזעיק את אנשי ארגון שמירת הטבע המקומי ZTP. למקום הגיעו צוותי הארגון, כבאים, שוטרים ועובדי שירותי היערנות המקומיים.  משקלם העצום של הביזונים הפך את החילוץ לאתגר מורכב במיוחד. הביזון האירופי נחשב לחיית הבר היבשתית הכבדה ביותר באירופה, כאשר משקלם של הזכרים מגיע בדרך כלל ל-800 עד 900 קילוגרם, ומשקלן של הנקבות נע בין 400 ל-600 קילוגרם. המחלצים השתמשו בחבלים ובכננות כדי למשוך את בעלי החיים אל מחוץ לביצה, בזה אחר זה. לאחר כשלוש שעות של מאמצים הצליחו לחלץ את כל תשעת הביזונים. מילוש קובלבסקי, המתעד את פעילותו של ארגון שמירת הטבע, סיפר לסוכנות הידיעות AP כי ככל שבעלי החיים ניסו להשתחרר מהבוץ, כך הם שקעו עמוק יותר. לדבריו, לא היה ברור כמה זמן נוסף היו מסוגלים לשרוד בתנאים הללו. אחת מאוכלוסיות הביזונים הגדולות בעולם אחת התמונות שתועדו במהלך המבצע הפכה לוויראלית בפולין בתוך שעות. בתמונה נראה יאצק ויינקובסקי, איש ארגון שמירת הטבע, מושיט את ידו לעבר אחד הביזונים המכוסים בבוץ ומביט ישירות בעיניו. בפולין נמצאת כיום אחת מאוכלוסיות הביזונים האירופיים הגדולות בעולם, המונה יותר מ-3,000 פרטים. אוכלוסיית הבר במדינה נכחדה בתחילת המאה ה-20, אך שוקמה בעשורים שלאחר מכן הודות למאמציהם של אנשי שמירת הטבע.",
    "url": "https://www.maariv.co.il/news/viral/article-1396662",
    "time": "Tue, 08 Dec 2026 15:09:50 GMT",
@@ -13697,33 +13664,6 @@
    "ts": 1796548843.0,
    "src": "walla",
    "cat": "תרבות"
-  },
-  {
-   "id": "maariv-article-1395774",
-   "title": "יו\"ר \"המילואימניקים\" תוקף: \"איאבק בממשלה שמעודדת השתמטות\"",
-   "text": "לאור העובדה שלא עבר את אחוז החסימה, שוחח הבוקר (ראשון) יו\"ר מפלגת 'המילואימניקים' יועז הנדל עם ברק סרי ואלי אוחנה בתוכנית הרדיו שלהם ב-103fm על המצב הפוליטי והנושאים החשובים שמתמוססים בשיח הפוליטי. ״אני מדבר לא מעט על הגיוס וזה שמדינת ישראל תתפרק אם נהיה מבוססים על אוטונומיות ערביות חסרות חוק וסדר בנגב ובגליל ושטייטלים חרדים, אז זו ההזדמנות האחרונה שלנו לתקן\", התריע הנדל. \"הממשלה שהייתה הביאה חוק גרוע שעודד השתמטות, והממשלה הבאה הולכת להביא חוק עוד יותר גרוע. וזה גוש השינוי, שזה היה הדגל המרכזי שלו על שלטי החוצות. בעיניי זו קטסטרופה\". הוא הבטיח כי גם אם לא הצליח להיבחר לכנסת, הוא ימשיך במאבקו: \"אני אומר שממשלה שמעודדת השתמטות - אני איאבק בה ולא אכפת לי מי עומד בראשה\".  (function(){const e=document.querySelector('iframe[src*=\"103\"]');let t=!1;const n={title:document.title,url:window.location.href,referrer:document.referrer};e&&!t&&\"postMessage\"in window&&(e.onload=function(){e.contentWindow.postMessage(n,\"https://103embed.maariv.co.il\"),t=!0})})();  \"אתה לא חושד בי שאני מאוהבי נתניהו, אבל החבר'ה של מפלגת 'ביחד' ישבו תחת השלט של ברית המשרתים. 70% מהציוצים של גדי איזנקוט בחודש האחרון של הבחירות, היו על המשתמטים והמשרתים. הוא אמר שאם הוא יגיע לדילמה הוא יעדיף בחירות מאשר לוותר על הגיוס\", הוסיף. \"כולם מחאו לי כפיים, פתאום מקללים אותי ואומרים לי שאני ביביסט כי אני מדבר על ברית המשרתים\". ובכל זאת, הנדל בחוץ. האם הקריאה לאותה ברית משרתים משקפת בכלל את רצון העם? \"הטיעון הוא שהישראלים לא בחרו בזה, ולראייה אנחנו קיבלנו רק 155 אלף קולות ולא עברנו את אחוז החסימה. יש גם 100 אלף קולות לוינטר, והיו עוד עשרות או מאות אלפים שהצביעו לגוש השינוי בגלל ההתחייבות הזאת\", טען בתוקף. \"אין לי טעם לעמוד עכשיו ולהגיד שצדקתי\" \"אמרתי שאם יצביעו לגושים יתקעו אותנו. אל תעשו את זה, אבל אין לי טעם לעמוד עכשיו ולהגיד שצדקתי\", הוסיף השר לשעבר. \"אומר שממשלה כזאת, שנולדה בחטא, לא תחזיק מעמד\". הוא סבור כי גוש השינוי חשב שיהיה גדול יותר לפני הבחירות. \"פער הציפיות שהיה לפני הבחירות היה שקר, זה לא היה יציב אז. להגיד שממשלה כזאת יודעת להחזיק מעמד? תקנות איו\"ש, תקנות לשעת חירום - אין סיכוי בעולם שהמפלגות הערביות יתנו גיבוי, זה לא יקרה\". זו אולי הסיבה מדוע הנדל נערך למערכת הבחירות הבאה כבר עכשיו. \"זה לא עליי, זאת מדינת ישראל שתקועה - אנחנו מפרקים אותה על הגושים האלה\", אמר. \"מעל 400 אלף מצביעים חדשים: המסר אליהם הוא שכולנו שקרנים ושמדינת ישראל לא חשובה. חשוב רק הכיסא, וזה מסר נוראי\".",
-   "url": "https://www.maariv.co.il/news/politics/article-1395774",
-   "time": "Sun, 06 Dec 2026 09:19:58 GMT",
-   "ts": 1796548798.0,
-   "src": "maariv"
-  },
-  {
-   "id": "maariv-article-1395775",
-   "title": "פרטנר נותנת עיניים ל-AI: בר תסייע ללקוחות גם בווידאו",
-   "text": "לראשונה בשירות לקוחות של חברה ישראלית, קבוצת התקשורת פרטנר משיקה, בשיתוף חברת Wonderful, שיחות וידאו עם בר, סוכנת הבינה המלאכותית שלה. הסוכנת תוכל לראות דרך מצלמת הטלפון של הלקוח את הציוד, לאבחן את הבעיה ולהנחות אותו בזמן אמת כיצד לפתור אותה. עד היום, כשלקוח התקשר לבר, סוכנת התמיכה הקולית לשירותי הטלוויזיה והאינטרנט של פרטנר, היא הייתה צריכה לשאול אותו איזו נורית דולקת בממיר ולאן מחובר הכבל, והלקוח נדרש לתאר לה במילים מה הוא רואה. מהיום, בר מאפשרת ללקוח לפתוח את מצלמת הטלפון כך שתוכל לראות בעצמה את הציוד. לפי נתוני פרטנר, ב־25% משיחות התמיכה הטכנית, נדרש בירור נוסף כדי להגיע לאבחון חד־משמעי של הבעיה. כשלקוח בוחר להפעיל את המצלמה, הוא יכול לדוגמה להראות לבר את חיבורי הנתב כדי שתכוון אותו לחיבור שכדאי לבדוק, או להראות לה את השלט שבידו כדי שתסביר לו על איזה כפתור ללחוץ. כבר ב־2019 אפשרה פרטנר ללקוחות האינטרנט והטלוויזיה לבצע שיחת וידאו עם נציגי התמיכה האנושיים תוך כדי שיחת טלפון. כעת היא מרחיבה את האפשרות הזאת גם לסוכנת AI. כחלק מאסטרטגיית השירות של פרטנר, החברה משלבת חדשנות טכנולוגית עם שירות אנושי, במטרה להעניק ללקוחות מענה מהיר, זמין ואפקטיבי יותר. במאי השיקה פרטנר נבחרת סוכנות AI שמונה כיום ארבע סוכנות: בר מעניקה תמיכה טכנית בטלוויזיה ובאינטרנט, רומי מסייעת בענייני סלולר בחו״ל, שי מטפלת בפניות שירות לקוחות ובבירורי חשבון ודור מעניקה תמיכה טכנית בסלולר. נבחרת הסוכנות פעילה 24/7 ללא זמן המתנה ללקוח, ומאפשרת לנציגי השירות להתמקד בפניות המצריכות מענה וליווי אנושי. כעת, פרטנר כבר נערכת לצעד הבא: סוכן שמבקר סוכן. החברה בשלבי פיתוח של סוכן בינה מלאכותית שיבחן את השיחות של סוכנות השירות ויספק להן משוב, במסגרת בקרת איכות פנימית, כדי שיוכלו ללמוד מהשיחות ולשפר את המענה ללקוחות. מאיה רדושינסקי, סמנכ״ל לקוחות פרטיים בפרטנר: ״אנחנו משנים היום את התמונה בעולם שירות הלקוחות. לקוח לא צריך לדעת איך קוראים לחיבור שמאחורי הממיר כדי שנוכל לעזור לו. מהיום הוא יוכל להגיד 'רגע, אני אראה לך'. כשבר רואה את מה שהוא רואה, היא יכולה להבין טוב יותר את הבעיה ולהנחות אותו בצורה ברורה. זו המטרה שלנו: לחסוך ללקוח מאמץ וללוות אותו עד לפתרון\".",
-   "url": "https://www.maariv.co.il/breaking-news/article-1395775",
-   "time": "Sun, 06 Dec 2026 09:19:22 GMT",
-   "ts": 1796548762.0,
-   "src": "maariv"
-  },
-  {
-   "id": "walla-383964734",
-   "title": "נשיא לבנון קרא להרגעת הרוחות לאחר ימים של מחאות תומכי חיזבאללה",
-   "text": "נשיא לבנון, ג'וזף עאון, קרא היום (ראשון) להפסיק כל פעולה שעלולה להסלים את המתיחות, לאחר ימים של מחאות מצד תומכי חיזבאללה בעקבות החלטת הממשלה להעביר לבית המשפט את תיקם של 13 חשודים בהברחת חומרי נפץ עבור ארגון הטרור הנתמך בידי איראן.",
-   "url": "https://www.walla.co.il/news/breaking-news/383964734",
-   "time": "Sun, 06 Dec 2026 09:17:48 GMT",
-   "ts": 1796548668.0,
-   "src": "walla"
   }
  ]
 }
