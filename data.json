@@ -6,10 +6,37 @@
    "text": "עיתון הניו יורק טיימס תובע מיליארדים מחברת SpaceXSI של אילון מאסק: \"השתמשה במיליוני כתבות לאימון ה-AI\"",
    "url": "https://finance.walla.co.il/item/3878846",
    "time": "Tue, 08 Dec 2026 09:41:00 GMT",
-   "ts": 1796721407.0619392,
+   "ts": 1796721733.0818675,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
+  },
+  {
+   "id": "walla-3878855",
+   "title": "קבוצת האקרים מאיימת על חברת הענק: \"80 מיליון בביטקוין או שנפרסם מידע פנימי\"",
+   "text": "קבוצת אמפרדור טוענת שהשיגה כ-360 אלף קבצים של נסטלה ודורשת 80 מיליון דולר בביטקוין או במונרו. נסטלה שכרה מומחי סייבר ופועלת כרגיל, ובדיקת דגימות מעלה שאלות על היקף הדליפה",
+   "url": "https://finance.walla.co.il/item/3878855",
+   "time": "Tue, 08 Dec 2026 12:14:00 GMT",
+   "ts": 1796721733.0818348,
+   "src": "walla",
+   "cat": "ספורט"
+  },
+  {
+   "id": "walla-383965081",
+   "title": "למרות הגשמים: מפלס הכנרת כמעט שלא עלה",
+   "text": "מפלס הכנרת עלה ביממה האחרונה בסנטימטר אחד בלבד ועומד הבוקר (שלישי) על 213.66 מטרים מתחת לפני הים, כך עולה מנתוני המדידה של רשות המים. מאז נקודת השפל שנרשמה לקראת סוף נובמבר עלה המפלס בתשעה סנטימטרים בסך הכול, ולכנרת עדיין חסרים 4.86 מטרים כדי להגיע לקו האדום העליון.",
+   "url": "https://www.walla.co.il/news/israel/383965081",
+   "time": "Tue, 08 Dec 2026 09:20:37 GMT",
+   "ts": 1796721637.0,
+   "src": "walla"
+  },
+  {
+   "id": "i24-holon-kindergarten-teacher-questioned-toddler",
+   "title": "פרסום ראשון: גננת מחולון נחקרה בחשד להתעללות בפעוט",
+   "text": "הגננת נחקרה לאחר שעל פי החשד פרקה כתף של פעוט כבן שנתיים • לטענתה האירוע קרה שלא במכוון: \"אני עובדת עם ילדים 20 שנים, זו פעם ראשונה שאני במשטרה\" • נאסר עליה לעבוד עם ילדים במשך 10 ימים",
+   "url": "https://www.i24news.co.il/news/news/criminal/holon-kindergarten-teacher-questioned-toddler",
+   "time": "Tue, 08 Dec 2026 09:18:35 GMT",
+   "ts": 1796721515.0,
+   "src": "i24"
   },
   {
    "id": "srugim-101018205-אייל-ברקוביץ-מודה-הם-צרה-גדולה-יותר",
@@ -18,8 +45,7 @@
    "url": "https://www.srugim.co.il/101018205-אייל-ברקוביץ-מודה-הם-צרה-גדולה-יותר",
    "time": "Tue, 08 Dec 2026 09:15:08 GMT",
    "ts": 1796721308.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101017706-סוכר-יקר-ובשר-בפנים-כך-נולדה-הסופגנייה",
@@ -28,8 +54,7 @@
    "url": "https://www.srugim.co.il/101017706-סוכר-יקר-ובשר-בפנים-כך-נולדה-הסופגנייה",
    "time": "Tue, 08 Dec 2026 09:14:16 GMT",
    "ts": 1796721256.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383965077",
@@ -38,8 +63,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965077",
    "time": "Tue, 08 Dec 2026 09:12:44 GMT",
    "ts": 1796721164.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-s16gwbrxxl",
@@ -48,8 +72,7 @@
    "url": "https://www.ynet.co.il/news/article/s16gwbrxxl",
    "time": "Tue, 08 Dec 2026 11:12:22 +0200",
    "ts": 1796721142.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-skcq11erexe",
@@ -58,8 +81,7 @@
    "url": "https://www.ynet.co.il/news/article/skcq11erexe",
    "time": "Tue, 08 Dec 2026 11:08:19 +0200",
    "ts": 1796720899.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1396532",
@@ -68,8 +90,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1396532",
    "time": "Tue, 08 Dec 2026 09:07:05 GMT",
    "ts": 1796720825.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396528",
@@ -78,8 +99,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1396528",
    "time": "Tue, 08 Dec 2026 09:05:31 GMT",
    "ts": 1796720731.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b19wfsrexe",
@@ -88,8 +108,7 @@
    "url": "https://www.ynet.co.il/news/article/b19wfsrexe",
    "time": "Tue, 08 Dec 2026 11:01:46 +0200",
    "ts": 1796720506.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-3878842",
@@ -99,8 +118,7 @@
    "time": "Tue, 08 Dec 2026 09:01:00 GMT",
    "ts": 1796720460.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-bjfhrrrxql",
@@ -109,8 +127,7 @@
    "url": "https://www.ynet.co.il/news/article/bjfhrrrxql",
    "time": "Tue, 08 Dec 2026 11:00:01 +0200",
    "ts": 1796720401.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965073",
@@ -119,8 +136,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965073",
    "time": "Tue, 08 Dec 2026 08:53:29 GMT",
    "ts": 1796720009.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101018203-דוברו-לשעבר-של-יאיר-גולן-עד-שנתניהו-ימות",
@@ -129,8 +145,7 @@
    "url": "https://www.srugim.co.il/101018203-דוברו-לשעבר-של-יאיר-גולן-עד-שנתניהו-ימות",
    "time": "Tue, 08 Dec 2026 08:52:38 GMT",
    "ts": 1796719958.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-sydfxbhx7x",
@@ -139,8 +154,7 @@
    "url": "https://www.ynet.co.il/news/article/sydfxbhx7x",
    "time": "Tue, 08 Dec 2026 10:48:18 +0200",
    "ts": 1796719698.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018204-חברו-של-איזנקוט-מתיל-ספק-שואל-עצמי-האם",
@@ -149,8 +163,7 @@
    "url": "https://www.srugim.co.il/101018204-חברו-של-איזנקוט-מתיל-ספק-שואל-עצמי-האם",
    "time": "Tue, 08 Dec 2026 08:48:05 GMT",
    "ts": 1796719685.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101018202-מגיש-הפטריוטים-בערוץ-14-איים-בתביעה",
@@ -159,8 +172,7 @@
    "url": "https://www.srugim.co.il/101018202-מגיש-הפטריוטים-בערוץ-14-איים-בתביעה",
    "time": "Tue, 08 Dec 2026 08:46:26 GMT",
    "ts": 1796719586.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rjsozsbgxl",
@@ -169,8 +181,7 @@
    "url": "https://www.ynet.co.il/news/article/rjsozsbgxl",
    "time": "Tue, 08 Dec 2026 10:44:16 +0200",
    "ts": 1796719456.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14983127",
@@ -179,8 +190,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14983127",
    "time": "Tue, 08 Dec 2026 10:42:31 +0200",
    "ts": 1796719351.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-sweet-tofu-latkes-hanukkah-recipe",
@@ -189,8 +199,7 @@
    "url": "https://www.i24news.co.il/news/food/recipes/sweet-tofu-latkes-hanukkah-recipe",
    "time": "Tue, 08 Dec 2026 08:41:03 GMT",
    "ts": 1796719263.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101018192-הלך-ונעלם-בראבא-הוא-הביבי-של-זהו-זה",
@@ -199,8 +208,7 @@
    "url": "https://www.srugim.co.il/101018192-הלך-ונעלם-בראבא-הוא-הביבי-של-זהו-זה",
    "time": "Tue, 08 Dec 2026 08:39:10 GMT",
    "ts": 1796719150.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1396520",
@@ -209,8 +217,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396520",
    "time": "Tue, 08 Dec 2026 08:38:41 GMT",
    "ts": 1796719121.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hykejssgqx",
@@ -219,8 +226,7 @@
    "url": "https://www.ynet.co.il/news/article/hykejssgqx",
    "time": "Tue, 08 Dec 2026 10:38:27 +0200",
    "ts": 1796719107.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965070",
@@ -229,8 +235,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965070",
    "time": "Tue, 08 Dec 2026 08:38:07 GMT",
    "ts": 1796719087.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101018200-רשות-המים-עדכון-משמח-על-מפלס-הכנרת",
@@ -239,8 +244,7 @@
    "url": "https://www.srugim.co.il/101018200-רשות-המים-עדכון-משמח-על-מפלס-הכנרת",
    "time": "Tue, 08 Dec 2026 08:38:04 GMT",
    "ts": 1796719084.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1396519",
@@ -249,8 +253,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396519",
    "time": "Tue, 08 Dec 2026 08:37:55 GMT",
    "ts": 1796719075.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018201-איזנקוט-תקף-את-הרב-לנדו-והתחייב-שלא-לשבת",
@@ -259,8 +262,7 @@
    "url": "https://www.srugim.co.il/101018201-איזנקוט-תקף-את-הרב-לנדו-והתחייב-שלא-לשבת",
    "time": "Tue, 08 Dec 2026 08:37:55 GMT",
    "ts": 1796719075.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-live-news-2026-12-08",
@@ -269,8 +271,7 @@
    "url": "https://www.i24news.co.il/news/real-time-news/live-news-2026-12-08",
    "time": "Tue, 08 Dec 2026 08:35:31 GMT",
    "ts": 1796718931.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-h190jshemx",
@@ -279,8 +280,7 @@
    "url": "https://www.ynet.co.il/news/article/h190jshemx",
    "time": "Tue, 08 Dec 2026 10:35:11 +0200",
    "ts": 1796718911.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1396516",
@@ -289,8 +289,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1396516",
    "time": "Tue, 08 Dec 2026 08:34:52 GMT",
    "ts": 1796718892.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396510",
@@ -299,8 +298,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1396510",
    "time": "Tue, 08 Dec 2026 08:32:12 GMT",
    "ts": 1796718732.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018199-שס-זה-הסיכוי-שנצטרף-לממשלת-איזנקוט",
@@ -309,8 +307,7 @@
    "url": "https://www.srugim.co.il/101018199-שס-זה-הסיכוי-שנצטרף-לממשלת-איזנקוט",
    "time": "Tue, 08 Dec 2026 08:31:56 GMT",
    "ts": 1796718716.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1396514",
@@ -319,8 +316,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396514",
    "time": "Tue, 08 Dec 2026 08:30:15 GMT",
    "ts": 1796718615.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396513",
@@ -329,8 +325,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396513",
    "time": "Tue, 08 Dec 2026 08:30:11 GMT",
    "ts": 1796718611.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-skm0mvseqe",
@@ -339,8 +334,7 @@
    "url": "https://www.ynet.co.il/news/article/skm0mvseqe",
    "time": "Tue, 08 Dec 2026 10:28:58 +0200",
    "ts": 1796718538.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018198-סופגנייה-מלוחה-הלהיט-החדש-והטעים-של-החג",
@@ -349,8 +343,7 @@
    "url": "https://www.srugim.co.il/101018198-סופגנייה-מלוחה-הלהיט-החדש-והטעים-של-החג",
    "time": "Tue, 08 Dec 2026 08:27:52 GMT",
    "ts": 1796718472.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383965067",
@@ -359,8 +352,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965067",
    "time": "Tue, 08 Dec 2026 08:27:38 GMT",
    "ts": 1796718458.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-skxmjvrlqe",
@@ -369,8 +361,7 @@
    "url": "https://www.ynet.co.il/news/article/skxmjvrlqe",
    "time": "Tue, 08 Dec 2026 10:27:22 +0200",
    "ts": 1796718442.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-3878839",
@@ -380,8 +371,7 @@
    "time": "Tue, 08 Dec 2026 08:26:00 GMT",
    "ts": 1796718360.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101018196-חגי-לובר-בווידוי-אישי-אוהב-אותו-אהבת-נפש",
@@ -390,8 +380,7 @@
    "url": "https://www.srugim.co.il/101018196-חגי-לובר-בווידוי-אישי-אוהב-אותו-אהבת-נפש",
    "time": "Tue, 08 Dec 2026 08:25:39 GMT",
    "ts": 1796718339.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383965066",
@@ -401,8 +390,7 @@
    "time": "Tue, 08 Dec 2026 08:24:16 GMT",
    "ts": 1796718256.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "ynet-rj9s6nblml",
@@ -411,8 +399,7 @@
    "url": "https://www.ynet.co.il/news/article/rj9s6nblml",
    "time": "Tue, 08 Dec 2026 10:23:31 +0200",
    "ts": 1796718211.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1zpk7rxqx",
@@ -421,8 +408,7 @@
    "url": "https://www.ynet.co.il/news/article/r1zpk7rxqx",
    "time": "Tue, 08 Dec 2026 10:23:17 +0200",
    "ts": 1796718197.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1396508",
@@ -431,8 +417,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396508",
    "time": "Tue, 08 Dec 2026 08:21:49 GMT",
    "ts": 1796718109.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-haifa-kindergarten-toddler-abuse-seven-suspects",
@@ -441,8 +426,7 @@
    "url": "https://www.i24news.co.il/news/news/criminal/haifa-kindergarten-toddler-abuse-seven-suspects",
    "time": "Tue, 08 Dec 2026 08:21:47 GMT",
    "ts": 1796718107.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101018197-הכתב-הפוליטי-הסיכוי-של-הימין-לחזור-אי",
@@ -451,8 +435,7 @@
    "url": "https://www.srugim.co.il/101018197-הכתב-הפוליטי-הסיכוי-של-הימין-לחזור-אי",
    "time": "Tue, 08 Dec 2026 08:20:16 GMT",
    "ts": 1796718016.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1396504",
@@ -461,8 +444,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396504",
    "time": "Tue, 08 Dec 2026 08:18:10 GMT",
    "ts": 1796717890.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383965065",
@@ -471,8 +453,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965065",
    "time": "Tue, 08 Dec 2026 08:17:53 GMT",
    "ts": 1796717873.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383965064",
@@ -481,8 +462,7 @@
    "url": "https://www.walla.co.il/sheva/israel/383965064",
    "time": "Tue, 08 Dec 2026 08:15:26 GMT",
    "ts": 1796717726.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101018195-הכוכב-הבינלאומי-חושף-הייתי-קרוב-למוות",
@@ -491,8 +471,7 @@
    "url": "https://www.srugim.co.il/101018195-הכוכב-הבינלאומי-חושף-הייתי-קרוב-למוות",
    "time": "Tue, 08 Dec 2026 08:13:02 GMT",
    "ts": 1796717582.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-3878837",
@@ -502,8 +481,7 @@
    "time": "Tue, 08 Dec 2026 08:12:00 GMT",
    "ts": 1796717520.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-r1qn9vslmx",
@@ -512,8 +490,7 @@
    "url": "https://www.ynet.co.il/news/article/r1qn9vslmx",
    "time": "Tue, 08 Dec 2026 10:11:53 +0200",
    "ts": 1796717513.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1396501",
@@ -522,8 +499,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396501",
    "time": "Tue, 08 Dec 2026 08:11:05 GMT",
    "ts": 1796717465.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018194-אלמוג-בוקר-מתמוגג-אף-אחד-לא-יעצור-אותו",
@@ -532,8 +508,7 @@
    "url": "https://www.srugim.co.il/101018194-אלמוג-בוקר-מתמוגג-אף-אחד-לא-יעצור-אותו",
    "time": "Tue, 08 Dec 2026 08:09:34 GMT",
    "ts": 1796717374.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383965063",
@@ -542,8 +517,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965063",
    "time": "Tue, 08 Dec 2026 08:08:37 GMT",
    "ts": 1796717317.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hk4wdvsgme",
@@ -552,8 +526,7 @@
    "url": "https://www.ynet.co.il/news/article/hk4wdvsgme",
    "time": "Tue, 08 Dec 2026 10:05:33 +0200",
    "ts": 1796717133.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018193-יאיר-נתניהו-מסביר-זו-הסיבה-שהשמאל-אינו",
@@ -562,8 +535,7 @@
    "url": "https://www.srugim.co.il/101018193-יאיר-נתניהו-מסביר-זו-הסיבה-שהשמאל-אינו",
    "time": "Tue, 08 Dec 2026 08:02:19 GMT",
    "ts": 1796716939.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101018191-השופטים-בהחלטה-לטובת-ראש-הממשלה-נתניהו",
@@ -572,8 +544,7 @@
    "url": "https://www.srugim.co.il/101018191-השופטים-בהחלטה-לטובת-ראש-הממשלה-נתניהו",
    "time": "Tue, 08 Dec 2026 08:01:30 GMT",
    "ts": 1796716890.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-daniel-azulay-new-album",
@@ -582,8 +553,7 @@
    "url": "https://www.i24news.co.il/music/daniel-azulay-new-album",
    "time": "Tue, 08 Dec 2026 08:00:00 GMT",
    "ts": 1796716800.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-yeled-releases-new-single-after-breakthrough",
@@ -592,8 +562,7 @@
    "url": "https://www.i24news.co.il/music/yeled-releases-new-single-after-breakthrough",
    "time": "Tue, 08 Dec 2026 08:00:00 GMT",
    "ts": 1796716800.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-h1cuh7bx7l",
@@ -603,8 +572,7 @@
    "time": "Tue, 08 Dec 2026 10:00:00 +0200",
    "ts": 1796716800.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383965059",
@@ -13687,33 +13655,6 @@
    "url": "https://www.srugim.co.il/101017926-דיווח-זו-ההצעה-של-נתניהו-לאיזנקוט",
    "time": "Sat, 05 Dec 2026 16:30:08 GMT",
    "ts": 1796488208.0,
-   "src": "srugim"
-  },
-  {
-   "id": "ynet-hkz253bexg",
-   "title": "רבני דגל התורה ייפגשו ל\"סגירות אחרונות\" במתווה של ישר",
-   "text": "רבני דגל התורה, הרב דוב לנדו והרב משה הלל הירש, ייפגשו הערב לדון במתווה שסוכם בין יהדות התורה לישר. גורמים בדגל התורה אמרו כי מדובר בפגישה ל\"סגירות אחרונות\", וכי השניים מוכנים למתווה, אם כי בוחנים אם לדרוש עוד כמה שינויים. בין השאר מעריכים ביהדות התורה שיהיה קושי במתן תשובה חיובית לכמה סעיפים במתווה, ובהם הפיקוח על הנוכחות בישיבה של מי שנרשם כ\"תורתו אומנותו\".",
-   "url": "https://www.ynet.co.il/news/article/hkz253bexg",
-   "time": "Sat, 05 Dec 2026 18:26:05 +0200",
-   "ts": 1796487965.0,
-   "src": "ynet"
-  },
-  {
-   "id": "walla-383964656",
-   "title": "מהייטק וביטחון ועד הסכמי אברהם: הג'רוזלם פוסט יקיים את הכנס הבינלאומי במיאמי",
-   "text": "כיצד יכולה ישראל לתרגם את החוסן שהפגינה בשנים האחרונות להזדמנויות כלכליות, מדיניות וטכנולוגיות, ומה יהיה מקומה בזירה הבינלאומית בשנים הבאות?\n\n שאלות אלו יעמדו במרכז הכנס הבינלאומי של קבוצת הג'רוזלם פוסט במיאמי, שיתקיים ב-11 וב-12 בינואר 2027, תחת הכותרת \"Israel: The Story of Resilience & Renewal\" (ישראל: סיפור של חוסן ותקומה).",
-   "url": "https://www.walla.co.il/news/israel/383964656",
-   "time": "Sat, 05 Dec 2026 16:24:13 GMT",
-   "ts": 1796487853.0,
-   "src": "walla"
-  },
-  {
-   "id": "srugim-101017925-יועצו-לשעבר-של-בנט-נגד-גוש-השינוי-הם",
-   "title": "יועצו לשעבר של בנט נגד גוש השינוי: \"הם אפילו לא ניסו\"",
-   "text": "ברק הרשקוביץ, לשעבר יועצו של נפתלי בנט ומצביע גוש השינוי, יוצא נגד התנהלות הגוש במשא ומתן הקואליציוני ומציג חלופה להקמת ממשלה עם החרדים והערבים",
-   "url": "https://www.srugim.co.il/101017925-יועצו-לשעבר-של-בנט-נגד-גוש-השינוי-הם",
-   "time": "Sat, 05 Dec 2026 16:23:15 GMT",
-   "ts": 1796487795.0,
    "src": "srugim"
   }
  ]
