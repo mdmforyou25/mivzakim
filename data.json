@@ -1,14 +1,22 @@
 {
  "items": [
   {
+   "id": "ynet-byuwi2seql",
+   "title": "נתניהו קורא להגיע להפגנה מחר: \"אלחם עד הסוף ואוביל אופוזיציה נמרצת\"",
+   "text": "ראש הממשלה בנימין נתניהו קרא לציבור להגיע להפגנה בנוכחותו מול הכנסת נגד ממשלה בראשות יו\"ר ישר גדי איזנקוט, ואמר כי \"זה לא מאוחר מדי לעצור את ממשלת ההונאה, ממשלת האסון הלאומי הזאת\". הוא הוסיף: \"אני לא מוותר ואלחם עד הסוף. אוביל אופוזיציה נמרצת, אבל בוא נעשה הכל כדי שלא נצטרך לעשות את זה, בוא נעשה הכל כדי לעצור את זה בזמן\".",
+   "url": "https://www.ynet.co.il/news/article/byuwi2seql",
+   "time": "Tue, 08 Dec 2026 19:02:01 +0200",
+   "ts": 1796749321.0,
+   "src": "ynet"
+  },
+  {
    "id": "srugim-101018275-לקראת-החלטה-הוועדה-תתכנס-לקביעת-תאריך",
    "title": "לקראת החלטה: הוועדה תתכנס לקביעת תאריך השבעת הממשלה",
    "text": "הוועדה המסדרת בכנסת תקיים מחר דיון לקביעת סדרי הדיון להשבעת הממשלה החדשה - במהלכו ייקבע גם האם ההשבעה תתקיים ביום חמישי או בראשון",
    "url": "https://www.srugim.co.il/101018275-לקראת-החלטה-הוועדה-תתכנס-לקביעת-תאריך",
    "time": "Tue, 08 Dec 2026 17:00:40 GMT",
    "ts": 1796749240.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1396702",
@@ -17,8 +25,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396702",
    "time": "Tue, 08 Dec 2026 17:00:30 GMT",
    "ts": 1796749230.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-3878895",
@@ -28,18 +35,25 @@
    "time": "Tue, 08 Dec 2026 17:00:00 GMT",
    "ts": 1796749200.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-ryui82hgqe",
-   "title": "נתניהו קורא להגיע להפגנה מחר: \"אני לא מוותר. אני אלחם עד הסוף\"",
+   "title": "נתניהו לא מוותר, אבל מצהיר: \"אשאר גם באופוזיציה\"",
    "text": "ראש הממשלה, בנימין נתניהו, פרסם הערב (יום ג') סרטון קצר שבו קרא לחברי כנסת מסיעת ישר ולחברי כנסת החרדים שלא לתמוך בממשלה בראשות גדי איזנקוט. במקביל, הוועדה המסדרת תתכנס מחר לקראת השבעה אפשרית של הממשלה ביום חמישי או ראשון.    \"זה לא גמור וזה לא מאוחר מדי לעצור את ממשלת ההונאה, ממשלת האסון הלאומי הזו\", אמר נתניהו. לדבריו: \"מחר בערב תתקיים פה הפגנה ב- 19:30 מול הכנסת, אני משתתף בה. אני קורא לכולכם לבוא גם כן, תבואו עם מעילים, תבואו עם מטריות. אנחנו חייבים לעשות הכל כדי לעצור את זה. ואני לא מוותר, אני לכם עד הסוף ואני רוצה להגיד לכם בכל מקרה אני נשאר. שאף אחד לא יטעה אתכם. אני לא הולך הביתה אחרי חודש, חודשיים, אני אוביל כאן אופוזיציה נמרצת, אבל בוא נעשה הכל כדי שלא נצטרך לעשות את זה. בוא נעשה הכל כדי לעצור את זה בזמן\".",
    "url": "https://www.ynet.co.il/news/article/ryui82hgqe",
    "time": "Tue, 08 Dec 2026 18:58:18 +0200",
    "ts": 1796749098.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
+  },
+  {
+   "id": "walla-383965167",
+   "title": "נתניהו: \"זה לא גמור ולא מאוחר מדי לעצור את ממשלת ההונאה והאסון\"",
+   "text": "ראש הממשלה בנימין נתניהו התייחס היום (שלישי) להתפתחויות הפוליטיות ולמאמצים להקמת הממשלה בראשות גדי איזנקוט, ואמר בסרטון: \"זה לא גמור וזה לא מאוחר מדי לעצור את ממשלת ההונאה והאסון הלאומי הזו!\". עוד הוסיף כי הוא יוביל \"אופוזיציה נמרצת\", במקרה שממשלה בראשות איזנקוט אכן תקום.",
+   "url": "https://www.walla.co.il/news/breaking-news/383965167",
+   "time": "Tue, 08 Dec 2026 16:57:47 GMT",
+   "ts": 1796749067.0,
+   "src": "walla"
   },
   {
    "id": "maariv-article-1396699",
@@ -48,8 +62,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1396699",
    "time": "Tue, 08 Dec 2026 16:55:15 GMT",
    "ts": 1796748915.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-r1g1rnblxg",
@@ -59,8 +72,7 @@
    "time": "Tue, 08 Dec 2026 18:54:02 +0200",
    "ts": 1796748842.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-s1ecv3bx7e",
@@ -69,8 +81,7 @@
    "url": "https://www.ynet.co.il/news/article/s1ecv3bx7e",
    "time": "Tue, 08 Dec 2026 18:51:25 +0200",
    "ts": 1796748685.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965164",
@@ -79,8 +90,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965164",
    "time": "Tue, 08 Dec 2026 16:50:38 GMT",
    "ts": 1796748638.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1396697",
@@ -89,8 +99,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1396697",
    "time": "Tue, 08 Dec 2026 16:47:01 GMT",
    "ts": 1796748421.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bko7issgqe",
@@ -99,8 +108,7 @@
    "url": "https://www.ynet.co.il/news/article/bko7issgqe",
    "time": "Tue, 08 Dec 2026 18:45:29 +0200",
    "ts": 1796748329.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjthe3rlql",
@@ -109,8 +117,7 @@
    "url": "https://www.ynet.co.il/news/article/bjthe3rlql",
    "time": "Tue, 08 Dec 2026 18:44:03 +0200",
    "ts": 1796748243.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965163",
@@ -120,8 +127,7 @@
    "time": "Tue, 08 Dec 2026 16:41:11 GMT",
    "ts": 1796748071.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "walla-383965162",
@@ -130,8 +136,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965162",
    "time": "Tue, 08 Dec 2026 16:36:09 GMT",
    "ts": 1796747769.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hjoy12hlxe",
@@ -140,8 +145,7 @@
    "url": "https://www.ynet.co.il/news/article/hjoy12hlxe",
    "time": "Tue, 08 Dec 2026 18:34:53 +0200",
    "ts": 1796747693.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965161",
@@ -150,8 +154,7 @@
    "url": "https://www.walla.co.il/news/israel/383965161",
    "time": "Tue, 08 Dec 2026 16:33:30 GMT",
    "ts": 1796747610.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1396692",
@@ -160,8 +163,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396692",
    "time": "Tue, 08 Dec 2026 16:30:06 GMT",
    "ts": 1796747406.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hjn1g2rexe",
@@ -170,8 +172,7 @@
    "url": "https://www.ynet.co.il/news/article/hjn1g2rexe",
    "time": "Tue, 08 Dec 2026 18:29:36 +0200",
    "ts": 1796747376.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018274-שוחט-ישראלי-אותר-ללא-רוח-חיים-בארגנטינה",
@@ -180,8 +181,7 @@
    "url": "https://www.srugim.co.il/101018274-שוחט-ישראלי-אותר-ללא-רוח-חיים-בארגנטינה",
    "time": "Tue, 08 Dec 2026 16:27:44 GMT",
    "ts": 1796747264.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hkpfcihgmx",
@@ -191,8 +191,7 @@
    "time": "Tue, 08 Dec 2026 18:26:21 +0200",
    "ts": 1796747181.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383965159",
@@ -201,8 +200,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965159",
    "time": "Tue, 08 Dec 2026 16:25:13 GMT",
    "ts": 1796747113.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hyvy3ibxqg",
@@ -211,8 +209,7 @@
    "url": "https://www.ynet.co.il/news/article/hyvy3ibxqg",
    "time": "Tue, 08 Dec 2026 18:24:34 +0200",
    "ts": 1796747074.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hkoc11sblxg",
@@ -221,8 +218,7 @@
    "url": "https://www.ynet.co.il/news/article/hkoc11sblxg",
    "time": "Tue, 08 Dec 2026 18:23:51 +0200",
    "ts": 1796747031.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018273-בגץ-בהחלטה-לטובת-ארגון-השמאל-נגד",
@@ -231,8 +227,7 @@
    "url": "https://www.srugim.co.il/101018273-בגץ-בהחלטה-לטובת-ארגון-השמאל-נגד",
    "time": "Tue, 08 Dec 2026 16:17:02 GMT",
    "ts": 1796746622.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-b1satqsgqx",
@@ -241,8 +236,7 @@
    "url": "https://www.ynet.co.il/news/article/b1satqsgqx",
    "time": "Tue, 08 Dec 2026 18:10:25 +0200",
    "ts": 1796746225.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965157",
@@ -251,8 +245,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965157",
    "time": "Tue, 08 Dec 2026 16:07:59 GMT",
    "ts": 1796746079.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hyaiwohgqe",
@@ -261,8 +254,7 @@
    "url": "https://www.ynet.co.il/news/article/hyaiwohgqe",
    "time": "Tue, 08 Dec 2026 18:04:29 +0200",
    "ts": 1796745869.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965156",
@@ -271,8 +263,7 @@
    "url": "https://www.walla.co.il/news/israel/383965156",
    "time": "Tue, 08 Dec 2026 16:03:51 GMT",
    "ts": 1796745831.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1396682",
@@ -281,8 +272,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1396682",
    "time": "Tue, 08 Dec 2026 16:01:31 GMT",
    "ts": 1796745691.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-pilotless-planes-ai-revolution",
@@ -291,8 +281,7 @@
    "url": "https://www.i24news.co.il/news/science-and-technology/pilotless-planes-ai-revolution",
    "time": "Tue, 08 Dec 2026 15:59:51 GMT",
    "ts": 1796745591.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101018272-לא-נגמר-גשם-הצפות-שלג-ושטפונות-תחזית-מזג",
@@ -301,8 +290,7 @@
    "url": "https://www.srugim.co.il/101018272-לא-נגמר-גשם-הצפות-שלג-ושטפונות-תחזית-מזג",
    "time": "Tue, 08 Dec 2026 15:58:30 GMT",
    "ts": 1796745510.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-3878870",
@@ -312,8 +300,7 @@
    "time": "Tue, 08 Dec 2026 15:54:00 GMT",
    "ts": 1796745240.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101018271-צעקות-בכותל-כהנא-התקבל-בקריאות-בוז",
@@ -322,8 +309,7 @@
    "url": "https://www.srugim.co.il/101018271-צעקות-בכותל-כהנא-התקבל-בקריאות-בוז",
    "time": "Tue, 08 Dec 2026 15:53:49 GMT",
    "ts": 1796745229.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-skdmqssg7g",
@@ -332,8 +318,7 @@
    "url": "https://www.ynet.co.il/news/article/skdmqssg7g",
    "time": "Tue, 08 Dec 2026 17:51:53 +0200",
    "ts": 1796745113.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965154",
@@ -342,8 +327,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965154",
    "time": "Tue, 08 Dec 2026 15:48:11 GMT",
    "ts": 1796744891.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-3878883",
@@ -353,8 +337,7 @@
    "time": "Tue, 08 Dec 2026 15:46:00 GMT",
    "ts": 1796744760.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "i24-amsterdam-maccabi-fans-attack-sentencing",
@@ -363,8 +346,7 @@
    "url": "https://www.i24news.co.il/news/international/amsterdam-maccabi-fans-attack-sentencing",
    "time": "Tue, 08 Dec 2026 15:45:55 GMT",
    "ts": 1796744755.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-marko-rakonjac-questioned-indecent-act-masseur",
@@ -373,8 +355,7 @@
    "url": "https://www.i24news.co.il/news/news/criminal/marko-rakonjac-questioned-indecent-act-masseur",
    "time": "Tue, 08 Dec 2026 15:40:25 GMT",
    "ts": 1796744425.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1396674",
@@ -383,8 +364,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396674",
    "time": "Tue, 08 Dec 2026 15:39:03 GMT",
    "ts": 1796744343.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rjtnryrlme",
@@ -393,8 +373,7 @@
    "url": "https://www.ynet.co.il/news/article/rjtnryrlme",
    "time": "Tue, 08 Dec 2026 17:36:25 +0200",
    "ts": 1796744185.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018270-לקראת-הלילה-עדכון-חשוב-לתושבי-ירושלים",
@@ -403,8 +382,7 @@
    "url": "https://www.srugim.co.il/101018270-לקראת-הלילה-עדכון-חשוב-לתושבי-ירושלים",
    "time": "Tue, 08 Dec 2026 15:35:18 GMT",
    "ts": 1796744118.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383965151",
@@ -413,8 +391,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965151",
    "time": "Tue, 08 Dec 2026 15:32:00 GMT",
    "ts": 1796743920.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1396671",
@@ -423,8 +400,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396671",
    "time": "Tue, 08 Dec 2026 15:31:05 GMT",
    "ts": 1796743865.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bkgi11jhg7e",
@@ -434,8 +410,7 @@
    "time": "Tue, 08 Dec 2026 17:31:00 +0200",
    "ts": 1796743860.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383965152",
@@ -444,8 +419,7 @@
    "url": "https://www.walla.co.il/news/israel/383965152",
    "time": "Tue, 08 Dec 2026 15:30:05 GMT",
    "ts": 1796743805.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101018269-פעילים-ישראלים-חצו-את-הגבול-לסוריה",
@@ -454,8 +428,7 @@
    "url": "https://www.srugim.co.il/101018269-פעילים-ישראלים-חצו-את-הגבול-לסוריה",
    "time": "Tue, 08 Dec 2026 15:26:39 GMT",
    "ts": 1796743599.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-ry9pf9sxxg",
@@ -464,8 +437,7 @@
    "url": "https://www.ynet.co.il/news/article/ry9pf9sxxg",
    "time": "Tue, 08 Dec 2026 17:26:38 +0200",
    "ts": 1796743598.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965150",
@@ -474,8 +446,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965150",
    "time": "Tue, 08 Dec 2026 15:23:09 GMT",
    "ts": 1796743389.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101018268-עמית-סגל-על-הסערה-הפוליטית-יש-שתי",
@@ -484,8 +455,7 @@
    "url": "https://www.srugim.co.il/101018268-עמית-סגל-על-הסערה-הפוליטית-יש-שתי",
    "time": "Tue, 08 Dec 2026 15:22:48 GMT",
    "ts": 1796743368.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383965149",
@@ -494,8 +464,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965149",
    "time": "Tue, 08 Dec 2026 15:21:14 GMT",
    "ts": 1796743274.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rkxo7tsexx",
@@ -504,8 +473,7 @@
    "url": "https://www.ynet.co.il/news/article/rkxo7tsexx",
    "time": "Tue, 08 Dec 2026 17:19:10 +0200",
    "ts": 1796743150.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bksjrcsg7e",
@@ -514,8 +482,7 @@
    "url": "https://www.ynet.co.il/news/article/bksjrcsg7e",
    "time": "Tue, 08 Dec 2026 17:19:07 +0200",
    "ts": 1796743147.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1396670",
@@ -524,8 +491,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1396670",
    "time": "Tue, 08 Dec 2026 15:18:49 GMT",
    "ts": 1796743129.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396668",
@@ -534,8 +500,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396668",
    "time": "Tue, 08 Dec 2026 15:16:40 GMT",
    "ts": 1796743000.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383965148",
@@ -544,8 +509,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965148",
    "time": "Tue, 08 Dec 2026 15:16:39 GMT",
    "ts": 1796742999.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-s1b00p9remg",
@@ -554,8 +518,7 @@
    "url": "https://www.ynet.co.il/news/article/s1b00p9remg",
    "time": "Tue, 08 Dec 2026 17:15:27 +0200",
    "ts": 1796742927.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h14tm9sgqe",
@@ -565,8 +528,7 @@
    "time": "Tue, 08 Dec 2026 17:11:57 +0200",
    "ts": 1796742717.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "srugim-101018267-הכתב-המדיני-מסביר-יש-ביהדות-התורה-מי",
@@ -575,8 +537,7 @@
    "url": "https://www.srugim.co.il/101018267-הכתב-המדיני-מסביר-יש-ביהדות-התורה-מי",
    "time": "Tue, 08 Dec 2026 15:11:38 GMT",
    "ts": 1796742698.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1396662",
@@ -585,8 +546,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1396662",
    "time": "Tue, 08 Dec 2026 15:09:50 GMT",
    "ts": 1796742590.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396664",
@@ -595,8 +555,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396664",
    "time": "Tue, 08 Dec 2026 15:09:31 GMT",
    "ts": 1796742571.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396663",
@@ -605,8 +564,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396663",
    "time": "Tue, 08 Dec 2026 15:05:36 GMT",
    "ts": 1796742336.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383965146",
@@ -1375,8 +1333,8 @@
   },
   {
    "id": "i24-live-politics-2026-12-08",
-   "title": "ההסכם הקואליציוני מול יהדות התורה צפוי להיחתם לכל המוקדם לפנות בוקר",
-   "text": "המו\"מ עם יהדות התורה: התפקידים שחברי המפלגה יקבלו בממשלה ובכנסת • אגף תקציבים, ישר ויהדות התורה דנים על תקציבים לחינוך החרדי • הרב לנדו הורה: יהדות התורה תצביע בעד ממשלת איזנקוט • בן גביר: \"מוכן לשבת באופוזיציה - אם אני המכשול להקמת ממשלת אחדות\"",
+   "title": "נתניהו: \"אם איזנקוט יקים ממשלה אני נשאר, אוביל אופוזיציה נמרצת\"",
+   "text": "ההסכם הקואליציוני מול יהדות התורה צפוי להיחתם לכל המוקדם לפנות בוקר • ישר ויהדות התורה דנים על תקציבים לחינוך החרדי • הרב לנדו הורה: יהדות התורה תצביע בעד ממשלת איזנקוט • בן גביר: \"מוכן לשבת באופוזיציה - אם אני המכשול להקמת ממשלת אחדות\"",
    "url": "https://www.i24news.co.il/news/news/politics/live-politics-2026-12-08",
    "time": "Tue, 08 Dec 2026 12:45:08 GMT",
    "ts": 1796733908.0,
@@ -13708,24 +13666,6 @@
    "time": "Sun, 06 Dec 2026 08:39:46 GMT",
    "ts": 1796546386.0,
    "src": "i24"
-  },
-  {
-   "id": "walla-383964726",
-   "title": "בליכוד דרשו מיונתן שלו להתנצל בפני החיילים - כך הוא השיב | צפו בתיעוד",
-   "text": "עימות מילולי התפתח היום (ראשון) בין חבר הכנסת אופיר כץ מהליכוד לבין חבר הכנסת יונתן שלו, שכיום מכהן מטעם מפלגת ישר! לאחר שפרש מסיעת ביחד. כץ קרא לשלו לנצל את ההזדמנות ולהתנצל בפני החיילים שלטענתו רימה.\n\n במהלך העימות, חברת הכנסת טלי גוטליב חיקתה את שלו, ובתגובה השיב לה ולכץ: \"מה אתה עשית ב-4 שנים האחרונות? אתה בן אדם קטן. בהצלחה באופוזיציה. עושה לי טוב לראות אתכם לחוצים\".",
-   "url": "https://www.walla.co.il/news/israel/383964726",
-   "time": "Sun, 06 Dec 2026 08:39:14 GMT",
-   "ts": 1796546354.0,
-   "src": "walla"
-  },
-  {
-   "id": "maariv-article-1395756",
-   "title": "סדק חדש הופיע בחומת האבטחה של ה-AI הופיע",
-   "text": "ענקיות הבינה המלאכותית OpenAI ואנתרופיק הודיעו כי הן מגבילות את הגישה למחקרי הצפנה ומתאמות את חשיפת ממצאיהן עם ממשלת ארצות הברית, זאת על רקע חששות כי פריצות דרך שהושגו במעבדותיהן עלולות לערער את אבטחת האינטרנט. כך דווח ב\"וול סטריט ג'ורנל\". בהצהרה משותפת שפורסמה בשבת אישרו שתי החברות כי הן \"מצאו בנפרד חולשות בחלק מההצפנה המגנה על האינטרנט\" ודיווחו על כך לממשל הפדרלי. מאז פועלות המעבדות בתיאום עם גורמי ממשל כדי להחליט אילו פרטים לפרסם. \"הגבלנו את הגישה לממצאים הללו, הידקנו את האבטחה סביב המודלים המתקדמים ביותר שלנו, ואיננו מפרסמים את השיטות או את לוחות הזמנים המדויקים של הגילוי\", מסרו החברות. \"מקדימות באופן אגרסיבי\" מומחי הצפנה יודעים מזה שנים כי טכנולוגיות הצפנה נפוצות, המגנות על מידע רגיש ועל תקשורת בין מחשבים ברשת, צפויות להיפרץ בתוך שנים באמצעות יכולות החישוב של מחשבים קוונטיים. אולם הממצאים החסויים האחרונים של חברות הבינה המלאכותית עוררו בהלה של ממש. מוקדם יותר השבוע קרא הממשל האמריקני לתאגידים ולסוכנויות ממשל לעבור באופן מיידי לאלגוריתמי הצפנה חדשים וחזקים יותר, מהלך שהוביל לצניחה בשער הביטקוין ולזינוק במניות חברות הסייבר. הסוכנות לביטחון לאומי של ארצות הברית, ה-NSA, עודדה זה מכבר גופי ממשל ועסקים לאמץ תקני הצפנה עמידים בפני מחשבים קוונטיים.  בעקבות הממצאים מסרו OpenAI ואנתרופיק כי הן \"מקדימות באופן אגרסיבי\" את העברת המערכות שלהן לתקנים החדשים, במטרה להשלים את השינוי כבר במחצית הראשונה של השנה הבאה, במקום בתוך כמה שנים. על פי ה\"וול סטריט ג'ורנל\", מומחי הצפנה מעריכים כי הממצאים קשורים ככל הנראה לאלגוריתם נפוץ המכונה Elliptic Curve Cryptography P-256, המשמש לאימות שרתים ברשת ולהצפנת תעבורה בדפדפנים ובטכנולוגיות אינטרנט נוספות. חלק מהמומחים קוראים כעת לפרסם את המחקר כדי שניתן יהיה לנתח אותו באופן עצמאי. \"הדרך להשיג יותר אבטחה היא באמצעות חשיפה\", אמר מומחה ההצפנה ברוס שנייר, \"להיות עמומים לא נותן לך אבטחה\". שנייר מעריך כי חוקרים אחרים יוכלו בקרוב לשחזר את התוצאות באמצעות כלי בינה מלאכותית בלתי מוגבלים, אם לא עשו זאת כבר. \"תתרגלו לעובדה שבינה מלאכותית הולכת לעשות את זה\", הוסיף. מנגד, ניק סאליבן, מומחה הצפנה שעבד בעבר באפל ובחברת Cloudflare, ציין כי אף שיש אינדיקציות שגורמים אחרים יוכלו לשחזר את הממצאים בטכנולוגיה קיימת, לשמירת המידע בסודיות יש יתרון, שכן היא מעניקה למגנים זמן לצמצם את הנזק האפשרי.",
-   "url": "https://www.maariv.co.il/news/world/article-1395756",
-   "time": "Sun, 06 Dec 2026 08:37:15 GMT",
-   "ts": 1796546235.0,
-   "src": "maariv"
   }
  ]
 }
