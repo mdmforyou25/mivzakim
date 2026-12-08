@@ -8,7 +8,8 @@
    "time": "Tue, 08 Dec 2026 12:14:00 GMT",
    "ts": 1796725999.7480197,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3878860",
@@ -18,7 +19,8 @@
    "time": "Tue, 08 Dec 2026 12:18:00 GMT",
    "ts": 1796725999.7479289,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3878861",
@@ -28,7 +30,8 @@
    "time": "Tue, 08 Dec 2026 12:38:00 GMT",
    "ts": 1796725999.747853,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396566",
@@ -37,7 +40,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1396566",
    "time": "Tue, 08 Dec 2026 10:31:59 GMT",
    "ts": 1796725919.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396565",
@@ -46,7 +50,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396565",
    "time": "Tue, 08 Dec 2026 10:27:24 GMT",
    "ts": 1796725644.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396564",
@@ -55,7 +60,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1396564",
    "time": "Tue, 08 Dec 2026 10:27:09 GMT",
    "ts": 1796725629.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-bkc1s8blql",
@@ -64,7 +70,8 @@
    "url": "https://www.ynet.co.il/news/article/bkc1s8blql",
    "time": "Tue, 08 Dec 2026 12:26:26 +0200",
    "ts": 1796725586.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101018222-שלמה-פילבר-חושף-בין-4-5-מנדטים-עזבו-אותם",
@@ -73,7 +80,8 @@
    "url": "https://www.srugim.co.il/101018222-שלמה-פילבר-חושף-בין-4-5-מנדטים-עזבו-אותם",
    "time": "Tue, 08 Dec 2026 10:26:17 GMT",
    "ts": 1796725577.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396562",
@@ -82,7 +90,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396562",
    "time": "Tue, 08 Dec 2026 10:23:14 GMT",
    "ts": 1796725394.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "i24-rishon-lezion-man-sentenced-28-years-murder-over",
@@ -91,7 +100,8 @@
    "url": "https://www.i24news.co.il/news/news/law/rishon-lezion-man-sentenced-28-years-murder-over",
    "time": "Tue, 08 Dec 2026 10:19:43 GMT",
    "ts": 1796725183.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "srugim-101018220-פרשת-אלאור-אזריה-שרון-גל-יפוצה-בעשרות",
@@ -100,7 +110,8 @@
    "url": "https://www.srugim.co.il/101018220-פרשת-אלאור-אזריה-שרון-גל-יפוצה-בעשרות",
    "time": "Tue, 08 Dec 2026 10:18:59 GMT",
    "ts": 1796725139.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-skaspurg7l",
@@ -109,7 +120,8 @@
    "url": "https://www.ynet.co.il/news/article/skaspurg7l",
    "time": "Tue, 08 Dec 2026 12:18:31 +0200",
    "ts": 1796725111.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383965093",
@@ -118,7 +130,8 @@
    "url": "https://www.walla.co.il/sheva/israel/383965093",
    "time": "Tue, 08 Dec 2026 10:15:38 GMT",
    "ts": 1796724938.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "walla-383965092",
@@ -127,7 +140,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965092",
    "time": "Tue, 08 Dec 2026 10:14:02 GMT",
    "ts": 1796724842.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396555",
@@ -136,7 +150,8 @@
    "url": "https://www.maariv.co.il/news/viral/article-1396555",
    "time": "Tue, 08 Dec 2026 10:12:17 GMT",
    "ts": 1796724737.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-syofb8heqg",
@@ -145,7 +160,8 @@
    "url": "https://www.ynet.co.il/news/article/syofb8heqg",
    "time": "Tue, 08 Dec 2026 12:08:36 +0200",
    "ts": 1796724516.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-bygxahrexg",
@@ -155,7 +171,8 @@
    "time": "Tue, 08 Dec 2026 12:07:45 +0200",
    "ts": 1796724465.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "i24-petah-tikva-mall-weekend-opening-battle",
@@ -164,7 +181,8 @@
    "url": "https://www.i24news.co.il/news/economic/consumption/petah-tikva-mall-weekend-opening-battle",
    "time": "Tue, 08 Dec 2026 10:07:02 GMT",
    "ts": 1796724422.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "walla-383965091",
@@ -173,7 +191,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965091",
    "time": "Tue, 08 Dec 2026 10:06:49 GMT",
    "ts": 1796724409.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "i24-reuters-china-helps-iran-rebuild-destroyed",
@@ -182,7 +201,8 @@
    "url": "https://www.i24news.co.il/news/international/middle-east/reuters-china-helps-iran-rebuild-destroyed",
    "time": "Tue, 08 Dec 2026 10:06:19 GMT",
    "ts": 1796724379.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "srugim-101018216-לא-להישבר-נפתלי-בנט-מגיב-למהלך-של",
@@ -191,7 +211,8 @@
    "url": "https://www.srugim.co.il/101018216-לא-להישבר-נפתלי-בנט-מגיב-למהלך-של",
    "time": "Tue, 08 Dec 2026 10:05:41 GMT",
    "ts": 1796724341.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101018219-יום-הולדת-שמח-עשרה-דברים-שלא-ידעתם-על",
@@ -200,7 +221,8 @@
    "url": "https://www.srugim.co.il/101018219-יום-הולדת-שמח-עשרה-דברים-שלא-ידעתם-על",
    "time": "Tue, 08 Dec 2026 10:04:37 GMT",
    "ts": 1796724277.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396554",
@@ -209,7 +231,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396554",
    "time": "Tue, 08 Dec 2026 10:02:00 GMT",
    "ts": 1796724120.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101018218-דיווח-אלו-התפקידים-שתקבל-יהדות-התורה",
@@ -218,7 +241,8 @@
    "url": "https://www.srugim.co.il/101018218-דיווח-אלו-התפקידים-שתקבל-יהדות-התורה",
    "time": "Tue, 08 Dec 2026 10:01:51 GMT",
    "ts": 1796724111.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-rjzgblsxmx",
@@ -227,7 +251,8 @@
    "url": "https://www.ynet.co.il/news/article/rjzgblsxmx",
    "time": "Tue, 08 Dec 2026 12:01:32 +0200",
    "ts": 1796724092.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101018217-מכה-לאיזנקוט-גוש-השינוי-מאבד-עוד-אצבע",
@@ -236,7 +261,8 @@
    "url": "https://www.srugim.co.il/101018217-מכה-לאיזנקוט-גוש-השינוי-מאבד-עוד-אצבע",
    "time": "Tue, 08 Dec 2026 10:00:51 GMT",
    "ts": 1796724051.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-sydoeube7l",
@@ -245,7 +271,8 @@
    "url": "https://www.ynet.co.il/news/article/sydoeube7l",
    "time": "Tue, 08 Dec 2026 11:58:23 +0200",
    "ts": 1796723903.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-rkcgxurlxx",
@@ -254,7 +281,8 @@
    "url": "https://www.ynet.co.il/news/article/rkcgxurlxx",
    "time": "Tue, 08 Dec 2026 11:57:00 +0200",
    "ts": 1796723820.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396553",
@@ -263,7 +291,8 @@
    "url": "https://www.maariv.co.il/news/law/article-1396553",
    "time": "Tue, 08 Dec 2026 09:56:05 GMT",
    "ts": 1796723765.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101018213-גזר-דין",
@@ -272,7 +301,8 @@
    "url": "https://www.srugim.co.il/101018213-גזר-דין",
    "time": "Tue, 08 Dec 2026 09:54:39 GMT",
    "ts": 1796723679.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-hycqbubxxl",
@@ -282,7 +312,8 @@
    "time": "Tue, 08 Dec 2026 11:53:39 +0200",
    "ts": 1796723619.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "i24-tel-aviv-port-renovation-project",
@@ -291,7 +322,8 @@
    "url": "https://www.i24news.co.il/news/economic/real-estate/tel-aviv-port-renovation-project",
    "time": "Tue, 08 Dec 2026 09:53:10 GMT",
    "ts": 1796723590.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "srugim-101018215-המשפטן-הסרוג-באזהרה-לגוש-השינוי-גם-זה-לא",
@@ -300,7 +332,8 @@
    "url": "https://www.srugim.co.il/101018215-המשפטן-הסרוג-באזהרה-לגוש-השינוי-גם-זה-לא",
    "time": "Tue, 08 Dec 2026 09:52:47 GMT",
    "ts": 1796723567.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-sktezibgml",
@@ -309,7 +342,8 @@
    "url": "https://www.ynet.co.il/news/article/sktezibgml",
    "time": "Tue, 08 Dec 2026 11:50:59 +0200",
    "ts": 1796723459.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-sjj6jlsxxx",
@@ -318,7 +352,8 @@
    "url": "https://www.ynet.co.il/news/article/sjj6jlsxxx",
    "time": "Tue, 08 Dec 2026 11:49:55 +0200",
    "ts": 1796723395.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101018214-ישי-כהן-על-המהלך-של-המפלגות-החרדיות-אני",
@@ -327,7 +362,8 @@
    "url": "https://www.srugim.co.il/101018214-ישי-כהן-על-המהלך-של-המפלגות-החרדיות-אני",
    "time": "Tue, 08 Dec 2026 09:48:35 GMT",
    "ts": 1796723315.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "i24-reservists-demand-meeting-eisenkot-draft-evasion",
@@ -336,7 +372,8 @@
    "url": "https://www.i24news.co.il/news/news/politics/reservists-demand-meeting-eisenkot-draft-evasion",
    "time": "Tue, 08 Dec 2026 09:46:55 GMT",
    "ts": 1796723215.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "walla-383965088",
@@ -345,7 +382,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965088",
    "time": "Tue, 08 Dec 2026 09:46:45 GMT",
    "ts": 1796723205.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396549",
@@ -354,7 +392,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396549",
    "time": "Tue, 08 Dec 2026 09:43:00 GMT",
    "ts": 1796722980.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-hy8bjrhxml",
@@ -363,7 +402,8 @@
    "url": "https://www.ynet.co.il/news/article/hy8bjrhxml",
    "time": "Tue, 08 Dec 2026 11:41:44 +0200",
    "ts": 1796722904.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-3878846",
@@ -373,7 +413,8 @@
    "time": "Tue, 08 Dec 2026 09:41:00 GMT",
    "ts": 1796722860.0,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "srugim-101018206-מזל-טוב-ליאל-אלי-בבשורה-מרגשת",
@@ -382,7 +423,8 @@
    "url": "https://www.srugim.co.il/101018206-מזל-טוב-ליאל-אלי-בבשורה-מרגשת",
    "time": "Tue, 08 Dec 2026 09:38:53 GMT",
    "ts": 1796722733.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396545",
@@ -391,7 +433,8 @@
    "url": "https://www.maariv.co.il/news/viral/article-1396545",
    "time": "Tue, 08 Dec 2026 09:37:51 GMT",
    "ts": 1796722671.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-sjgtasrgxl",
@@ -401,7 +444,8 @@
    "time": "Tue, 08 Dec 2026 11:37:27 +0200",
    "ts": 1796722647.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "ynet-hjhgrssgqg",
@@ -410,7 +454,8 @@
    "url": "https://www.ynet.co.il/news/article/hjhgrssgqg",
    "time": "Tue, 08 Dec 2026 11:37:13 +0200",
    "ts": 1796722633.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "i24-kedumim-cultural-hall-piyes-funding",
@@ -419,7 +464,8 @@
    "url": "https://www.i24news.co.il/news/culture/kedumim-cultural-hall-piyes-funding",
    "time": "Tue, 08 Dec 2026 09:36:52 GMT",
    "ts": 1796722612.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "srugim-101018210-זוועה-בחיפה-7-מטפלות-נעצרו-בחשד-להתעללות",
@@ -428,7 +474,8 @@
    "url": "https://www.srugim.co.il/101018210-זוועה-בחיפה-7-מטפלות-נעצרו-בחשד-להתעללות",
    "time": "Tue, 08 Dec 2026 09:36:48 GMT",
    "ts": 1796722608.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383965085",
@@ -437,7 +484,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965085",
    "time": "Tue, 08 Dec 2026 09:34:47 GMT",
    "ts": 1796722487.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396542",
@@ -446,7 +494,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396542",
    "time": "Tue, 08 Dec 2026 09:34:30 GMT",
    "ts": 1796722470.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101018212-נגה-ארז-בהישג-בינלאומי-ענק-הערב-הזה-יהיה",
@@ -455,7 +504,8 @@
    "url": "https://www.srugim.co.il/101018212-נגה-ארז-בהישג-בינלאומי-ענק-הערב-הזה-יהיה",
    "time": "Tue, 08 Dec 2026 09:33:23 GMT",
    "ts": 1796722403.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "i24-israelis-break-black-friday-shopping-spending",
@@ -464,7 +514,8 @@
    "url": "https://www.i24news.co.il/news/economic/consumption/israelis-break-black-friday-shopping-spending",
    "time": "Tue, 08 Dec 2026 09:32:34 GMT",
    "ts": 1796722354.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396537",
@@ -473,7 +524,8 @@
    "url": "https://www.maariv.co.il/news/law/article-1396537",
    "time": "Tue, 08 Dec 2026 09:32:27 GMT",
    "ts": 1796722347.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101018211-איזנקוט-יוכל-להשביע-ממשלה-גם-בלי-פרץ",
@@ -482,7 +534,8 @@
    "url": "https://www.srugim.co.il/101018211-איזנקוט-יוכל-להשביע-ממשלה-גם-בלי-פרץ",
    "time": "Tue, 08 Dec 2026 09:31:00 GMT",
    "ts": 1796722260.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-byg1irsg7l",
@@ -492,7 +545,8 @@
    "time": "Tue, 08 Dec 2026 11:30:00 +0200",
    "ts": 1796722200.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-383965084",
@@ -501,7 +555,8 @@
    "url": "https://www.walla.co.il/sheva/israel/383965084",
    "time": "Tue, 08 Dec 2026 09:29:21 GMT",
    "ts": 1796722161.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "i24-evri-lider-new-ep-zeh-lo-oto-davar",
@@ -510,7 +565,8 @@
    "url": "https://www.i24news.co.il/news/culture/evri-lider-new-ep-zeh-lo-oto-davar",
    "time": "Tue, 08 Dec 2026 09:29:00 GMT",
    "ts": 1796722140.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "srugim-101018208-ברק-סרי-זה-הזמן-להגיד-מילה-טובה-לינון",
@@ -519,7 +575,8 @@
    "url": "https://www.srugim.co.il/101018208-ברק-סרי-זה-הזמן-להגיד-מילה-טובה-לינון",
    "time": "Tue, 08 Dec 2026 09:28:17 GMT",
    "ts": 1796722097.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396540",
@@ -528,7 +585,8 @@
    "url": "https://www.maariv.co.il/news/law/article-1396540",
    "time": "Tue, 08 Dec 2026 09:27:16 GMT",
    "ts": 1796722036.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101018209-לראשונה-מזה-47-שנה-מכה-קשה-לכיס-של-איראן",
@@ -537,7 +595,8 @@
    "url": "https://www.srugim.co.il/101018209-לראשונה-מזה-47-שנה-מכה-קשה-לכיס-של-איראן",
    "time": "Tue, 08 Dec 2026 09:26:55 GMT",
    "ts": 1796722015.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-hydlnrsxml",
@@ -546,7 +605,8 @@
    "url": "https://www.ynet.co.il/news/article/hydlnrsxml",
    "time": "Tue, 08 Dec 2026 11:26:47 +0200",
    "ts": 1796722007.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383965082",
@@ -573,8 +633,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1396536",
    "time": "Tue, 08 Dec 2026 09:23:00 GMT",
    "ts": 1796721780.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-by2jl1vexg",
