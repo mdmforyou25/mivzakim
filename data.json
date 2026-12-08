@@ -8,7 +8,8 @@
    "time": "Tue, 08 Dec 2026 13:51:00 GMT",
    "ts": 1796734944.4024878,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3878874",
@@ -18,7 +19,8 @@
    "time": "Tue, 08 Dec 2026 14:22:00 GMT",
    "ts": 1796734944.4024441,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3878883",
@@ -28,7 +30,8 @@
    "time": "Tue, 08 Dec 2026 15:46:00 GMT",
    "ts": 1796734944.4023666,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3878870",
@@ -38,7 +41,8 @@
    "time": "Tue, 08 Dec 2026 15:54:00 GMT",
    "ts": 1796734944.402315,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "i24-petah-tikva-mall-weekend-opening-battle",
@@ -47,7 +51,8 @@
    "url": "https://www.i24news.co.il/news/economic/consumption/petah-tikva-mall-weekend-opening-battle",
    "time": "Tue, 08 Dec 2026 13:00:35 GMT",
    "ts": 1796734835.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396616",
@@ -56,7 +61,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1396616",
    "time": "Tue, 08 Dec 2026 12:58:23 GMT",
    "ts": 1796734703.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396615",
@@ -65,7 +71,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1396615",
    "time": "Tue, 08 Dec 2026 12:58:05 GMT",
    "ts": 1796734685.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396613",
@@ -74,7 +81,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396613",
    "time": "Tue, 08 Dec 2026 12:56:26 GMT",
    "ts": 1796734586.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-ryvht00hx7e",
@@ -83,7 +91,8 @@
    "url": "https://www.ynet.co.il/news/article/ryvht00hx7e",
    "time": "Tue, 08 Dec 2026 14:56:00 +0200",
    "ts": 1796734560.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101018245-תפנית-מפתיעה-שס-קיבלה-החלטה-דרמטית-בקשר",
@@ -92,7 +101,8 @@
    "url": "https://www.srugim.co.il/101018245-תפנית-מפתיעה-שס-קיבלה-החלטה-דרמטית-בקשר",
    "time": "Tue, 08 Dec 2026 12:54:47 GMT",
    "ts": 1796734487.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383965127",
@@ -101,7 +111,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965127",
    "time": "Tue, 08 Dec 2026 12:54:39 GMT",
    "ts": 1796734479.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-bjkva00sxme",
@@ -111,7 +122,8 @@
    "time": "Tue, 08 Dec 2026 14:54:16 +0200",
    "ts": 1796734456.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396612",
@@ -120,7 +132,8 @@
    "url": "https://www.maariv.co.il/news/viral/article-1396612",
    "time": "Tue, 08 Dec 2026 12:53:15 GMT",
    "ts": 1796734395.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-rjsb2dsl7g",
@@ -129,7 +142,8 @@
    "url": "https://www.ynet.co.il/news/article/rjsb2dsl7g",
    "time": "Tue, 08 Dec 2026 14:52:52 +0200",
    "ts": 1796734372.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-byvkzdrgmg",
@@ -138,7 +152,8 @@
    "url": "https://www.ynet.co.il/news/article/byvkzdrgmg",
    "time": "Tue, 08 Dec 2026 14:51:57 +0200",
    "ts": 1796734317.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101018239-אמיר-אוחנה-בתרחיש-בלהות-זה-מה-שיקרה-תוך",
@@ -147,7 +162,8 @@
    "url": "https://www.srugim.co.il/101018239-אמיר-אוחנה-בתרחיש-בלהות-זה-מה-שיקרה-תוך",
    "time": "Tue, 08 Dec 2026 12:48:24 GMT",
    "ts": 1796734104.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "i24-uae-trained-colombian-mercenaries-sudan-rsf",
@@ -156,7 +172,8 @@
    "url": "https://www.i24news.co.il/news/international/uae-trained-colombian-mercenaries-sudan-rsf",
    "time": "Tue, 08 Dec 2026 12:47:53 GMT",
    "ts": 1796734073.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "i24-live-politics-2026-12-08",
@@ -165,7 +182,8 @@
    "url": "https://www.i24news.co.il/news/news/politics/live-politics-2026-12-08",
    "time": "Tue, 08 Dec 2026 12:45:08 GMT",
    "ts": 1796733908.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396611",
@@ -174,7 +192,8 @@
    "url": "https://www.maariv.co.il/news/law/article-1396611",
    "time": "Tue, 08 Dec 2026 12:43:18 GMT",
    "ts": 1796733798.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "i24-shimon-elkabetz-column-eisenkot-return-to-routine",
@@ -183,7 +202,8 @@
    "url": "https://www.i24news.co.il/news/opinion-and-analysis/shimon-elkabetz-column-eisenkot-return-to-routine",
    "time": "Tue, 08 Dec 2026 12:42:45 GMT",
    "ts": 1796733765.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "ynet-bj4jo00rl7g",
@@ -193,7 +213,8 @@
    "time": "Tue, 08 Dec 2026 14:42:07 +0200",
    "ts": 1796733727.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "i24-treasury-proposes-tax-overhaul-new-government",
@@ -202,7 +223,8 @@
    "url": "https://www.i24news.co.il/news/economic/treasury-proposes-tax-overhaul-new-government",
    "time": "Tue, 08 Dec 2026 12:40:40 GMT",
    "ts": 1796733640.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "walla-3878861",
@@ -212,7 +234,8 @@
    "time": "Tue, 08 Dec 2026 12:38:00 GMT",
    "ts": 1796733480.0,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "srugim-101018237-דובר-הרשימה-המשותפת-על-הרב-לנדו-צדיק",
@@ -221,7 +244,8 @@
    "url": "https://www.srugim.co.il/101018237-דובר-הרשימה-המשותפת-על-הרב-לנדו-צדיק",
    "time": "Tue, 08 Dec 2026 12:36:41 GMT",
    "ts": 1796733401.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-hysqplrxxl",
@@ -230,7 +254,8 @@
    "url": "https://www.ynet.co.il/news/article/hysqplrxxl",
    "time": "Tue, 08 Dec 2026 14:36:05 +0200",
    "ts": 1796733365.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383965124",
@@ -239,7 +264,8 @@
    "url": "https://www.walla.co.il/sheva/israel/383965124",
    "time": "Tue, 08 Dec 2026 12:35:24 GMT",
    "ts": 1796733324.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101018234-גולדקנופף-צריך-להיעלם-מחיינו-פינדרוס",
@@ -248,7 +274,8 @@
    "url": "https://www.srugim.co.il/101018234-גולדקנופף-צריך-להיעלם-מחיינו-פינדרוס",
    "time": "Tue, 08 Dec 2026 12:32:14 GMT",
    "ts": 1796733134.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-byjpm2zjml",
@@ -258,7 +285,8 @@
    "time": "Tue, 08 Dec 2026 14:31:50 +0200",
    "ts": 1796733110.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396607",
@@ -267,7 +295,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396607",
    "time": "Tue, 08 Dec 2026 12:31:14 GMT",
    "ts": 1796733074.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101018236-יום-הולדת-שמח-עשרה-שלא-ידעתם-על-חוה",
@@ -276,7 +305,8 @@
    "url": "https://www.srugim.co.il/101018236-יום-הולדת-שמח-עשרה-שלא-ידעתם-על-חוה",
    "time": "Tue, 08 Dec 2026 12:30:59 GMT",
    "ts": 1796733059.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383965122",
@@ -285,7 +315,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965122",
    "time": "Tue, 08 Dec 2026 12:30:01 GMT",
    "ts": 1796733001.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396604",
@@ -294,7 +325,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396604",
    "time": "Tue, 08 Dec 2026 12:29:41 GMT",
    "ts": 1796732981.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101018235-בטקס-רשמי-הצבא-הסורי-קורא-לשפוך-דם",
@@ -303,7 +335,8 @@
    "url": "https://www.srugim.co.il/101018235-בטקס-רשמי-הצבא-הסורי-קורא-לשפוך-דם",
    "time": "Tue, 08 Dec 2026 12:27:53 GMT",
    "ts": 1796732873.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "i24-bbc-investigation-ai-chatbots-bomb-instructions",
@@ -312,7 +345,8 @@
    "url": "https://www.i24news.co.il/news/science-and-technology/bbc-investigation-ai-chatbots-bomb-instructions",
    "time": "Tue, 08 Dec 2026 12:26:57 GMT",
    "ts": 1796732817.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396603",
@@ -321,7 +355,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396603",
    "time": "Tue, 08 Dec 2026 12:26:13 GMT",
    "ts": 1796732773.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396602",
@@ -330,7 +365,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396602",
    "time": "Tue, 08 Dec 2026 12:23:51 GMT",
    "ts": 1796732631.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-hyjrrorgmx",
@@ -339,7 +375,8 @@
    "url": "https://www.ynet.co.il/news/article/hyjrrorgmx",
    "time": "Tue, 08 Dec 2026 14:22:56 +0200",
    "ts": 1796732576.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396601",
@@ -348,7 +385,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396601",
    "time": "Tue, 08 Dec 2026 12:21:24 GMT",
    "ts": 1796732484.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396600",
@@ -357,7 +395,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396600",
    "time": "Tue, 08 Dec 2026 12:21:01 GMT",
    "ts": 1796732461.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-ryvdtfexxg",
@@ -366,7 +405,8 @@
    "url": "https://www.ynet.co.il/news/article/ryvdtfexxg",
    "time": "Tue, 08 Dec 2026 14:19:00 +0200",
    "ts": 1796732340.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396599",
@@ -375,7 +415,8 @@
    "url": "https://www.maariv.co.il/news/israel/article-1396599",
    "time": "Tue, 08 Dec 2026 12:18:22 GMT",
    "ts": 1796732302.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-3878860",
@@ -385,7 +426,8 @@
    "time": "Tue, 08 Dec 2026 12:18:00 GMT",
    "ts": 1796732280.0,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-383965120",
@@ -394,7 +436,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965120",
    "time": "Tue, 08 Dec 2026 12:17:48 GMT",
    "ts": 1796732268.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-hykejssgqx",
@@ -403,7 +446,8 @@
    "url": "https://www.ynet.co.il/news/article/hykejssgqx",
    "time": "Tue, 08 Dec 2026 14:14:48 +0200",
    "ts": 1796732088.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-3878855",
@@ -413,7 +457,8 @@
    "time": "Tue, 08 Dec 2026 12:14:00 GMT",
    "ts": 1796732040.0,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "i24-first-far-right-party-takes-power-german-state",
@@ -422,7 +467,8 @@
    "url": "https://www.i24news.co.il/news/international/europe/first-far-right-party-takes-power-german-state",
    "time": "Tue, 08 Dec 2026 12:12:01 GMT",
    "ts": 1796731921.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396597",
@@ -431,7 +477,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1396597",
    "time": "Tue, 08 Dec 2026 12:11:22 GMT",
    "ts": 1796731882.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-hkxewrsxxx",
@@ -440,7 +487,8 @@
    "url": "https://www.ynet.co.il/news/article/hkxewrsxxx",
    "time": "Tue, 08 Dec 2026 14:10:10 +0200",
    "ts": 1796731810.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396598",
@@ -449,7 +497,8 @@
    "url": "https://www.maariv.co.il/news/law/article-1396598",
    "time": "Tue, 08 Dec 2026 12:06:52 GMT",
    "ts": 1796731612.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-hk72wwslqg",
@@ -458,7 +507,8 @@
    "url": "https://www.ynet.co.il/news/article/hk72wwslqg",
    "time": "Tue, 08 Dec 2026 14:01:51 +0200",
    "ts": 1796731311.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-sjtwr54x7x",
@@ -468,7 +518,8 @@
    "time": "Tue, 08 Dec 2026 14:00:02 +0200",
    "ts": 1796731202.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "srugim-101018230-יועז-הנדל-מכה-על-חטא-הייתי-חייב-להגיד-את",
@@ -477,7 +528,8 @@
    "url": "https://www.srugim.co.il/101018230-יועז-הנדל-מכה-על-חטא-הייתי-חייב-להגיד-את",
    "time": "Tue, 08 Dec 2026 11:58:18 GMT",
    "ts": 1796731098.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101018233-ההבטחה-של-אליסף-פרץ-הם-לא-יהיו-חלק",
@@ -486,7 +538,8 @@
    "url": "https://www.srugim.co.il/101018233-ההבטחה-של-אליסף-פרץ-הם-לא-יהיו-חלק",
    "time": "Tue, 08 Dec 2026 11:55:17 GMT",
    "ts": 1796730917.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "i24-live-news-2026-12-08",
@@ -495,7 +548,8 @@
    "url": "https://www.i24news.co.il/news/real-time-news/live-news-2026-12-08",
    "time": "Tue, 08 Dec 2026 11:53:05 GMT",
    "ts": 1796730785.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "ynet-BJinaPrxme",
@@ -504,7 +558,8 @@
    "url": "https://www.ynet.co.il/news/article/BJinaPrxme",
    "time": "Tue, 08 Dec 2026 13:51:10 +0200",
    "ts": 1796730670.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-byqjssbxqx",
@@ -513,7 +568,8 @@
    "url": "https://www.ynet.co.il/news/article/byqjssbxqx",
    "time": "Tue, 08 Dec 2026 13:50:49 +0200",
    "ts": 1796730649.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1396589",
@@ -522,7 +578,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1396589",
    "time": "Tue, 08 Dec 2026 11:49:26 GMT",
    "ts": 1796730566.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383965116",
@@ -531,7 +588,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965116",
    "time": "Tue, 08 Dec 2026 11:48:49 GMT",
    "ts": 1796730529.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101018231-אחיו-של-סמוטריץ-קורא-לעצור-את-התרומות",
@@ -540,7 +598,8 @@
    "url": "https://www.srugim.co.il/101018231-אחיו-של-סמוטריץ-קורא-לעצור-את-התרומות",
    "time": "Tue, 08 Dec 2026 11:48:35 GMT",
    "ts": 1796730515.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383965114",
@@ -549,7 +608,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965114",
    "time": "Tue, 08 Dec 2026 11:47:48 GMT",
    "ts": 1796730468.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "walla-383965110",
