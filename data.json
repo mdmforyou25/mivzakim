@@ -1,14 +1,31 @@
 {
  "items": [
   {
+   "id": "i24-live-news-2026-12-09",
+   "title": "13 פצועים במתקפה של החות'ים על מגדל \"הממלכה\" בריאד",
+   "text": "בין הפצועים: 7 אזרחים סעודים ו-6 תושבים זרים • עימותים בלבנון: אנשי חיזבאללה שיגרו זיקוקים לעבר אנשי כוחות הביטחון וחסמו כביש מרכזי",
+   "url": "https://www.i24news.co.il/news/real-time-news/live-news-2026-12-09",
+   "time": "Wed, 09 Dec 2026 05:37:06 GMT",
+   "ts": 1796794626.0,
+   "src": "i24"
+  },
+  {
+   "id": "walla-383965224",
+   "title": "אוגדת עזה: פיצוצים יישמעו בשעות הקרובות משטחי הרצועה",
+   "text": "אוגדת עזה הודיעה הבוקר (רביעי) כי בשעות הקרובות יישמעו פיצוצים משטחי רצועת עזה, בעקבות פעילות הנדסית של צה\"ל והשמדת תשתיות טרור של חמאס לאורך הקו הצהוב.",
+   "url": "https://www.walla.co.il/news/breaking-news/383965224",
+   "time": "Wed, 09 Dec 2026 05:35:13 GMT",
+   "ts": 1796794513.0,
+   "src": "walla"
+  },
+  {
    "id": "maariv-article-1396801",
    "title": "\"על גופתי המתה\": הדרמה שמתחוללת מאחורי הקלעים של הקניון הגדול בפתח תקווה",
    "text": "חברת מליסרון המחזיקה ברשת קניוני \"עופר\", הודיעה אתמול (שלישי) באופן רשמי כי היא נערכת לפתיחת \"הקניון הגדול\" בפתח תקווה בשבתות. ההודעה הציתה מיד סערה ציבורית ופוליטית, וגררה ויכוחים ערים ברשתות החברתיות סביב צביונה של פתח תקווה והסטטוס קוו העירוני. לכתבה המלאה של לי סעדון על הסערה סביב הקניון הגדול בפתח תקווה לחצו כאן",
    "url": "https://www.maariv.co.il/breaking-news/article-1396801",
    "time": "Wed, 09 Dec 2026 05:30:17 GMT",
    "ts": 1796794217.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rjszdwixme",
@@ -17,8 +34,7 @@
    "url": "https://www.ynet.co.il/news/article/rjszdwixme",
    "time": "Wed, 09 Dec 2026 07:29:43 +0200",
    "ts": 1796794183.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965223",
@@ -27,8 +43,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965223",
    "time": "Wed, 09 Dec 2026 05:28:12 GMT",
    "ts": 1796794092.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-high-cholesterol-children",
@@ -37,8 +52,7 @@
    "url": "https://www.i24news.co.il/news/news/health/high-cholesterol-children",
    "time": "Wed, 09 Dec 2026 05:27:12 GMT",
    "ts": 1796794032.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1396798",
@@ -47,8 +61,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396798",
    "time": "Wed, 09 Dec 2026 05:25:21 GMT",
    "ts": 1796793921.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-haredi-draft-law",
@@ -57,8 +70,7 @@
    "url": "https://www.i24news.co.il/news/opinion-and-analysis/haredi-draft-law",
    "time": "Wed, 09 Dec 2026 05:24:47 GMT",
    "ts": 1796793887.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-eisenkot-government-haredim",
@@ -67,8 +79,7 @@
    "url": "https://www.i24news.co.il/news/news/politics/eisenkot-government-haredim",
    "time": "Wed, 09 Dec 2026 05:21:27 GMT",
    "ts": 1796793687.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-haredi-draft-law-2",
@@ -77,8 +88,7 @@
    "url": "https://www.i24news.co.il/news/opinion-and-analysis/haredi-draft-law-2",
    "time": "Wed, 09 Dec 2026 05:20:00 GMT",
    "ts": 1796793600.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383965221",
@@ -87,8 +97,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965221",
    "time": "Wed, 09 Dec 2026 05:17:58 GMT",
    "ts": 1796793478.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rymgxpugmx",
@@ -97,8 +106,7 @@
    "url": "https://www.ynet.co.il/news/article/rymgxpugmx",
    "time": "Wed, 09 Dec 2026 07:14:44 +0200",
    "ts": 1796793284.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1396796",
@@ -107,8 +115,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396796",
    "time": "Wed, 09 Dec 2026 05:13:18 GMT",
    "ts": 1796793198.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rjcpbdixxl",
@@ -117,8 +124,7 @@
    "url": "https://www.ynet.co.il/news/article/rjcpbdixxl",
    "time": "Wed, 09 Dec 2026 07:10:38 +0200",
    "ts": 1796793038.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1396795",
@@ -127,8 +133,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396795",
    "time": "Wed, 09 Dec 2026 05:10:10 GMT",
    "ts": 1796793010.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-yokra14983931",
@@ -138,8 +143,7 @@
    "time": "Wed, 09 Dec 2026 07:06:32 +0200",
    "ts": 1796792792.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-skk00krsg7g",
@@ -149,8 +153,7 @@
    "time": "Wed, 09 Dec 2026 07:05:52 +0200",
    "ts": 1796792752.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "maariv-article-1396792",
@@ -159,8 +162,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396792",
    "time": "Wed, 09 Dec 2026 05:03:09 GMT",
    "ts": 1796792589.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hjp3kynxxg",
@@ -170,8 +172,7 @@
    "time": "Wed, 09 Dec 2026 07:00:00 +0200",
    "ts": 1796792400.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-rcnonhjhn",
@@ -181,8 +182,7 @@
    "time": "Wed, 09 Dec 2026 07:00:00 +0200",
    "ts": 1796792400.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "maariv-article-1396791",
@@ -191,8 +191,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1396791",
    "time": "Wed, 09 Dec 2026 04:59:25 GMT",
    "ts": 1796792365.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018300-הבוחרים-רוצים-אחרת-הסקר-המפתיע-במחנה",
@@ -201,8 +200,7 @@
    "url": "https://www.srugim.co.il/101018300-הבוחרים-רוצים-אחרת-הסקר-המפתיע-במחנה",
    "time": "Wed, 09 Dec 2026 04:57:43 GMT",
    "ts": 1796792263.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rkpbkwlxmx",
@@ -211,8 +209,7 @@
    "url": "https://www.ynet.co.il/news/article/rkpbkwlxmx",
    "time": "Wed, 09 Dec 2026 06:55:48 +0200",
    "ts": 1796792148.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bkk7c7bg7g",
@@ -221,8 +218,7 @@
    "url": "https://www.ynet.co.il/news/120andone/article/bkk7c7bg7g",
    "time": "Wed, 09 Dec 2026 06:54:02 +0200",
    "ts": 1796792042.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rydger8lqx",
@@ -231,8 +227,7 @@
    "url": "https://www.ynet.co.il/news/article/rydger8lqx",
    "time": "Wed, 09 Dec 2026 06:46:58 +0200",
    "ts": 1796791618.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018299-לא-רק-איראן-והבחירות-זה-מה-שהישראלים",
@@ -241,8 +236,7 @@
    "url": "https://www.srugim.co.il/101018299-לא-רק-איראן-והבחירות-זה-מה-שהישראלים",
    "time": "Wed, 09 Dec 2026 04:46:02 GMT",
    "ts": 1796791562.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rktc00ullqg",
@@ -252,8 +246,7 @@
    "time": "Wed, 09 Dec 2026 06:30:07 +0200",
    "ts": 1796790607.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-hjsasillxl",
@@ -263,8 +256,7 @@
    "time": "Wed, 09 Dec 2026 06:30:00 +0200",
    "ts": 1796790600.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-sy1hbu8eme",
@@ -274,8 +266,7 @@
    "time": "Wed, 09 Dec 2026 06:30:00 +0200",
    "ts": 1796790600.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-b1w7ablgqx",
@@ -285,8 +276,7 @@
    "time": "Wed, 09 Dec 2026 06:30:00 +0200",
    "ts": 1796790600.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383965220",
@@ -295,8 +285,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965220",
    "time": "Wed, 09 Dec 2026 04:16:45 GMT",
    "ts": 1796789805.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1396779",
@@ -305,8 +294,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1396779",
    "time": "Wed, 09 Dec 2026 04:00:44 GMT",
    "ts": 1796788844.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396768",
@@ -315,8 +303,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1396768",
    "time": "Wed, 09 Dec 2026 04:00:44 GMT",
    "ts": 1796788844.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396766",
@@ -325,8 +312,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1396766",
    "time": "Wed, 09 Dec 2026 04:00:44 GMT",
    "ts": 1796788844.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396759",
@@ -335,8 +321,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1396759",
    "time": "Wed, 09 Dec 2026 04:00:44 GMT",
    "ts": 1796788844.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396740",
@@ -345,8 +330,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1396740",
    "time": "Wed, 09 Dec 2026 04:00:44 GMT",
    "ts": 1796788844.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396736",
@@ -355,8 +339,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1396736",
    "time": "Wed, 09 Dec 2026 04:00:44 GMT",
    "ts": 1796788844.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396730",
@@ -365,8 +348,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1396730",
    "time": "Wed, 09 Dec 2026 04:00:44 GMT",
    "ts": 1796788844.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396729",
@@ -375,8 +357,7 @@
    "url": "https://www.maariv.co.il/news/health/article-1396729",
    "time": "Wed, 09 Dec 2026 04:00:44 GMT",
    "ts": 1796788844.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396726",
@@ -385,8 +366,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1396726",
    "time": "Wed, 09 Dec 2026 04:00:44 GMT",
    "ts": 1796788844.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396725",
@@ -395,8 +375,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1396725",
    "time": "Wed, 09 Dec 2026 04:00:44 GMT",
    "ts": 1796788844.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396685",
@@ -415,8 +394,7 @@
    "url": "https://www.i24news.co.il/news/science-and-technology/google-year-in-search-2026",
    "time": "Wed, 09 Dec 2026 04:00:00 GMT",
    "ts": 1796788800.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-weather-09-12-2026",
@@ -425,8 +403,7 @@
    "url": "https://www.i24news.co.il/news/weather/weather-09-12-2026",
    "time": "Wed, 09 Dec 2026 04:00:00 GMT",
    "ts": 1796788800.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383965189",
@@ -436,8 +413,7 @@
    "time": "Wed, 09 Dec 2026 04:00:00 GMT",
    "ts": 1796788800.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "ynet-s1ckeiuexx",
@@ -446,8 +422,7 @@
    "url": "https://www.ynet.co.il/news/article/s1ckeiuexx",
    "time": "Wed, 09 Dec 2026 05:59:09 +0200",
    "ts": 1796788749.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965095",
@@ -457,8 +432,7 @@
    "time": "Wed, 09 Dec 2026 03:57:00 GMT",
    "ts": 1796788620.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "ynet-hyykbtsl7l",
@@ -467,8 +441,7 @@
    "url": "https://www.ynet.co.il/news/article/hyykbtsl7l",
    "time": "Wed, 09 Dec 2026 05:55:57 +0200",
    "ts": 1796788557.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965214",
@@ -477,8 +450,7 @@
    "url": "https://www.walla.co.il/news/israel/383965214",
    "time": "Wed, 09 Dec 2026 03:48:15 GMT",
    "ts": 1796788095.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-r1dpiyixxe",
@@ -487,8 +459,7 @@
    "url": "https://www.ynet.co.il/news/article/r1dpiyixxe",
    "time": "Wed, 09 Dec 2026 05:45:00 +0200",
    "ts": 1796787900.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h1rjc18xqg",
@@ -497,8 +468,7 @@
    "url": "https://www.ynet.co.il/news/article/h1rjc18xqg",
    "time": "Wed, 09 Dec 2026 05:41:00 +0200",
    "ts": 1796787660.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965219",
@@ -507,8 +477,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965219",
    "time": "Wed, 09 Dec 2026 03:29:26 GMT",
    "ts": 1796786966.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bye11djuxqg",
@@ -517,8 +486,7 @@
    "url": "https://www.ynet.co.il/news/article/bye11djuxqg",
    "time": "Wed, 09 Dec 2026 05:28:00 +0200",
    "ts": 1796786880.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hf1m7i4ai",
@@ -527,8 +495,7 @@
    "url": "https://www.ynet.co.il/news/theheadline/article/hf1m7i4ai",
    "time": "Wed, 09 Dec 2026 05:00:00 +0200",
    "ts": 1796785200.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hkbtfsllme",
@@ -537,8 +504,7 @@
    "url": "https://www.ynet.co.il/news/article/hkbtfsllme",
    "time": "Wed, 09 Dec 2026 04:59:14 +0200",
    "ts": 1796785154.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14983710",
@@ -547,8 +513,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14983710",
    "time": "Wed, 09 Dec 2026 04:52:24 +0200",
    "ts": 1796784744.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hyvd3jigxx",
@@ -557,8 +522,7 @@
    "url": "https://www.ynet.co.il/news/article/hyvd3jigxx",
    "time": "Wed, 09 Dec 2026 04:49:00 +0200",
    "ts": 1796784540.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjhidjigxl",
@@ -567,8 +531,7 @@
    "url": "https://www.ynet.co.il/news/article/bjhidjigxl",
    "time": "Wed, 09 Dec 2026 04:33:00 +0200",
    "ts": 1796783580.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sjumi6rg7l",
@@ -577,8 +540,7 @@
    "url": "https://www.ynet.co.il/news/article/sjumi6rg7l",
    "time": "Wed, 09 Dec 2026 04:25:00 +0200",
    "ts": 1796783100.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965217",
@@ -587,8 +549,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965217",
    "time": "Wed, 09 Dec 2026 02:05:08 GMT",
    "ts": 1796781908.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bkal4nixmx",
@@ -597,8 +558,7 @@
    "url": "https://www.ynet.co.il/news/article/bkal4nixmx",
    "time": "Wed, 09 Dec 2026 03:56:38 +0200",
    "ts": 1796781398.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-s1vctxug7l",
@@ -607,8 +567,7 @@
    "url": "https://www.ynet.co.il/news/article/s1vctxug7l",
    "time": "Wed, 09 Dec 2026 03:52:07 +0200",
    "ts": 1796781127.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965216",
@@ -1628,7 +1587,7 @@
   },
   {
    "id": "maariv-article-1396715",
-   "title": "הקור נשאר, השלג חוזר: תחזית מזג האוויר לימים הקרובים",
+   "title": "החורף כאן כדי להישאר: גשם, שלג וקור גם בסוף השבוע",
    "text": "לאחר סופות השלגים באתר החרמון, הגיע גובה השלג במפלס העליון לכ-40 ס\"מ ובמפלס התחתון לכ-20 ס\"מ. אתר החרמון יהיה פתוח מחר (רביעי) לכניסת מבקרים. הכניסה לאתר תהיה חופשית, אך מספר המקומות מוגבל. באתר הבהירו כי רכישת כרטיסים לרכבל ולאטרקציות תתאפשר במקום בלבד, בהתאם למגבלות מזג האוויר. על פי תחזית השירות המטאורולוגי בבית דגן, ביום רביעי יירד גשם מדי פעם מצפון הארץ ועד לצפון הנגב. צפוי שלג קל בחרמון, ובבוקר ייתכן שלג קל בצפון רמת הגולן. יוסיף להיות קר מהרגיל במידה ניכרת. מידות החום בתל אביב יגיעו ל-15 מעלות, בירושלים &ndash; 9, בלוד &ndash; 15, בחיפה &ndash; 14, בטבריה &ndash; 12, בצפת &ndash; 7, בבית שאן &ndash; 15, בעין גדי &ndash; 16, בבאר שבע &ndash; 12, במצפה רמון &ndash; 10 ובאילת &ndash; 18.   ביום חמישי יירדו גשמים מקומיים מדי פעם, בעיקר בצפון הארץ ובמישור החוף. בחרמון צפוי שלג קל. תחול עלייה קלה בטמפרטורות, אך יוסיף להיות קר מהרגיל לעונה. ביום שישי, בשעות הבוקר, עדיין ייתכן גשם מקומי בצפון הארץ. תחול עלייה נוספת בטמפרטורות, אך הן עדיין יהיו מעט מתחת לממוצע. בשבת לא צפוי שינוי ניכר במידות החום. בבוקר ינשבו רוחות מזרחיות ערות בהרי הצפון. במהלך היום ייתכן טפטוף עד גשם מקומי קל. כך תשמרו על בריאות הילדים במזג האוויר הקר בתוך כך, ד\"ר אורי בלה, מומחה ברפואת ילדים ומנהל מרכז בריאות הילד של שירותי בריאות כללית במודיעין, ממליץ על שורת דרכים לשמור על בריאותם של הילדים במזג האוויר הקר והגשום. ילד חולה נשאר בבית: גני הילדים ומוסדות החינוך הם כר פורה להדבקה בשלל מחלות עקב הצפיפות בחלל אחד. על כן, חשוב מאוד שההורים לא ישלחו לגנים ילדים חולים, על מנת למנוע הידבקות של שאר הילדים וכמובן העברת המחלות גם לבני משפחותיהם. בנוסף, חשוב להקפיד על היגיינה של שטיפת ידיים, בעיקר בקרב הקטנטנים, ושיעול לתוך המרפק.  אנטיביוטיקה לא בכל מצב: אנטיביוטיקה ניתנת כאשר קיימת אבחנה רפואית ברורה לזיהום חיידקי, ובהתאם לשיקול דעת רפואי. ההחלטה שלא לרשום אנטיביוטיקה אינה הימנעות מטיפול, אלא רפואה אחראית. אנטיביוטיקה יש לתת רק במקרים של דלקת שנגרמת על ידי חיידקים ולא וירוסים. שימוש מוגבר ובלתי מושכל באנטיביוטיקה עלול להוביל לעמידות של חיידקים לאנטיביוטיקה ולסיבוכים רפואיים שונים בעתיד. אוורור וחימום החדר: בימים קרים הנטייה של כולנו היא לסגור חלונות כדי שאוויר קר לא ייכנס מבחוץ, ובמקביל להפעיל חימום. חשוב לדעת שמחסור בתחלופה של אוויר נקי מעלה את הסיכון להדבקה בווירוסים שונים. יש להקפיד לאוורר את הבית לפחות פעמיים ביום. ד\"ר בלה מבהיר כי חימום מתון עדיף על חום גבוה שמייבש את האוויר ואת דרכי הנשימה. יש להעביר את המסר גם לצוותים בגנים ולבקש להקפיד על מקור לאוויר נקי. תזונה מאוזנת ושתייה מרובה: הקפידו על תזונה בריאה ומאוזנת. שלבו במזון ירקות ופירות בשלל צורות וצבעים. שימו דגש על פירות עונתיים כמו הדרים ושאר ירקות עם ויטמין C. אל תשכחו לשתות מספיק מים גם כשלא צמאים, מכיוון שדווקא בימים הקרים יש לנו ולילדים נטייה לשכוח לשתות. בנוסף, מרקים חמים הם לא רק נחמה, אלא דרך מצוינת לשלב נוזלים, ירקות ומינרלים בתפריט היומי של כל המשפחה. להתלבש כמו בצל: הקפידו להלביש את הילדים בשכבות, דבר שיאפשר להם להוריד שכבה במקרה שחם ולהפך. אל תשכחו לתת לילדים גרביים ובגדים יבשים להחלפה.",
    "url": "https://www.maariv.co.il/news/weather/article-1396715",
    "time": "Tue, 08 Dec 2026 17:32:27 GMT",
@@ -13702,24 +13661,6 @@
    "time": "Sun, 06 Dec 2026 14:40:29 GMT",
    "ts": 1796568029.0,
    "src": "walla"
-  },
-  {
-   "id": "i24-fire-residential-building-beit-dagan-three-rescued",
-   "title": "שרפה פרצה בבניין מגורים בבית דגן, שבעה לכודים חולצו מהזירה",
-   "text": "שבעה לכודים חולצו, בהם שלושה ילדים • 12 צוותי כיבוי פועלים במקום • טרם הושגה שליטה על האירוע",
-   "url": "https://www.i24news.co.il/news/news/local/fire-residential-building-beit-dagan-three-rescued",
-   "time": "Sun, 06 Dec 2026 14:40:09 GMT",
-   "ts": 1796568009.0,
-   "src": "i24"
-  },
-  {
-   "id": "srugim-101018021-יאיר-שרקי-מפתיע-עדיין-יש-סיכוי-שממשלה",
-   "title": "יאיר שרקי מפתיע: עדיין יש סיכוי שממשלה כזאת תקום",
-   "text": "שעות לפני פקיעת המנדט הלילה בחצות, העיתונאי מציג את התרחישים האפשריים: התפטרויות ב\"ישר!\" וב\"ישראל ביתנו\", והשבעה מותחת במיוחד",
-   "url": "https://www.srugim.co.il/101018021-יאיר-שרקי-מפתיע-עדיין-יש-סיכוי-שממשלה",
-   "time": "Sun, 06 Dec 2026 14:39:30 GMT",
-   "ts": 1796567970.0,
-   "src": "srugim"
   }
  ]
 }
