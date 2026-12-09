@@ -1,14 +1,22 @@
 {
  "items": [
   {
+   "id": "walla-383965221",
+   "title": "שלושה בני אדם נפגעו בשריפה בדירה בקריית מלאכי",
+   "text": "שלושה בני אדם נפגעו הלילה (רביעי) בשריפה שפרצה בדירה בבניין בן שלוש קומות בשדרות ירושלים בקריית מלאכי שבדרום הארץ. צוות מד\"א העניק להם טיפול רפואי ופינה אותם לבית החולים אסותא, בהם גבר בן 30 במצב בינוני עם סימני שאיפת עשן ושני נפגעים במצב קל.",
+   "url": "https://www.walla.co.il/news/breaking-news/383965221",
+   "time": "Wed, 09 Dec 2026 05:17:58 GMT",
+   "ts": 1796793478.0,
+   "src": "walla"
+  },
+  {
    "id": "ynet-rymgxpugmx",
    "title": "שלג יורד בחרמון: ציר הגישה לאתר נחסם, פתיחתו תתעכב עד לפינוי",
    "text": "הנהלת אתר החרמון עדכנה כי שלג קל יורד בכל המפלסים באתר, ובשל כך ייתכנו עיכובים בפתיחתו לציבור. עוד נמסר כי שלג נערם על ציר הגישה לאתר וכי העיכובים יימשכו לכל הפחות עד לפינויו. לפי שעה לא ברור האם ייפתחו היום הרכבל ויתר האטרקציות באתר, וההחלטה תתקבל עם פתיחתו לפי תנאי מזג האוויר. הטמפרטורה כעת במפלס התחתון היא מינוס 3 מעלות צלזיוס.",
    "url": "https://www.ynet.co.il/news/article/rymgxpugmx",
    "time": "Wed, 09 Dec 2026 07:14:44 +0200",
    "ts": 1796793284.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1396796",
@@ -17,8 +25,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396796",
    "time": "Wed, 09 Dec 2026 05:13:18 GMT",
    "ts": 1796793198.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rjcpbdixxl",
@@ -27,8 +34,7 @@
    "url": "https://www.ynet.co.il/news/article/rjcpbdixxl",
    "time": "Wed, 09 Dec 2026 07:10:38 +0200",
    "ts": 1796793038.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-haredi-draft-law",
@@ -37,8 +43,16 @@
    "url": "https://www.i24news.co.il/news/opinion-and-analysis/haredi-draft-law",
    "time": "Wed, 09 Dec 2026 05:10:35 GMT",
    "ts": 1796793035.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
+  },
+  {
+   "id": "maariv-article-1396795",
+   "title": "אירוע השריפה בחנות \"ספיד\" בקרית חיים: חוקר שריפות יגיע הבוקר",
+   "text": "אתמול בלילה (רביעי) פרצה שריפה בחנות \"ספיד\" ברח' האצטדיון בקרית חיים, אחת החנויות המוכרות באזור הקריות. מדובר בסופר חד קומתי, המבנה בער כליל ובגג המבנה מוצבים פאנלים סולאריים.  צוותים מתוגברים של תחנת קריות המשיכו לפעול לבלימת התפשטות האש. לוחמי האש מיקדו מאמץ בהורדת הלהבות. הצוותים פעלו בשתי גזרות עיקריות, כאשר לא נשקפה סכנה לתחנת הדלק הסמוכה. חוקר שריפות מטעם תחנת קריות יגיע בבוקר ויבחן את נסיבות פרוץ השריפה.",
+   "url": "https://www.maariv.co.il/breaking-news/article-1396795",
+   "time": "Wed, 09 Dec 2026 05:10:10 GMT",
+   "ts": 1796793010.0,
+   "src": "maariv"
   },
   {
    "id": "ynet-yokra14983931",
@@ -48,8 +62,7 @@
    "time": "Wed, 09 Dec 2026 07:06:32 +0200",
    "ts": 1796792792.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-skk00krsg7g",
@@ -59,8 +72,7 @@
    "time": "Wed, 09 Dec 2026 07:05:52 +0200",
    "ts": 1796792752.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "maariv-article-1396792",
@@ -69,8 +81,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396792",
    "time": "Wed, 09 Dec 2026 05:03:09 GMT",
    "ts": 1796792589.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hjp3kynxxg",
@@ -80,8 +91,7 @@
    "time": "Wed, 09 Dec 2026 07:00:00 +0200",
    "ts": 1796792400.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-rcnonhjhn",
@@ -91,8 +101,7 @@
    "time": "Wed, 09 Dec 2026 07:00:00 +0200",
    "ts": 1796792400.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "maariv-article-1396791",
@@ -101,8 +110,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1396791",
    "time": "Wed, 09 Dec 2026 04:59:25 GMT",
    "ts": 1796792365.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018300-הבוחרים-רוצים-אחרת-הסקר-המפתיע-במחנה",
@@ -111,8 +119,7 @@
    "url": "https://www.srugim.co.il/101018300-הבוחרים-רוצים-אחרת-הסקר-המפתיע-במחנה",
    "time": "Wed, 09 Dec 2026 04:57:43 GMT",
    "ts": 1796792263.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rkpbkwlxmx",
@@ -121,8 +128,7 @@
    "url": "https://www.ynet.co.il/news/article/rkpbkwlxmx",
    "time": "Wed, 09 Dec 2026 06:55:48 +0200",
    "ts": 1796792148.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bkk7c7bg7g",
@@ -131,8 +137,7 @@
    "url": "https://www.ynet.co.il/news/120andone/article/bkk7c7bg7g",
    "time": "Wed, 09 Dec 2026 06:54:02 +0200",
    "ts": 1796792042.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rydger8lqx",
@@ -141,8 +146,7 @@
    "url": "https://www.ynet.co.il/news/article/rydger8lqx",
    "time": "Wed, 09 Dec 2026 06:46:58 +0200",
    "ts": 1796791618.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018299-לא-רק-איראן-והבחירות-זה-מה-שהישראלים",
@@ -151,8 +155,7 @@
    "url": "https://www.srugim.co.il/101018299-לא-רק-איראן-והבחירות-זה-מה-שהישראלים",
    "time": "Wed, 09 Dec 2026 04:46:02 GMT",
    "ts": 1796791562.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rktc00ullqg",
@@ -162,8 +165,7 @@
    "time": "Wed, 09 Dec 2026 06:30:07 +0200",
    "ts": 1796790607.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "i24-eisenkot-government-haredim",
@@ -172,8 +174,7 @@
    "url": "https://www.i24news.co.il/news/news/politics/eisenkot-government-haredim",
    "time": "Wed, 09 Dec 2026 04:30:00 GMT",
    "ts": 1796790600.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hjsasillxl",
@@ -183,8 +184,7 @@
    "time": "Wed, 09 Dec 2026 06:30:00 +0200",
    "ts": 1796790600.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-sy1hbu8eme",
@@ -194,8 +194,7 @@
    "time": "Wed, 09 Dec 2026 06:30:00 +0200",
    "ts": 1796790600.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-b1w7ablgqx",
@@ -205,8 +204,7 @@
    "time": "Wed, 09 Dec 2026 06:30:00 +0200",
    "ts": 1796790600.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383965220",
@@ -215,8 +213,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965220",
    "time": "Wed, 09 Dec 2026 04:16:45 GMT",
    "ts": 1796789805.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1396779",
@@ -225,8 +222,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1396779",
    "time": "Wed, 09 Dec 2026 04:00:44 GMT",
    "ts": 1796788844.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396768",
@@ -235,8 +231,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1396768",
    "time": "Wed, 09 Dec 2026 04:00:44 GMT",
    "ts": 1796788844.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396766",
@@ -245,8 +240,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1396766",
    "time": "Wed, 09 Dec 2026 04:00:44 GMT",
    "ts": 1796788844.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396759",
@@ -255,8 +249,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1396759",
    "time": "Wed, 09 Dec 2026 04:00:44 GMT",
    "ts": 1796788844.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396740",
@@ -265,8 +258,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1396740",
    "time": "Wed, 09 Dec 2026 04:00:44 GMT",
    "ts": 1796788844.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396736",
@@ -275,8 +267,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1396736",
    "time": "Wed, 09 Dec 2026 04:00:44 GMT",
    "ts": 1796788844.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396730",
@@ -285,8 +276,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1396730",
    "time": "Wed, 09 Dec 2026 04:00:44 GMT",
    "ts": 1796788844.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396729",
@@ -295,8 +285,7 @@
    "url": "https://www.maariv.co.il/news/health/article-1396729",
    "time": "Wed, 09 Dec 2026 04:00:44 GMT",
    "ts": 1796788844.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396726",
@@ -305,8 +294,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1396726",
    "time": "Wed, 09 Dec 2026 04:00:44 GMT",
    "ts": 1796788844.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396725",
@@ -315,8 +303,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1396725",
    "time": "Wed, 09 Dec 2026 04:00:44 GMT",
    "ts": 1796788844.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396685",
@@ -335,8 +322,7 @@
    "url": "https://www.i24news.co.il/news/science-and-technology/google-year-in-search-2026",
    "time": "Wed, 09 Dec 2026 04:00:00 GMT",
    "ts": 1796788800.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-weather-09-12-2026",
@@ -345,8 +331,7 @@
    "url": "https://www.i24news.co.il/news/weather/weather-09-12-2026",
    "time": "Wed, 09 Dec 2026 04:00:00 GMT",
    "ts": 1796788800.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383965189",
@@ -356,8 +341,7 @@
    "time": "Wed, 09 Dec 2026 04:00:00 GMT",
    "ts": 1796788800.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "ynet-s1ckeiuexx",
@@ -366,8 +350,7 @@
    "url": "https://www.ynet.co.il/news/article/s1ckeiuexx",
    "time": "Wed, 09 Dec 2026 05:59:09 +0200",
    "ts": 1796788749.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965095",
@@ -377,8 +360,7 @@
    "time": "Wed, 09 Dec 2026 03:57:00 GMT",
    "ts": 1796788620.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "ynet-hyykbtsl7l",
@@ -387,8 +369,7 @@
    "url": "https://www.ynet.co.il/news/article/hyykbtsl7l",
    "time": "Wed, 09 Dec 2026 05:55:57 +0200",
    "ts": 1796788557.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965214",
@@ -397,8 +378,7 @@
    "url": "https://www.walla.co.il/news/israel/383965214",
    "time": "Wed, 09 Dec 2026 03:48:15 GMT",
    "ts": 1796788095.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-r1dpiyixxe",
@@ -407,8 +387,7 @@
    "url": "https://www.ynet.co.il/news/article/r1dpiyixxe",
    "time": "Wed, 09 Dec 2026 05:45:00 +0200",
    "ts": 1796787900.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h1rjc18xqg",
@@ -417,8 +396,7 @@
    "url": "https://www.ynet.co.il/news/article/h1rjc18xqg",
    "time": "Wed, 09 Dec 2026 05:41:00 +0200",
    "ts": 1796787660.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965219",
@@ -427,8 +405,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965219",
    "time": "Wed, 09 Dec 2026 03:29:26 GMT",
    "ts": 1796786966.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bye11djuxqg",
@@ -437,8 +414,7 @@
    "url": "https://www.ynet.co.il/news/article/bye11djuxqg",
    "time": "Wed, 09 Dec 2026 05:28:00 +0200",
    "ts": 1796786880.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hf1m7i4ai",
@@ -447,8 +423,7 @@
    "url": "https://www.ynet.co.il/news/theheadline/article/hf1m7i4ai",
    "time": "Wed, 09 Dec 2026 05:00:00 +0200",
    "ts": 1796785200.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hkbtfsllme",
@@ -457,8 +432,7 @@
    "url": "https://www.ynet.co.il/news/article/hkbtfsllme",
    "time": "Wed, 09 Dec 2026 04:59:14 +0200",
    "ts": 1796785154.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14983710",
@@ -467,8 +441,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14983710",
    "time": "Wed, 09 Dec 2026 04:52:24 +0200",
    "ts": 1796784744.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hyvd3jigxx",
@@ -477,8 +450,7 @@
    "url": "https://www.ynet.co.il/news/article/hyvd3jigxx",
    "time": "Wed, 09 Dec 2026 04:49:00 +0200",
    "ts": 1796784540.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjhidjigxl",
@@ -487,8 +459,7 @@
    "url": "https://www.ynet.co.il/news/article/bjhidjigxl",
    "time": "Wed, 09 Dec 2026 04:33:00 +0200",
    "ts": 1796783580.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sjumi6rg7l",
@@ -497,8 +468,7 @@
    "url": "https://www.ynet.co.il/news/article/sjumi6rg7l",
    "time": "Wed, 09 Dec 2026 04:25:00 +0200",
    "ts": 1796783100.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965217",
@@ -507,8 +477,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965217",
    "time": "Wed, 09 Dec 2026 02:05:08 GMT",
    "ts": 1796781908.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bkal4nixmx",
@@ -517,8 +486,7 @@
    "url": "https://www.ynet.co.il/news/article/bkal4nixmx",
    "time": "Wed, 09 Dec 2026 03:56:38 +0200",
    "ts": 1796781398.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-s1vctxug7l",
@@ -527,8 +495,7 @@
    "url": "https://www.ynet.co.il/news/article/s1vctxug7l",
    "time": "Wed, 09 Dec 2026 03:52:07 +0200",
    "ts": 1796781127.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965216",
@@ -537,8 +504,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965216",
    "time": "Wed, 09 Dec 2026 01:41:14 GMT",
    "ts": 1796780474.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383965215",
@@ -547,8 +513,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965215",
    "time": "Wed, 09 Dec 2026 01:00:31 GMT",
    "ts": 1796778031.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-r1ffd78gxl",
@@ -557,8 +522,7 @@
    "url": "https://www.ynet.co.il/news/article/r1ffd78gxl",
    "time": "Wed, 09 Dec 2026 02:59:08 +0200",
    "ts": 1796777948.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965213",
@@ -567,8 +531,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965213",
    "time": "Wed, 09 Dec 2026 00:41:53 GMT",
    "ts": 1796776913.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1396785",
@@ -577,8 +540,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396785",
    "time": "Wed, 09 Dec 2026 00:16:03 GMT",
    "ts": 1796775363.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383965210",
@@ -587,8 +549,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965210",
    "time": "Wed, 09 Dec 2026 00:01:09 GMT",
    "ts": 1796774469.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-by3sumll7e",
@@ -597,8 +558,7 @@
    "url": "https://www.ynet.co.il/news/article/by3sumll7e",
    "time": "Wed, 09 Dec 2026 01:56:10 +0200",
    "ts": 1796774170.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965209",
@@ -607,8 +567,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965209",
    "time": "Tue, 08 Dec 2026 23:42:00 GMT",
    "ts": 1796773320.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjjegarxxg",
@@ -660,7 +619,7 @@
   },
   {
    "id": "ynet-r1lkwtbe7e",
-   "title": "המשא ומתן נכנס לתוך הלילה - אך טרם הושג הסכם בין ישר ליהדות התורה",
+   "title": "המשא ומתן נמשך לתוך הלילה - אך טרם הושג הסכם בין ישר ליהדות התורה",
    "text": "הדד ליין שהוצב להשבעת הממשלה הולך ומתקרב ולוחות הזמנים של יו״ר מפלגת ישר גדי איזנקוט הופכים דחוקים ולפחות מכשול אחד הוסר עם התפטרותו מהכנסת של חילי טרופר: בסביבתו ישנו מתח גבוה לקראת סגירת הקצוות האחרונים ובנייה של לו״ז מדוקדק לכל מהלך עד הרגע שבו תתכנס מליאת הכנסת להשבעה הדרמטית. איזנקוט מתכנן להשביע את הממשלה ביום חמישי בשעה 13:30.     בישר עובדים בצורה עצימה מול נציגי יהדות התורה על מנת לנעול סופית את ההסכמים ואת מסמכי העקרונות שיאפשרו להתקדם לקראת הצטרפות המפלגה החרדית לקואליציה החדשה. על פי התחזית האופטימית והמועד שסומן, מקווים במפלגת ישר לחתום על ההסכם עם יהדות התורה עד מחר (רביעי) בצהריים ולפתור את כל מה שעוד נותר במחלוקת.  בדקו את המספרים: כמה עריקים מפילים את הממשלה   בינתיים נמשכים המגעים בין הצוותים של ישר ליהדות התורה במלון דן אכדיה, כשלמו\"מ הלילי הצטרף לסגירות הפרטים האחרונים, מוטי בבצ'יק, האיש החזק באגודת ישראל. אחת הסגירות האחרונות התנהלה בשאלה האם יהדות התורה תקבל את תיק השיכון או הבריאות. בבצ'יק מתעקש על קבלת תיק השיכון שאותו אמור לאייש יצחק גולדקנופף בהוראת האדמו\"ר מגור. נזכיר שהדרך לחתימת ההסכם בין ישר לבין יהדות התורה נסללה לאחר שהרב משה הלל הירש הסיר את התנגדותו להצטרפות לממשלה והעביר את ההכרעה לרב דב לנדו שדחף לכך.   ובחזרה למהלכים שמתכננת ישר: מיד לאחר הסגירה הסופית מול החרדים, יתפנה איזנקוט לחתימות רשמיות על ההסכמים עם שותפיו לגוש, שמולם כבר סיכם את חלוקת התיקים, התפקידים ותחומי האחריות - אולם הותיר את החתימה הרשמית לרגע האחרון האפשרי, וזה צפוי לקרות לכל המאוחר מחר בצהריים.        ציפוף שורות ובדיקות  אם איזנקוט אכן מתכנן את ההשבעה ליום חמישי בשעה 13:30, ההסכמים הקואליציוניים יצטרכו להיות מונחים על שולחן הכנסת 24 שעות לפני, קרי מחר עד אחת וחצי בצהריים. מיד לאחר הנחת ההסכמים על שולחן הכנסת יתפנו למה שעושים כמעט יומיום בגוש השינוי: ציפוף השורות ובדיקות אחרונות שאין הפתעות יוצאות דופן בהצבעה. בהנחה שהתחזית של ישר תתממש, ויהדות התורה תצטרף לממשלה, לא צפויה דרמה גדולה מבחינת מצב ההצבעה על כינון הממשלה.   לגוש השינוי ללא נפתלי בנט ואליסף פרץ יש כיום 46 אצבעות ועוד 8 של מפלגת רע״מ שללא הסכם קואליציוני הודיעה שתתמוך בממשלה. יחד מגיע הגוש ל-54 ועוד 7 אצבעות של יהדות התורה, יביאו את גוש השינוי ל-61 אצבעות. גם התפטרותו היום מהכנסת של חילי טרופר לא תשנה את התמונה: במקומו אמור להיכנס לכנסת עוד לפני ההצבעה הגורלית ניר חג'בי שצפוי לתמוך בכינון ממשלת איזנקוט. נזכיר שאיזנקוט נפגש הערב עם אימו של אליסף פרץ מרים, במטרה לשכנע את בנה להצביע בעד הממשלה.      בהתחשב בעובדה שלגוש נתניהו יש 46 מנדטים ואולי יצטרפו אליו עריק אחד או שניים, פוטנציאל ההצבעות של גוש נתניהו עומד על 48 - משמעות הדבר היא שאיזנקוט יהיה על קרקע יציבה. אם יהדות התורה לא תצטרף, עדיין יהיה רוב לגוש איזנקוט, אלא שאז תידרש עבודה יסודית יותר על כל אצבע וייתכן שיהיו מורדים נוספים. לשם השוואה, ממשלת בנט-לפיד הושבעה ברוב של 60 חברי כנסת בעד, 59 נגד, ונמנע אחד - מצב שהיה צמוד הרבה יותר מזה שמולו יתייצב איזנקוט, אם אכן יהדות התורה תצטרף לבסוף.",
    "url": "https://www.ynet.co.il/news/article/r1lkwtbe7e",
    "time": "Wed, 09 Dec 2026 00:07:15 +0200",
@@ -13703,24 +13662,6 @@
    "time": "Sun, 06 Dec 2026 14:34:27 GMT",
    "ts": 1796567667.0,
    "src": "maariv"
-  },
-  {
-   "id": "ynet-bykoexxlqx",
-   "title": "נעצר חשוד באיומים על חייו של ראש העיר קריית מלאכי ליד ביתו",
-   "text": "המשטרה עצרה צעיר בן 26 בחשד שאיים על ראש העיר קריית מלאכי. הצעיר, תושב העיר, הגיע על פי החשד סמוך לביתו של ראש העיר ואיים לפגוע בו, ואף לרצוח אותו, במהלך סוף השבוע.",
-   "url": "https://www.ynet.co.il/news/article/bykoexxlqx",
-   "time": "Sun, 06 Dec 2026 16:34:26 +0200",
-   "ts": 1796567666.0,
-   "src": "ynet"
-  },
-  {
-   "id": "ynet-hjfx90mlxe",
-   "title": "אסון בבית שמש: ירד להכווין נהג שהגיע ממול - ונמחץ למוות בין שני אוטובוסים",
-   "text": "נהג אוטובוס, תושב מזרח ירושלים, בן 27 נהרג היום (ראשון) בתאונה בבית שמש. על פי עדויות, הטרגדיה התרחשה כשהוא ניסה להכווין נהג אוטובוס נוסף שהגיע ממול בקטע צר של כביש ברחוב רמב\"ם בעיר.   על פי אותן העדויות, הנהג שנהרג ירד מהאוטובוס שלו כדי להכווין תנועה, ונכנס ברווח שבין שני האוטובוסים - שלו ושל הנהג שהגיע ממול. בשלב מסוים האוטובוס ממול התקדם והנהג הצעיר נמחץ בין שני האוטובוסים. הנהג הפוגע עוכב וחקירת המשטרה נמשכת. הנהג שנהרג היה עובד של חברת \"נתיב אקספרס\".  פרמדיק מד\"א ניסים סלם וחובשי רפואת חירום במד\"א יוסף הורביץ ואייאנאו מולה שהגיעו לזירה, סיפרו: \"מדובר באירוע קשה, הגענו למקום וראינו את הגבר לכוד בין שני אוטובוסים כשהוא מחוסר הכרה וסובל מחבלה רב מערכתית. תוך כדי פעולות החילוץ של לוחמי האש, ביצענו בדיקות רפואיות, הפציעה שלו הייתה קריטית ונאלצנו לקבוע את מותו במקום\". דובר זק\"א מוטי בוקצ'ין מסר: \"תוך פחות מ-12 שעות טיפלנו בתאונות שבהן נהרגו שלושה בני אדם. מדובר במחיר דמים כבד ובתזכורת כואבת לסכנות בכבישים. אנו קוראים לציבור הנהגים לגלות אחריות כדי למנוע את האסון הבא\".",
-   "url": "https://www.ynet.co.il/news/article/hjfx90mlxe",
-   "time": "Sun, 06 Dec 2026 16:33:45 +0200",
-   "ts": 1796567625.0,
-   "src": "ynet"
   }
  ]
 }
