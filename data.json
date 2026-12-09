@@ -1,14 +1,31 @@
 {
  "items": [
   {
+   "id": "walla-383965238",
+   "title": "גבר כבן 30 נמצא מחוסר הכרה בתל אביב במצב אנוש",
+   "text": "גבר כבן 30 נמצא הבוקר (רביעי) מחוסר הכרה ברחוב ישיבת וולוז'ין בתל אביב שבמרכז הארץ. צוותי מד\"א העניקו לו טיפול רפואי ופינו אותו לבית החולים איכילוב במצב אנוש, תוך ביצוע פעולות החייאה. פראמדיקית מד\"א יפעת פרנקל סיפרה כי הגבר נמצא ללא דופק ונשימה וכשהוא קר מאוד למגע.",
+   "url": "https://www.walla.co.il/news/breaking-news/383965238",
+   "time": "Wed, 09 Dec 2026 07:14:42 GMT",
+   "ts": 1796800482.0,
+   "src": "walla"
+  },
+  {
+   "id": "maariv-article-1396834",
+   "title": "בעקבות ירי בנצרת: המשטרה תפסה דירות וגשר ששימשו את ארגון בכרי",
+   "text": "בעקבות ירי שבוצע בשבת מאחד הבניינים בנצרת, תפסו שוטרי המחוז הצפוני ולוחמי משמר הגבול שתי דירות וכן גשר המחבר בין שני בניינים בעיר. התפיסה בוצעה במסגרת חקירה פלילית המתנהלת נגד חברי ארגון הפשיעה בכרי. על פי החשד, גם הדירות וגם הגשר שימשו את הארגון לקידום פעילותו הפלילית. לצד תפיסת הדירות והגשר הוציאה המשטרה הוראה הנוגעת לשמירה שהתקיימה במקום. על פי החשד, מקורם של אירועים פליליים בבתים שעליהם התקיימה השמירה, והבתים עצמם שימשו מוקד לפעילות הארגון. בעקבות החשד אסרה המשטרה על המשך השמירה במקום. במחוז הצפוני הסבירו כי מטרת התפיסה היא למנוע מחברי הארגון להמשיך להשתמש במקומות העומדים לרשותם. לדבריהם, הפעולה בנצרת היא חלק מהמאבק בתשתיות המשמשות ארגוני פשיעה וכנופיות בצפון. במסגרת זו משלב המחוז פעילות מודיעינית ומבצעית עם חקירות פליליות, במטרה לשבש את פעילות הארגונים ולצמצם את הפגיעה בשגרת חייהם של התושבים.",
+   "url": "https://www.maariv.co.il/breaking-news/article-1396834",
+   "time": "Wed, 09 Dec 2026 07:10:51 GMT",
+   "ts": 1796800251.0,
+   "src": "maariv"
+  },
+  {
    "id": "walla-383965236",
    "title": "ניסיון רצח בעראבה: גבר כבן 50 נפצע אנוש מירי",
    "text": "גבר כבן 50 נפצע הבוקר (רביעי) באורח אנוש באירוע ירי בעראבה. צוותי מד\"א העניקו לו טיפול רפואי בזירה ופינו אותו למרכז הרפואי צפון-פוריה תוך כדי ביצוע פעולות החייאה, כשהוא סובל מפציעות חודרות.\n\n חובש בכיר במד\"א חוסאני דלאשה וחובש רפואת חירום במד\"א וליד שלאעטה סיפרו: \"כשהגענו למקום הבחנו בגבר כבן 50 כשהוא מחוסר הכרה וסובל מפציעות חודרות בגופו לאחר שנפצע באירוע אלימות. מיד התחלנו בביצוע פעולות החייאה מתקדמות שכללו עצירת דימומים, עיסויים, הנשמות ומתן תרופות, ופינינו אותו בניידת טיפול נמרץ של מד\"א לבית החולים כשמצבו מוגדר אנוש\".",
    "url": "https://www.walla.co.il/news/israel/383965236",
    "time": "Wed, 09 Dec 2026 07:07:14 GMT",
    "ts": 1796800034.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-live-politics-2026-12-09",
@@ -17,8 +34,7 @@
    "url": "https://www.i24news.co.il/news/real-time-news/live-politics-2026-12-09",
    "time": "Wed, 09 Dec 2026 07:05:59 GMT",
    "ts": 1796799959.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1396833",
@@ -27,8 +43,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396833",
    "time": "Wed, 09 Dec 2026 07:05:45 GMT",
    "ts": 1796799945.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-h1d8toigml",
@@ -37,8 +52,7 @@
    "url": "https://www.ynet.co.il/news/article/h1d8toigml",
    "time": "Wed, 09 Dec 2026 09:04:42 +0200",
    "ts": 1796799882.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-haredi-draft-law",
@@ -47,8 +61,7 @@
    "url": "https://www.i24news.co.il/news/opinion-and-analysis/haredi-draft-law",
    "time": "Wed, 09 Dec 2026 07:02:38 GMT",
    "ts": 1796799758.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1396832",
@@ -57,8 +70,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1396832",
    "time": "Wed, 09 Dec 2026 06:59:25 GMT",
    "ts": 1796799565.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396820",
@@ -67,8 +79,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1396820",
    "time": "Wed, 09 Dec 2026 06:58:43 GMT",
    "ts": 1796799523.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396831",
@@ -77,8 +88,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396831",
    "time": "Wed, 09 Dec 2026 06:58:32 GMT",
    "ts": 1796799512.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396830",
@@ -87,8 +97,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396830",
    "time": "Wed, 09 Dec 2026 06:57:00 GMT",
    "ts": 1796799420.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hy91sdlx7l",
@@ -97,8 +106,7 @@
    "url": "https://www.ynet.co.il/news/article/hy91sdlx7l",
    "time": "Wed, 09 Dec 2026 08:55:46 +0200",
    "ts": 1796799346.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965233",
@@ -107,8 +115,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965233",
    "time": "Wed, 09 Dec 2026 06:54:16 GMT",
    "ts": 1796799256.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1396826",
@@ -117,8 +124,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1396826",
    "time": "Wed, 09 Dec 2026 06:53:49 GMT",
    "ts": 1796799229.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396825",
@@ -127,8 +133,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396825",
    "time": "Wed, 09 Dec 2026 06:50:43 GMT",
    "ts": 1796799043.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018308-רשמית-נקבע-תאריך-ושעה-להשבעת-ממשלת",
@@ -137,8 +142,7 @@
    "url": "https://www.srugim.co.il/101018308-רשמית-נקבע-תאריך-ושעה-להשבעת-ממשלת",
    "time": "Wed, 09 Dec 2026 06:49:05 GMT",
    "ts": 1796798945.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383965232",
@@ -147,8 +151,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965232",
    "time": "Wed, 09 Dec 2026 06:48:51 GMT",
    "ts": 1796798931.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bkdwkuiexx",
@@ -157,8 +160,7 @@
    "url": "https://www.ynet.co.il/news/article/bkdwkuiexx",
    "time": "Wed, 09 Dec 2026 08:48:31 +0200",
    "ts": 1796798911.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1396821",
@@ -167,8 +169,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1396821",
    "time": "Wed, 09 Dec 2026 06:42:52 GMT",
    "ts": 1796798572.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383965231",
@@ -177,8 +178,7 @@
    "url": "https://www.walla.co.il/news/israel/383965231",
    "time": "Wed, 09 Dec 2026 06:41:23 GMT",
    "ts": 1796798483.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101018306-על-רקע-מתווה-הפטור-מגיוס-איזנקוט-ייפגש",
@@ -187,8 +187,7 @@
    "url": "https://www.srugim.co.il/101018306-על-רקע-מתווה-הפטור-מגיוס-איזנקוט-ייפגש",
    "time": "Wed, 09 Dec 2026 06:40:47 GMT",
    "ts": 1796798447.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101018307-ב-20-דקות-סופגניות-תפוחים-וקינמון-בלי",
@@ -197,8 +196,7 @@
    "url": "https://www.srugim.co.il/101018307-ב-20-דקות-סופגניות-תפוחים-וקינמון-בלי",
    "time": "Wed, 09 Dec 2026 06:40:45 GMT",
    "ts": 1796798445.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383965230",
@@ -207,8 +205,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965230",
    "time": "Wed, 09 Dec 2026 06:39:05 GMT",
    "ts": 1796798345.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bkptbuiexl",
@@ -217,8 +214,7 @@
    "url": "https://www.ynet.co.il/news/article/bkptbuiexl",
    "time": "Wed, 09 Dec 2026 08:34:19 +0200",
    "ts": 1796798059.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-iran-national-shutdown-flu-fuel-shortage",
@@ -227,8 +223,7 @@
    "url": "https://www.i24news.co.il/news/international/iran-national-shutdown-flu-fuel-shortage",
    "time": "Wed, 09 Dec 2026 06:29:42 GMT",
    "ts": 1796797782.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1396818",
@@ -237,8 +232,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1396818",
    "time": "Wed, 09 Dec 2026 06:24:47 GMT",
    "ts": 1796797487.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-byboq008lql",
@@ -247,8 +241,7 @@
    "url": "https://www.ynet.co.il/news/article/byboq008lql",
    "time": "Wed, 09 Dec 2026 08:22:54 +0200",
    "ts": 1796797374.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965229",
@@ -257,8 +250,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965229",
    "time": "Wed, 09 Dec 2026 06:21:55 GMT",
    "ts": 1796797315.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101018304-החותים-פגעו-במגדל-הענק-בסעודיה-13-נפצעו",
@@ -267,8 +259,7 @@
    "url": "https://www.srugim.co.il/101018304-החותים-פגעו-במגדל-הענק-בסעודיה-13-נפצעו",
    "time": "Wed, 09 Dec 2026 06:21:01 GMT",
    "ts": 1796797261.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1396814",
@@ -277,8 +268,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1396814",
    "time": "Wed, 09 Dec 2026 06:17:20 GMT",
    "ts": 1796797040.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018305-השר-החרדי-לשעבר-מזהיר-הציבור-שלנו-לא",
@@ -287,8 +277,7 @@
    "url": "https://www.srugim.co.il/101018305-השר-החרדי-לשעבר-מזהיר-הציבור-שלנו-לא",
    "time": "Wed, 09 Dec 2026 06:16:42 GMT",
    "ts": 1796797002.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1396810",
@@ -297,8 +286,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396810",
    "time": "Wed, 09 Dec 2026 06:14:40 GMT",
    "ts": 1796796880.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hy4oydleme",
@@ -308,8 +296,7 @@
    "time": "Wed, 09 Dec 2026 08:11:12 +0200",
    "ts": 1796796672.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-hjmd9pieqx",
@@ -318,8 +305,7 @@
    "url": "https://www.ynet.co.il/news/article/hjmd9pieqx",
    "time": "Wed, 09 Dec 2026 08:10:35 +0200",
    "ts": 1796796635.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sknyg00ux7l",
@@ -328,8 +314,7 @@
    "url": "https://www.ynet.co.il/news/article/sknyg00ux7l",
    "time": "Wed, 09 Dec 2026 08:08:04 +0200",
    "ts": 1796796484.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-hezbollah-supporters-fire-fireworks-at-troops",
@@ -338,8 +323,7 @@
    "url": "https://www.i24news.co.il/news/international/middle-east/hezbollah-supporters-fire-fireworks-at-troops",
    "time": "Wed, 09 Dec 2026 06:07:19 GMT",
    "ts": 1796796439.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101018303-אחרי-החלטת-טרופר-לפרוש-הרב-אליהו-מגיב",
@@ -348,8 +332,7 @@
    "url": "https://www.srugim.co.il/101018303-אחרי-החלטת-טרופר-לפרוש-הרב-אליהו-מגיב",
    "time": "Wed, 09 Dec 2026 06:03:53 GMT",
    "ts": 1796796233.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-h1ocpd8xmg",
@@ -358,8 +341,7 @@
    "url": "https://www.ynet.co.il/news/article/h1ocpd8xmg",
    "time": "Wed, 09 Dec 2026 08:00:34 +0200",
    "ts": 1796796034.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-importing-building-materials-from-china-saves",
@@ -368,8 +350,7 @@
    "url": "https://www.i24news.co.il/news/economic/consumption/importing-building-materials-from-china-saves",
    "time": "Wed, 09 Dec 2026 05:57:30 GMT",
    "ts": 1796795850.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1396804",
@@ -378,8 +359,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1396804",
    "time": "Wed, 09 Dec 2026 05:54:55 GMT",
    "ts": 1796795695.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383965227",
@@ -388,8 +368,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965227",
    "time": "Wed, 09 Dec 2026 05:52:06 GMT",
    "ts": 1796795526.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1396805",
@@ -398,8 +377,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1396805",
    "time": "Wed, 09 Dec 2026 05:49:17 GMT",
    "ts": 1796795357.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018302-איש-התקשורת-הופתע-מנתניהו-מאיזה-חומרים",
@@ -408,8 +386,7 @@
    "url": "https://www.srugim.co.il/101018302-איש-התקשורת-הופתע-מנתניהו-מאיזה-חומרים",
    "time": "Wed, 09 Dec 2026 05:46:42 GMT",
    "ts": 1796795202.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101018301-לילה-לבן-בהרצליה-יהדות-התורה-בדרך-לממשלת",
@@ -418,8 +395,7 @@
    "url": "https://www.srugim.co.il/101018301-לילה-לבן-בהרצליה-יהדות-התורה-בדרך-לממשלת",
    "time": "Wed, 09 Dec 2026 05:39:16 GMT",
    "ts": 1796794756.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-live-news-2026-12-09",
@@ -428,8 +404,7 @@
    "url": "https://www.i24news.co.il/news/real-time-news/live-news-2026-12-09",
    "time": "Wed, 09 Dec 2026 05:37:06 GMT",
    "ts": 1796794626.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383965224",
@@ -438,8 +413,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965224",
    "time": "Wed, 09 Dec 2026 05:35:13 GMT",
    "ts": 1796794513.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1396801",
@@ -448,8 +422,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396801",
    "time": "Wed, 09 Dec 2026 05:30:17 GMT",
    "ts": 1796794217.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rjszdwixme",
@@ -458,8 +431,7 @@
    "url": "https://www.ynet.co.il/news/article/rjszdwixme",
    "time": "Wed, 09 Dec 2026 07:29:43 +0200",
    "ts": 1796794183.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965223",
@@ -468,8 +440,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965223",
    "time": "Wed, 09 Dec 2026 05:28:12 GMT",
    "ts": 1796794092.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-high-cholesterol-children",
@@ -478,8 +449,7 @@
    "url": "https://www.i24news.co.il/news/news/health/high-cholesterol-children",
    "time": "Wed, 09 Dec 2026 05:27:12 GMT",
    "ts": 1796794032.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1396798",
@@ -488,8 +458,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396798",
    "time": "Wed, 09 Dec 2026 05:25:21 GMT",
    "ts": 1796793921.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-eisenkot-government-haredim",
@@ -498,8 +467,7 @@
    "url": "https://www.i24news.co.il/news/news/politics/eisenkot-government-haredim",
    "time": "Wed, 09 Dec 2026 05:21:27 GMT",
    "ts": 1796793687.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-haredi-draft-law-2",
@@ -508,8 +476,7 @@
    "url": "https://www.i24news.co.il/news/opinion-and-analysis/haredi-draft-law-2",
    "time": "Wed, 09 Dec 2026 05:20:00 GMT",
    "ts": 1796793600.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383965221",
@@ -518,8 +485,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965221",
    "time": "Wed, 09 Dec 2026 05:17:58 GMT",
    "ts": 1796793478.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rymgxpugmx",
@@ -528,8 +494,7 @@
    "url": "https://www.ynet.co.il/news/article/rymgxpugmx",
    "time": "Wed, 09 Dec 2026 07:14:44 +0200",
    "ts": 1796793284.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1396796",
@@ -538,8 +503,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396796",
    "time": "Wed, 09 Dec 2026 05:13:18 GMT",
    "ts": 1796793198.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rjcpbdixxl",
@@ -548,8 +512,7 @@
    "url": "https://www.ynet.co.il/news/article/rjcpbdixxl",
    "time": "Wed, 09 Dec 2026 07:10:38 +0200",
    "ts": 1796793038.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1396795",
@@ -558,8 +521,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396795",
    "time": "Wed, 09 Dec 2026 05:10:10 GMT",
    "ts": 1796793010.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-yokra14983931",
@@ -569,8 +531,7 @@
    "time": "Wed, 09 Dec 2026 07:06:32 +0200",
    "ts": 1796792792.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-skk00krsg7g",
@@ -580,8 +541,7 @@
    "time": "Wed, 09 Dec 2026 07:05:52 +0200",
    "ts": 1796792752.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "maariv-article-1396792",
@@ -590,8 +550,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396792",
    "time": "Wed, 09 Dec 2026 05:03:09 GMT",
    "ts": 1796792589.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hjp3kynxxg",
@@ -601,8 +560,7 @@
    "time": "Wed, 09 Dec 2026 07:00:00 +0200",
    "ts": 1796792400.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-rcnonhjhn",
@@ -13699,24 +13657,6 @@
    "time": "Sun, 06 Dec 2026 16:01:16 GMT",
    "ts": 1796572876.0,
    "src": "i24"
-  },
-  {
-   "id": "maariv-article-1395908",
-   "title": "150 מיליון שקל נזקים: הסערה בדרך לשבור שיא של 35 שנה",
-   "text": "הגשמים העזים בימים האחרונים כבר גובים מחיר כבד, ובענף השיפוצים מזהירים כי ייתכן שזו רק ההתחלה. על פי הערכות התאחדות קבלני השיפוצים, הנזקים הישירים שנגרמו עד כה לדירות מגורים, לעסקים, לרכוש ולתשתיות ברחבי הארץ נאמדים בכ-150 מיליון שקל. כ-150 דירות הוצפו בעקבות הסערה, ובענף נערכים כעת לגל נרחב של עבודות איטום ותיקון. החשש מתגבר על רקע התחזיות להמשך החורף הגשום, בייחוד לאור כך שפתיחת עונת הגשמים הנוכחית היא החריגה ביותר זה 35 שנה בחלקים ממישור החוף המרכזי והדרומי ובשפלה. המכון המטאורולוגי מזהיר כי מדובר ברצף גשמים חריג שלא נראה בישראל במשך עשרות שנים, והוא צפוי אף להתעצם בימים הקרובים. כ-30% מנזקי האיטום, בהיקף של כ-24 מיליון שקל, נגרמו כתוצאה מכשלים במערכות איטום קיימות. מצב זה עלול להקשות על בעלי הנכסים לקבל שיפוי מלא מחברות הביטוח. ערן סיב, יו\"ר התאחדות קבלני השיפוצים, הזהיר כי הגשם מקשה על עבודות התיקון, והמשך הגשמים עלול לעכב את החזרת המבנים שנפגעו לשגרה. \"הגשמים העזים פוגעים בהתקדמות העבודה בשטח. במזג אוויר כזה לא ניתן לשנע סחורה לאתרים או לפנות פסולת בניין, ואם הסערה תימשך, צפויים עיכובים\". בריאיון הבוקר (ראשון) לתוכנית הרדיו של גדעון אוקו ועמיחי אתאלי ב-103FM אמר ד\"ר עמיר גבעתי כי המערכת צפויה להתעצם בימים הקרובים. לדבריו, פתיחת העונה היא החריגה ביותר מזה 35 שנה בחלקים ממישור החוף ומהשפלה.",
-   "url": "https://www.maariv.co.il/breaking-news/article-1395908",
-   "time": "Sun, 06 Dec 2026 16:01:14 GMT",
-   "ts": 1796572874.0,
-   "src": "maariv"
-  },
-  {
-   "id": "ynet-sjehnzqlxg",
-   "title": "ביקור פרידה בישראל: נשיא גרמניה נועד עם הרצוג - והגיע ליד ושם",
-   "text": "נשיא המדינה יצחק הרצוג קיבל את פניו של נשיא גרמניה פרנק-ואלטר שטיינמאייר שהגיע לישראל, וביקר יחד איתו ביד ושם. מדובר בביקור פרידה של שטיינמאייר ממדינת ישראל לפני שיסיים את הקדנציה האחרונה שלו כנשיא.",
-   "url": "https://www.ynet.co.il/news/article/sjehnzqlxg",
-   "time": "Sun, 06 Dec 2026 18:00:37 +0200",
-   "ts": 1796572837.0,
-   "src": "ynet"
   }
  ]
 }
