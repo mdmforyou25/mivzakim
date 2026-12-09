@@ -7,8 +7,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1397121",
    "time": "Wed, 09 Dec 2026 21:04:35 GMT",
    "ts": 1796850275.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hkpcpvdlxe",
@@ -18,8 +17,7 @@
    "time": "Wed, 09 Dec 2026 23:02:34 +0200",
    "ts": 1796850154.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-s1w800fvlxx",
@@ -28,8 +26,7 @@
    "url": "https://www.ynet.co.il/news/article/s1w800fvlxx",
    "time": "Wed, 09 Dec 2026 22:59:43 +0200",
    "ts": 1796849983.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sktw3epe7e",
@@ -39,8 +36,7 @@
    "time": "Wed, 09 Dec 2026 22:59:39 +0200",
    "ts": 1796849979.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-rk6crxwxqe",
@@ -49,8 +45,16 @@
    "url": "https://www.ynet.co.il/news/article/rk6crxwxqe",
    "time": "Wed, 09 Dec 2026 22:59:13 +0200",
    "ts": 1796849953.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
+  },
+  {
+   "id": "i24-ben-gvir-kaplan-on-steroids-interview",
+   "title": "ערב השבעת הממשלה, השר בן גביר תוקף בריאיון ל-i24NEWS: \"נעשה קפלן על סטרואידים\"",
+   "text": "יו\"ר עוצמה יהודית בירך את ח\"כ אליסף פרץ שהודיע כי יתנגד להקמת ממשלת איזנקוט, וקרא לח\"כים נוספים ללכת בעקבותיו • עוד הבטיח גל מחאות ברחבי הארץ והוסיף: \"דיברו על חיילים ומשתמטים – והיום יורקים להם בפרצוף\"",
+   "url": "https://www.i24news.co.il/news/i24news-shows/haisraelim/ben-gvir-kaplan-on-steroids-interview",
+   "time": "Wed, 09 Dec 2026 20:58:34 GMT",
+   "ts": 1796849914.0,
+   "src": "i24"
   },
   {
    "id": "ynet-hjgvlrdlqg",
@@ -59,8 +63,7 @@
    "url": "https://www.ynet.co.il/news/article/hjgvlrdlqg",
    "time": "Wed, 09 Dec 2026 22:57:42 +0200",
    "ts": 1796849862.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397127",
@@ -69,8 +72,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397127",
    "time": "Wed, 09 Dec 2026 20:57:26 GMT",
    "ts": 1796849846.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rySmlHDlme",
@@ -79,8 +81,7 @@
    "url": "https://www.ynet.co.il/news/article/rySmlHDlme",
    "time": "Wed, 09 Dec 2026 22:54:53 +0200",
    "ts": 1796849693.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965379",
@@ -89,8 +90,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965379",
    "time": "Wed, 09 Dec 2026 20:50:35 GMT",
    "ts": 1796849435.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-sjuus4weqx",
@@ -99,8 +99,7 @@
    "url": "https://www.ynet.co.il/news/article/sjuus4weqx",
    "time": "Wed, 09 Dec 2026 22:37:44 +0200",
    "ts": 1796848664.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397124",
@@ -109,8 +108,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397124",
    "time": "Wed, 09 Dec 2026 20:37:18 GMT",
    "ts": 1796848638.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-byhwonvlxx",
@@ -120,8 +118,7 @@
    "time": "Wed, 09 Dec 2026 22:34:36 +0200",
    "ts": 1796848476.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "maariv-article-1397123",
@@ -130,8 +127,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397123",
    "time": "Wed, 09 Dec 2026 20:33:39 GMT",
    "ts": 1796848419.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bjrid4pexg",
@@ -141,8 +137,7 @@
    "time": "Wed, 09 Dec 2026 22:31:28 +0200",
    "ts": 1796848288.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383965378",
@@ -151,8 +146,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965378",
    "time": "Wed, 09 Dec 2026 20:30:17 GMT",
    "ts": 1796848217.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1397119",
@@ -161,8 +155,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397119",
    "time": "Wed, 09 Dec 2026 20:21:38 GMT",
    "ts": 1796847698.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-ry9cr4wgxx",
@@ -171,8 +164,7 @@
    "url": "https://www.ynet.co.il/news/article/ry9cr4wgxx",
    "time": "Wed, 09 Dec 2026 22:18:10 +0200",
    "ts": 1796847490.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-eisenkot-government-ministers",
@@ -181,8 +173,7 @@
    "url": "https://www.i24news.co.il/news/news/politics/eisenkot-government-ministers",
    "time": "Wed, 09 Dec 2026 20:16:54 GMT",
    "ts": 1796847414.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1397114",
@@ -191,8 +182,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1397114",
    "time": "Wed, 09 Dec 2026 20:16:13 GMT",
    "ts": 1796847373.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018405-מסתמן-כך-תיראה-הממשלה-בראשות-איזנקוט",
@@ -201,8 +191,7 @@
    "url": "https://www.srugim.co.il/101018405-מסתמן-כך-תיראה-הממשלה-בראשות-איזנקוט",
    "time": "Wed, 09 Dec 2026 20:15:51 GMT",
    "ts": 1796847351.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-s1zg84veme",
@@ -211,8 +200,7 @@
    "url": "https://www.ynet.co.il/news/article/s1zg84veme",
    "time": "Wed, 09 Dec 2026 22:13:38 +0200",
    "ts": 1796847218.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bkvcv4pl7e",
@@ -221,8 +209,7 @@
    "url": "https://www.ynet.co.il/news/article/bkvcv4pl7e",
    "time": "Wed, 09 Dec 2026 22:06:54 +0200",
    "ts": 1796846814.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018404-בתום-הערכת-מצב-אלו-ההנחיות-ליישובים",
@@ -231,8 +218,7 @@
    "url": "https://www.srugim.co.il/101018404-בתום-הערכת-מצב-אלו-ההנחיות-ליישובים",
    "time": "Wed, 09 Dec 2026 19:59:06 GMT",
    "ts": 1796846346.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-netanyahu-protest-eisenkot-government",
@@ -241,8 +227,7 @@
    "url": "https://www.i24news.co.il/news/news/politics/netanyahu-protest-eisenkot-government",
    "time": "Wed, 09 Dec 2026 19:51:34 GMT",
    "ts": 1796845894.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101018403-נתניהו-מברך-את-החכ-מגוש-השינוי-כל-הכבוד",
@@ -251,8 +236,7 @@
    "url": "https://www.srugim.co.il/101018403-נתניהו-מברך-את-החכ-מגוש-השינוי-כל-הכבוד",
    "time": "Wed, 09 Dec 2026 19:48:50 GMT",
    "ts": 1796845730.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1397110",
@@ -261,8 +245,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397110",
    "time": "Wed, 09 Dec 2026 19:47:08 GMT",
    "ts": 1796845628.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383965375",
@@ -271,8 +254,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965375",
    "time": "Wed, 09 Dec 2026 19:46:57 GMT",
    "ts": 1796845617.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1397107",
@@ -281,8 +263,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397107",
    "time": "Wed, 09 Dec 2026 19:42:35 GMT",
    "ts": 1796845355.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-h16xuxwgxx",
@@ -291,8 +272,7 @@
    "url": "https://www.ynet.co.il/news/article/h16xuxwgxx",
    "time": "Wed, 09 Dec 2026 21:41:26 +0200",
    "ts": 1796845286.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-b12lpgvexx",
@@ -301,8 +281,7 @@
    "url": "https://www.ynet.co.il/news/article/b12lpgvexx",
    "time": "Wed, 09 Dec 2026 21:38:08 +0200",
    "ts": 1796845088.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-byw8aqvx7g",
@@ -311,8 +290,7 @@
    "url": "https://www.ynet.co.il/news/article/byw8aqvx7g",
    "time": "Wed, 09 Dec 2026 21:35:50 +0200",
    "ts": 1796844950.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-new-details-smuggling-bust-ship-from-egypt",
@@ -321,8 +299,7 @@
    "url": "https://www.i24news.co.il/news/news/criminal/new-details-smuggling-bust-ship-from-egypt",
    "time": "Wed, 09 Dec 2026 19:35:03 GMT",
    "ts": 1796844903.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1397103",
@@ -331,8 +308,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397103",
    "time": "Wed, 09 Dec 2026 19:33:02 GMT",
    "ts": 1796844782.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rjsm00ylx7l",
@@ -341,8 +317,7 @@
    "url": "https://www.ynet.co.il/news/article/rjsm00ylx7l",
    "time": "Wed, 09 Dec 2026 21:31:51 +0200",
    "ts": 1796844711.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hjd1nxve7g",
@@ -351,8 +326,7 @@
    "url": "https://www.ynet.co.il/news/article/hjd1nxve7g",
    "time": "Wed, 09 Dec 2026 21:31:25 +0200",
    "ts": 1796844685.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965373",
@@ -361,8 +335,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965373",
    "time": "Wed, 09 Dec 2026 19:28:10 GMT",
    "ts": 1796844490.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-fed-raises-interest-rate-despite-trump",
@@ -371,8 +344,7 @@
    "url": "https://www.i24news.co.il/news/economic/fed-raises-interest-rate-despite-trump",
    "time": "Wed, 09 Dec 2026 19:26:39 GMT",
    "ts": 1796844399.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383965372",
@@ -381,8 +353,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965372",
    "time": "Wed, 09 Dec 2026 19:25:14 GMT",
    "ts": 1796844314.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-s1yjo7vgxl",
@@ -391,8 +362,7 @@
    "url": "https://www.ynet.co.il/news/article/s1yjo7vgxl",
    "time": "Wed, 09 Dec 2026 21:24:59 +0200",
    "ts": 1796844299.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397097",
@@ -401,8 +371,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1397097",
    "time": "Wed, 09 Dec 2026 19:24:13 GMT",
    "ts": 1796844253.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397100",
@@ -411,8 +380,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397100",
    "time": "Wed, 09 Dec 2026 19:23:02 GMT",
    "ts": 1796844182.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397096",
@@ -421,8 +389,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1397096",
    "time": "Wed, 09 Dec 2026 19:14:38 GMT",
    "ts": 1796843678.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hjjnl7dgxx",
@@ -431,8 +398,7 @@
    "url": "https://www.ynet.co.il/news/article/hjjnl7dgxx",
    "time": "Wed, 09 Dec 2026 21:13:34 +0200",
    "ts": 1796843614.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-gush-etzion-detainee-shot-dead-after-attacking",
@@ -441,8 +407,7 @@
    "url": "https://www.i24news.co.il/news/news/defense-news/gush-etzion-detainee-shot-dead-after-attacking",
    "time": "Wed, 09 Dec 2026 19:12:38 GMT",
    "ts": 1796843558.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1397092",
@@ -451,8 +416,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1397092",
    "time": "Wed, 09 Dec 2026 19:10:59 GMT",
    "ts": 1796843459.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383965371",
@@ -461,8 +425,7 @@
    "url": "https://www.walla.co.il/news/israel/383965371",
    "time": "Wed, 09 Dec 2026 19:07:53 GMT",
    "ts": 1796843273.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101018402-גלעד-קריב-מודה-הוא-רדף-אותי-פוליטית",
@@ -471,8 +434,7 @@
    "url": "https://www.srugim.co.il/101018402-גלעד-קריב-מודה-הוא-רדף-אותי-פוליטית",
    "time": "Wed, 09 Dec 2026 19:06:51 GMT",
    "ts": 1796843211.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hk8bntlexx",
@@ -482,8 +444,7 @@
    "time": "Wed, 09 Dec 2026 21:06:11 +0200",
    "ts": 1796843171.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-bjlbhmde7x",
@@ -492,8 +453,7 @@
    "url": "https://www.ynet.co.il/news/article/bjlbhmde7x",
    "time": "Wed, 09 Dec 2026 21:04:16 +0200",
    "ts": 1796843056.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397095",
@@ -502,19 +462,17 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397095",
    "time": "Wed, 09 Dec 2026 19:01:19 GMT",
    "ts": 1796842879.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-one541181",
-   "title": "רבע 4, 00:34: הפועל י-ם - א. לובליאנה 58:85",
+   "title": "הפועל ירושלים נותרה מושלמת ביורוקאפ אחרי 59:85",
    "text": "הפועל ירושלים \"מארחת\" בשעה זו את אולימפיה צדביטה לובליאנה הסלובנית במסגרת המחזור התשיעי של היורוקאפ, כשהיא מגיעה להתמודדות בכושר נהדר ועם מאזן מושלם של שמונה ניצחונות בשמונת המחזורים הראשונים, וללא הפסד גם בזירה המקומית. החבורה של סשה אוברדוביץ' מקווה להמשיך את הרצף המרשים, לשמור על מאה אחוזי הצלחה במפעל ולבסס את מעמדה בצמרת הבית.האדומים מהבירה מציגים עד כה יכולת מרשימה בשני צידי המגרש, כשהם משלבים משחק התקפה יעיל עם הגנה קשוחה שמקשה על היריבות. קני לופטון ג'וניור ממשיך להיות אחד השחקנים המרכזיים של הקבוצה, לצד שייק מילטון וג'יילן סמית'. בנוסף, בירושלים מאושרים כי הכוכב שלהם, ג'ארד הארפר צפוי להיכלל לראשונה בסגל מאז תחילת העונה, לאחר שנעדר עד כה בעקבות פציעה באגודל. בירושלים מקווים שהיכולת הטובה תימשך גם הערב, בדרך לניצחון תשיעי ברציפות במפעל האירופי.מנגד, הסלובנים ינסו לעצור את הדהירה של האדומים מישראל ולהנחיל להם הפסד ראשון במפעל העונה. בירושלים יודעים שלמרות פתיחת העונה המושלמת והרצף המדהים עד כה, אסור להם להקל ראש ביריבה, והם ינסו להכתיב את הקצב כבר מהפתיחה, להמשיך במומנטום החיובי ולצאת גם מהמשחק הזה עם ניצחון.רבע ראשון:חמישיית הפועל ירושלים: ג'יילן סמית', לורנזו בראון, קני לופטון ג'וניור, דייויד רודי ודושאן מילטיץ'.חמישיית לובליאנה: ריצ'רד לומאש, אורבן קרופליץ', רוק ראדוביץ', מאת'יו הארט וג'ייס ג'ונסון.אורבן קרופליץ' הצליח לנצל איבוד כדור של קני לופטון ג'וניור כדי לקלוע את הנקודות הראשונות לערב, אבל מהלך קבוצתי יפה של הירושלמים הסתיים בהטבעה של דושאן מילטיץ' כדי לספק תגובה מהירה.",
    "url": "https://www.ynet.co.il/sport/article/one541181",
    "time": "Wed, 09 Dec 2026 21:00:30 +0200",
    "ts": 1796842830.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-r1uwe7vexl",
@@ -523,8 +481,7 @@
    "url": "https://www.ynet.co.il/news/article/r1uwe7vexl",
    "time": "Wed, 09 Dec 2026 20:58:48 +0200",
    "ts": 1796842728.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-attorney-general-closes-probe-into-gilad-kariv",
@@ -533,8 +490,7 @@
    "url": "https://www.i24news.co.il/news/news/law/attorney-general-closes-probe-into-gilad-kariv",
    "time": "Wed, 09 Dec 2026 18:57:13 GMT",
    "ts": 1796842633.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-messi-harry-potter-hbo-promo",
@@ -543,8 +499,7 @@
    "url": "https://www.i24news.co.il/news/sport/messi-harry-potter-hbo-promo",
    "time": "Wed, 09 Dec 2026 18:57:12 GMT",
    "ts": 1796842632.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-syf2mmdgxe",
@@ -553,8 +508,7 @@
    "url": "https://www.ynet.co.il/news/article/syf2mmdgxe",
    "time": "Wed, 09 Dec 2026 20:55:58 +0200",
    "ts": 1796842558.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-attorney-general-closes-kariv-investigation",
@@ -563,8 +517,7 @@
    "url": "https://www.i24news.co.il/news/news/law/attorney-general-closes-kariv-investigation",
    "time": "Wed, 09 Dec 2026 18:55:26 GMT",
    "ts": 1796842526.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101018401-היועמשית-סוגרת-את-התיק-נגד-2-שרים-בממשלה",
@@ -573,8 +526,7 @@
    "url": "https://www.srugim.co.il/101018401-היועמשית-סוגרת-את-התיק-נגד-2-שרים-בממשלה",
    "time": "Wed, 09 Dec 2026 18:51:58 GMT",
    "ts": 1796842318.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1397089",
@@ -583,8 +535,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397089",
    "time": "Wed, 09 Dec 2026 18:50:51 GMT",
    "ts": 1796842251.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bkjjwxpe7g",
@@ -593,8 +544,7 @@
    "url": "https://www.ynet.co.il/news/article/bkjjwxpe7g",
    "time": "Wed, 09 Dec 2026 20:50:15 +0200",
    "ts": 1796842215.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-b1zcbqwg7e",
@@ -603,8 +553,7 @@
    "url": "https://www.ynet.co.il/news/article/b1zcbqwg7e",
    "time": "Wed, 09 Dec 2026 20:49:11 +0200",
    "ts": 1796842151.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965369",
@@ -13720,15 +13669,6 @@
    "time": "Mon, 07 Dec 2026 12:07:12 GMT",
    "ts": 1796645232.0,
    "src": "i24"
-  },
-  {
-   "id": "maariv-article-1396221",
-   "title": "\"יכולה שוב להרגיש כמו ילדה\": מפגש החנוכה שריגש את ירושלים",
-   "text": "כ-200 ילדים ובני נוער, שאחד מהוריהם מתמודד עם פוסט-טראומה בעקבות המלחמה ואירועי הטרור, השתתפו אתמול בערב (ראשון) בהפנינג חנוכה חגיגי ומחבק בסינמה סיטי ירושלים. האירוע התקיים במסגרת מיזם \"אחים לנפש\" של עמותת \"משפחה אחת\", במטרה להעניק למשתתפים ולבני משפחותיהם מרחב של נורמליות, חיבור ותמיכה הדדית - דווקא בתקופת החגים, שלעיתים מציפה ביתר שאת את המורכבות היומיומית. במהלך ההפנינג נהנו הילדים ובני הנוער מיום גדוש בפעילויות שנועדו לאפשר להם להשתחרר משגרת החיים המאתגרת. התוכנית כללה מעגלי היכרות ושיתוף מונחים, סדנת קינוחי פירות מתוקה, ארוחת צהריים משותפת והקרנת סרט חגיגית. עבור המשתתפים הצעירים, המפגש היווה הזדמנות נדירה לפגוש בני גילם שחולקים מציאות דומה לשלהם, ללא צורך להסביר או להסתיר. יעלי שטרק, חניכה במיזם שאביה מתמודד עם פוסט-טראומה מאז מלחמת \"חרבות ברזל\", שיתפה בתחושותיה: \"להגיע לפה זה מאוד משמעותי עבורי בתוך כל השגרה המורכבת שאני חווה. זה מאוד מחזק ומעודד לדעת שיש קבוצה שבה אני יכולה להרגיש שווה בין כולם. מקום שבו אני יכולה שוב להרגיש כמו ילדה ולפגוש ילדים עם סיפור דומה לשלי\". מיזם \"אחים בנפש\" (אחים לנפש) הוקם כדי לתת מענה לאוכלוסייה שלעיתים נותרת בצל ההתמודדות המשפחתית. בקי כהאן, מנהלת המיזם, הסבירה את חשיבות הפעילות: \"זהו מיזם ראשון מסוגו בישראל, המעניק מענה לילדים שאחד מהוריהם מתמודד עם פוסט-טראומה. המיזם מבקש להאיר את ההשפעות העמוקות של המציאות שנכפתה עלינו, ובעיקר על ילדינו, בעקבות המלחמות - מציאות שפוגעת לא רק בגוף, אלא גם בנפש. בימי שיא מהסוג הזה חשוב לעצור, לראות את הילדים והנערים, להקשיב להם ולהעניק להם תקווה ואת הידיעה שהם לא שקופים, שיש מי שרואה אותם, מבין אותם ונמצא שם עבורם\". משה סוויל, מנכ\"ל עמותת \"משפחה אחת\", סיכם את משמעות האירוע: \"הילדים ובני הנוער שהוריהם מתמודדים עם פוסט-טראומה נושאים איתם פציעה שקופה יומיומית. המפגש הזה מאפשר להם לצאת לרגע מהשגרה המורכבת, להרגיש שהם לא לבד ולשאוב כוח מקהילה שמבינה אותם באמת, במיוחד בימי חג כאלה שהקושי מתגבר דווקא בתקופה שאמורה להתאפיין ברוגע\".",
-   "url": "https://www.maariv.co.il/breaking-news/article-1396221",
-   "time": "Mon, 07 Dec 2026 12:05:38 GMT",
-   "ts": 1796645138.0,
-   "src": "maariv"
   }
  ]
 }
