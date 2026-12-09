@@ -1,14 +1,58 @@
 {
  "items": [
   {
+   "id": "i24-high-cholesterol-children",
+   "title": "בדיקה חדשנית: איך אפשר לדעת אם הילד שלכם בסיכון להתקף לב?",
+   "text": "כולסטרול גבוה הוא מחלה שקטה, שעלולה להתפתח ללא תסמינים ולהוביל גם להתקפי לב • אבל את מה שמתחיל כבר בגיל צעיר, אפשר לאתר היום במרפאה ייעודית ומהפכנית, שבאמצעות ההיסטוריה המשפחתית יכולה לנבא אם הילד שלכם בסכנה",
+   "url": "https://www.i24news.co.il/news/news/health/high-cholesterol-children",
+   "time": "Wed, 09 Dec 2026 05:27:12 GMT",
+   "ts": 1796794032.0,
+   "src": "i24"
+  },
+  {
+   "id": "maariv-article-1396798",
+   "title": "עדכון מאתר החרמון: ייתכנו עיכובים בפתיחת האתר למבקרים מפאת מזג האוויר",
+   "text": "נכון להבוקר, ייתכנו עיכובים בפתיחת אתר החרמון למבקרים בגלל מזג האוויר. שלג קל יורד גם בשעה זו בכל המפלסים באתר החרמון. טמפ' מפלס תחתון כעת 3&deg;- מעלות.   ציר התנועה לאתר מושלג ועד לפינוי השלג יהיה עיכוב ורכישת כרטיסים לרכבל ולאטרקציות תתאפשר בהתאם לתנאי מזג האוויר. הכניסה לאתר חופשית מספר המקומות מוגבל",
+   "url": "https://www.maariv.co.il/breaking-news/article-1396798",
+   "time": "Wed, 09 Dec 2026 05:25:21 GMT",
+   "ts": 1796793921.0,
+   "src": "maariv"
+  },
+  {
+   "id": "i24-haredi-draft-law",
+   "title": "השתיקה של זמיר היא שערורייה",
+   "text": "בתוך צה\"ל כבר נשמעת ביקורת על כך שהרמטכ\"ל לא יוצא נגד מתווה הגיוס המסתמן שנרקם בין איזנקוט והמפלגות החרדיות • אייל זמיר לא יוצא בקולו ומניף את הדגלים האדומים שהניף בעצמו לפני מספר חודשים נגד חוק גיוס שהיה פחות גרוע מבחינת צה\"ל",
+   "url": "https://www.i24news.co.il/news/opinion-and-analysis/haredi-draft-law",
+   "time": "Wed, 09 Dec 2026 05:24:47 GMT",
+   "ts": 1796793887.0,
+   "src": "i24"
+  },
+  {
+   "id": "i24-eisenkot-government-haredim",
+   "title": "הדילמה החרדית וההיסטוריה העגומה עם ממשלות שמאל: האם הפעם איזנקוט ישבור את המשוואה?",
+   "text": "האור הירוק שנתנו רבני יהדות התורה להצטרפות לקואליציה עם השמאל והערבים קורע את הרחוב החרדי ומגביר את הלחץ על ש\"ס • מבט אחורה מ-1949 ועד 1999 מגלה: כל שותפות כזו הסתיימה במשבר חריף",
+   "url": "https://www.i24news.co.il/news/news/politics/eisenkot-government-haredim",
+   "time": "Wed, 09 Dec 2026 05:21:27 GMT",
+   "ts": 1796793687.0,
+   "src": "i24"
+  },
+  {
+   "id": "i24-haredi-draft-law-2",
+   "title": "אורן חזן על מתווה הפטור מגיוס: \"רק אנחנו אשמים, איזנקוט בא לחרדים עם דף לבן וטיפקס\"",
+   "text": "בתוכנית \"הישראלים\", אורן חזן טען שאת חוק הגיוס היה צריך להעביר לפני שנים - לפני ה-7 באוקטובר • בגלל שלא עבר חוק גיוס עוד קודם, אנחנו עכשיו אוכלים את הדייסה שבישלנו • צפו בטור המלא",
+   "url": "https://www.i24news.co.il/news/opinion-and-analysis/haredi-draft-law-2",
+   "time": "Wed, 09 Dec 2026 05:20:00 GMT",
+   "ts": 1796793600.0,
+   "src": "i24"
+  },
+  {
    "id": "walla-383965221",
    "title": "שלושה בני אדם נפגעו בשריפה בדירה בקריית מלאכי",
    "text": "שלושה בני אדם נפגעו הלילה (רביעי) בשריפה שפרצה בדירה בבניין בן שלוש קומות בשדרות ירושלים בקריית מלאכי שבדרום הארץ. צוות מד\"א העניק להם טיפול רפואי ופינה אותם לבית החולים אסותא, בהם גבר בן 30 במצב בינוני עם סימני שאיפת עשן ושני נפגעים במצב קל.",
    "url": "https://www.walla.co.il/news/breaking-news/383965221",
    "time": "Wed, 09 Dec 2026 05:17:58 GMT",
    "ts": 1796793478.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rymgxpugmx",
@@ -17,8 +61,7 @@
    "url": "https://www.ynet.co.il/news/article/rymgxpugmx",
    "time": "Wed, 09 Dec 2026 07:14:44 +0200",
    "ts": 1796793284.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1396796",
@@ -27,8 +70,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396796",
    "time": "Wed, 09 Dec 2026 05:13:18 GMT",
    "ts": 1796793198.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rjcpbdixxl",
@@ -37,18 +79,7 @@
    "url": "https://www.ynet.co.il/news/article/rjcpbdixxl",
    "time": "Wed, 09 Dec 2026 07:10:38 +0200",
    "ts": 1796793038.0,
-   "src": "ynet",
-   "audio": 1
-  },
-  {
-   "id": "i24-haredi-draft-law",
-   "title": "השתיקה של זמיר היא שערורייה",
-   "text": "בתוך צה\"ל כבר נשמעת ביקורת על כך שהרמטכ\"ל לא יוצא נגד מתווה הגיוס המסתמן שנרקם בין איזנקוט והמפלגות החרדיות • אייל זמיר לא יוצא בקולו ומניף את הדגלים האדומים שהניף בעצמו לפני מספר חודשים נגד חוק גיוס שהיה פחות גרוע מבחינת צה\"ל",
-   "url": "https://www.i24news.co.il/news/opinion-and-analysis/haredi-draft-law",
-   "time": "Wed, 09 Dec 2026 05:10:35 GMT",
-   "ts": 1796793035.0,
-   "src": "i24",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1396795",
@@ -57,8 +88,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396795",
    "time": "Wed, 09 Dec 2026 05:10:10 GMT",
    "ts": 1796793010.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-yokra14983931",
@@ -68,8 +98,7 @@
    "time": "Wed, 09 Dec 2026 07:06:32 +0200",
    "ts": 1796792792.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-skk00krsg7g",
@@ -79,8 +108,7 @@
    "time": "Wed, 09 Dec 2026 07:05:52 +0200",
    "ts": 1796792752.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "maariv-article-1396792",
@@ -89,8 +117,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396792",
    "time": "Wed, 09 Dec 2026 05:03:09 GMT",
    "ts": 1796792589.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hjp3kynxxg",
@@ -100,8 +127,7 @@
    "time": "Wed, 09 Dec 2026 07:00:00 +0200",
    "ts": 1796792400.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-rcnonhjhn",
@@ -111,8 +137,7 @@
    "time": "Wed, 09 Dec 2026 07:00:00 +0200",
    "ts": 1796792400.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "maariv-article-1396791",
@@ -121,8 +146,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1396791",
    "time": "Wed, 09 Dec 2026 04:59:25 GMT",
    "ts": 1796792365.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018300-הבוחרים-רוצים-אחרת-הסקר-המפתיע-במחנה",
@@ -131,8 +155,7 @@
    "url": "https://www.srugim.co.il/101018300-הבוחרים-רוצים-אחרת-הסקר-המפתיע-במחנה",
    "time": "Wed, 09 Dec 2026 04:57:43 GMT",
    "ts": 1796792263.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rkpbkwlxmx",
@@ -141,8 +164,7 @@
    "url": "https://www.ynet.co.il/news/article/rkpbkwlxmx",
    "time": "Wed, 09 Dec 2026 06:55:48 +0200",
    "ts": 1796792148.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bkk7c7bg7g",
@@ -151,8 +173,7 @@
    "url": "https://www.ynet.co.il/news/120andone/article/bkk7c7bg7g",
    "time": "Wed, 09 Dec 2026 06:54:02 +0200",
    "ts": 1796792042.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rydger8lqx",
@@ -161,8 +182,7 @@
    "url": "https://www.ynet.co.il/news/article/rydger8lqx",
    "time": "Wed, 09 Dec 2026 06:46:58 +0200",
    "ts": 1796791618.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018299-לא-רק-איראן-והבחירות-זה-מה-שהישראלים",
@@ -171,8 +191,7 @@
    "url": "https://www.srugim.co.il/101018299-לא-רק-איראן-והבחירות-זה-מה-שהישראלים",
    "time": "Wed, 09 Dec 2026 04:46:02 GMT",
    "ts": 1796791562.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rktc00ullqg",
@@ -182,18 +201,7 @@
    "time": "Wed, 09 Dec 2026 06:30:07 +0200",
    "ts": 1796790607.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
-  },
-  {
-   "id": "i24-eisenkot-government-haredim",
-   "title": "הדילמה החרדית וההיסטוריה העגומה עם ממשלות שמאל: האם הפעם איזנקוט ישבור את המשוואה?",
-   "text": "האור הירוק שנתנו רבני יהדות התורה להצטרפות לקואליציה עם השמאל והערבים קורע את הרחוב החרדי ומגביר את הלחץ על ש\"ס • מבט אחורה מ-1949 ועד 1999 מגלה: כל שותפות כזו הסתיימה במשבר חריף",
-   "url": "https://www.i24news.co.il/news/news/politics/eisenkot-government-haredim",
-   "time": "Wed, 09 Dec 2026 04:30:00 GMT",
-   "ts": 1796790600.0,
-   "src": "i24",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-hjsasillxl",
@@ -203,8 +211,7 @@
    "time": "Wed, 09 Dec 2026 06:30:00 +0200",
    "ts": 1796790600.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-sy1hbu8eme",
@@ -214,8 +221,7 @@
    "time": "Wed, 09 Dec 2026 06:30:00 +0200",
    "ts": 1796790600.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-b1w7ablgqx",
@@ -225,8 +231,7 @@
    "time": "Wed, 09 Dec 2026 06:30:00 +0200",
    "ts": 1796790600.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383965220",
@@ -235,8 +240,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965220",
    "time": "Wed, 09 Dec 2026 04:16:45 GMT",
    "ts": 1796789805.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1396779",
@@ -245,8 +249,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1396779",
    "time": "Wed, 09 Dec 2026 04:00:44 GMT",
    "ts": 1796788844.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396768",
@@ -255,8 +258,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1396768",
    "time": "Wed, 09 Dec 2026 04:00:44 GMT",
    "ts": 1796788844.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396766",
@@ -265,8 +267,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1396766",
    "time": "Wed, 09 Dec 2026 04:00:44 GMT",
    "ts": 1796788844.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396759",
@@ -275,8 +276,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1396759",
    "time": "Wed, 09 Dec 2026 04:00:44 GMT",
    "ts": 1796788844.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396740",
@@ -285,8 +285,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1396740",
    "time": "Wed, 09 Dec 2026 04:00:44 GMT",
    "ts": 1796788844.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396736",
@@ -295,8 +294,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1396736",
    "time": "Wed, 09 Dec 2026 04:00:44 GMT",
    "ts": 1796788844.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396730",
@@ -305,8 +303,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1396730",
    "time": "Wed, 09 Dec 2026 04:00:44 GMT",
    "ts": 1796788844.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396729",
@@ -315,8 +312,7 @@
    "url": "https://www.maariv.co.il/news/health/article-1396729",
    "time": "Wed, 09 Dec 2026 04:00:44 GMT",
    "ts": 1796788844.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396726",
@@ -325,8 +321,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1396726",
    "time": "Wed, 09 Dec 2026 04:00:44 GMT",
    "ts": 1796788844.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396725",
@@ -335,8 +330,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1396725",
    "time": "Wed, 09 Dec 2026 04:00:44 GMT",
    "ts": 1796788844.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1396685",
@@ -355,8 +349,7 @@
    "url": "https://www.i24news.co.il/news/science-and-technology/google-year-in-search-2026",
    "time": "Wed, 09 Dec 2026 04:00:00 GMT",
    "ts": 1796788800.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-weather-09-12-2026",
@@ -365,8 +358,7 @@
    "url": "https://www.i24news.co.il/news/weather/weather-09-12-2026",
    "time": "Wed, 09 Dec 2026 04:00:00 GMT",
    "ts": 1796788800.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383965189",
@@ -376,8 +368,7 @@
    "time": "Wed, 09 Dec 2026 04:00:00 GMT",
    "ts": 1796788800.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "ynet-s1ckeiuexx",
@@ -386,8 +377,7 @@
    "url": "https://www.ynet.co.il/news/article/s1ckeiuexx",
    "time": "Wed, 09 Dec 2026 05:59:09 +0200",
    "ts": 1796788749.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965095",
@@ -397,8 +387,7 @@
    "time": "Wed, 09 Dec 2026 03:57:00 GMT",
    "ts": 1796788620.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "ynet-hyykbtsl7l",
@@ -407,8 +396,7 @@
    "url": "https://www.ynet.co.il/news/article/hyykbtsl7l",
    "time": "Wed, 09 Dec 2026 05:55:57 +0200",
    "ts": 1796788557.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965214",
@@ -417,8 +405,7 @@
    "url": "https://www.walla.co.il/news/israel/383965214",
    "time": "Wed, 09 Dec 2026 03:48:15 GMT",
    "ts": 1796788095.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-r1dpiyixxe",
@@ -427,8 +414,7 @@
    "url": "https://www.ynet.co.il/news/article/r1dpiyixxe",
    "time": "Wed, 09 Dec 2026 05:45:00 +0200",
    "ts": 1796787900.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h1rjc18xqg",
@@ -437,8 +423,7 @@
    "url": "https://www.ynet.co.il/news/article/h1rjc18xqg",
    "time": "Wed, 09 Dec 2026 05:41:00 +0200",
    "ts": 1796787660.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965219",
@@ -447,8 +432,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965219",
    "time": "Wed, 09 Dec 2026 03:29:26 GMT",
    "ts": 1796786966.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bye11djuxqg",
@@ -457,8 +441,7 @@
    "url": "https://www.ynet.co.il/news/article/bye11djuxqg",
    "time": "Wed, 09 Dec 2026 05:28:00 +0200",
    "ts": 1796786880.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hf1m7i4ai",
@@ -467,8 +450,7 @@
    "url": "https://www.ynet.co.il/news/theheadline/article/hf1m7i4ai",
    "time": "Wed, 09 Dec 2026 05:00:00 +0200",
    "ts": 1796785200.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hkbtfsllme",
@@ -477,8 +459,7 @@
    "url": "https://www.ynet.co.il/news/article/hkbtfsllme",
    "time": "Wed, 09 Dec 2026 04:59:14 +0200",
    "ts": 1796785154.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14983710",
@@ -487,8 +468,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14983710",
    "time": "Wed, 09 Dec 2026 04:52:24 +0200",
    "ts": 1796784744.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hyvd3jigxx",
@@ -497,8 +477,7 @@
    "url": "https://www.ynet.co.il/news/article/hyvd3jigxx",
    "time": "Wed, 09 Dec 2026 04:49:00 +0200",
    "ts": 1796784540.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjhidjigxl",
@@ -507,8 +486,7 @@
    "url": "https://www.ynet.co.il/news/article/bjhidjigxl",
    "time": "Wed, 09 Dec 2026 04:33:00 +0200",
    "ts": 1796783580.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sjumi6rg7l",
@@ -517,8 +495,7 @@
    "url": "https://www.ynet.co.il/news/article/sjumi6rg7l",
    "time": "Wed, 09 Dec 2026 04:25:00 +0200",
    "ts": 1796783100.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965217",
@@ -527,8 +504,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965217",
    "time": "Wed, 09 Dec 2026 02:05:08 GMT",
    "ts": 1796781908.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bkal4nixmx",
@@ -537,8 +513,7 @@
    "url": "https://www.ynet.co.il/news/article/bkal4nixmx",
    "time": "Wed, 09 Dec 2026 03:56:38 +0200",
    "ts": 1796781398.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-s1vctxug7l",
@@ -547,8 +522,7 @@
    "url": "https://www.ynet.co.il/news/article/s1vctxug7l",
    "time": "Wed, 09 Dec 2026 03:52:07 +0200",
    "ts": 1796781127.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965216",
@@ -557,8 +531,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965216",
    "time": "Wed, 09 Dec 2026 01:41:14 GMT",
    "ts": 1796780474.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383965215",
@@ -567,8 +540,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965215",
    "time": "Wed, 09 Dec 2026 01:00:31 GMT",
    "ts": 1796778031.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-r1ffd78gxl",
@@ -577,8 +549,7 @@
    "url": "https://www.ynet.co.il/news/article/r1ffd78gxl",
    "time": "Wed, 09 Dec 2026 02:59:08 +0200",
    "ts": 1796777948.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965213",
@@ -587,8 +558,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965213",
    "time": "Wed, 09 Dec 2026 00:41:53 GMT",
    "ts": 1796776913.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1396785",
@@ -597,8 +567,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1396785",
    "time": "Wed, 09 Dec 2026 00:16:03 GMT",
    "ts": 1796775363.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383965210",
@@ -607,8 +576,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965210",
    "time": "Wed, 09 Dec 2026 00:01:09 GMT",
    "ts": 1796774469.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-by3sumll7e",
@@ -13693,34 +13661,6 @@
    "time": "Sun, 06 Dec 2026 14:36:55 GMT",
    "ts": 1796567815.0,
    "src": "walla"
-  },
-  {
-   "id": "ynet-r1jdlgxlqe",
-   "title": "דיווח: ריאל מדריד שוקלת לצרף את בנו של כריסטיאנו רונאלדו",
-   "text": "השבוע זכו אוהדי אל נאסר לראות את כריסטיאנו רונאלדו ובנו הבכור, כריסטיאנו ג'וניור, מתאמנים יחד במדי הקבוצה הסעודית. במועדון מקווים שבעונה הבאה יוכלו השניים לשתף פעולה גם במשחק רשמי, אלא שמי שעשויה לשבש את התוכניות היא דווקא האקסית המיתולוגית של הכוכב הפורטוגלי – ריאל מדריד. על פי דיווח ב\"סעודי ספורט\", הבלאנקוס עוקבים מקרוב אחר התפתחותו של שחקן ההתקפה בן ה-16, המשתייך למחלקת הנוער של אל-נאסר ולנבחרות הצעירות של פורטוגל, ושוקלים לצרפו לשורותיהם.   העניין של ריאל ברונאלדו ג'וניור אינו חדש. מוקדם יותר השנה, לבקשת אביו, התאמן הפורטוגלי הצעיר ב\"לה פבריקה\", אקדמיית הכדורגל המפורסמת של המועדון מבירת ספרד, והותיר רושם חיובי על אנשי הצוות המקצועי. מאז המשיך להציג שיפור ביכולתו, ובמדריד המשיכו לעקוב אחריו. על פי הדיווח, מאחורי הרצון של הבלאנקוס לצרף את הכישרון הצעיר עומד שיקול נוסף. על רקע האפשרות שהעונה הנוכחית תהיה האחרונה בקריירה המפוארת של רונאלדו, בריאל מעוניינים לשמור על קשר הדוק עם מלך שערי המועדון בכל הזמנים גם לאחר שיתלה את הנעליים, וצירופו של בנו עשוי לסייע בכך.   מנגד, באל-נאסר מרוצים מאוד מקצב התפתחותו של ג'וניור וכבר מוכנים להציע לו חוזה מקצועני ראשון בקריירה. במועדון הסעודי מפנטזים על האפשרות שאביו ימשיך לעונה נוספת, ובכך יאפשר לשניים לרשום ציון דרך משפחתי יוצא דופן. רונאלדו עצמו התייחס לאחרונה לאפשרות שישחק לצד בנו. \"הוא עושה את הדרך שלו בשקט, בלי לחץ. אם כבר עכשיו מופעל עליו לחץ נוסף מעצם היותו הבן שלי, תארו לעצמכם מה יקרה אם הוא גם ישחק לצד אבא שלו\", אמר הפורטוגלי. \"זה תלוי בו. יש לו את היכולות. הזמן הנכון והרגע המתאים יגיעו, אבל בסופו של דבר זה תלוי בו\", הוסיף.",
-   "url": "https://www.ynet.co.il/sport/worldsoccer/article/r1jdlgxlqe",
-   "time": "Sun, 06 Dec 2026 16:35:50 +0200",
-   "ts": 1796567750.0,
-   "src": "ynet",
-   "cat": "ספורט"
-  },
-  {
-   "id": "maariv-article-1395880",
-   "title": "היא הביאה לישראל מדליה פראלימפית - ודווקא בארץ סורבה בכניסה: \"הלוואי שיקשיבו\"",
-   "text": "גל חמרני, קפטן נבחרת ישראל בכדורשער מביאה לנו הרבה כבוד בספורט הפראלימפי, אבל דווקא כשהיא הגיעה לקניון בהרצליה, היא נתקלה בחוויה לא נעימה, כאשר נמנע מכלב הנחייה שלה להיכנס לתוכו. גל הגיעה היום (ראשון) עם ידידה הטוב, דילן הכלב, לאולפן \"שניים עד ארבע\"  ברדיו 103fm, וסיפרה על התקרית הלא נעימה הזו.   בפתיחת הריאיון תיארה חמרני את שורש הבלבול שגרם לה למפח נפש: \"החוק אומר שלכלב נחייה מותר להיכנס לכל מקום עם רתמה, שזו רצועה מיוחדת לכלב נחייה. אני לא מורידה בערכם של כלבי שירות אבל אצלם ההנחיה אחרת והם מחוייבים בתעודה. הלוואי ומישהו במדינה יקשיב, ינפיק לי תעודה וכך אתעמת פחות עם שומרים ובכלל\".  (function(){const e=document.querySelector('iframe[src*=\"103\"]');let t=!1;const n={title:document.title,url:window.location.href,referrer:document.referrer};e&&!t&&\"postMessage\"in window&&(e.onload=function(){e.contentWindow.postMessage(n,\"https://103embed.maariv.co.il\"),t=!0})})();  בהמשך נזכרה: \"זה היה בדיוק יום המודעות לאנשים עם מגבלות. כמה שזה אירוני, החודש הזה הייתי במלא הרצאות להעלאת המודעות, ודווקא ביום הזה, אני נפגשת עם חברה, והמקרה הזה קורה\". יניב פיינשניידר, מנהל קניון שבעת הכוכבים בהרצליה עלה על הקו כדי להתנצל אישית בפני גל: \"שוחחנו, וקבענו שניפגש ונמשיך לשוחח. בלי שום קשר, אנצל את הבמה כדי להתנצל שוב, זה משהו שכל כך כך לא משקף את הערכים שלנו\", אמר. הוא עצמו מכיר היטב את עולמם של הספורטאים בעלי המגבלות. \"אבא של אשתי היה ספורטאי פראלימפי, הוא ואמא שלה, שניהם נכי פוליו, ואנחנו מודעים. אם זה קרה, אנחנו יכולים להעלות את המודעות, כדי שיצא מזה משהו טוב. אנחנו אוהבים כלבים בלי שום קשר, וגם מצטערים על מה שקרה אצלנו\", אמר מכל הלב. לאחר מכן תיאר את המאמצים לשינוי בעקבות האירוע: \"החל מיום חמישי כל חברת השמירה נמצאת כאן לחדד את הנהלים. ההנהלה הבכירה שלהם הגיעה לקניון. אנחנו, בהכשרת היישוב, דרשנו מכל השומרים שמגיעים לקניון ללכת לבית עובד להרצאה לאילוף כלבי נחייה. חידוד הנהלים ייעשה עמוק יותר ברגע שהם יחוו את זה בעצמם\".  גל לא נותרה אדישה לתגובתו של מנהל הקניון: \"זו יוזמה מבורכת. דרך הרגליים אפשר ללמוד באופן מעמיק. ייאמר לזכותו שהוא מעלה את זה לסדר היום, ולא מתעלם ומדפדף. אני מזמינה את כולם לבית עובד, או להזמין להרצאות\". \"אנחנו בני אדם\", השיב מנהל הקניון, \"רציתי לדעת שגל בסדר, קודם כל. זאת חוויה לא נעימה. זאת טעות אנוש, בקצה יש מישהו שחווה את זה - היה חשוב לי הדבר הזה\". ספורט מיוחד לאחר מכן הסבירה חמרני על הספורט בו היא מתמחה ומייצגת את ישראל ברחבי העולם: \"זה ספורט ייחודי ללקויי ראייה ועיוורים. הוא כמו כדורעף, יש בו שני שערים, כדור מצלצל עם פעמונים, וכולם משחקים עם כיסויי עיניים למען ההגינות\". על עצמה סיפרה גל: \"יש לי מחלה נדירה, ועד גיל 25 כבה האור בעיניי. עד אז זה היה די סטטי ולאט לאט זה הלך והחמיר, אבל הדלקנו אורות אחרים\".",
-   "url": "https://www.maariv.co.il/news/israel/article-1395880",
-   "time": "Sun, 06 Dec 2026 14:34:28 GMT",
-   "ts": 1796567668.0,
-   "src": "maariv"
-  },
-  {
-   "id": "maariv-article-1395879",
-   "title": "לוחמי האש מחלצים לכודים מבניין בוער בבית דגן: אישה בת 60 במצב בינוני",
-   "text": "לוחמי האש מתחנת ראשון לציון פועלים בשעה זו בשריפה שפרצה בבניין מגורים בבית דגן. עם הגעת הצוותים למקום החלו לוחמי האש בפעולות מצילות חיים לכיבוי מוקד השריפה, וחילוץ דיירי הבניין שנלכדו כתוצאה מהעשן הכבד במקום. האירוע עדיין לא בשליטה עד כה חולצו 2 ילדים ואישה.",
-   "url": "https://www.maariv.co.il/breaking-news/article-1395879",
-   "time": "Sun, 06 Dec 2026 14:34:27 GMT",
-   "ts": 1796567667.0,
-   "src": "maariv"
   }
  ]
 }
