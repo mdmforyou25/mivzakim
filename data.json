@@ -1,14 +1,40 @@
 {
  "items": [
   {
+   "id": "i24-arab-world-reacts-new-israeli-government",
+   "title": "כך העולם הערבי רואה את הקמת הממשלה החדשה בישראל | דעה",
+   "text": "העולם הערבי מבין שהשבעת גדי איזנקוט לראש ממשלה מהווה סוג של שינוי • ישנו מעבר מג'יהאד רועש של זירות מלחמה - למלחמה בתוך הבית • יש כאלו שתוהים בעולם הערבי: \"איך יכול להיות שישראל נכנעה לאחים המוסלמים?\"",
+   "url": "https://www.i24news.co.il/news/i24news-shows/main-edition/arab-world-reacts-new-israeli-government",
+   "time": "Thu, 10 Dec 2026 21:39:14 GMT",
+   "ts": 1796938754.0,
+   "src": "i24"
+  },
+  {
+   "id": "ynet-h1juo5dxxl",
+   "title": "ר\"מ בריטניה בירך את איזנקוט: \"מקווה שזה יסייע להפיח חיים בפתרון שתי המדינות\"",
+   "text": "ראש ממשלת בריטניה אנדי ברנהאם בירך את גדי איזנקוט על מינויו לראש הממשלה. \"כעת הגיעה העת לשינוי ולתחילתו של שלב חדש ביחסי בריטניה-ישראל, וברוח זו אפנה אל ראש הממשלה החדש\", אמר. \"מתוך עבודה משותפת עם שותפינו ברחבי העולם, אני מקווה שרגע זה יסייע להפיח חיים מחדש בפתרון שתי המדינות, לשים קץ למשבר ההומניטרי בעזה ולהבטיח שלום וביטחון הן לישראלים והן לפלסטינים\".",
+   "url": "https://www.ynet.co.il/news/article/h1juo5dxxl",
+   "time": "Thu, 10 Dec 2026 23:38:15 +0200",
+   "ts": 1796938695.0,
+   "src": "ynet"
+  },
+  {
+   "id": "walla-383965531",
+   "title": "נתניהו התייחס לקריאת ברקת להתפטר - והתחייב: \"אתמוך בתקיפה באיראן גם מהאופוזיציה\"",
+   "text": "לאחר השבעת הממשלה ה-38, בראשות ראש הממשלה ה-15 של מדינת ישראל גדי איזנקוט, יו\"ר האופוזיציה בנימין נתניהו התייחס הערב (חמישי) בריאיון לתוכנית \"הפטריוטים\" בערוץ 14 לאפשרות של פעולה ישראלית נגד המשטר באיראן. \"יש לנו אפשרות להפיל את המשטר באיראן. אם צריך לפעול לבד אז לפעול לבד\", אמר.",
+   "url": "https://www.walla.co.il/news/israel/383965531",
+   "time": "Thu, 10 Dec 2026 21:38:07 GMT",
+   "ts": 1796938687.0,
+   "src": "walla"
+  },
+  {
    "id": "maariv-article-1397553",
    "title": "יאיר לפיד שוחח עם שר החוץ של האמירויות - והוזמן לביקור רשמי",
    "text": "שר החוץ של איחוד האמירויות, עבדאללה בן זאיד אל נהיאן, שוחח עם יאיר לפיד לאחר כניסתו לתפקיד שר החוץ בממשלה החדשה. לפיד הוזמן לביקור רשמי באיחוד האמירויות.",
    "url": "https://www.maariv.co.il/breaking-news/article-1397553",
    "time": "Thu, 10 Dec 2026 21:37:11 GMT",
    "ts": 1796938631.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1dxi5ug7e",
@@ -17,8 +43,7 @@
    "url": "https://www.ynet.co.il/news/article/b1dxi5ug7e",
    "time": "Thu, 10 Dec 2026 23:35:35 +0200",
    "ts": 1796938535.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397552",
@@ -27,8 +52,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397552",
    "time": "Thu, 10 Dec 2026 21:34:56 GMT",
    "ts": 1796938496.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sywc95ue7e",
@@ -37,8 +61,7 @@
    "url": "https://www.ynet.co.il/news/article/sywc95ue7e",
    "time": "Thu, 10 Dec 2026 23:34:19 +0200",
    "ts": 1796938459.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkpxh9uxqg",
@@ -47,8 +70,7 @@
    "url": "https://www.ynet.co.il/news/article/rkpxh9uxqg",
    "time": "Thu, 10 Dec 2026 23:33:36 +0200",
    "ts": 1796938416.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397551",
@@ -57,8 +79,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397551",
    "time": "Thu, 10 Dec 2026 21:31:14 GMT",
    "ts": 1796938274.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rkzeq5ogml",
@@ -67,8 +88,7 @@
    "url": "https://www.ynet.co.il/news/article/rkzeq5ogml",
    "time": "Thu, 10 Dec 2026 23:31:08 +0200",
    "ts": 1796938268.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1whu5ulmg",
@@ -77,8 +97,7 @@
    "url": "https://www.ynet.co.il/news/article/r1whu5ulmg",
    "time": "Thu, 10 Dec 2026 23:29:51 +0200",
    "ts": 1796938191.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-b100yqfogqg",
@@ -87,8 +106,7 @@
    "url": "https://www.ynet.co.il/news/article/b100yqfogqg",
    "time": "Thu, 10 Dec 2026 23:29:39 +0200",
    "ts": 1796938179.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-world-congratulates-eisenkot-macron-new-chapter",
@@ -97,8 +115,7 @@
    "url": "https://www.i24news.co.il/news/international/world-congratulates-eisenkot-macron-new-chapter",
    "time": "Thu, 10 Dec 2026 21:28:45 GMT",
    "ts": 1796938125.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-rk1mk5uxme",
@@ -107,8 +124,7 @@
    "url": "https://www.ynet.co.il/news/article/rk1mk5uxme",
    "time": "Thu, 10 Dec 2026 23:28:32 +0200",
    "ts": 1796938112.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397548",
@@ -117,8 +133,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1397548",
    "time": "Thu, 10 Dec 2026 21:27:48 GMT",
    "ts": 1796938068.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1gbu5oeqx",
@@ -127,8 +142,7 @@
    "url": "https://www.ynet.co.il/news/article/b1gbu5oeqx",
    "time": "Thu, 10 Dec 2026 23:24:43 +0200",
    "ts": 1796937883.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018556-חגי-לובר-במכתב-קורע-לב-לבנו-סליחה-בן",
@@ -137,8 +151,7 @@
    "url": "https://www.srugim.co.il/101018556-חגי-לובר-במכתב-קורע-לב-לבנו-סליחה-בן",
    "time": "Thu, 10 Dec 2026 21:24:01 GMT",
    "ts": 1796937841.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1397550",
@@ -147,8 +160,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397550",
    "time": "Thu, 10 Dec 2026 21:23:07 GMT",
    "ts": 1796937787.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hyai85olxg",
@@ -157,8 +169,7 @@
    "url": "https://www.ynet.co.il/news/article/hyai85olxg",
    "time": "Thu, 10 Dec 2026 23:20:21 +0200",
    "ts": 1796937621.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397549",
@@ -167,8 +178,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397549",
    "time": "Thu, 10 Dec 2026 21:20:19 GMT",
    "ts": 1796937619.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-incoming-defense-minister-liberman-to-meet-chief",
@@ -177,8 +187,7 @@
    "url": "https://www.i24news.co.il/news/news/defense-news/incoming-defense-minister-liberman-to-meet-chief",
    "time": "Thu, 10 Dec 2026 21:18:32 GMT",
    "ts": 1796937512.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-sj1mu9oe7g",
@@ -187,8 +196,7 @@
    "url": "https://www.ynet.co.il/news/article/sj1mu9oe7g",
    "time": "Thu, 10 Dec 2026 23:18:31 +0200",
    "ts": 1796937511.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-ryfmrcdgqg",
@@ -197,8 +205,7 @@
    "url": "https://www.ynet.co.il/news/article/ryfmrcdgqg",
    "time": "Thu, 10 Dec 2026 23:13:06 +0200",
    "ts": 1796937186.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397547",
@@ -207,8 +214,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397547",
    "time": "Thu, 10 Dec 2026 21:11:37 GMT",
    "ts": 1796937097.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-ry9ze5oxxx",
@@ -217,8 +223,7 @@
    "url": "https://www.ynet.co.il/news/article/ry9ze5oxxx",
    "time": "Thu, 10 Dec 2026 23:09:28 +0200",
    "ts": 1796936968.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018555-פיגוע-ראשון-בממשלת-איזנקוט-דריסה-בגוש",
@@ -227,8 +232,7 @@
    "url": "https://www.srugim.co.il/101018555-פיגוע-ראשון-בממשלת-איזנקוט-דריסה-בגוש",
    "time": "Thu, 10 Dec 2026 21:08:57 GMT",
    "ts": 1796936937.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-sytgaeugme",
@@ -237,8 +241,7 @@
    "url": "https://www.ynet.co.il/news/article/sytgaeugme",
    "time": "Thu, 10 Dec 2026 23:07:07 +0200",
    "ts": 1796936827.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397545",
@@ -247,8 +250,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397545",
    "time": "Thu, 10 Dec 2026 21:07:06 GMT",
    "ts": 1796936826.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rjmng9ulmx",
@@ -258,8 +260,7 @@
    "time": "Thu, 10 Dec 2026 23:04:32 +0200",
    "ts": 1796936672.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1397544",
@@ -268,8 +269,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397544",
    "time": "Thu, 10 Dec 2026 21:04:16 GMT",
    "ts": 1796936656.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hknpf9ueqg",
@@ -278,8 +278,7 @@
    "url": "https://www.ynet.co.il/news/article/hknpf9ueqg",
    "time": "Thu, 10 Dec 2026 23:01:32 +0200",
    "ts": 1796936492.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397543",
@@ -288,8 +287,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397543",
    "time": "Thu, 10 Dec 2026 21:00:21 GMT",
    "ts": 1796936421.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018553-דקות-אחרי-ההשבעה-השרים-מתפטרים-מהכנסת",
@@ -298,8 +296,7 @@
    "url": "https://www.srugim.co.il/101018553-דקות-אחרי-ההשבעה-השרים-מתפטרים-מהכנסת",
    "time": "Thu, 10 Dec 2026 21:00:14 GMT",
    "ts": 1796936414.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-b11lf9oeql",
@@ -308,8 +305,7 @@
    "url": "https://www.ynet.co.il/news/article/b11lf9oeql",
    "time": "Thu, 10 Dec 2026 22:59:39 +0200",
    "ts": 1796936379.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397539",
@@ -318,8 +314,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1397539",
    "time": "Thu, 10 Dec 2026 20:59:12 GMT",
    "ts": 1796936352.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397542",
@@ -328,8 +323,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397542",
    "time": "Thu, 10 Dec 2026 20:58:38 GMT",
    "ts": 1796936318.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-h1zphuolxx",
@@ -338,8 +332,7 @@
    "url": "https://www.ynet.co.il/news/article/h1zphuolxx",
    "time": "Thu, 10 Dec 2026 22:55:41 +0200",
    "ts": 1796936141.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sj811ifoxqg",
@@ -348,8 +341,7 @@
    "url": "https://www.ynet.co.il/news/article/sj811ifoxqg",
    "time": "Thu, 10 Dec 2026 22:53:18 +0200",
    "ts": 1796935998.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397541",
@@ -358,8 +350,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397541",
    "time": "Thu, 10 Dec 2026 20:52:47 GMT",
    "ts": 1796935967.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397540",
@@ -368,8 +359,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397540",
    "time": "Thu, 10 Dec 2026 20:51:26 GMT",
    "ts": 1796935886.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-s1zg84veme",
@@ -378,8 +368,7 @@
    "url": "https://www.ynet.co.il/news/article/s1zg84veme",
    "time": "Thu, 10 Dec 2026 22:49:02 +0200",
    "ts": 1796935742.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018552-מקרון-בברכה-ראשונה-לאיזנקוט-פרק-חדש",
@@ -388,18 +377,16 @@
    "url": "https://www.srugim.co.il/101018552-מקרון-בברכה-ראשונה-לאיזנקוט-פרק-חדש",
    "time": "Thu, 10 Dec 2026 20:47:55 GMT",
    "ts": 1796935675.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hyd9afogqx",
-   "title": "מקרון וברנהאם לאיזנקוט: \"מצפים לשיפור ביחסים עם ישראל\" | התגובות בעולם",
+   "title": "מקרון ור\"מ בריטניה לאיזנקוט: \"מצפים לשיפור ביחסים עם ישראל\" | התגובות בעולם",
    "text": "עם השבעת ממשלתו של גדי איזנקוט, החלו לזרום ברכות ותגובות מהעולם. נשיא צרפת עמנואל מקרון שיגר מסר לראש הממשלה החדש והביע תקווה לשיפור ביחסים שהורעו באופן משמעותי בשנים האחרונות.    \"ישראל וצרפת קשורות בהיסטוריה משותפת, בידידות ובערכים משותפים, ובהם מחויבות לדמוקרטיה ולפלורליזם\", כתב מקרון. \"אני מקווה שייפתח פרק חדש ביחסים בין צרפת לישראל, לטובת השלום והביטחון של כולם. האזור זקוק כיום, יותר מתמיד, ליציבות\". מנהיג נוסף ששיגר ברכה לאיזנקוט הוא נשיא אוקראינה וולודימיר זלנסקי. הנשיא האוקראיני כתב: \"כאיש צבא וכאב שמכיר את מחיר המלחמה, גדי איזנקוט מבין איזו אחריות מוטלת עליו כעת בתפקידו כמנהיג המדינה\". בברכת הפדרציה היהודית של ניו יורק (UJA) נכתב: \"אנו מברכים את גדי איזנקוט לרגל השבעתו לראש ממשלת ישראל. כארגון המחויב להבטיח את שגשוגה של ישראל כמדינה יהודית ודמוקרטית, בטוחה בארץ אבותינו, אנו גאים בקשר העמוק והמתמשך בין הקהילות שלנו. אנו מאחלים לראש הממשלה איזנקוט חוסן והצלחה בעבודה החשובה שמונחת לפניו: בניית עתיד בטוח ותוסס ברגע כה מכריע עבור ישראל\".",
    "url": "https://www.ynet.co.il/news/article/hyd9afogqx",
    "time": "Thu, 10 Dec 2026 22:46:41 +0200",
    "ts": 1796935601.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkclrtdlxe",
@@ -408,8 +395,7 @@
    "url": "https://www.ynet.co.il/news/article/rkclrtdlxe",
    "time": "Thu, 10 Dec 2026 22:43:35 +0200",
    "ts": 1796935415.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rk1tCFugmx",
@@ -418,8 +404,7 @@
    "url": "https://www.ynet.co.il/news/article/rk1tCFugmx",
    "time": "Thu, 10 Dec 2026 22:41:27 +0200",
    "ts": 1796935287.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397537",
@@ -428,8 +413,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397537",
    "time": "Thu, 10 Dec 2026 20:38:55 GMT",
    "ts": 1796935135.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397536",
@@ -438,8 +422,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397536",
    "time": "Thu, 10 Dec 2026 20:36:52 GMT",
    "ts": 1796935012.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018551-עיתונאית-חדשות-12-בפרגון-חסר-תקדים",
@@ -448,8 +431,7 @@
    "url": "https://www.srugim.co.il/101018551-עיתונאית-חדשות-12-בפרגון-חסר-תקדים",
    "time": "Thu, 10 Dec 2026 20:35:09 GMT",
    "ts": 1796934909.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1397533",
@@ -458,8 +440,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397533",
    "time": "Thu, 10 Dec 2026 20:32:54 GMT",
    "ts": 1796934774.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-skh011mvgxx",
@@ -468,8 +449,7 @@
    "url": "https://www.ynet.co.il/news/article/skh011mvgxx",
    "time": "Thu, 10 Dec 2026 22:30:27 +0200",
    "ts": 1796934627.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkc5sg00xxl",
@@ -478,8 +458,7 @@
    "url": "https://www.ynet.co.il/news/article/rkc5sg00xxl",
    "time": "Thu, 10 Dec 2026 22:29:57 +0200",
    "ts": 1796934597.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h1vtqfuxqg",
@@ -488,8 +467,7 @@
    "url": "https://www.ynet.co.il/news/article/h1vtqfuxqg",
    "time": "Thu, 10 Dec 2026 22:26:33 +0200",
    "ts": 1796934393.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397530",
@@ -498,8 +476,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1397530",
    "time": "Thu, 10 Dec 2026 20:26:08 GMT",
    "ts": 1796934368.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sjgv5t00xqg",
@@ -508,8 +485,7 @@
    "url": "https://www.ynet.co.il/news/article/sjgv5t00xqg",
    "time": "Thu, 10 Dec 2026 22:25:27 +0200",
    "ts": 1796934327.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjvn3zdgmg",
@@ -518,8 +494,7 @@
    "url": "https://www.ynet.co.il/news/article/bjvn3zdgmg",
    "time": "Thu, 10 Dec 2026 22:22:00 +0200",
    "ts": 1796934120.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkjskyolxx",
@@ -528,8 +503,7 @@
    "url": "https://www.ynet.co.il/news/article/rkjskyolxx",
    "time": "Thu, 10 Dec 2026 22:21:15 +0200",
    "ts": 1796934075.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-one541350",
@@ -539,8 +513,7 @@
    "time": "Thu, 10 Dec 2026 22:18:40 +0200",
    "ts": 1796933920.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383965529",
@@ -549,8 +522,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965529",
    "time": "Thu, 10 Dec 2026 20:18:18 GMT",
    "ts": 1796933898.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-one541351",
@@ -560,8 +532,7 @@
    "time": "Thu, 10 Dec 2026 22:18:15 +0200",
    "ts": 1796933895.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-sk8iuyoexx",
@@ -570,8 +541,7 @@
    "url": "https://www.ynet.co.il/news/article/sk8iuyoexx",
    "time": "Thu, 10 Dec 2026 22:16:21 +0200",
    "ts": 1796933781.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bky11qz00lml",
@@ -580,8 +550,7 @@
    "url": "https://www.ynet.co.il/news/article/bky11qz00lml",
    "time": "Thu, 10 Dec 2026 22:15:25 +0200",
    "ts": 1796933725.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018550-בלי-61-ובהמנעות-הערבים-איזנקוט-נבחר-לראש",
@@ -590,8 +559,7 @@
    "url": "https://www.srugim.co.il/101018550-בלי-61-ובהמנעות-הערבים-איזנקוט-נבחר-לראש",
    "time": "Thu, 10 Dec 2026 20:15:08 GMT",
    "ts": 1796933708.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hjuqifdgml",
@@ -600,8 +568,7 @@
    "url": "https://www.ynet.co.il/news/article/hjuqifdgml",
    "time": "Thu, 10 Dec 2026 22:14:11 +0200",
    "ts": 1796933651.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397529",
@@ -13674,33 +13641,6 @@
    "ts": 1796742717.0,
    "src": "ynet",
    "cat": "כלכלה"
-  },
-  {
-   "id": "srugim-101018267-הכתב-המדיני-מסביר-יש-ביהדות-התורה-מי",
-   "title": "הכתב המדיני מסביר: יש ביהדות התורה מי שמאוד לא רוצה להיכנס לממשלה",
-   "text": "הכתב המדיני של גלי צה\"ל, יניר קוזין, הגיב להכחשת \"ישר\" על מתווה הגיוס והסביר כי \"יש ביהדות התורה מי שמאוד לא רוצה להיכנס לממשלה וניסה לעשות כאן ספין נאה על התקשורת. זה החזיק 10 דקות\"",
-   "url": "https://www.srugim.co.il/101018267-הכתב-המדיני-מסביר-יש-ביהדות-התורה-מי",
-   "time": "Tue, 08 Dec 2026 15:11:38 GMT",
-   "ts": 1796742698.0,
-   "src": "srugim"
-  },
-  {
-   "id": "maariv-article-1396662",
-   "title": "תשעה ענקים נלכדו בביצה טובענית - כך הם ניצלו",
-   "text": "מבצע חילוץ יוצא דופן נערך אתמול (שני) במערב פולין, לאחר שעדר של תשעה ביזונים אירופיים נלכד בביצה טובענית ביער סמוך לעיירה מירוסלביץ'. בתיעוד מהזירה נראו ראשיהם העצומים של בעלי החיים מבצבצים מעל פני הבוץ, כשגופם שקוע והם אינם מסוגלים להיחלץ בכוחות עצמם. על פי דיווחים בסוכנות הידיעות AP וב\"גרדיאן\", עובר אורח הבחין בבעלי החיים במצוקה והזעיק את אנשי ארגון שמירת הטבע המקומי ZTP. למקום הגיעו צוותי הארגון, כבאים, שוטרים ועובדי שירותי היערנות המקומיים.  משקלם העצום של הביזונים הפך את החילוץ לאתגר מורכב במיוחד. הביזון האירופי נחשב לחיית הבר היבשתית הכבדה ביותר באירופה, כאשר משקלם של הזכרים מגיע בדרך כלל ל-800 עד 900 קילוגרם, ומשקלן של הנקבות נע בין 400 ל-600 קילוגרם. המחלצים השתמשו בחבלים ובכננות כדי למשוך את בעלי החיים אל מחוץ לביצה, בזה אחר זה. לאחר כשלוש שעות של מאמצים הצליחו לחלץ את כל תשעת הביזונים. מילוש קובלבסקי, המתעד את פעילותו של ארגון שמירת הטבע, סיפר לסוכנות הידיעות AP כי ככל שבעלי החיים ניסו להשתחרר מהבוץ, כך הם שקעו עמוק יותר. לדבריו, לא היה ברור כמה זמן נוסף היו מסוגלים לשרוד בתנאים הללו. אחת מאוכלוסיות הביזונים הגדולות בעולם אחת התמונות שתועדו במהלך המבצע הפכה לוויראלית בפולין בתוך שעות. בתמונה נראה יאצק ויינקובסקי, איש ארגון שמירת הטבע, מושיט את ידו לעבר אחד הביזונים המכוסים בבוץ ומביט ישירות בעיניו. בפולין נמצאת כיום אחת מאוכלוסיות הביזונים האירופיים הגדולות בעולם, המונה יותר מ-3,000 פרטים. אוכלוסיית הבר במדינה נכחדה בתחילת המאה ה-20, אך שוקמה בעשורים שלאחר מכן הודות למאמציהם של אנשי שמירת הטבע.",
-   "url": "https://www.maariv.co.il/news/viral/article-1396662",
-   "time": "Tue, 08 Dec 2026 15:09:50 GMT",
-   "ts": 1796742590.0,
-   "src": "maariv"
-  },
-  {
-   "id": "maariv-article-1396664",
-   "title": "ישר! בתגובה על הדלפת מתווה הגיוס: \"המסמך שפורסם אינו מוכר לנו כלל\"",
-   "text": "מפלגת ישר! עם איזנקוט: הפרטים שפורסמו בתקשורת בשעה האחרונה הם חלקיים ואינם מדויקים. המסמך שפורסם אינו מוכר לנו כלל. המתווה יביא להקמת ועדה שתנסח הצעת חוק שיתן מענה לצרכי צה״ל, לצד הכרה בעולם התורה, ויביא לתחילתו של שינוי היסטורי תוך חיזוק מידי לצה״ל והרחבת שורותיו. נוסח המתווה הסופי יופץ כמתחייב וכפי שנהגנו עד כה.",
-   "url": "https://www.maariv.co.il/breaking-news/article-1396664",
-   "time": "Tue, 08 Dec 2026 15:09:31 GMT",
-   "ts": 1796742571.0,
-   "src": "maariv"
   }
  ]
 }
