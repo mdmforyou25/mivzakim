@@ -8,7 +8,8 @@
    "time": "Thu, 10 Dec 2026 14:30:00 GMT",
    "ts": 1796908299.769075,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3879107",
@@ -18,7 +19,8 @@
    "time": "Thu, 10 Dec 2026 14:50:00 GMT",
    "ts": 1796908299.7690413,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3879110",
@@ -28,7 +30,8 @@
    "time": "Thu, 10 Dec 2026 14:59:00 GMT",
    "ts": 1796908299.7690046,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3879116",
@@ -38,7 +41,8 @@
    "time": "Thu, 10 Dec 2026 15:42:00 GMT",
    "ts": 1796908299.7689614,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "ynet-b11yxqdexl",
@@ -47,7 +51,8 @@
    "url": "https://www.ynet.co.il/news/article/b11yxqdexl",
    "time": "Thu, 10 Dec 2026 15:04:41 +0200",
    "ts": 1796907881.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-3879090",
@@ -57,7 +62,8 @@
    "time": "Thu, 10 Dec 2026 13:04:00 GMT",
    "ts": 1796907840.0,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3879091",
@@ -67,7 +73,8 @@
    "time": "Thu, 10 Dec 2026 13:04:00 GMT",
    "ts": 1796907840.0,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "srugim-101018454-האנטיוכוס-של-הפוליטיקה-מי-זכה-בתואר",
@@ -76,7 +83,8 @@
    "url": "https://www.srugim.co.il/101018454-האנטיוכוס-של-הפוליטיקה-מי-זכה-בתואר",
    "time": "Thu, 10 Dec 2026 13:00:38 GMT",
    "ts": 1796907638.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101018490-אלי-אבידר-חוגג-לקראת-ההשבעה-ככה-מנצחים",
@@ -85,7 +93,8 @@
    "url": "https://www.srugim.co.il/101018490-אלי-אבידר-חוגג-לקראת-ההשבעה-ככה-מנצחים",
    "time": "Thu, 10 Dec 2026 13:00:00 GMT",
    "ts": 1796907600.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-3879121",
@@ -94,7 +103,8 @@
    "url": "https://www.walla.co.il/news/israel/3879121",
    "time": "Thu, 10 Dec 2026 13:00:00 GMT",
    "ts": 1796907600.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397327",
@@ -103,7 +113,8 @@
    "url": "https://www.maariv.co.il/news/health/article-1397327",
    "time": "Thu, 10 Dec 2026 12:54:05 GMT",
    "ts": 1796907245.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383965488",
@@ -112,7 +123,8 @@
    "url": "https://www.walla.co.il/sheva/israel/383965488",
    "time": "Thu, 10 Dec 2026 12:53:02 GMT",
    "ts": 1796907182.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-rkek1xox7g",
@@ -122,7 +134,8 @@
    "time": "Thu, 10 Dec 2026 14:52:28 +0200",
    "ts": 1796907148.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "srugim-101018486-עיתונאי-הימין-במסר-לנתניהו-הכבוד-שלך-לא",
@@ -131,7 +144,8 @@
    "url": "https://www.srugim.co.il/101018486-עיתונאי-הימין-במסר-לנתניהו-הכבוד-שלך-לא",
    "time": "Thu, 10 Dec 2026 12:51:58 GMT",
    "ts": 1796907118.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101018487-חכ-טיבי-מתאר-זה-מה-שיקרה-לנתניהו-במליאה",
@@ -140,7 +154,8 @@
    "url": "https://www.srugim.co.il/101018487-חכ-טיבי-מתאר-זה-מה-שיקרה-לנתניהו-במליאה",
    "time": "Thu, 10 Dec 2026 12:50:43 GMT",
    "ts": 1796907043.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383965486",
@@ -149,7 +164,8 @@
    "url": "https://www.walla.co.il/news/israel/383965486",
    "time": "Thu, 10 Dec 2026 12:48:00 GMT",
    "ts": 1796906880.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-yokra14984890",
@@ -158,7 +174,8 @@
    "url": "https://www.ynet.co.il/news/article/yokra14984890",
    "time": "Thu, 10 Dec 2026 14:46:09 +0200",
    "ts": 1796906769.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101018485-סמוטריץ-הודיע-לא-אקיים-איתה-טקס-חילופי",
@@ -167,7 +184,8 @@
    "url": "https://www.srugim.co.il/101018485-סמוטריץ-הודיע-לא-אקיים-איתה-טקס-חילופי",
    "time": "Thu, 10 Dec 2026 12:43:58 GMT",
    "ts": 1796906638.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-hkfht1100lml",
@@ -176,7 +194,8 @@
    "url": "https://www.ynet.co.il/news/article/hkfht1100lml",
    "time": "Thu, 10 Dec 2026 14:43:27 +0200",
    "ts": 1796906607.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397325",
@@ -185,7 +204,8 @@
    "url": "https://www.maariv.co.il/news/viral/article-1397325",
    "time": "Thu, 10 Dec 2026 12:42:51 GMT",
    "ts": 1796906571.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383965485",
@@ -194,7 +214,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965485",
    "time": "Thu, 10 Dec 2026 12:40:56 GMT",
    "ts": 1796906456.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101018484-עמית-סגל-זה-ההבדל-בין-ממשלת-בנט-לממשלת",
@@ -203,7 +224,8 @@
    "url": "https://www.srugim.co.il/101018484-עמית-סגל-זה-ההבדל-בין-ממשלת-בנט-לממשלת",
    "time": "Thu, 10 Dec 2026 12:38:58 GMT",
    "ts": 1796906338.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101018481-העיתונאי-שמתנגד-לנתניהו-מפרגן-לו-אף-אחד",
@@ -212,7 +234,8 @@
    "url": "https://www.srugim.co.il/101018481-העיתונאי-שמתנגד-לנתניהו-מפרגן-לו-אף-אחד",
    "time": "Thu, 10 Dec 2026 12:38:31 GMT",
    "ts": 1796906311.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383965483",
@@ -221,7 +244,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965483",
    "time": "Thu, 10 Dec 2026 12:38:28 GMT",
    "ts": 1796906308.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-sksz2gdxqx",
@@ -230,7 +254,8 @@
    "url": "https://www.ynet.co.il/news/article/sksz2gdxqx",
    "time": "Thu, 10 Dec 2026 14:38:21 +0200",
    "ts": 1796906301.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397322",
@@ -239,7 +264,8 @@
    "url": "https://www.maariv.co.il/news/israel/article-1397322",
    "time": "Thu, 10 Dec 2026 12:38:13 GMT",
    "ts": 1796906293.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397321",
@@ -248,7 +274,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397321",
    "time": "Thu, 10 Dec 2026 12:37:36 GMT",
    "ts": 1796906256.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-b1wd5fuxql",
@@ -257,7 +284,8 @@
    "url": "https://www.ynet.co.il/news/article/b1wd5fuxql",
    "time": "Thu, 10 Dec 2026 14:33:13 +0200",
    "ts": 1796905993.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "i24-gadi-eisenkot-next-prime-minister",
@@ -266,7 +294,8 @@
    "url": "https://www.i24news.co.il/news/news/politics/gadi-eisenkot-next-prime-minister",
    "time": "Thu, 10 Dec 2026 12:28:41 GMT",
    "ts": 1796905721.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "srugim-101018483-לקראת-ההצבעה-הערב-עבאס-מצביע-על-הסכנה",
@@ -275,7 +304,8 @@
    "url": "https://www.srugim.co.il/101018483-לקראת-ההצבעה-הערב-עבאס-מצביע-על-הסכנה",
    "time": "Thu, 10 Dec 2026 12:28:37 GMT",
    "ts": 1796905717.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-h1x5ezoxqx",
@@ -284,7 +314,8 @@
    "url": "https://www.ynet.co.il/news/article/h1x5ezoxqx",
    "time": "Thu, 10 Dec 2026 14:25:22 +0200",
    "ts": 1796905522.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101018482-הממשלה-משותקת-חיזבאללה-מגביר-את-הלחץ",
@@ -293,7 +324,8 @@
    "url": "https://www.srugim.co.il/101018482-הממשלה-משותקת-חיזבאללה-מגביר-את-הלחץ",
    "time": "Thu, 10 Dec 2026 12:23:29 GMT",
    "ts": 1796905409.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101018480-מועצת-חכמי-התורה-הכריעה-כך-שס-תצביע-על",
@@ -302,7 +334,8 @@
    "url": "https://www.srugim.co.il/101018480-מועצת-חכמי-התורה-הכריעה-כך-שס-תצביע-על",
    "time": "Thu, 10 Dec 2026 12:23:05 GMT",
    "ts": 1796905385.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383965476",
@@ -311,7 +344,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965476",
    "time": "Thu, 10 Dec 2026 12:20:00 GMT",
    "ts": 1796905200.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397314",
@@ -320,7 +354,8 @@
    "url": "https://www.maariv.co.il/news/law/article-1397314",
    "time": "Thu, 10 Dec 2026 12:19:48 GMT",
    "ts": 1796905188.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-byyvufde7e",
@@ -330,7 +365,8 @@
    "time": "Thu, 10 Dec 2026 14:17:10 +0200",
    "ts": 1796905030.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "srugim-101018479-לקראת-השבעת-הממשלה-זה-המסר-של-יוסי-דגן",
@@ -339,7 +375,8 @@
    "url": "https://www.srugim.co.il/101018479-לקראת-השבעת-הממשלה-זה-המסר-של-יוסי-דגן",
    "time": "Thu, 10 Dec 2026 12:16:58 GMT",
    "ts": 1796905018.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-b1tytzulql",
@@ -348,7 +385,8 @@
    "url": "https://www.ynet.co.il/news/article/b1tytzulql",
    "time": "Thu, 10 Dec 2026 14:16:47 +0200",
    "ts": 1796905007.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-hjgvwzolme",
@@ -357,7 +395,8 @@
    "url": "https://www.ynet.co.il/news/article/hjgvwzolme",
    "time": "Thu, 10 Dec 2026 14:16:34 +0200",
    "ts": 1796904994.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383965453",
@@ -367,7 +406,8 @@
    "time": "Thu, 10 Dec 2026 12:16:00 GMT",
    "ts": 1796904960.0,
    "src": "walla",
-   "cat": "תרבות"
+   "cat": "תרבות",
+   "audio": 1
   },
   {
    "id": "srugim-101018478-מכה-לגדי-איזנקוט-נפרוש-תוך-חודשים-ספורים",
@@ -376,7 +416,8 @@
    "url": "https://www.srugim.co.il/101018478-מכה-לגדי-איזנקוט-נפרוש-תוך-חודשים-ספורים",
    "time": "Thu, 10 Dec 2026 12:13:39 GMT",
    "ts": 1796904819.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383965475",
@@ -385,7 +426,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965475",
    "time": "Thu, 10 Dec 2026 12:12:19 GMT",
    "ts": 1796904739.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397305",
@@ -394,7 +436,8 @@
    "url": "https://www.maariv.co.il/news/viral/article-1397305",
    "time": "Thu, 10 Dec 2026 12:11:40 GMT",
    "ts": 1796904700.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-sjzqvfoe7l",
@@ -403,7 +446,8 @@
    "url": "https://www.ynet.co.il/news/article/sjzqvfoe7l",
    "time": "Thu, 10 Dec 2026 14:09:49 +0200",
    "ts": 1796904589.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "i24-eitan-lasri-column-eisenkot-government-coalition",
@@ -412,7 +456,8 @@
    "url": "https://www.i24news.co.il/news/opinion-and-analysis/eitan-lasri-column-eisenkot-government-coalition",
    "time": "Thu, 10 Dec 2026 12:03:29 GMT",
    "ts": 1796904209.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397306",
@@ -421,7 +466,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1397306",
    "time": "Thu, 10 Dec 2026 12:01:57 GMT",
    "ts": 1796904117.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101018477-עיתונאי-מעריב-לשעבר-מצטרף-לרשת-13",
@@ -430,7 +476,8 @@
    "url": "https://www.srugim.co.il/101018477-עיתונאי-מעריב-לשעבר-מצטרף-לרשת-13",
    "time": "Thu, 10 Dec 2026 12:00:14 GMT",
    "ts": 1796904014.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "i24-eliyahu-nir-oz-kfar-aza-antiquities",
@@ -439,7 +486,8 @@
    "url": "https://www.i24news.co.il/news/news/eliyahu-nir-oz-kfar-aza-antiquities",
    "time": "Thu, 10 Dec 2026 11:57:50 GMT",
    "ts": 1796903870.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "ynet-b17gzgol7e",
@@ -448,7 +496,8 @@
    "url": "https://www.ynet.co.il/news/article/b17gzgol7e",
    "time": "Thu, 10 Dec 2026 13:56:04 +0200",
    "ts": 1796903764.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-skyi3l00lql",
@@ -457,7 +506,8 @@
    "url": "https://www.ynet.co.il/news/article/skyi3l00lql",
    "time": "Thu, 10 Dec 2026 13:53:04 +0200",
    "ts": 1796903584.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-ryrsbmdexl",
@@ -466,7 +516,8 @@
    "url": "https://www.ynet.co.il/news/article/ryrsbmdexl",
    "time": "Thu, 10 Dec 2026 13:52:51 +0200",
    "ts": 1796903571.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397295",
@@ -475,7 +526,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1397295",
    "time": "Thu, 10 Dec 2026 11:52:29 GMT",
    "ts": 1796903549.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383965473",
@@ -484,7 +536,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965473",
    "time": "Thu, 10 Dec 2026 11:51:18 GMT",
    "ts": 1796903478.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-bkonaz00xql",
@@ -493,7 +546,8 @@
    "url": "https://www.ynet.co.il/news/article/bkonaz00xql",
    "time": "Thu, 10 Dec 2026 13:50:24 +0200",
    "ts": 1796903424.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-hybvqeogqg",
@@ -502,7 +556,8 @@
    "url": "https://www.ynet.co.il/news/article/hybvqeogqg",
    "time": "Thu, 10 Dec 2026 13:47:49 +0200",
    "ts": 1796903269.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101018476-העיתונאי-הבכיר-תוקף-את-ממשלת-איזנקוט-זה",
@@ -511,7 +566,8 @@
    "url": "https://www.srugim.co.il/101018476-העיתונאי-הבכיר-תוקף-את-ממשלת-איזנקוט-זה",
    "time": "Thu, 10 Dec 2026 11:47:08 GMT",
    "ts": 1796903228.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397301",
@@ -520,7 +576,8 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1397301",
    "time": "Thu, 10 Dec 2026 11:43:38 GMT",
    "ts": 1796903018.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-sjfqel00xxg",
@@ -529,7 +586,8 @@
    "url": "https://www.ynet.co.il/news/article/sjfqel00xxg",
    "time": "Thu, 10 Dec 2026 13:37:52 +0200",
    "ts": 1796902672.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397300",
@@ -538,7 +596,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1397300",
    "time": "Thu, 10 Dec 2026 11:37:40 GMT",
    "ts": 1796902660.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-skcaobdemx",
@@ -547,7 +606,8 @@
    "url": "https://www.ynet.co.il/news/article/skcaobdemx",
    "time": "Thu, 10 Dec 2026 13:36:15 +0200",
    "ts": 1796902575.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383965472",
