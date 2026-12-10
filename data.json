@@ -8,7 +8,8 @@
    "time": "Thu, 10 Dec 2026 13:04:00 GMT",
    "ts": 1796905204.512087,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3879091",
@@ -18,7 +19,8 @@
    "time": "Thu, 10 Dec 2026 13:04:00 GMT",
    "ts": 1796905204.5120351,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3879103",
@@ -28,7 +30,8 @@
    "time": "Thu, 10 Dec 2026 14:30:00 GMT",
    "ts": 1796905204.5119734,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3879107",
@@ -38,7 +41,8 @@
    "time": "Thu, 10 Dec 2026 14:50:00 GMT",
    "ts": 1796905204.5119114,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3879110",
@@ -48,7 +52,8 @@
    "time": "Thu, 10 Dec 2026 14:59:00 GMT",
    "ts": 1796905204.5118403,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "srugim-101018479-לקראת-השבעת-הממשלה-זה-המסר-של-יוסי-דגן",
@@ -57,7 +62,8 @@
    "url": "https://www.srugim.co.il/101018479-לקראת-השבעת-הממשלה-זה-המסר-של-יוסי-דגן",
    "time": "Thu, 10 Dec 2026 12:16:58 GMT",
    "ts": 1796905018.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101018478-מכה-לגדי-איזנקוט-נפרוש-תוך-חודשים-ספורים",
@@ -66,7 +72,8 @@
    "url": "https://www.srugim.co.il/101018478-מכה-לגדי-איזנקוט-נפרוש-תוך-חודשים-ספורים",
    "time": "Thu, 10 Dec 2026 12:13:39 GMT",
    "ts": 1796904819.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383965475",
@@ -75,7 +82,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965475",
    "time": "Thu, 10 Dec 2026 12:12:19 GMT",
    "ts": 1796904739.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397305",
@@ -84,7 +92,8 @@
    "url": "https://www.maariv.co.il/news/viral/article-1397305",
    "time": "Thu, 10 Dec 2026 12:11:40 GMT",
    "ts": 1796904700.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-sjzqvfoe7l",
@@ -93,7 +102,8 @@
    "url": "https://www.ynet.co.il/news/article/sjzqvfoe7l",
    "time": "Thu, 10 Dec 2026 14:09:49 +0200",
    "ts": 1796904589.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397306",
@@ -102,7 +112,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1397306",
    "time": "Thu, 10 Dec 2026 12:01:57 GMT",
    "ts": 1796904117.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101018477-עיתונאי-מעריב-לשעבר-מצטרף-לרשת-13",
@@ -111,7 +122,8 @@
    "url": "https://www.srugim.co.il/101018477-עיתונאי-מעריב-לשעבר-מצטרף-לרשת-13",
    "time": "Thu, 10 Dec 2026 12:00:14 GMT",
    "ts": 1796904014.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "i24-eliyahu-nir-oz-kfar-aza-antiquities",
@@ -120,7 +132,8 @@
    "url": "https://www.i24news.co.il/news/news/eliyahu-nir-oz-kfar-aza-antiquities",
    "time": "Thu, 10 Dec 2026 11:57:50 GMT",
    "ts": 1796903870.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "ynet-b17gzgol7e",
@@ -129,7 +142,8 @@
    "url": "https://www.ynet.co.il/news/article/b17gzgol7e",
    "time": "Thu, 10 Dec 2026 13:56:04 +0200",
    "ts": 1796903764.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-skyi3l00lql",
@@ -138,7 +152,8 @@
    "url": "https://www.ynet.co.il/news/article/skyi3l00lql",
    "time": "Thu, 10 Dec 2026 13:53:04 +0200",
    "ts": 1796903584.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-ryrsbmdexl",
@@ -147,7 +162,8 @@
    "url": "https://www.ynet.co.il/news/article/ryrsbmdexl",
    "time": "Thu, 10 Dec 2026 13:52:51 +0200",
    "ts": 1796903571.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397295",
@@ -156,7 +172,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1397295",
    "time": "Thu, 10 Dec 2026 11:52:29 GMT",
    "ts": 1796903549.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383965473",
@@ -165,7 +182,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965473",
    "time": "Thu, 10 Dec 2026 11:51:18 GMT",
    "ts": 1796903478.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-bkonaz00xql",
@@ -174,7 +192,8 @@
    "url": "https://www.ynet.co.il/news/article/bkonaz00xql",
    "time": "Thu, 10 Dec 2026 13:50:24 +0200",
    "ts": 1796903424.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-hybvqeogqg",
@@ -183,7 +202,8 @@
    "url": "https://www.ynet.co.il/news/article/hybvqeogqg",
    "time": "Thu, 10 Dec 2026 13:47:49 +0200",
    "ts": 1796903269.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101018476-העיתונאי-הבכיר-תוקף-את-ממשלת-איזנקוט-זה",
@@ -192,7 +212,8 @@
    "url": "https://www.srugim.co.il/101018476-העיתונאי-הבכיר-תוקף-את-ממשלת-איזנקוט-זה",
    "time": "Thu, 10 Dec 2026 11:47:08 GMT",
    "ts": 1796903228.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397301",
@@ -201,7 +222,8 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1397301",
    "time": "Thu, 10 Dec 2026 11:43:38 GMT",
    "ts": 1796903018.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-sjfqel00xxg",
@@ -210,7 +232,8 @@
    "url": "https://www.ynet.co.il/news/article/sjfqel00xxg",
    "time": "Thu, 10 Dec 2026 13:37:52 +0200",
    "ts": 1796902672.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397300",
@@ -219,7 +242,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1397300",
    "time": "Thu, 10 Dec 2026 11:37:40 GMT",
    "ts": 1796902660.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-skcaobdemx",
@@ -228,7 +252,8 @@
    "url": "https://www.ynet.co.il/news/article/skcaobdemx",
    "time": "Thu, 10 Dec 2026 13:36:15 +0200",
    "ts": 1796902575.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383965472",
@@ -237,7 +262,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965472",
    "time": "Thu, 10 Dec 2026 11:35:48 GMT",
    "ts": 1796902548.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397299",
@@ -246,7 +272,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397299",
    "time": "Thu, 10 Dec 2026 11:35:23 GMT",
    "ts": 1796902523.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101018474-קרע-נוסף-לפני-ההשבעה-החכ-של-איזנקוט",
@@ -255,7 +282,8 @@
    "url": "https://www.srugim.co.il/101018474-קרע-נוסף-לפני-ההשבעה-החכ-של-איזנקוט",
    "time": "Thu, 10 Dec 2026 11:35:13 GMT",
    "ts": 1796902513.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "i24-katziot-base-asbestos",
@@ -264,7 +292,8 @@
    "url": "https://www.i24news.co.il/news/news/defense-news/katziot-base-asbestos",
    "time": "Thu, 10 Dec 2026 11:33:48 GMT",
    "ts": 1796902428.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "srugim-101018475-באיראן-מזהירים-עומדים-בפני-קריסה-מוחלטת",
@@ -273,7 +302,8 @@
    "url": "https://www.srugim.co.il/101018475-באיראן-מזהירים-עומדים-בפני-קריסה-מוחלטת",
    "time": "Thu, 10 Dec 2026 11:31:51 GMT",
    "ts": 1796902311.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101018473-עופר-וינטר-תוקף-תקום-על-גבם-של-הלוחמים",
@@ -282,7 +312,8 @@
    "url": "https://www.srugim.co.il/101018473-עופר-וינטר-תוקף-תקום-על-גבם-של-הלוחמים",
    "time": "Thu, 10 Dec 2026 11:31:23 GMT",
    "ts": 1796902283.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383965470",
@@ -291,7 +322,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965470",
    "time": "Thu, 10 Dec 2026 11:27:17 GMT",
    "ts": 1796902037.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101018472-בשלוש-פעימות-אלפי-ישראלים-יקבלו-מענק",
@@ -300,7 +332,8 @@
    "url": "https://www.srugim.co.il/101018472-בשלוש-פעימות-אלפי-ישראלים-יקבלו-מענק",
    "time": "Thu, 10 Dec 2026 11:25:03 GMT",
    "ts": 1796901903.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-hycyzeog7g",
@@ -309,7 +342,8 @@
    "url": "https://www.ynet.co.il/news/article/hycyzeog7g",
    "time": "Thu, 10 Dec 2026 13:24:07 +0200",
    "ts": 1796901847.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397294",
@@ -318,7 +352,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1397294",
    "time": "Thu, 10 Dec 2026 11:21:10 GMT",
    "ts": 1796901670.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397292",
@@ -327,7 +362,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1397292",
    "time": "Thu, 10 Dec 2026 11:20:35 GMT",
    "ts": 1796901635.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397293",
@@ -336,7 +372,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397293",
    "time": "Thu, 10 Dec 2026 11:19:44 GMT",
    "ts": 1796901584.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397285",
@@ -345,7 +382,8 @@
    "url": "https://www.maariv.co.il/news/viral/article-1397285",
    "time": "Thu, 10 Dec 2026 11:19:07 GMT",
    "ts": 1796901547.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101018470-הנה-זה-מתחיל-ארבעה-מפגיני-ימין-נגד",
@@ -354,7 +392,8 @@
    "url": "https://www.srugim.co.il/101018470-הנה-זה-מתחיל-ארבעה-מפגיני-ימין-נגד",
    "time": "Thu, 10 Dec 2026 11:18:48 GMT",
    "ts": 1796901528.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101018471-החליט-להתנגד-זו-התמונה-שחכ-שרון-שרעבי",
@@ -363,7 +402,8 @@
    "url": "https://www.srugim.co.il/101018471-החליט-להתנגד-זו-התמונה-שחכ-שרון-שרעבי",
    "time": "Thu, 10 Dec 2026 11:16:36 GMT",
    "ts": 1796901396.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383965466",
@@ -372,7 +412,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965466",
    "time": "Thu, 10 Dec 2026 11:15:02 GMT",
    "ts": 1796901302.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397288",
@@ -381,7 +422,8 @@
    "url": "https://www.maariv.co.il/news/law/article-1397288",
    "time": "Thu, 10 Dec 2026 11:12:43 GMT",
    "ts": 1796901163.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-r1maiz00gxl",
@@ -390,7 +432,8 @@
    "url": "https://www.ynet.co.il/news/article/r1maiz00gxl",
    "time": "Thu, 10 Dec 2026 13:10:56 +0200",
    "ts": 1796901056.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397286",
@@ -399,7 +442,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397286",
    "time": "Thu, 10 Dec 2026 11:06:19 GMT",
    "ts": 1796900779.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383965464",
@@ -408,7 +452,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965464",
    "time": "Thu, 10 Dec 2026 11:01:24 GMT",
    "ts": 1796900484.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-rj5wx6wgmx",
@@ -418,7 +463,8 @@
    "time": "Thu, 10 Dec 2026 13:00:00 +0200",
    "ts": 1796900400.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "ynet-rjzwsw00lxe",
@@ -427,7 +473,8 @@
    "url": "https://www.ynet.co.il/news/article/rjzwsw00lxe",
    "time": "Thu, 10 Dec 2026 12:57:10 +0200",
    "ts": 1796900230.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "i24-zarzir-caregiver-kidnap-indictment",
@@ -436,7 +483,8 @@
    "url": "https://www.i24news.co.il/news/news/criminal/zarzir-caregiver-kidnap-indictment",
    "time": "Thu, 10 Dec 2026 10:55:13 GMT",
    "ts": 1796900113.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "ynet-r1pjvwoxxe",
@@ -446,7 +494,8 @@
    "time": "Thu, 10 Dec 2026 12:54:38 +0200",
    "ts": 1796900078.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-383965462",
@@ -455,7 +504,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965462",
    "time": "Thu, 10 Dec 2026 10:53:59 GMT",
    "ts": 1796900039.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101018469-הזמרת-סיה-שוברת-שתיקה-הוא-התעלל-בי-נפשית",
@@ -464,7 +514,8 @@
    "url": "https://www.srugim.co.il/101018469-הזמרת-סיה-שוברת-שתיקה-הוא-התעלל-בי-נפשית",
    "time": "Thu, 10 Dec 2026 10:53:49 GMT",
    "ts": 1796900029.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-rkfqz11olqg",
@@ -473,7 +524,8 @@
    "url": "https://www.ynet.co.il/news/article/rkfqz11olqg",
    "time": "Thu, 10 Dec 2026 12:53:34 +0200",
    "ts": 1796900014.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383965461",
@@ -482,7 +534,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965461",
    "time": "Thu, 10 Dec 2026 10:52:58 GMT",
    "ts": 1796899978.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397283",
@@ -491,7 +544,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1397283",
    "time": "Thu, 10 Dec 2026 10:51:53 GMT",
    "ts": 1796899913.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397278",
@@ -500,7 +554,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1397278",
    "time": "Thu, 10 Dec 2026 10:50:38 GMT",
    "ts": 1796899838.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101018467-השר-מהליכוד-עדיף-כבר-להיפגש-עם-אחמד-טיבי",
@@ -509,7 +564,8 @@
    "url": "https://www.srugim.co.il/101018467-השר-מהליכוד-עדיף-כבר-להיפגש-עם-אחמד-טיבי",
    "time": "Thu, 10 Dec 2026 10:50:16 GMT",
    "ts": 1796899816.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-ske117w00lxl",
@@ -518,7 +574,8 @@
    "url": "https://www.ynet.co.il/news/article/ske117w00lxl",
    "time": "Thu, 10 Dec 2026 12:48:06 +0200",
    "ts": 1796899686.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "i24-social-workers-retention-grants-agreement",
@@ -527,7 +584,8 @@
    "url": "https://www.i24news.co.il/news/economic/social-workers-retention-grants-agreement",
    "time": "Thu, 10 Dec 2026 10:47:45 GMT",
    "ts": 1796899665.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397281",
@@ -536,7 +594,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397281",
    "time": "Thu, 10 Dec 2026 10:46:49 GMT",
    "ts": 1796899609.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383965460",
@@ -545,7 +604,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965460",
    "time": "Thu, 10 Dec 2026 10:45:13 GMT",
    "ts": 1796899513.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397279",
