@@ -1,14 +1,59 @@
 {
  "items": [
   {
+   "id": "maariv-article-1397545",
+   "title": "אירוע חריג בחטיבת עציון: רכב פגע בגבר ונמלט - צה\"ל בודק את הפרטים",
+   "text": "אירוע חריג בחטיבת עציון: רכב פגע בגבר ונמלט - צה\"ל בודק את הפרטים.",
+   "url": "https://www.maariv.co.il/breaking-news/article-1397545",
+   "time": "Thu, 10 Dec 2026 21:07:06 GMT",
+   "ts": 1796936826.0,
+   "src": "maariv"
+  },
+  {
+   "id": "ynet-rjmng9ulmx",
+   "title": "דיווח: \"סקאריולו סגור בהפועל ת\"א, עידן איטודיס הסתיים\"",
+   "text": "הפועל ת\"א הביסה הערב (חמישי) 81:110 את וילרבאן וחזרה למאזן חיובי ביורוליג, אך מתחת לפני השטח הבלגן בקבוצה נמשך. לפני המשחק הודיעה הקבוצה כי המאמן, דימיטריס איטודיס, החליט לא לרשום להתמודדות מול הצרפתים את הכוכב, ואסיליה מיציץ', בעדות נוספת למערכת היחסים הבעייתית בין השניים.",
+   "url": "https://www.ynet.co.il/sport/israelibasketball/article/rjmng9ulmx",
+   "time": "Thu, 10 Dec 2026 23:04:32 +0200",
+   "ts": 1796936672.0,
+   "src": "ynet",
+   "cat": "ספורט"
+  },
+  {
+   "id": "maariv-article-1397544",
+   "title": "אחרי גולדקנופף: גם עודד פורר התפטר מהכנסת",
+   "text": "הודעה מטעם לשכת יו״ר הכנסת: לפני זמן קצר הוגשו ליושב ראש הכנסת, ח״כ מתן כהנא, מכתבי התפטרות מחברות בכנסת של שר הבינוי והשיכון, ח״כ יצחק גולדקנופף (יהדות התורה), ושל שר המשפטים, ח״כ עודד פורר (ישראל ביתנו).",
+   "url": "https://www.maariv.co.il/breaking-news/article-1397544",
+   "time": "Thu, 10 Dec 2026 21:04:16 GMT",
+   "ts": 1796936656.0,
+   "src": "maariv"
+  },
+  {
+   "id": "ynet-hknpf9ueqg",
+   "title": "ישראל כ\"ץ: \"האיומים מאיראן חסרי תקדים, עכשיו זה עליך איזנקוט\"",
+   "text": "שר הביטחון לשעבר ישראל כ\"ץ אמר \"האיומים המתהווים מאיראן הם חסרי תקדים בחומרתם - והאחריות לפעול מוטלת על ראש הממשלה גדי איזנקוט\". עוד כתב: \"עכשיו זה עליך. אם תפעל תקבל מאיתנו את כל הגיבוי הציבורי והפרלמנטרי, ואם לא תפעל - ההיסטוריה לא תסלח לך ואנחנו לא נרפה ממך - עד שהעם יבין ויסלק אותך ואת חבריך מהגה השלטון\".",
+   "url": "https://www.ynet.co.il/news/article/hknpf9ueqg",
+   "time": "Thu, 10 Dec 2026 23:01:32 +0200",
+   "ts": 1796936492.0,
+   "src": "ynet"
+  },
+  {
    "id": "maariv-article-1397543",
    "title": "הנורבגי הראשון: יצחק גולדקנופף התפטר מהכנסת",
    "text": "הנורבגי הראשון: יצחק גולדקנופף התפטר מהכנסת.",
    "url": "https://www.maariv.co.il/breaking-news/article-1397543",
    "time": "Thu, 10 Dec 2026 21:00:21 GMT",
    "ts": 1796936421.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
+  },
+  {
+   "id": "srugim-101018553-דקות-אחרי-ההשבעה-השרים-מתפטרים-מהכנסת",
+   "title": "דקות אחרי ההשבעה: השרים מתפטרים מהכנסת",
+   "text": "דקות אחרי השבעת הממשלה, שר השיכון יצחק גולדקנופף ושר המשפטים עודד פורר התפטרו מהכנסת במסגרת החוק הנורבגי. גם גלעד קריב צפוי להתפטר. מי ייכנסו במקומם?",
+   "url": "https://www.srugim.co.il/101018553-דקות-אחרי-ההשבעה-השרים-מתפטרים-מהכנסת",
+   "time": "Thu, 10 Dec 2026 21:00:14 GMT",
+   "ts": 1796936414.0,
+   "src": "srugim"
   },
   {
    "id": "ynet-b11lf9oeql",
@@ -17,8 +62,7 @@
    "url": "https://www.ynet.co.il/news/article/b11lf9oeql",
    "time": "Thu, 10 Dec 2026 22:59:39 +0200",
    "ts": 1796936379.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397539",
@@ -27,8 +71,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1397539",
    "time": "Thu, 10 Dec 2026 20:59:12 GMT",
    "ts": 1796936352.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397542",
@@ -37,8 +80,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397542",
    "time": "Thu, 10 Dec 2026 20:58:38 GMT",
    "ts": 1796936318.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-world-congratulates-eisenkot-macron-new-chapter",
@@ -47,8 +89,7 @@
    "url": "https://www.i24news.co.il/news/international/world-congratulates-eisenkot-macron-new-chapter",
    "time": "Thu, 10 Dec 2026 20:56:47 GMT",
    "ts": 1796936207.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-h1zphuolxx",
@@ -57,8 +98,7 @@
    "url": "https://www.ynet.co.il/news/article/h1zphuolxx",
    "time": "Thu, 10 Dec 2026 22:55:41 +0200",
    "ts": 1796936141.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sj811ifoxqg",
@@ -67,8 +107,7 @@
    "url": "https://www.ynet.co.il/news/article/sj811ifoxqg",
    "time": "Thu, 10 Dec 2026 22:53:18 +0200",
    "ts": 1796935998.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397541",
@@ -77,8 +116,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397541",
    "time": "Thu, 10 Dec 2026 20:52:47 GMT",
    "ts": 1796935967.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397540",
@@ -87,8 +125,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397540",
    "time": "Thu, 10 Dec 2026 20:51:26 GMT",
    "ts": 1796935886.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-s1zg84veme",
@@ -97,8 +134,7 @@
    "url": "https://www.ynet.co.il/news/article/s1zg84veme",
    "time": "Thu, 10 Dec 2026 22:49:02 +0200",
    "ts": 1796935742.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018552-מקרון-בברכה-ראשונה-לאיזנקוט-פרק-חדש",
@@ -107,8 +143,7 @@
    "url": "https://www.srugim.co.il/101018552-מקרון-בברכה-ראשונה-לאיזנקוט-פרק-חדש",
    "time": "Thu, 10 Dec 2026 20:47:55 GMT",
    "ts": 1796935675.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hyd9afogqx",
@@ -117,8 +152,7 @@
    "url": "https://www.ynet.co.il/news/article/hyd9afogqx",
    "time": "Thu, 10 Dec 2026 22:46:41 +0200",
    "ts": 1796935601.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkclrtdlxe",
@@ -127,8 +161,7 @@
    "url": "https://www.ynet.co.il/news/article/rkclrtdlxe",
    "time": "Thu, 10 Dec 2026 22:43:35 +0200",
    "ts": 1796935415.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rk1tCFugmx",
@@ -137,8 +170,7 @@
    "url": "https://www.ynet.co.il/news/article/rk1tCFugmx",
    "time": "Thu, 10 Dec 2026 22:41:27 +0200",
    "ts": 1796935287.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397537",
@@ -147,8 +179,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397537",
    "time": "Thu, 10 Dec 2026 20:38:55 GMT",
    "ts": 1796935135.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397536",
@@ -157,8 +188,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397536",
    "time": "Thu, 10 Dec 2026 20:36:52 GMT",
    "ts": 1796935012.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018551-עיתונאית-חדשות-12-בפרגון-חסר-תקדים",
@@ -167,8 +197,7 @@
    "url": "https://www.srugim.co.il/101018551-עיתונאית-חדשות-12-בפרגון-חסר-תקדים",
    "time": "Thu, 10 Dec 2026 20:35:09 GMT",
    "ts": 1796934909.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-sytgaeugme",
@@ -177,8 +206,7 @@
    "url": "https://www.ynet.co.il/news/article/sytgaeugme",
    "time": "Thu, 10 Dec 2026 22:34:42 +0200",
    "ts": 1796934882.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397533",
@@ -187,8 +215,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397533",
    "time": "Thu, 10 Dec 2026 20:32:54 GMT",
    "ts": 1796934774.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-skh011mvgxx",
@@ -197,8 +224,7 @@
    "url": "https://www.ynet.co.il/news/article/skh011mvgxx",
    "time": "Thu, 10 Dec 2026 22:30:27 +0200",
    "ts": 1796934627.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkc5sg00xxl",
@@ -207,8 +233,7 @@
    "url": "https://www.ynet.co.il/news/article/rkc5sg00xxl",
    "time": "Thu, 10 Dec 2026 22:29:57 +0200",
    "ts": 1796934597.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h1vtqfuxqg",
@@ -217,8 +242,7 @@
    "url": "https://www.ynet.co.il/news/article/h1vtqfuxqg",
    "time": "Thu, 10 Dec 2026 22:26:33 +0200",
    "ts": 1796934393.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397530",
@@ -227,8 +251,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1397530",
    "time": "Thu, 10 Dec 2026 20:26:08 GMT",
    "ts": 1796934368.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sjgv5t00xqg",
@@ -237,8 +260,7 @@
    "url": "https://www.ynet.co.il/news/article/sjgv5t00xqg",
    "time": "Thu, 10 Dec 2026 22:25:27 +0200",
    "ts": 1796934327.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjvn3zdgmg",
@@ -247,8 +269,7 @@
    "url": "https://www.ynet.co.il/news/article/bjvn3zdgmg",
    "time": "Thu, 10 Dec 2026 22:22:00 +0200",
    "ts": 1796934120.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkjskyolxx",
@@ -257,8 +278,7 @@
    "url": "https://www.ynet.co.il/news/article/rkjskyolxx",
    "time": "Thu, 10 Dec 2026 22:21:15 +0200",
    "ts": 1796934075.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-one541350",
@@ -268,8 +288,7 @@
    "time": "Thu, 10 Dec 2026 22:18:40 +0200",
    "ts": 1796933920.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383965529",
@@ -278,8 +297,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965529",
    "time": "Thu, 10 Dec 2026 20:18:18 GMT",
    "ts": 1796933898.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-one541351",
@@ -289,8 +307,7 @@
    "time": "Thu, 10 Dec 2026 22:18:15 +0200",
    "ts": 1796933895.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-sk8iuyoexx",
@@ -299,8 +316,7 @@
    "url": "https://www.ynet.co.il/news/article/sk8iuyoexx",
    "time": "Thu, 10 Dec 2026 22:16:21 +0200",
    "ts": 1796933781.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bky11qz00lml",
@@ -309,8 +325,7 @@
    "url": "https://www.ynet.co.il/news/article/bky11qz00lml",
    "time": "Thu, 10 Dec 2026 22:15:25 +0200",
    "ts": 1796933725.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018550-בלי-61-ובהמנעות-הערבים-איזנקוט-נבחר-לראש",
@@ -319,8 +334,7 @@
    "url": "https://www.srugim.co.il/101018550-בלי-61-ובהמנעות-הערבים-איזנקוט-נבחר-לראש",
    "time": "Thu, 10 Dec 2026 20:15:08 GMT",
    "ts": 1796933708.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hjuqifdgml",
@@ -329,8 +343,7 @@
    "url": "https://www.ynet.co.il/news/article/hjuqifdgml",
    "time": "Thu, 10 Dec 2026 22:14:11 +0200",
    "ts": 1796933651.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397529",
@@ -339,8 +352,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397529",
    "time": "Thu, 10 Dec 2026 20:13:38 GMT",
    "ts": 1796933618.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-s1gqiyueqe",
@@ -349,8 +361,7 @@
    "url": "https://www.ynet.co.il/news/article/s1gqiyueqe",
    "time": "Thu, 10 Dec 2026 22:13:09 +0200",
    "ts": 1796933589.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397528",
@@ -359,8 +370,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397528",
    "time": "Thu, 10 Dec 2026 20:12:38 GMT",
    "ts": 1796933558.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397527",
@@ -369,8 +379,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397527",
    "time": "Thu, 10 Dec 2026 20:11:52 GMT",
    "ts": 1796933512.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hjivdfolxg",
@@ -379,8 +388,7 @@
    "url": "https://www.ynet.co.il/news/article/hjivdfolxg",
    "time": "Thu, 10 Dec 2026 22:11:43 +0200",
    "ts": 1796933503.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sjwblk00lqx",
@@ -389,8 +397,7 @@
    "url": "https://www.ynet.co.il/news/article/sjwblk00lqx",
    "time": "Thu, 10 Dec 2026 22:09:21 +0200",
    "ts": 1796933361.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018549-בנט-פרץ-ופרוש-הצביעו-נגד-וזכו-למחיאות",
@@ -399,8 +406,7 @@
    "url": "https://www.srugim.co.il/101018549-בנט-פרץ-ופרוש-הצביעו-נגד-וזכו-למחיאות",
    "time": "Thu, 10 Dec 2026 20:08:59 GMT",
    "ts": 1796933339.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1397525",
@@ -409,8 +415,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397525",
    "time": "Thu, 10 Dec 2026 20:07:50 GMT",
    "ts": 1796933270.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hkt5stdgqe",
@@ -419,8 +424,7 @@
    "url": "https://www.ynet.co.il/news/article/hkt5stdgqe",
    "time": "Thu, 10 Dec 2026 22:05:30 +0200",
    "ts": 1796933130.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397523",
@@ -429,8 +433,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397523",
    "time": "Thu, 10 Dec 2026 20:03:33 GMT",
    "ts": 1796933013.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sksfbydx7e",
@@ -439,8 +442,7 @@
    "url": "https://www.ynet.co.il/news/article/sksfbydx7e",
    "time": "Thu, 10 Dec 2026 22:03:28 +0200",
    "ts": 1796933008.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018547-יעקב-אשר-הצביע-בעד-בימין-לא-נשארו-אדישים",
@@ -449,8 +451,7 @@
    "url": "https://www.srugim.co.il/101018547-יעקב-אשר-הצביע-בעד-בימין-לא-נשארו-אדישים",
    "time": "Thu, 10 Dec 2026 20:02:43 GMT",
    "ts": 1796932963.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rygeqtoexg",
@@ -460,8 +461,7 @@
    "time": "Thu, 10 Dec 2026 22:02:38 +0200",
    "ts": 1796932958.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-sy5bryuxxl",
@@ -470,8 +470,7 @@
    "url": "https://www.ynet.co.il/news/article/sy5bryuxxl",
    "time": "Thu, 10 Dec 2026 22:02:23 +0200",
    "ts": 1796932943.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397522",
@@ -480,8 +479,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397522",
    "time": "Thu, 10 Dec 2026 20:01:15 GMT",
    "ts": 1796932875.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1n94tdlxx",
@@ -490,8 +488,7 @@
    "url": "https://www.ynet.co.il/news/article/b1n94tdlxx",
    "time": "Thu, 10 Dec 2026 22:01:02 +0200",
    "ts": 1796932862.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397521",
@@ -500,8 +497,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397521",
    "time": "Thu, 10 Dec 2026 20:00:16 GMT",
    "ts": 1796932816.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-gadi-eisenkot-israel-prime-minister",
@@ -510,8 +506,7 @@
    "url": "https://www.i24news.co.il/news/news/politics/gadi-eisenkot-israel-prime-minister",
    "time": "Thu, 10 Dec 2026 19:56:34 GMT",
    "ts": 1796932594.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1397510",
@@ -520,8 +515,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1397510",
    "time": "Thu, 10 Dec 2026 19:54:39 GMT",
    "ts": 1796932479.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bjxpzkulqe",
@@ -530,8 +524,7 @@
    "url": "https://www.ynet.co.il/news/article/bjxpzkulqe",
    "time": "Thu, 10 Dec 2026 21:54:11 +0200",
    "ts": 1796932451.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397512",
@@ -540,8 +533,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397512",
    "time": "Thu, 10 Dec 2026 19:53:49 GMT",
    "ts": 1796932429.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397511",
@@ -550,8 +542,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397511",
    "time": "Thu, 10 Dec 2026 19:53:21 GMT",
    "ts": 1796932401.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018545-דיווח-ברקת-ייעדר-מההצבעה-על-ממשלת",
@@ -560,8 +551,7 @@
    "url": "https://www.srugim.co.il/101018545-דיווח-ברקת-ייעדר-מההצבעה-על-ממשלת",
    "time": "Thu, 10 Dec 2026 19:52:38 GMT",
    "ts": 1796932358.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101018544-בתוך-השבעה-חכ-חיים-ביטון-הגיע-להצביע",
@@ -570,8 +560,7 @@
    "url": "https://www.srugim.co.il/101018544-בתוך-השבעה-חכ-חיים-ביטון-הגיע-להצביע",
    "time": "Thu, 10 Dec 2026 19:52:21 GMT",
    "ts": 1796932341.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-Sy9SfKOlXl",
@@ -580,8 +569,7 @@
    "url": "https://www.ynet.co.il/news/article/Sy9SfKOlXl",
    "time": "Thu, 10 Dec 2026 21:49:21 +0200",
    "ts": 1796932161.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-ry2rbkug7x",
@@ -590,8 +578,7 @@
    "url": "https://www.ynet.co.il/news/article/ry2rbkug7x",
    "time": "Thu, 10 Dec 2026 21:49:08 +0200",
    "ts": 1796932148.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397508",
@@ -600,8 +587,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397508",
    "time": "Thu, 10 Dec 2026 19:46:52 GMT",
    "ts": 1796932012.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-s1gasuueqe",
@@ -13656,52 +13642,6 @@
    "time": "Tue, 08 Dec 2026 14:23:08 GMT",
    "ts": 1796739788.0,
    "src": "maariv"
-  },
-  {
-   "id": "maariv-article-1396648",
-   "title": "בן 14 במצב בינוני לאחר שנפל מגובה של כחמישה מטרים באשקלון",
-   "text": "דיווח התקבל במוקד 101 של מד\"א על נער שנפל מגובה של כחמישה מטרים ברחוב יעקב מרידור באשקלון. צוותי מד\"א מעניקים טיפול רפואי ומפנים לבי\"ח ברזילי נער בן 14 במצב בינוני, עם חבלת ראש.",
-   "url": "https://www.maariv.co.il/breaking-news/article-1396648",
-   "time": "Tue, 08 Dec 2026 14:22:34 GMT",
-   "ts": 1796739754.0,
-   "src": "maariv"
-  },
-  {
-   "id": "maariv-article-1396647",
-   "title": "הדדליין חלף: טרופר התפטר מהכנסת, פרץ נשאר - ואז הגיעה ההפתעה מכיוונו של ניר ברקת",
-   "text": "יומיים לפני המועד המסתמן להשבעת הממשלה בראשות גדי איזנקוט, חברי הכנסת המתלבטים אם לתמוך בהקמתה טרם הגישו את מכתבי התפטרותם מהכנסת. המשמעות היא שככל שהצבעת האמון תתקיים ביום חמישי בשעות הצהריים, חברי הכנסת המכהנים יישארו בתפקידם במועד ההצבעה, ולא ניתן יהיה להכניס במקומם חברי כנסת אחרים באמצעות התפטרותם כעת. על פי סעיף 41 לחוק יסוד: הכנסת, התפטרותו של חבר כנסת נכנסת לתוקף 48 שעות לאחר מסירת מכתב ההתפטרות ליו\"ר הכנסת. לאחר מכן נדרש חבר הכנסת שנכנס במקומו להצהיר אמונים כדי שיוכל להשתתף בהצבעות. לפיכך, כל עוד מועד השבעת הממשלה נותר ללא שינוי, האפשרות להחליף את חברי הכנסת המתנגדים באמצעות התפטרותם הולכת ונסגרת.  במוקד תשומת הלב עומדים חברי הכנסת חילי טרופר, אליסף פרץ ושירה שפירא ממפלגת ישר, שהביעו בתקופה האחרונה הסתייגויות בנוגע להרכב הממשלה המתגבשת ולתלותה במפלגות הערביות. טרופר הבהיר בעבר כי לא יצביע נגד הקמת הממשלה, בעוד פרץ הביע התנגדות להקמת ממשלה הנשענת על תמיכתן או הימנעותן של הסיעות הערביות. אמש דווח כי טרופר צפוי להגיש הבוקר את מכתב התפטרותו מהכנסת, אולם נכון לשעות אחר הצהריים, טרם עשה זאת. עוד דווח כי פרץ צפוי להצביע נגד הקמת הממשלה, למרות הפגישה שקיים עם איזנקוט. באשר לשפירא, בוואלה דווח כי גורמים בכירים בישר מעריכים שתתמוך בהקמת הממשלה ואף תקבל תפקיד במסגרת חלוקת התפקידים המתגבשת. מטעמה של שפירא הכחישו כי הושג סיכום בנוגע לקבלת תפקיד. במקביל, בגוש השינוי קיוו כי שר הכלכלה ניר ברקת יישאר בארצות הברית ולא ישתתף בהצבעת האמון, ובכך יפחת מספר המתנגדים להקמת הממשלה באצבע אחת. אלא שברקת כבר שב לישראל.  בישראל ביתנו מעריכים: שרעבי יצביע בעד ל\"מעריב\" נודע כי ההערכה בישראל ביתנו היא שלאחר חתימת ההסכם הקואליציוני עם יהדות התורה, כלל חברי הסיעה, לרבות ח\"כ שרון שרעבי, יצביעו בעד הקמת הממשלה בראשות איזנקוט. זאת, לאחר שבימים האחרונים עמדתו של שרעבי הייתה אחת מסוגיות המחלוקת בגוש השינוי. גם ביהדות התורה מסתמנת התקדמות לקראת חתימת ההסכם הקואליציוני. לאחר שאתמול דווח על התנגדותם של חברי הכנסת מאיר פרוש ואליקים שטארק למתווה הגיוס, ההערכה במפלגה היא כי השניים יצביעו בעד הקמת הממשלה, יחד עם יתר חברי הסיעה. בגוש השינוי מעריכים כי חברי הכנסת של רע\"ם יצביעו בעד הקמת הממשלה, ואילו חברי הרשימה המשותפת יימנעו. בהצבעת האמון הנדרשת לכינון הממשלה אין חובה להשיג רוב של 61 חברי כנסת, אלא רוב מקרב המצביעים בעד ונגד, כאשר הנמנעים אינם נכללים במניין הקולות.  הלחצים על אליסף פרץ חברת הכנסת אורית פרקש הכהן (ישר) התייחסה הבוקר בריאיון לחדשות 12 ללחצים המופעלים על חברי הכנסת המתלבטים בסיעתה, וחשפה כי בעל הדירה של אליסף פרץ הודיע לו שהוא שוקל שלא להאריך את חוזה השכירות שלו. \"החברה הישראלית הידרדרה לשפל חדש של שנאה בין סוגי האוכלוסייה שלא היה כמותו\", אמרה פרקש הכהן. \"אנשים אצלנו עוברים הטרדות קיצוניות, בעל הדירה של אליסף פרץ הודיע לו שהוא שוקל לא להאריך לו ולמשפחתו את השכירות\". פרץ, בנה של האם השכולה מרים פרץ, נתון בימים האחרונים ללחצים מתוך מפלגתו ומחוצה לה. לאחר הכרזתו של איזנקוט כי עלה בידו להרכיב ממשלה, הביע פרץ התנגדות להקמת ממשלה הנשענת על המפלגות הערביות, וזאת על אף ההבנות בישר שלפיהן חברי הכנסת שאינם יכולים לתמוך בהקמת הממשלה יתפטרו ויפנו את מקומם לבאים אחריהם ברשימה.  בישיבת המפלגה ביום ראשון הציג פרץ חלופה משלו: \"הציבור לא יסלח לנו שהקמנו ממשלה בקולותיהם של אלו שלא מכירים בחמאס ארגון טרור. זה יהיה אסון למדינת ישראל. גדי הוא האדם הראוי ביותר להוביל את הממשלה, אבל צריך להשביע ממשלה כשגדי הוא ראש ממשלה ולצאת מיד לבחירות\". טרופר, מצידו, הבהיר במהלך ישיבת הסיעה: \"אם למישהו לא מתאים המהלך הזה, הוא צריך להחזיר את המנדט ולהתפטר\". ההתלבטות של חברי הכנסת בישר אינה נוגעת רק להסתמכות על המפלגות הערביות, אלא גם למתווה הגיוס המתגבש עם יהדות התורה. חלק מחברי הכנסת בסיעה שנחשפו לפרטי המתווה טענו כי מדובר ב\"כניעה מלאה ליהדות התורה\" וכי ההסדר יפגע במשרתים. במהלך ישיבת הסיעה הציב איזנקוט בפני חברי הכנסת שאינם מרוצים מההסכם שתי אפשרויות: להתפטר או להצביע בעדו. יואב הורוביץ, ממקימי מפלגת ישר ומבכירי צוות המשא ומתן של איזנקוט, פנה במהלך הישיבה ישירות לפרץ: \"כל יום שראש הממשלה בתפקיד, זאת סכנה. אני יודע שיש פה מתנדנדים, ואני מסתכל עליך, אליסף פרץ. ואני אומר לך שראש הממשלה לא רוצה אחדות\".",
-   "url": "https://www.maariv.co.il/news/politics/article-1396647",
-   "time": "Tue, 08 Dec 2026 14:22:11 GMT",
-   "ts": 1796739731.0,
-   "src": "maariv"
-  },
-  {
-   "id": "walla-3878874",
-   "title": "זול וטעים: לא תאמינו, אבל הסופגנייה הכי טעימה עולה רק 5 שקלים",
-   "text": "הקינוח שהכי מזוהה עם חנוכה הפך שבוי בידי קונדיטורים שמשיקים \"קולקציות\" של מאפים שנקראים \"סופגניות\", בעוד שהם בעצם קינוחים. קחו ביס מסופגנייה קלאסית, ותיזכרו שלפעמים גם זול יכול להיות טעים",
-   "url": "https://finance.walla.co.il/item/3878874",
-   "time": "Tue, 08 Dec 2026 14:22:00 GMT",
-   "ts": 1796739720.0,
-   "src": "walla",
-   "cat": "ספורט"
-  },
-  {
-   "id": "ynet-hjqdx9hxmg",
-   "title": "עינב צנגאוקר: \"אותה מכונת רעל שפעלה נגדנו 3 שנים, מסמנת כעת את גדי איזנקוט\"",
-   "text": "נציגי משפחות 7 באוקטובר ואנשי מילואים קיימו הצהרה בכיכר רבין, לקראת עצרת גדולה המתוכננת למוצאי שבת בכיכר החטופים. עינב צנגאוקר, אימו של שורד השבי מתן אמרה: \"אנחנו יודעים שמילים יכולות גם להרוג. אנחנו יודעים מה המחיר של התעלמות מהסתה, ואיש מאיתנו לא יוכל להגיד הפעם שלא ידענו ולא הוזהרנו. אותה מכונת רעל שפעלה נגדנו במשך שלוש שנים, מסמנת כעת את גדי איזנקוט - רמטכ\"ל לשעבר, שהקדיש את חייו לביטחון המדינה, ומנסים להפוך אותו לאויב המדינה\".",
-   "url": "https://www.ynet.co.il/news/article/hjqdx9hxmg",
-   "time": "Tue, 08 Dec 2026 16:19:06 +0200",
-   "ts": 1796739546.0,
-   "src": "ynet"
-  },
-  {
-   "id": "i24-eisenkot-government-draft-exemption-outline",
-   "title": "בלי מכסות ובלי יעדי גיוס: מתווה הפטור מגיוס של ממשלת איזנקוט נחשף במלואו",
-   "text": "שירותו של מי שלימוד התורה הוא מרכז חייו יידחה כל עוד הוא מתמיד בלימודו, ובגיל שייקבע בחוק הוא יהיה פטור משירות צבאי • ההנהגה החרדית תבטא בפומבי את מחויבותה להסדר על כלל רכיביו • חוק היסוד שיחוקק יעגן גם את הסדרי הפטור של יתר קבוצות האוכלוסייה בחברה",
-   "url": "https://www.i24news.co.il/news/news/politics/eisenkot-government-draft-exemption-outline",
-   "time": "Tue, 08 Dec 2026 14:18:24 GMT",
-   "ts": 1796739504.0,
-   "src": "i24"
   }
  ]
 }
