@@ -1,14 +1,31 @@
 {
  "items": [
   {
+   "id": "i24-i24news-poll-eisenkot-government-survival",
+   "title": "כמה זמן תחזיק הממשלה החדשה - ואיזו הבטחת בחירות חשובה יותר? | סקר i24NEWS",
+   "text": "אחרי השבעת ממשלת איזנקוט, סקר i24NEWS מגלה כי רוב הציבור סבור שהממשלה תיפול אחרי זמן קצר • הדחת נתניהו חשובה למחנה השמאל הרבה יותר מגיוס חרדים | הנתונים המלאים",
+   "url": "https://www.i24news.co.il/news/news/politics/i24news-poll-eisenkot-government-survival",
+   "time": "Thu, 10 Dec 2026 18:46:47 GMT",
+   "ts": 1796928407.0,
+   "src": "i24"
+  },
+  {
+   "id": "ynet-skzbzodlme",
+   "title": "סמוטריץ' לאיזנקוט: \"מוכר את המדינה בגלל שנאת חינם\"",
+   "text": "שר האוצר היוצא בצלאל סמוטריץ' (הציונות הדתית) פנה לראש הממשלה היוצא גדי איזנקוט בנאומו ואמר כי הוא וחברי הקואליציה העתידית שלו בזים לחרדים. \"אנחנו בזים לך על איך שאתה מוכר את המדינה שלך ואת האחים שלך בגלל שנאת חינם. ממשלת הבוז הגדול\", אמר. \"אתם תהיו העונש אחד של השני - ותיפלו\".",
+   "url": "https://www.ynet.co.il/news/article/skzbzodlme",
+   "time": "Thu, 10 Dec 2026 20:43:57 +0200",
+   "ts": 1796928237.0,
+   "src": "ynet"
+  },
+  {
    "id": "ynet-skxqgw00x7g",
    "title": "אבו מאזן: מוכן לעבוד עם ממשלה שתתחייב גם לסיים את המלחמה ולפרק התנחלויות",
    "text": "יו\"ר הרשות הפלסטינית מחמוד עבאס (אבו מאזן) אמר כי הוא מוכן לעבוד עם כל ממשלה בישראל שתתחייב ליישום החלטת 2803 של מועצת הביטחון של האו\"ם לסיום המלחמה בעזה, פירוק ההתנחלויות ושחרור הכספים הפלסטיניים. כך מסר בנאום מוקלט שהעביר לכנס הפרלמנט הערבי בקהיר, והוסיף: \"מוכן לקדם תהליך מדיני המבוסס על סיום הכיבוש והקמת מדינה פלסטינית עצמאית וריבונית\".",
    "url": "https://www.ynet.co.il/news/article/skxqgw00x7g",
    "time": "Thu, 10 Dec 2026 20:39:53 +0200",
    "ts": 1796927993.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018533-השר-אליהו-על-חשיפת-סרוגים-יקבל-גם-חרפה",
@@ -17,8 +34,7 @@
    "url": "https://www.srugim.co.il/101018533-השר-אליהו-על-חשיפת-סרוגים-יקבל-גם-חרפה",
    "time": "Thu, 10 Dec 2026 18:39:04 GMT",
    "ts": 1796927944.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bkwipxdgxe",
@@ -28,8 +44,7 @@
    "time": "Thu, 10 Dec 2026 20:37:40 +0200",
    "ts": 1796927860.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383965526",
@@ -38,8 +53,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965526",
    "time": "Thu, 10 Dec 2026 18:37:10 GMT",
    "ts": 1796927830.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hjmmxdogxl",
@@ -48,18 +62,7 @@
    "url": "https://www.ynet.co.il/news/article/hjmmxdogxl",
    "time": "Thu, 10 Dec 2026 20:36:59 +0200",
    "ts": 1796927819.0,
-   "src": "ynet",
-   "audio": 1
-  },
-  {
-   "id": "i24-i24news-poll-eisenkot-government-survival",
-   "title": "כמה זמן תחזיק הממשלה החדשה - ואיזו הבטחת בחירות חשובה יותר? | סקר i24NEWS",
-   "text": "אחרי השבעת ממשלת איזנקוט, סקר i24NEWS מגלה כי רוב הציבור סבור שהממשלה תיפול אחרי זמן קצר • הדחת נתניהו חשובה למחנה השמאל הרבה יותר מגיוס חרדים | הנתונים המלאים",
-   "url": "https://www.i24news.co.il/news/news/politics/i24news-poll-eisenkot-government-survival",
-   "time": "Thu, 10 Dec 2026 18:36:57 GMT",
-   "ts": 1796927817.0,
-   "src": "i24",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397477",
@@ -68,8 +71,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397477",
    "time": "Thu, 10 Dec 2026 18:34:29 GMT",
    "ts": 1796927669.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397476",
@@ -78,8 +80,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397476",
    "time": "Thu, 10 Dec 2026 18:30:55 GMT",
    "ts": 1796927455.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-incoming-defense-minister-liberman-to-meet-chief",
@@ -88,8 +89,7 @@
    "url": "https://www.i24news.co.il/news/news/defense-news/incoming-defense-minister-liberman-to-meet-chief",
    "time": "Thu, 10 Dec 2026 18:28:58 GMT",
    "ts": 1796927338.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1397474",
@@ -98,8 +98,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397474",
    "time": "Thu, 10 Dec 2026 18:27:18 GMT",
    "ts": 1796927238.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-s1katwox7e",
@@ -108,8 +107,7 @@
    "url": "https://www.ynet.co.il/news/article/s1katwox7e",
    "time": "Thu, 10 Dec 2026 20:26:52 +0200",
    "ts": 1796927212.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sjcc9polmx",
@@ -118,8 +116,7 @@
    "url": "https://www.ynet.co.il/news/article/sjcc9polmx",
    "time": "Thu, 10 Dec 2026 20:25:39 +0200",
    "ts": 1796927139.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-live-news-2026-12-10",
@@ -128,8 +125,7 @@
    "url": "https://www.i24news.co.il/news/real-time-news/live-news-2026-12-10",
    "time": "Thu, 10 Dec 2026 18:24:09 GMT",
    "ts": 1796927049.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hjrx6dug7e",
@@ -138,8 +134,7 @@
    "url": "https://www.ynet.co.il/news/article/hjrx6dug7e",
    "time": "Thu, 10 Dec 2026 20:20:40 +0200",
    "ts": 1796926840.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-eisenkot-state-inquiry-commission-october-7",
@@ -148,8 +143,7 @@
    "url": "https://www.i24news.co.il/news/news/politics/eisenkot-state-inquiry-commission-october-7",
    "time": "Thu, 10 Dec 2026 18:19:18 GMT",
    "ts": 1796926758.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-s18njdoexg",
@@ -158,8 +152,7 @@
    "url": "https://www.ynet.co.il/news/article/s18njdoexg",
    "time": "Thu, 10 Dec 2026 20:18:28 +0200",
    "ts": 1796926708.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397470",
@@ -168,8 +161,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397470",
    "time": "Thu, 10 Dec 2026 18:16:21 GMT",
    "ts": 1796926581.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397467",
@@ -178,8 +170,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1397467",
    "time": "Thu, 10 Dec 2026 18:14:32 GMT",
    "ts": 1796926472.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-h1yh5ddgml",
@@ -188,8 +179,7 @@
    "url": "https://www.ynet.co.il/news/article/h1yh5ddgml",
    "time": "Thu, 10 Dec 2026 20:09:55 +0200",
    "ts": 1796926195.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-eisenkot-trump-meeting-possible-this-month",
@@ -198,8 +188,7 @@
    "url": "https://www.i24news.co.il/news/news/diplomacy/eisenkot-trump-meeting-possible-this-month",
    "time": "Thu, 10 Dec 2026 18:09:54 GMT",
    "ts": 1796926194.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383965525",
@@ -208,8 +197,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965525",
    "time": "Thu, 10 Dec 2026 18:07:38 GMT",
    "ts": 1796926058.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-b1l1qw00gml",
@@ -218,8 +206,7 @@
    "url": "https://www.ynet.co.il/news/article/b1l1qw00gml",
    "time": "Thu, 10 Dec 2026 20:06:00 +0200",
    "ts": 1796925960.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397463",
@@ -228,8 +215,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397463",
    "time": "Thu, 10 Dec 2026 18:05:57 GMT",
    "ts": 1796925957.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018532-בן-גביר-לחכים-החרדים-אתם-פוגעים-בברית",
@@ -238,8 +224,7 @@
    "url": "https://www.srugim.co.il/101018532-בן-גביר-לחכים-החרדים-אתם-פוגעים-בברית",
    "time": "Thu, 10 Dec 2026 18:04:32 GMT",
    "ts": 1796925872.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101018531-משפחתה-של-היימנוט-קסאו-בעדכון-לציבור",
@@ -248,8 +233,7 @@
    "url": "https://www.srugim.co.il/101018531-משפחתה-של-היימנוט-קסאו-בעדכון-לציבור",
    "time": "Thu, 10 Dec 2026 18:01:40 GMT",
    "ts": 1796925700.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hkckpdoeql",
@@ -258,8 +242,7 @@
    "url": "https://www.ynet.co.il/news/article/hkckpdoeql",
    "time": "Thu, 10 Dec 2026 20:00:23 +0200",
    "ts": 1796925623.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-3879098",
@@ -269,8 +252,7 @@
    "time": "Thu, 10 Dec 2026 18:00:00 GMT",
    "ts": 1796925600.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383965524",
@@ -279,8 +261,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965524",
    "time": "Thu, 10 Dec 2026 17:55:57 GMT",
    "ts": 1796925357.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-s1soipue7e",
@@ -289,8 +270,7 @@
    "url": "https://www.ynet.co.il/news/article/s1soipue7e",
    "time": "Thu, 10 Dec 2026 19:54:56 +0200",
    "ts": 1796925296.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sycrewdgml",
@@ -299,8 +279,7 @@
    "url": "https://www.ynet.co.il/news/article/sycrewdgml",
    "time": "Thu, 10 Dec 2026 19:49:58 +0200",
    "ts": 1796924998.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397459",
@@ -309,8 +288,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397459",
    "time": "Thu, 10 Dec 2026 17:49:08 GMT",
    "ts": 1796924948.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-s1hn58ulxl",
@@ -319,8 +297,7 @@
    "url": "https://www.ynet.co.il/news/article/s1hn58ulxl",
    "time": "Thu, 10 Dec 2026 19:45:52 +0200",
    "ts": 1796924752.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hyr3gndeme",
@@ -329,8 +306,7 @@
    "url": "https://www.ynet.co.il/news/article/hyr3gndeme",
    "time": "Thu, 10 Dec 2026 19:43:14 +0200",
    "ts": 1796924594.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-barkat-netanyahu-resign-unity-government",
@@ -339,8 +315,7 @@
    "url": "https://www.i24news.co.il/news/news/barkat-netanyahu-resign-unity-government",
    "time": "Thu, 10 Dec 2026 17:43:08 GMT",
    "ts": 1796924588.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-by5qfwogxx",
@@ -349,8 +324,7 @@
    "url": "https://www.ynet.co.il/news/article/by5qfwogxx",
    "time": "Thu, 10 Dec 2026 19:39:00 +0200",
    "ts": 1796924340.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hk6gmpdx7l",
@@ -359,8 +333,7 @@
    "url": "https://www.ynet.co.il/news/article/hk6gmpdx7l",
    "time": "Thu, 10 Dec 2026 19:37:55 +0200",
    "ts": 1796924275.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018529-האזינו-ההקלטה-מתוך-ישיבת-הליכוד-הסוערת",
@@ -369,8 +342,7 @@
    "url": "https://www.srugim.co.il/101018529-האזינו-ההקלטה-מתוך-ישיבת-הליכוד-הסוערת",
    "time": "Thu, 10 Dec 2026 17:34:40 GMT",
    "ts": 1796924080.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101018527-ראש-ישיבת-ההסדר-במתקפה-נהיה-עבדים-לערבים",
@@ -379,8 +351,7 @@
    "url": "https://www.srugim.co.il/101018527-ראש-ישיבת-ההסדר-במתקפה-נהיה-עבדים-לערבים",
    "time": "Thu, 10 Dec 2026 17:31:21 GMT",
    "ts": 1796923881.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101018523-התחיל-השינוי-צהל-אוסר-הריסת-אנדרטאות",
@@ -389,8 +360,7 @@
    "url": "https://www.srugim.co.il/101018523-התחיל-השינוי-צהל-אוסר-הריסת-אנדרטאות",
    "time": "Thu, 10 Dec 2026 17:26:21 GMT",
    "ts": 1796923581.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hkldau00x7e",
@@ -399,8 +369,7 @@
    "url": "https://www.ynet.co.il/news/article/hkldau00x7e",
    "time": "Thu, 10 Dec 2026 19:23:12 +0200",
    "ts": 1796923392.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018528-יריב-לוין-במסר-אחרון-ממשרד-המשפטים-נחשפה",
@@ -409,8 +378,7 @@
    "url": "https://www.srugim.co.il/101018528-יריב-לוין-במסר-אחרון-ממשרד-המשפטים-נחשפה",
    "time": "Thu, 10 Dec 2026 17:21:24 GMT",
    "ts": 1796923284.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-h1zphuolxx",
@@ -419,8 +387,7 @@
    "url": "https://www.ynet.co.il/news/article/h1zphuolxx",
    "time": "Thu, 10 Dec 2026 19:19:58 +0200",
    "ts": 1796923198.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397447",
@@ -429,8 +396,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1397447",
    "time": "Thu, 10 Dec 2026 17:15:46 GMT",
    "ts": 1796922946.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-h1rqaluxqe",
@@ -439,8 +405,7 @@
    "url": "https://www.ynet.co.il/news/article/h1rqaluxqe",
    "time": "Thu, 10 Dec 2026 19:14:57 +0200",
    "ts": 1796922897.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hj4j5soeqe",
@@ -449,8 +414,7 @@
    "url": "https://www.ynet.co.il/news/article/hj4j5soeqe",
    "time": "Thu, 10 Dec 2026 19:10:00 +0200",
    "ts": 1796922600.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjbhjuoeql",
@@ -459,8 +423,7 @@
    "url": "https://www.ynet.co.il/news/article/bjbhjuoeql",
    "time": "Thu, 10 Dec 2026 19:09:06 +0200",
    "ts": 1796922546.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965520",
@@ -469,8 +432,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965520",
    "time": "Thu, 10 Dec 2026 17:06:30 GMT",
    "ts": 1796922390.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-s11cii00gqg",
@@ -479,8 +441,7 @@
    "url": "https://www.ynet.co.il/news/article/s11cii00gqg",
    "time": "Thu, 10 Dec 2026 19:05:34 +0200",
    "ts": 1796922334.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397442",
@@ -489,8 +450,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1397442",
    "time": "Thu, 10 Dec 2026 17:03:39 GMT",
    "ts": 1796922219.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hjeu9800gqe",
@@ -499,8 +459,7 @@
    "url": "https://www.ynet.co.il/news/article/hjeu9800gqe",
    "time": "Thu, 10 Dec 2026 19:02:51 +0200",
    "ts": 1796922171.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hjf9nidxxl",
@@ -509,8 +468,7 @@
    "url": "https://www.ynet.co.il/news/article/hjf9nidxxl",
    "time": "Thu, 10 Dec 2026 19:01:15 +0200",
    "ts": 1796922075.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h1fafl00gxl",
@@ -519,8 +477,7 @@
    "url": "https://www.ynet.co.il/news/article/h1fafl00gxl",
    "time": "Thu, 10 Dec 2026 18:58:42 +0200",
    "ts": 1796921922.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h1xsw8uexg",
@@ -529,8 +486,7 @@
    "url": "https://www.ynet.co.il/news/article/h1xsw8uexg",
    "time": "Thu, 10 Dec 2026 18:52:45 +0200",
    "ts": 1796921565.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1ynsr00eqg",
@@ -539,8 +495,7 @@
    "url": "https://www.ynet.co.il/news/article/r1ynsr00eqg",
    "time": "Thu, 10 Dec 2026 18:51:40 +0200",
    "ts": 1796921500.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397439",
@@ -549,8 +504,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1397439",
    "time": "Thu, 10 Dec 2026 16:51:03 GMT",
    "ts": 1796921463.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383965517",
@@ -559,8 +513,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965517",
    "time": "Thu, 10 Dec 2026 16:46:15 GMT",
    "ts": 1796921175.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-ryiolude7g",
@@ -569,8 +522,7 @@
    "url": "https://www.ynet.co.il/news/article/ryiolude7g",
    "time": "Thu, 10 Dec 2026 18:46:08 +0200",
    "ts": 1796921168.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397430",
@@ -579,8 +531,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397430",
    "time": "Thu, 10 Dec 2026 16:38:14 GMT",
    "ts": 1796920694.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rksqeiuxql",
@@ -589,8 +540,7 @@
    "url": "https://www.ynet.co.il/news/article/rksqeiuxql",
    "time": "Thu, 10 Dec 2026 18:37:07 +0200",
    "ts": 1796920627.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018526-מועצת-חכמי-התורה-הכריעה-כך-תצביע-שס",
@@ -599,8 +549,7 @@
    "url": "https://www.srugim.co.il/101018526-מועצת-חכמי-התורה-הכריעה-כך-תצביע-שס",
    "time": "Thu, 10 Dec 2026 16:36:34 GMT",
    "ts": 1796920594.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-b111m4lox7e",
@@ -13701,15 +13650,6 @@
    "ts": 1796731202.0,
    "src": "ynet",
    "cat": "ספורט"
-  },
-  {
-   "id": "srugim-101018230-יועז-הנדל-מכה-על-חטא-הייתי-חייב-להגיד-את",
-   "title": "יועז הנדל מכה על חטא: הייתי חייב להגיד את זה",
-   "text": "יועז הנדל, ראש מפלגת המילואימניקים שלא עברה את אחוז החסימה ולא נכנסה לכנסת - תקף שוב בחריפות את אביגדור ליברמן: \"לצערי הם גנבו דעתם של אנשים טובים ומנדטים של משרתים במרמה\"",
-   "url": "https://www.srugim.co.il/101018230-יועז-הנדל-מכה-על-חטא-הייתי-חייב-להגיד-את",
-   "time": "Tue, 08 Dec 2026 11:58:18 GMT",
-   "ts": 1796731098.0,
-   "src": "srugim"
   }
  ]
 }
