@@ -1,14 +1,22 @@
 {
  "items": [
   {
+   "id": "i24-children-join-hasmonean-era-archaeological-dig",
+   "title": "העיר התחתית: הצטרפנו לילדים בחפירה ארכאולוגית בעיר קדומה מימי החשמונאים",
+   "text": "חנוכה הוא לא רק חג של אור ומטוגנים - יש בו גם הרבה היסטוריה יהודית של גבורה וניצחונות, ואנחנו יכולים להשתתף בגילוי הארכאולוגי של העבר הזה • טל סבג ביקרה במתחם עתיק מימי החשמונאים בחבל לכיש - והביאה את התיעוד המרתק",
+   "url": "https://www.i24news.co.il/news/jewish-holidays/hanukkah/children-join-hasmonean-era-archaeological-dig",
+   "time": "Thu, 10 Dec 2026 05:25:00 GMT",
+   "ts": 1796880300.0,
+   "src": "i24"
+  },
+  {
    "id": "walla-383965396",
    "title": "חמישה פצועים בהתהפכות רכב בכביש 431 סמוך למחלף ענבה",
    "text": "גבר בן 27 נפצע הלילה (חמישי) באורח בינוני וארבעה בני אדם נוספים נפצעו באורח קל בהתהפכות רכב בכביש 431, סמוך למחלף ענבה. צוותי מד\"א העניקו לפצועים טיפול רפואי ופינו אותם לבית החולים שמיר (אסף הרופא). בן ה-27 שנפצע בינוני סובל מחבלות בראש ובגפיים.",
    "url": "https://www.walla.co.il/news/breaking-news/383965396",
    "time": "Thu, 10 Dec 2026 05:18:18 GMT",
    "ts": 1796879898.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1397160",
@@ -17,8 +25,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397160",
    "time": "Thu, 10 Dec 2026 05:16:24 GMT",
    "ts": 1796879784.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1zr1ndexl",
@@ -27,8 +34,16 @@
    "url": "https://www.ynet.co.il/news/article/b1zr1ndexl",
    "time": "Thu, 10 Dec 2026 07:16:16 +0200",
    "ts": 1796879776.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
+  },
+  {
+   "id": "i24-nvidia-cuts-huang-salary-one-dollar",
+   "title": "מחשש לקנסות כבדים: אנבידיה קיצצה את שכרו של הואנג לדולר אחד בשנה",
+   "text": "לצד הקטנת המשכורת של המנכ\"ל, אנבידיה הודיעה גם כי ג'נסן הואנג לא יקבל בונוסים או מענקי מניות חדשים עד שנת 2028 • מומחים חושבים שמדובר בתרגיל יח\"צ, שכן הונו האישי של הואנג מוערך במאות מיליארדי דולרים",
+   "url": "https://www.i24news.co.il/news/international/usa-canada/nvidia-cuts-huang-salary-one-dollar",
+   "time": "Thu, 10 Dec 2026 05:15:38 GMT",
+   "ts": 1796879738.0,
+   "src": "i24"
   },
   {
    "id": "maariv-article-1397159",
@@ -37,8 +52,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397159",
    "time": "Thu, 10 Dec 2026 05:15:11 GMT",
    "ts": 1796879711.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397157",
@@ -47,8 +61,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397157",
    "time": "Thu, 10 Dec 2026 05:14:25 GMT",
    "ts": 1796879665.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397156",
@@ -57,8 +70,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397156",
    "time": "Thu, 10 Dec 2026 05:13:40 GMT",
    "ts": 1796879620.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-yokra14985419",
@@ -67,8 +79,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14985419",
    "time": "Thu, 10 Dec 2026 07:13:33 +0200",
    "ts": 1796879613.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397155",
@@ -77,8 +88,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397155",
    "time": "Thu, 10 Dec 2026 05:12:05 GMT",
    "ts": 1796879525.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-yokra14985731",
@@ -87,8 +97,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14985731",
    "time": "Thu, 10 Dec 2026 07:11:02 +0200",
    "ts": 1796879462.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397154",
@@ -97,8 +106,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397154",
    "time": "Thu, 10 Dec 2026 05:10:53 GMT",
    "ts": 1796879453.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-yokra14985017",
@@ -107,8 +115,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14985017",
    "time": "Thu, 10 Dec 2026 07:09:23 +0200",
    "ts": 1796879363.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkpa11ipgxx",
@@ -118,8 +125,7 @@
    "time": "Thu, 10 Dec 2026 07:08:20 +0200",
    "ts": 1796879300.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-yokra14984677",
@@ -129,8 +135,7 @@
    "time": "Thu, 10 Dec 2026 07:08:15 +0200",
    "ts": 1796879295.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-hjssdwpemg",
@@ -140,8 +145,7 @@
    "time": "Thu, 10 Dec 2026 07:08:12 +0200",
    "ts": 1796879292.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-yokra14984672",
@@ -151,8 +155,7 @@
    "time": "Thu, 10 Dec 2026 07:08:08 +0200",
    "ts": 1796879288.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-yokra14985833",
@@ -161,8 +164,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14985833",
    "time": "Thu, 10 Dec 2026 07:06:53 +0200",
    "ts": 1796879213.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018413-הוועדה-המסדרת-אישרה-כך-תיראה-השבעת",
@@ -171,8 +173,7 @@
    "url": "https://www.srugim.co.il/101018413-הוועדה-המסדרת-אישרה-כך-תיראה-השבעת",
    "time": "Thu, 10 Dec 2026 05:06:04 GMT",
    "ts": 1796879164.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-yokra14985426",
@@ -181,8 +182,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14985426",
    "time": "Thu, 10 Dec 2026 07:01:34 +0200",
    "ts": 1796878894.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-netivot-resident-tracked-hamas-before-october-7",
@@ -191,8 +191,7 @@
    "url": "https://www.i24news.co.il/news/news/defense-news/netivot-resident-tracked-hamas-before-october-7",
    "time": "Thu, 10 Dec 2026 05:00:00 GMT",
    "ts": 1796878800.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-yokra14985542",
@@ -201,8 +200,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14985542",
    "time": "Thu, 10 Dec 2026 06:58:15 +0200",
    "ts": 1796878695.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14985885",
@@ -211,8 +209,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14985885",
    "time": "Thu, 10 Dec 2026 06:56:07 +0200",
    "ts": 1796878567.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018412-התפקיד-שביקש-יונתן-שלו-והסירוב-של-לפיד",
@@ -221,8 +218,7 @@
    "url": "https://www.srugim.co.il/101018412-התפקיד-שביקש-יונתן-שלו-והסירוב-של-לפיד",
    "time": "Thu, 10 Dec 2026 04:55:51 GMT",
    "ts": 1796878551.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-yokra14984890",
@@ -231,8 +227,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14984890",
    "time": "Thu, 10 Dec 2026 06:51:05 +0200",
    "ts": 1796878265.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965394",
@@ -241,8 +236,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965394",
    "time": "Thu, 10 Dec 2026 04:48:56 GMT",
    "ts": 1796878136.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-byov6fpg7e",
@@ -251,8 +245,7 @@
    "url": "https://www.ynet.co.il/news/article/byov6fpg7e",
    "time": "Thu, 10 Dec 2026 06:47:51 +0200",
    "ts": 1796878071.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018411-רגע-לפני-תמונת-המצב-לקראת-השבעת-הממשלה",
@@ -261,8 +254,7 @@
    "url": "https://www.srugim.co.il/101018411-רגע-לפני-תמונת-המצב-לקראת-השבעת-הממשלה",
    "time": "Thu, 10 Dec 2026 04:41:55 GMT",
    "ts": 1796877715.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-h1v1sjwgxe",
@@ -271,8 +263,7 @@
    "url": "https://www.ynet.co.il/news/article/h1v1sjwgxe",
    "time": "Thu, 10 Dec 2026 06:41:19 +0200",
    "ts": 1796877679.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397150",
@@ -281,8 +272,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397150",
    "time": "Thu, 10 Dec 2026 04:33:20 GMT",
    "ts": 1796877200.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-us-law-bans-chinese-car-imports",
@@ -291,8 +281,7 @@
    "url": "https://www.i24news.co.il/news/international/usa-canada/us-law-bans-chinese-car-imports",
    "time": "Thu, 10 Dec 2026 04:10:00 GMT",
    "ts": 1796875800.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1397146",
@@ -301,8 +290,7 @@
    "url": "https://www.maariv.co.il/news/health/article-1397146",
    "time": "Thu, 10 Dec 2026 04:00:40 GMT",
    "ts": 1796875240.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397133",
@@ -311,8 +299,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1397133",
    "time": "Thu, 10 Dec 2026 04:00:40 GMT",
    "ts": 1796875240.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397130",
@@ -321,8 +308,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1397130",
    "time": "Thu, 10 Dec 2026 04:00:40 GMT",
    "ts": 1796875240.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397116",
@@ -331,8 +317,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1397116",
    "time": "Thu, 10 Dec 2026 04:00:40 GMT",
    "ts": 1796875240.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397115",
@@ -341,8 +326,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1397115",
    "time": "Thu, 10 Dec 2026 04:00:40 GMT",
    "ts": 1796875240.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397106",
@@ -351,8 +335,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1397106",
    "time": "Thu, 10 Dec 2026 04:00:40 GMT",
    "ts": 1796875240.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397102",
@@ -361,8 +344,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1397102",
    "time": "Thu, 10 Dec 2026 04:00:40 GMT",
    "ts": 1796875240.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397098",
@@ -371,8 +353,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1397098",
    "time": "Thu, 10 Dec 2026 04:00:40 GMT",
    "ts": 1796875240.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397093",
@@ -381,8 +362,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1397093",
    "time": "Thu, 10 Dec 2026 04:00:40 GMT",
    "ts": 1796875240.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397091",
@@ -391,8 +371,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1397091",
    "time": "Thu, 10 Dec 2026 04:00:40 GMT",
    "ts": 1796875240.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397079",
@@ -401,8 +380,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1397079",
    "time": "Thu, 10 Dec 2026 04:00:40 GMT",
    "ts": 1796875240.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-colder-than-usual-weather-saturday-flood-concerns",
@@ -411,8 +389,7 @@
    "url": "https://www.i24news.co.il/news/weather/colder-than-usual-weather-saturday-flood-concerns",
    "time": "Thu, 10 Dec 2026 04:00:00 GMT",
    "ts": 1796875200.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-colombia-president-drone-assassination-attempt",
@@ -421,8 +398,7 @@
    "url": "https://www.i24news.co.il/news/international/south-america/colombia-president-drone-assassination-attempt",
    "time": "Thu, 10 Dec 2026 03:58:29 GMT",
    "ts": 1796875109.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383965392",
@@ -431,8 +407,7 @@
    "url": "https://www.walla.co.il/news/israel/383965392",
    "time": "Thu, 10 Dec 2026 03:56:00 GMT",
    "ts": 1796874960.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-yokra14984919",
@@ -441,8 +416,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14984919",
    "time": "Thu, 10 Dec 2026 05:53:09 +0200",
    "ts": 1796874789.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sjjabipxxg",
@@ -451,8 +425,7 @@
    "url": "https://www.ynet.co.il/news/article/sjjabipxxg",
    "time": "Thu, 10 Dec 2026 05:52:46 +0200",
    "ts": 1796874766.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-qdd1pp2ph",
@@ -461,8 +434,7 @@
    "url": "https://www.ynet.co.il/news/article/qdd1pp2ph",
    "time": "Thu, 10 Dec 2026 05:49:49 +0200",
    "ts": 1796874589.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sjs40cwgmx",
@@ -472,8 +444,7 @@
    "time": "Thu, 10 Dec 2026 05:42:09 +0200",
    "ts": 1796874129.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "walla-383965390",
@@ -482,8 +453,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965390",
    "time": "Thu, 10 Dec 2026 03:06:10 GMT",
    "ts": 1796871970.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-ryhv49pxxe",
@@ -492,8 +462,7 @@
    "url": "https://www.ynet.co.il/news/article/ryhv49pxxe",
    "time": "Thu, 10 Dec 2026 04:58:56 +0200",
    "ts": 1796871536.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjs0opdlme",
@@ -502,8 +471,7 @@
    "url": "https://www.ynet.co.il/news/article/bjs0opdlme",
    "time": "Thu, 10 Dec 2026 04:16:37 +0200",
    "ts": 1796868997.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965389",
@@ -512,8 +480,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965389",
    "time": "Thu, 10 Dec 2026 01:59:42 GMT",
    "ts": 1796867982.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bjle9uvgml",
@@ -522,8 +489,7 @@
    "url": "https://www.ynet.co.il/news/article/bjle9uvgml",
    "time": "Thu, 10 Dec 2026 03:03:30 +0200",
    "ts": 1796864610.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397149",
@@ -532,8 +498,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397149",
    "time": "Thu, 10 Dec 2026 00:32:37 GMT",
    "ts": 1796862757.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-h1c4cvde7g",
@@ -542,8 +507,7 @@
    "url": "https://www.ynet.co.il/news/article/h1c4cvde7g",
    "time": "Thu, 10 Dec 2026 02:12:58 +0200",
    "ts": 1796861578.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sk9j6pdeqx",
@@ -552,8 +516,7 @@
    "url": "https://www.ynet.co.il/news/article/sk9j6pdeqx",
    "time": "Thu, 10 Dec 2026 02:09:45 +0200",
    "ts": 1796861385.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965388",
@@ -562,8 +525,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965388",
    "time": "Thu, 10 Dec 2026 00:04:46 GMT",
    "ts": 1796861086.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hjq4owpl7l",
@@ -572,8 +534,7 @@
    "url": "https://www.ynet.co.il/news/article/hjq4owpl7l",
    "time": "Thu, 10 Dec 2026 02:01:06 +0200",
    "ts": 1796860866.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397148",
@@ -582,8 +543,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397148",
    "time": "Wed, 09 Dec 2026 23:51:15 GMT",
    "ts": 1796860275.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397147",
@@ -592,8 +552,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397147",
    "time": "Wed, 09 Dec 2026 23:35:30 GMT",
    "ts": 1796859330.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hjc2zrpeql",
@@ -603,8 +562,7 @@
    "time": "Thu, 10 Dec 2026 01:30:00 +0200",
    "ts": 1796859000.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-h1nifbwxme",
@@ -13712,24 +13670,6 @@
    "time": "Mon, 07 Dec 2026 14:24:55 GMT",
    "ts": 1796653495.0,
    "src": "maariv"
-  },
-  {
-   "id": "maariv-article-1396291",
-   "title": "הגשמים שברו את הממוצע: 160% מהכמות הרגילה לעונה",
-   "text": "מערכת הגשם הממושכת והחריגה שפקדה אותנו בימים האחרונים שיפרה מאוד את מאזן הגשמים הלאומי. מניתוח עדכני של אגף אקלים בשירות המטאורולוגי עולה שכמויות המשקעים אשר ירדו מתחילת עונת הגשמים ועד עתה מסתכמות בשקלול ארצי ב-160% ביחס לממוצע הרב שנתי לתקופה זו. בחלוקה לאזורים השונים בארץ מסתכמות כמויות המשקעים ביחס לממוצע העונתי בחלוקה הבאה: חוף צפוני:  135%חוף מרכזי:  160%חוף דרומי: 230%אגן כנרת - צפון הגולן: 170%אגן כנרת - צפון הגולן: 160%גליל עליון: 135%עמק החולה: 150%גליל תחתון ועמקים צפוניים: 120%ירת\"ן צפוני: 165%ירת\"ן מרכזי: 215%ירת\"ן דרומי: 180%הגשמים הצפויים בהמשך השבוע ובשבוע הבא ישפרו את המאזן עוד יותר.",
-   "url": "https://www.maariv.co.il/breaking-news/article-1396291",
-   "time": "Mon, 07 Dec 2026 14:16:40 GMT",
-   "ts": 1796653000.0,
-   "src": "maariv"
-  },
-  {
-   "id": "srugim-101018150-לבנון-בוערת-יותר-ממאה-חיילים-נפצעו",
-   "title": "לבנון בוערת: יותר ממאה חיילים נפצעו בלחימה בחיזבאללה",
-   "text": "עשרות אנשי צבא וכוחות ביטחון נפצעו בימים האחרונים בהתנגשויות בין חיזבאללה וממשלת לבנון, זאת בזמן שההתנגשויות נמשכות ברחובות, כאשר חיזבאללה ממשיך להבעיר מתיחות ולאיים במלחמה של ממש בממשלה",
-   "url": "https://www.srugim.co.il/101018150-לבנון-בוערת-יותר-ממאה-חיילים-נפצעו",
-   "time": "Mon, 07 Dec 2026 14:16:17 GMT",
-   "ts": 1796652977.0,
-   "src": "srugim"
   }
  ]
 }
