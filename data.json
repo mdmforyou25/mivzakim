@@ -1,14 +1,31 @@
 {
  "items": [
   {
+   "id": "ynet-sk9j6pdeqx",
+   "title": "טראמפ: \"אנחנו בדרך לניצחון במלחמה באיראן, לא נוכל להחזיר את הכוחות הביתה\"",
+   "text": "נשיא ארה\"ב דונלד טראמפ התייחס פעם נוספת למלחמה באיראן וכתב ברשת החברתית שלו Truth Social: \"אנחנו בדרך לניצחון במלחמה באיראן, והדמוקרטים דורשים שנחזיר את הכוחות הביתה ונפסיק להילחם. אבל אנחנו לא יכולים לעשות זאת, משום שלאיראן אסור שיהיה אי פעם נשק גרעיני - ולא יהיה לה!\".",
+   "url": "https://www.ynet.co.il/news/article/sk9j6pdeqx",
+   "time": "Thu, 10 Dec 2026 02:09:45 +0200",
+   "ts": 1796861385.0,
+   "src": "ynet"
+  },
+  {
+   "id": "walla-383965388",
+   "title": "הסנאט של ארה\"ב לא הצליח לקדם את חוק התקציב למניעת השבתת הממשל",
+   "text": "הסנאט האמריקני, בהובלת הרפובליקנים, נכשל הלילה (חמישי) בקידום חוק-ענק של סוף השנה שנועד למנוע השבתת ממשל בהמשך השבוע.",
+   "url": "https://www.walla.co.il/news/breaking-news/383965388",
+   "time": "Thu, 10 Dec 2026 00:04:46 GMT",
+   "ts": 1796861086.0,
+   "src": "walla"
+  },
+  {
    "id": "ynet-hjq4owpl7l",
    "title": "דיווח: מפקד סנטקום הזהיר לפני המלחמה באיראן כי הסיכוי להפלת המשטר נמוך",
    "text": "מפקד פיקוד המרכז של צבא ארה\"ב (CENTCOM), האדמירל בראד קופר, הזהיר את בכירי ממשל טראמפ פחות משבועיים לפני פרוץ המלחמה באיראן כי התרחיש שהציגה ישראל - של הפלת המשטר באמצעות התקוממות עממית - הוא בעל הסיכויים הנמוכים ביותר להתממש. כך דיווח \"ניו יורק טיימס\", שחשף מייל חשאי ששלח קופר ב-15 בפברואר. קופר התריע כי בהיעדר תוכנית ליום שאחרי המלחמה, איראן עלולה להפוך למדינה כושלת או להישלט בידי משטר קיצוני עוד יותר, והמליץ לחתור להסכם עם שרידי המשטר ולהכיר מראש בתפקידם של משמרות המהפכה בשלטון העתידי. עוד הוא המליץ להשתלט על האי חארג, מרכז יצוא הנפט האיראני.",
    "url": "https://www.ynet.co.il/news/article/hjq4owpl7l",
    "time": "Thu, 10 Dec 2026 02:01:06 +0200",
    "ts": 1796860866.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397148",
@@ -17,8 +34,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397148",
    "time": "Wed, 09 Dec 2026 23:51:15 GMT",
    "ts": 1796860275.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397147",
@@ -27,8 +43,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397147",
    "time": "Wed, 09 Dec 2026 23:35:30 GMT",
    "ts": 1796859330.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hjc2zrpeql",
@@ -38,8 +53,7 @@
    "time": "Thu, 10 Dec 2026 01:30:00 +0200",
    "ts": 1796859000.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-h1nifbwxme",
@@ -49,8 +63,7 @@
    "time": "Thu, 10 Dec 2026 01:30:00 +0200",
    "ts": 1796859000.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-ryukjrpxxx",
@@ -60,8 +73,7 @@
    "time": "Thu, 10 Dec 2026 01:30:00 +0200",
    "ts": 1796859000.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-ryhrurpexl",
@@ -71,8 +83,7 @@
    "time": "Thu, 10 Dec 2026 01:30:00 +0200",
    "ts": 1796859000.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-rjwjehpl7l",
@@ -82,8 +93,7 @@
    "time": "Thu, 10 Dec 2026 01:30:00 +0200",
    "ts": 1796859000.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-s1w800fvlxx",
@@ -92,8 +102,7 @@
    "url": "https://www.ynet.co.il/news/article/s1w800fvlxx",
    "time": "Thu, 10 Dec 2026 01:15:55 +0200",
    "ts": 1796858155.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-s1zg84veme",
@@ -102,8 +111,7 @@
    "url": "https://www.ynet.co.il/news/article/s1zg84veme",
    "time": "Thu, 10 Dec 2026 01:10:41 +0200",
    "ts": 1796857841.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bje1aldl7e",
@@ -112,8 +120,7 @@
    "url": "https://www.ynet.co.il/news/article/bje1aldl7e",
    "time": "Thu, 10 Dec 2026 01:03:58 +0200",
    "ts": 1796857438.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397145",
@@ -122,8 +129,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397145",
    "time": "Wed, 09 Dec 2026 23:01:41 GMT",
    "ts": 1796857301.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1geyldxqg",
@@ -132,8 +138,7 @@
    "url": "https://www.ynet.co.il/news/article/b1geyldxqg",
    "time": "Thu, 10 Dec 2026 00:45:29 +0200",
    "ts": 1796856329.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965387",
@@ -142,8 +147,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965387",
    "time": "Wed, 09 Dec 2026 22:31:58 GMT",
    "ts": 1796855518.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-h17ypclexg",
@@ -152,8 +156,7 @@
    "url": "https://www.ynet.co.il/news/article/h17ypclexg",
    "time": "Thu, 10 Dec 2026 00:31:22 +0200",
    "ts": 1796855482.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397128",
@@ -162,8 +165,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1397128",
    "time": "Wed, 09 Dec 2026 22:29:19 GMT",
    "ts": 1796855359.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018409-זו-מכה-רצינית-לגדי-איזנקוט-בלשכת-נתניהו",
@@ -172,8 +174,7 @@
    "url": "https://www.srugim.co.il/101018409-זו-מכה-רצינית-לגדי-איזנקוט-בלשכת-נתניהו",
    "time": "Wed, 09 Dec 2026 22:10:37 GMT",
    "ts": 1796854237.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-united-torah-judaism-split-over-government-vote",
@@ -182,8 +183,7 @@
    "url": "https://www.i24news.co.il/news/news/politics/united-torah-judaism-split-over-government-vote",
    "time": "Wed, 09 Dec 2026 22:07:24 GMT",
    "ts": 1796854044.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-541179",
@@ -193,8 +193,7 @@
    "time": "Thu, 10 Dec 2026 00:03:21 +0200",
    "ts": 1796853801.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-yokra14984677",
@@ -204,8 +203,7 @@
    "time": "Thu, 10 Dec 2026 00:00:00 +0200",
    "ts": 1796853600.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-yokra14984672",
@@ -215,8 +213,7 @@
    "time": "Thu, 10 Dec 2026 00:00:00 +0200",
    "ts": 1796853600.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "walla-383965384",
@@ -225,8 +222,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965384",
    "time": "Wed, 09 Dec 2026 21:54:34 GMT",
    "ts": 1796853274.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101018408-האדמור-מבעלזא-הכריע-כך-נציגו-יצביע-על",
@@ -235,8 +231,7 @@
    "url": "https://www.srugim.co.il/101018408-האדמור-מבעלזא-הכריע-כך-נציגו-יצביע-על",
    "time": "Wed, 09 Dec 2026 21:51:20 GMT",
    "ts": 1796853080.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1397137",
@@ -245,8 +240,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397137",
    "time": "Wed, 09 Dec 2026 21:50:29 GMT",
    "ts": 1796853029.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-syz42hdxxx",
@@ -255,8 +249,7 @@
    "url": "https://www.ynet.co.il/news/article/syz42hdxxx",
    "time": "Wed, 09 Dec 2026 23:48:08 +0200",
    "ts": 1796852888.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397134",
@@ -265,8 +258,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397134",
    "time": "Wed, 09 Dec 2026 21:44:28 GMT",
    "ts": 1796852668.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383965383",
@@ -275,8 +267,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965383",
    "time": "Wed, 09 Dec 2026 21:42:43 GMT",
    "ts": 1796852563.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101018406-לראשונה-בקולו-בנימין-נתניהו-בהודאה",
@@ -285,8 +276,7 @@
    "url": "https://www.srugim.co.il/101018406-לראשונה-בקולו-בנימין-נתניהו-בהודאה",
    "time": "Wed, 09 Dec 2026 21:35:43 GMT",
    "ts": 1796852143.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101018407-אייל-ברקוביץ-מתפוצץ-שוב-על-לוסי-אהריש",
@@ -295,8 +285,7 @@
    "url": "https://www.srugim.co.il/101018407-אייל-ברקוביץ-מתפוצץ-שוב-על-לוסי-אהריש",
    "time": "Wed, 09 Dec 2026 21:35:14 GMT",
    "ts": 1796852114.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-sjl9lrwgme",
@@ -305,8 +294,7 @@
    "url": "https://www.ynet.co.il/news/article/sjl9lrwgme",
    "time": "Wed, 09 Dec 2026 23:27:31 +0200",
    "ts": 1796851651.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965382",
@@ -315,8 +303,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965382",
    "time": "Wed, 09 Dec 2026 21:26:57 GMT",
    "ts": 1796851617.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1397129",
@@ -325,8 +312,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1397129",
    "time": "Wed, 09 Dec 2026 21:15:40 GMT",
    "ts": 1796850940.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bkyx7rwg7l",
@@ -335,8 +321,7 @@
    "url": "https://www.ynet.co.il/news/article/bkyx7rwg7l",
    "time": "Wed, 09 Dec 2026 23:14:17 +0200",
    "ts": 1796850857.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjj0wbvgml",
@@ -345,8 +330,7 @@
    "url": "https://www.ynet.co.il/news/article/bjj0wbvgml",
    "time": "Wed, 09 Dec 2026 23:11:50 +0200",
    "ts": 1796850710.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397121",
@@ -355,8 +339,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1397121",
    "time": "Wed, 09 Dec 2026 21:04:35 GMT",
    "ts": 1796850275.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hkpcpvdlxe",
@@ -366,8 +349,7 @@
    "time": "Wed, 09 Dec 2026 23:02:34 +0200",
    "ts": 1796850154.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-sktw3epe7e",
@@ -377,8 +359,7 @@
    "time": "Wed, 09 Dec 2026 22:59:39 +0200",
    "ts": 1796849979.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-rk6crxwxqe",
@@ -387,8 +368,7 @@
    "url": "https://www.ynet.co.il/news/article/rk6crxwxqe",
    "time": "Wed, 09 Dec 2026 22:59:13 +0200",
    "ts": 1796849953.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-ben-gvir-kaplan-on-steroids-interview",
@@ -397,8 +377,7 @@
    "url": "https://www.i24news.co.il/news/i24news-shows/haisraelim/ben-gvir-kaplan-on-steroids-interview",
    "time": "Wed, 09 Dec 2026 20:58:34 GMT",
    "ts": 1796849914.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hjgvlrdlqg",
@@ -407,8 +386,7 @@
    "url": "https://www.ynet.co.il/news/article/hjgvlrdlqg",
    "time": "Wed, 09 Dec 2026 22:57:42 +0200",
    "ts": 1796849862.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397127",
@@ -417,8 +395,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397127",
    "time": "Wed, 09 Dec 2026 20:57:26 GMT",
    "ts": 1796849846.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rySmlHDlme",
@@ -427,8 +404,7 @@
    "url": "https://www.ynet.co.il/news/article/rySmlHDlme",
    "time": "Wed, 09 Dec 2026 22:54:53 +0200",
    "ts": 1796849693.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965379",
@@ -437,8 +413,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965379",
    "time": "Wed, 09 Dec 2026 20:50:35 GMT",
    "ts": 1796849435.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-sjuus4weqx",
@@ -447,8 +422,7 @@
    "url": "https://www.ynet.co.il/news/article/sjuus4weqx",
    "time": "Wed, 09 Dec 2026 22:37:44 +0200",
    "ts": 1796848664.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397124",
@@ -457,8 +431,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397124",
    "time": "Wed, 09 Dec 2026 20:37:18 GMT",
    "ts": 1796848638.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-byhwonvlxx",
@@ -468,8 +441,7 @@
    "time": "Wed, 09 Dec 2026 22:34:36 +0200",
    "ts": 1796848476.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "maariv-article-1397123",
@@ -478,8 +450,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397123",
    "time": "Wed, 09 Dec 2026 20:33:39 GMT",
    "ts": 1796848419.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bjrid4pexg",
@@ -489,8 +460,7 @@
    "time": "Wed, 09 Dec 2026 22:31:28 +0200",
    "ts": 1796848288.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383965378",
@@ -499,8 +469,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965378",
    "time": "Wed, 09 Dec 2026 20:30:17 GMT",
    "ts": 1796848217.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1397119",
@@ -509,8 +478,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397119",
    "time": "Wed, 09 Dec 2026 20:21:38 GMT",
    "ts": 1796847698.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-ry9cr4wgxx",
@@ -519,8 +487,7 @@
    "url": "https://www.ynet.co.il/news/article/ry9cr4wgxx",
    "time": "Wed, 09 Dec 2026 22:18:10 +0200",
    "ts": 1796847490.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-eisenkot-government-ministers",
@@ -529,8 +496,7 @@
    "url": "https://www.i24news.co.il/news/news/politics/eisenkot-government-ministers",
    "time": "Wed, 09 Dec 2026 20:16:54 GMT",
    "ts": 1796847414.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1397114",
@@ -539,8 +505,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1397114",
    "time": "Wed, 09 Dec 2026 20:16:13 GMT",
    "ts": 1796847373.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018405-מסתמן-כך-תיראה-הממשלה-בראשות-איזנקוט",
@@ -549,8 +514,7 @@
    "url": "https://www.srugim.co.il/101018405-מסתמן-כך-תיראה-הממשלה-בראשות-איזנקוט",
    "time": "Wed, 09 Dec 2026 20:15:51 GMT",
    "ts": 1796847351.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bkvcv4pl7e",
@@ -559,8 +523,7 @@
    "url": "https://www.ynet.co.il/news/article/bkvcv4pl7e",
    "time": "Wed, 09 Dec 2026 22:06:54 +0200",
    "ts": 1796846814.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018404-בתום-הערכת-מצב-אלו-ההנחיות-ליישובים",
@@ -569,8 +532,7 @@
    "url": "https://www.srugim.co.il/101018404-בתום-הערכת-מצב-אלו-ההנחיות-ליישובים",
    "time": "Wed, 09 Dec 2026 19:59:06 GMT",
    "ts": 1796846346.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-netanyahu-protest-eisenkot-government",
@@ -579,8 +541,7 @@
    "url": "https://www.i24news.co.il/news/news/politics/netanyahu-protest-eisenkot-government",
    "time": "Wed, 09 Dec 2026 19:51:34 GMT",
    "ts": 1796845894.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101018403-נתניהו-מברך-את-החכ-מגוש-השינוי-כל-הכבוד",
@@ -589,8 +550,7 @@
    "url": "https://www.srugim.co.il/101018403-נתניהו-מברך-את-החכ-מגוש-השינוי-כל-הכבוד",
    "time": "Wed, 09 Dec 2026 19:48:50 GMT",
    "ts": 1796845730.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1397110",
@@ -599,8 +559,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397110",
    "time": "Wed, 09 Dec 2026 19:47:08 GMT",
    "ts": 1796845628.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383965375",
@@ -609,8 +568,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965375",
    "time": "Wed, 09 Dec 2026 19:46:57 GMT",
    "ts": 1796845617.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1397107",
@@ -13714,24 +13672,6 @@
    "time": "Mon, 07 Dec 2026 14:54:00 +0200",
    "ts": 1796648040.0,
    "src": "ynet"
-  },
-  {
-   "id": "ynet-rk5w97vl7e",
-   "title": "רופא מהנגב מואשם שביצע מעשים מגונים בחיילת במסווה של בדיקה רפואית",
-   "text": "הפרקליטות הגישה אישום נגד אמין אל טלקאת (39) מערערה, רופא במרפאה באשקלון, בגין ביצוע מעשים מגונים בחיילת במסווה של בדיקה רפואית. לפי האישום, במאי 2023 הגיעה למרפאה בעקבות כאבים, ובמהלך הבדיקה הוא הנחה אותה להסיר חלק מבגדיה, תוך שהציג בפניה מצג כוזב לגבי הצורך הרפואי בכך. בחסות הבדיקה ביצע בה מעשים מגונים, ובהסכמתה שאותה השיג במרמה לגבי מהות מעשיו. לאחר מכן הפנה את החיילת לביצוע בדיקות מעבדה וכששבה אליו בסיומן שאל אותה שאלות בעלות אופי מיני שלא היו רלוונטיות לטיפול, וביצע בה שוב מעשים מגונים במסווה של בדיקה רפואית.",
-   "url": "https://www.ynet.co.il/news/article/rk5w97vl7e",
-   "time": "Mon, 07 Dec 2026 14:53:30 +0200",
-   "ts": 1796648010.0,
-   "src": "ynet"
-  },
-  {
-   "id": "maariv-article-1396243",
-   "title": "בלי מחשוף ובלי שמלה שקופה: היילי ביבר מצאה דרך נועזת הרבה יותר לחשוף",
-   "text": "בזמן שכוכבות הוליווד מתחרות ביניהן על השמלה השקופה ביותר, היילי ביבר החליטה ללכת דווקא בכיוון אחר. הכוכבת הגיעה לאירוע בלוס אנג'לס בשמלה סגורה יחסית, אבל פרט אחד בגזרה הפך את הלוק כולו לנועז במיוחד. מתברר שגם זנדאיה כבר אימצה את הטרנד המסתמן, ואנחנו עדיין מחכות לראות את ביבר בשמלה שנתפרה עבורה בישראל. כל התמונות בכתבה.",
-   "url": "https://www.maariv.co.il/breaking-news/article-1396243",
-   "time": "Mon, 07 Dec 2026 12:52:33 GMT",
-   "ts": 1796647953.0,
-   "src": "maariv"
   }
  ]
 }
