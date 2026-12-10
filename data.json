@@ -1,14 +1,31 @@
 {
  "items": [
   {
+   "id": "walla-383965525",
+   "title": "בעוד כשעה: השבעת ראש הממשלה והשרים",
+   "text": "ראש הממשלה המיועד גדי איזנקוט ושרי הממשלה החדשה צפויים היום(חמישי) להצהיר אמונים במליאת הכנסת בעוד כשעה.",
+   "url": "https://www.walla.co.il/news/breaking-news/383965525",
+   "time": "Thu, 10 Dec 2026 18:07:38 GMT",
+   "ts": 1796926058.0,
+   "src": "walla"
+  },
+  {
+   "id": "ynet-b1l1qw00gml",
+   "title": "פגישת החפיפה בין נתניהו לאיזנקוט - מחר",
+   "text": "פגישת החפיפה בין ראש הממשלה היוצא בנימין נתניהו לראש הממשלה המיועד גדי אינזקוט תיערך מחר. לא יתקיים טקס חילופים בין השניים.",
+   "url": "https://www.ynet.co.il/news/article/b1l1qw00gml",
+   "time": "Thu, 10 Dec 2026 20:06:00 +0200",
+   "ts": 1796925960.0,
+   "src": "ynet"
+  },
+  {
    "id": "maariv-article-1397463",
    "title": "\"נפלה טעות סופר\": איזנקוט בהבהרה לגבי הקראת הרכב הממשלה בנאומו",
    "text": "ראש הממשלה המיועד, ח\"כ גדי איזנקוט, הודיע במליאה כי בעת הקראת הרכב הממשלה נפלה טעות סופר בתפקידו של אלכס קושניר, כך שבמקום שר העלייה, הקליטה והאוכלוסין, יבוא שר העלייה, הקליטה והתפוצות.",
    "url": "https://www.maariv.co.il/breaking-news/article-1397463",
    "time": "Thu, 10 Dec 2026 18:05:57 GMT",
    "ts": 1796925957.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018532-בן-גביר-לחכים-החרדים-אתם-פוגעים-בברית",
@@ -17,8 +34,7 @@
    "url": "https://www.srugim.co.il/101018532-בן-גביר-לחכים-החרדים-אתם-פוגעים-בברית",
    "time": "Thu, 10 Dec 2026 18:04:32 GMT",
    "ts": 1796925872.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101018531-משפחתה-של-היימנוט-קסאו-בעדכון-לציבור",
@@ -27,8 +43,7 @@
    "url": "https://www.srugim.co.il/101018531-משפחתה-של-היימנוט-קסאו-בעדכון-לציבור",
    "time": "Thu, 10 Dec 2026 18:01:40 GMT",
    "ts": 1796925700.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hkckpdoeql",
@@ -37,8 +52,7 @@
    "url": "https://www.ynet.co.il/news/article/hkckpdoeql",
    "time": "Thu, 10 Dec 2026 20:00:23 +0200",
    "ts": 1796925623.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-3879098",
@@ -48,8 +62,7 @@
    "time": "Thu, 10 Dec 2026 18:00:00 GMT",
    "ts": 1796925600.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-bkwipxdgxe",
@@ -59,8 +72,7 @@
    "time": "Thu, 10 Dec 2026 19:58:25 +0200",
    "ts": 1796925505.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383965524",
@@ -69,8 +81,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965524",
    "time": "Thu, 10 Dec 2026 17:55:57 GMT",
    "ts": 1796925357.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-s1soipue7e",
@@ -79,8 +90,7 @@
    "url": "https://www.ynet.co.il/news/article/s1soipue7e",
    "time": "Thu, 10 Dec 2026 19:54:56 +0200",
    "ts": 1796925296.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sycrewdgml",
@@ -89,8 +99,7 @@
    "url": "https://www.ynet.co.il/news/article/sycrewdgml",
    "time": "Thu, 10 Dec 2026 19:49:58 +0200",
    "ts": 1796924998.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397459",
@@ -99,8 +108,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397459",
    "time": "Thu, 10 Dec 2026 17:49:08 GMT",
    "ts": 1796924948.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-s1hn58ulxl",
@@ -109,8 +117,7 @@
    "url": "https://www.ynet.co.il/news/article/s1hn58ulxl",
    "time": "Thu, 10 Dec 2026 19:45:52 +0200",
    "ts": 1796924752.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hyr3gndeme",
@@ -119,8 +126,7 @@
    "url": "https://www.ynet.co.il/news/article/hyr3gndeme",
    "time": "Thu, 10 Dec 2026 19:43:14 +0200",
    "ts": 1796924594.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-barkat-netanyahu-resign-unity-government",
@@ -129,8 +135,7 @@
    "url": "https://www.i24news.co.il/news/news/barkat-netanyahu-resign-unity-government",
    "time": "Thu, 10 Dec 2026 17:43:08 GMT",
    "ts": 1796924588.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-by5qfwogxx",
@@ -139,8 +144,7 @@
    "url": "https://www.ynet.co.il/news/article/by5qfwogxx",
    "time": "Thu, 10 Dec 2026 19:39:00 +0200",
    "ts": 1796924340.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hk6gmpdx7l",
@@ -149,8 +153,7 @@
    "url": "https://www.ynet.co.il/news/article/hk6gmpdx7l",
    "time": "Thu, 10 Dec 2026 19:37:55 +0200",
    "ts": 1796924275.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018529-האזינו-ההקלטה-מתוך-ישיבת-הליכוד-הסוערת",
@@ -159,8 +162,7 @@
    "url": "https://www.srugim.co.il/101018529-האזינו-ההקלטה-מתוך-ישיבת-הליכוד-הסוערת",
    "time": "Thu, 10 Dec 2026 17:34:40 GMT",
    "ts": 1796924080.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101018527-ראש-ישיבת-ההסדר-במתקפה-נהיה-עבדים-לערבים",
@@ -169,8 +171,7 @@
    "url": "https://www.srugim.co.il/101018527-ראש-ישיבת-ההסדר-במתקפה-נהיה-עבדים-לערבים",
    "time": "Thu, 10 Dec 2026 17:31:21 GMT",
    "ts": 1796923881.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101018523-התחיל-השינוי-צהל-אוסר-הריסת-אנדרטאות",
@@ -179,8 +180,7 @@
    "url": "https://www.srugim.co.il/101018523-התחיל-השינוי-צהל-אוסר-הריסת-אנדרטאות",
    "time": "Thu, 10 Dec 2026 17:26:21 GMT",
    "ts": 1796923581.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hkldau00x7e",
@@ -189,8 +189,7 @@
    "url": "https://www.ynet.co.il/news/article/hkldau00x7e",
    "time": "Thu, 10 Dec 2026 19:23:12 +0200",
    "ts": 1796923392.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018528-יריב-לוין-במסר-אחרון-ממשרד-המשפטים-נחשפה",
@@ -199,8 +198,7 @@
    "url": "https://www.srugim.co.il/101018528-יריב-לוין-במסר-אחרון-ממשרד-המשפטים-נחשפה",
    "time": "Thu, 10 Dec 2026 17:21:24 GMT",
    "ts": 1796923284.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-h1zphuolxx",
@@ -209,8 +207,7 @@
    "url": "https://www.ynet.co.il/news/article/h1zphuolxx",
    "time": "Thu, 10 Dec 2026 19:19:58 +0200",
    "ts": 1796923198.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397447",
@@ -219,8 +216,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1397447",
    "time": "Thu, 10 Dec 2026 17:15:46 GMT",
    "ts": 1796922946.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-h1rqaluxqe",
@@ -229,8 +225,7 @@
    "url": "https://www.ynet.co.il/news/article/h1rqaluxqe",
    "time": "Thu, 10 Dec 2026 19:14:57 +0200",
    "ts": 1796922897.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hj4j5soeqe",
@@ -239,8 +234,7 @@
    "url": "https://www.ynet.co.il/news/article/hj4j5soeqe",
    "time": "Thu, 10 Dec 2026 19:10:00 +0200",
    "ts": 1796922600.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjbhjuoeql",
@@ -249,8 +243,7 @@
    "url": "https://www.ynet.co.il/news/article/bjbhjuoeql",
    "time": "Thu, 10 Dec 2026 19:09:06 +0200",
    "ts": 1796922546.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965520",
@@ -259,8 +252,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965520",
    "time": "Thu, 10 Dec 2026 17:06:30 GMT",
    "ts": 1796922390.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-s11cii00gqg",
@@ -269,8 +261,7 @@
    "url": "https://www.ynet.co.il/news/article/s11cii00gqg",
    "time": "Thu, 10 Dec 2026 19:05:34 +0200",
    "ts": 1796922334.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397442",
@@ -279,8 +270,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1397442",
    "time": "Thu, 10 Dec 2026 17:03:39 GMT",
    "ts": 1796922219.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hjeu9800gqe",
@@ -289,8 +279,7 @@
    "url": "https://www.ynet.co.il/news/article/hjeu9800gqe",
    "time": "Thu, 10 Dec 2026 19:02:51 +0200",
    "ts": 1796922171.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hjf9nidxxl",
@@ -299,8 +288,7 @@
    "url": "https://www.ynet.co.il/news/article/hjf9nidxxl",
    "time": "Thu, 10 Dec 2026 19:01:15 +0200",
    "ts": 1796922075.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h1fafl00gxl",
@@ -309,8 +297,7 @@
    "url": "https://www.ynet.co.il/news/article/h1fafl00gxl",
    "time": "Thu, 10 Dec 2026 18:58:42 +0200",
    "ts": 1796921922.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h1xsw8uexg",
@@ -319,8 +306,7 @@
    "url": "https://www.ynet.co.il/news/article/h1xsw8uexg",
    "time": "Thu, 10 Dec 2026 18:52:45 +0200",
    "ts": 1796921565.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1ynsr00eqg",
@@ -329,8 +315,7 @@
    "url": "https://www.ynet.co.il/news/article/r1ynsr00eqg",
    "time": "Thu, 10 Dec 2026 18:51:40 +0200",
    "ts": 1796921500.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397439",
@@ -339,8 +324,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1397439",
    "time": "Thu, 10 Dec 2026 16:51:03 GMT",
    "ts": 1796921463.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383965517",
@@ -349,8 +333,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965517",
    "time": "Thu, 10 Dec 2026 16:46:15 GMT",
    "ts": 1796921175.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-ryiolude7g",
@@ -359,8 +342,7 @@
    "url": "https://www.ynet.co.il/news/article/ryiolude7g",
    "time": "Thu, 10 Dec 2026 18:46:08 +0200",
    "ts": 1796921168.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397430",
@@ -369,8 +351,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397430",
    "time": "Thu, 10 Dec 2026 16:38:14 GMT",
    "ts": 1796920694.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rksqeiuxql",
@@ -379,8 +360,7 @@
    "url": "https://www.ynet.co.il/news/article/rksqeiuxql",
    "time": "Thu, 10 Dec 2026 18:37:07 +0200",
    "ts": 1796920627.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018526-מועצת-חכמי-התורה-הכריעה-כך-תצביע-שס",
@@ -389,8 +369,7 @@
    "url": "https://www.srugim.co.il/101018526-מועצת-חכמי-התורה-הכריעה-כך-תצביע-שס",
    "time": "Thu, 10 Dec 2026 16:36:34 GMT",
    "ts": 1796920594.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-b111m4lox7e",
@@ -399,8 +378,7 @@
    "url": "https://www.ynet.co.il/news/article/b111m4lox7e",
    "time": "Thu, 10 Dec 2026 18:33:06 +0200",
    "ts": 1796920386.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397428",
@@ -409,8 +387,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397428",
    "time": "Thu, 10 Dec 2026 16:32:16 GMT",
    "ts": 1796920336.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sjrmq8ogxg",
@@ -419,8 +396,7 @@
    "url": "https://www.ynet.co.il/news/article/sjrmq8ogxg",
    "time": "Thu, 10 Dec 2026 18:31:31 +0200",
    "ts": 1796920291.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018524-נתניהו-זו-ממשלת-הונאה-ורמייה-שקר-וגניבת",
@@ -429,8 +405,7 @@
    "url": "https://www.srugim.co.il/101018524-נתניהו-זו-ממשלת-הונאה-ורמייה-שקר-וגניבת",
    "time": "Thu, 10 Dec 2026 16:30:26 GMT",
    "ts": 1796920226.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hkt0wudgqx",
@@ -439,8 +414,7 @@
    "url": "https://www.ynet.co.il/news/article/hkt0wudgqx",
    "time": "Thu, 10 Dec 2026 18:26:20 +0200",
    "ts": 1796919980.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397427",
@@ -449,8 +423,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397427",
    "time": "Thu, 10 Dec 2026 16:24:39 GMT",
    "ts": 1796919879.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397426",
@@ -459,8 +432,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397426",
    "time": "Thu, 10 Dec 2026 16:24:12 GMT",
    "ts": 1796919852.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397425",
@@ -469,8 +441,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397425",
    "time": "Thu, 10 Dec 2026 16:23:43 GMT",
    "ts": 1796919823.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1yozlugmg",
@@ -479,8 +450,7 @@
    "url": "https://www.ynet.co.il/news/article/b1yozlugmg",
    "time": "Thu, 10 Dec 2026 18:22:17 +0200",
    "ts": 1796919737.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-tel-aviv-stocks-eisenkot-government-fed",
@@ -489,8 +459,7 @@
    "url": "https://www.i24news.co.il/news/economic/tel-aviv-stocks-eisenkot-government-fed",
    "time": "Thu, 10 Dec 2026 16:21:34 GMT",
    "ts": 1796919694.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1397424",
@@ -499,8 +468,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397424",
    "time": "Thu, 10 Dec 2026 16:21:21 GMT",
    "ts": 1796919681.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rktsllulxe",
@@ -509,8 +477,7 @@
    "url": "https://www.ynet.co.il/news/article/rktsllulxe",
    "time": "Thu, 10 Dec 2026 18:20:11 +0200",
    "ts": 1796919611.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397409",
@@ -519,8 +486,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1397409",
    "time": "Thu, 10 Dec 2026 16:18:45 GMT",
    "ts": 1796919525.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rjvx3rdlql",
@@ -529,8 +495,7 @@
    "url": "https://www.ynet.co.il/news/article/rjvx3rdlql",
    "time": "Thu, 10 Dec 2026 18:17:11 +0200",
    "ts": 1796919431.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bj61gloeqe",
@@ -539,8 +504,7 @@
    "url": "https://www.ynet.co.il/news/article/bj61gloeqe",
    "time": "Thu, 10 Dec 2026 18:16:57 +0200",
    "ts": 1796919417.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-eisenkot-state-inquiry-commission-october-7",
@@ -549,8 +513,7 @@
    "url": "https://www.i24news.co.il/news/news/politics/eisenkot-state-inquiry-commission-october-7",
    "time": "Thu, 10 Dec 2026 16:15:31 GMT",
    "ts": 1796919331.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1397421",
@@ -559,8 +522,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397421",
    "time": "Thu, 10 Dec 2026 16:15:01 GMT",
    "ts": 1796919301.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-s1pl1uolxe",
@@ -569,8 +531,7 @@
    "url": "https://www.ynet.co.il/news/article/s1pl1uolxe",
    "time": "Thu, 10 Dec 2026 18:13:55 +0200",
    "ts": 1796919235.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397419",
@@ -579,8 +540,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397419",
    "time": "Thu, 10 Dec 2026 16:12:36 GMT",
    "ts": 1796919156.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bjn60sdg7x",
@@ -589,8 +549,7 @@
    "url": "https://www.ynet.co.il/news/article/bjn60sdg7x",
    "time": "Thu, 10 Dec 2026 18:11:18 +0200",
    "ts": 1796919078.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hj9krs00g7x",
@@ -599,8 +558,7 @@
    "url": "https://www.ynet.co.il/news/article/hj9krs00g7x",
    "time": "Thu, 10 Dec 2026 18:09:36 +0200",
    "ts": 1796918976.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397416",
@@ -3317,7 +3275,7 @@
   },
   {
    "id": "i24-live-politics-2026-12-10",
-   "title": "נתניהו במליאה פונה לאיזנקוט: אתמוך בפעולה נגד איראן בכל מקום בו אשב",
+   "title": "נתניהו במליאה: אתמוך בפעולה נגד איראן בכל מקום בו אשב | ישיר מהשבעת ממשלת איזנקוט",
    "text": "איזנקוט הציג את הממשלה ה-38: \"אשרת את כולם נאמנה, לא אזלזל בפחדים של אלו שלא בחרו בי\" • הוא הוסיף: \"נקים כבר בשבועות הקרובים ועדת חקירה ממלכתית לטבח 7 באוקטובר, נציג מתווה גיוס היסטורי\" • ראש הממשלה היוצא נתניהו בכנסת: \"אל תוותרו על ההישגים ואל תמכרו לנו סיפורים שחמאס הוא ארגון צדקה\"",
    "url": "https://www.i24news.co.il/news/real-time-news/live-politics-2026-12-10",
    "time": "Thu, 10 Dec 2026 09:18:08 GMT",
@@ -13695,24 +13653,6 @@
    "ts": 1796729169.0,
    "src": "ynet",
    "cat": "כלכלה"
-  },
-  {
-   "id": "srugim-101018225-הברית-הטבעית-ממשלת-קנאים-פוסט-ציונית",
-   "title": "הברית הטבעית: ממשלת קנאים פוסט ציונית",
-   "text": "הממשלה המסתמנת בראשות גדי איזנקוט וגוש המיעוט-שמאל-שינוי היא הברית הטבעית של כל קבוצות הקצה של הקשת הפוליטית בישראל, שילוב כוחות של לאומנים פלסטיניים, משתמטים, פוסט ציונים וקנאים ממסדיים",
-   "url": "https://www.srugim.co.il/101018225-הברית-הטבעית-ממשלת-קנאים-פוסט-ציונית",
-   "time": "Tue, 08 Dec 2026 11:25:26 GMT",
-   "ts": 1796729126.0,
-   "src": "srugim"
-  },
-  {
-   "id": "walla-383965107",
-   "title": "השגריר האמריקני תוקף: \"יודעים לאתר מחבלים בעזה, אבל מה עם עבריינים ביהודה ושומרון?\"",
-   "text": "שגריר ארצות הברית בישראל, מייק האקבי, השתתף היום (שלישי) בכנס השנתי לביטחון ודמוקרטיה של המכון הישראלי לדמוקרטיה. במהלך שיחה שקיים עם נשיא המכון, יוחנן פלסנר, התייחס האקבי לשורה של סוגיות, בהן האכיפה נגד הפשיעה ביהודה ושומרון, הפגיעה בכנסיות, האיום האיראני והשותפות הביטחונית בין וושינגטון לירושלים.",
-   "url": "https://www.walla.co.il/news/israel/383965107",
-   "time": "Tue, 08 Dec 2026 11:23:12 GMT",
-   "ts": 1796728992.0,
-   "src": "walla"
   }
  ]
 }
