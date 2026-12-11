@@ -7,8 +7,16 @@
    "url": "https://www.i24news.co.il/news/real-time-news/live-news-2026-12-11",
    "time": "Fri, 11 Dec 2026 09:56:56 GMT",
    "ts": 1796983016.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
+  },
+  {
+   "id": "walla-383965572",
+   "title": "הקרמלין: פוטין בירך את איזנקוט, מקווים להמשך יחסים חיוביים",
+   "text": "הקרמלין הודיע היום (שישי) כי נשיא רוסיה ולדימיר פוטין בירך את גדי איזנקוט. \"אנו מקווים שההיבטים החיוביים ביחסים שלנו עם ישראל יימשכו\", נמסר מהקרמלין.",
+   "url": "https://www.walla.co.il/news/breaking-news/383965572",
+   "time": "Fri, 11 Dec 2026 09:55:25 GMT",
+   "ts": 1796982925.0,
+   "src": "walla"
   },
   {
    "id": "maariv-article-1397634",
@@ -17,8 +25,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397634",
    "time": "Fri, 11 Dec 2026 09:55:06 GMT",
    "ts": 1796982906.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-megaliths-gilgal-refaim-ancient-humanity",
@@ -27,8 +34,7 @@
    "url": "https://www.i24news.co.il/news/weekend-magazine/megaliths-gilgal-refaim-ancient-humanity",
    "time": "Fri, 11 Dec 2026 09:54:10 GMT",
    "ts": 1796982850.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383965571",
@@ -37,8 +43,7 @@
    "url": "https://www.walla.co.il/news/israel/383965571",
    "time": "Fri, 11 Dec 2026 09:53:52 GMT",
    "ts": 1796982832.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-S1J4urKxml",
@@ -47,8 +52,7 @@
    "url": "https://www.ynet.co.il/news/article/S1J4urKxml",
    "time": "Fri, 11 Dec 2026 11:53:43 +0200",
    "ts": 1796982823.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397630",
@@ -57,8 +61,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1397630",
    "time": "Fri, 11 Dec 2026 09:53:35 GMT",
    "ts": 1796982815.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397631",
@@ -67,8 +70,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1397631",
    "time": "Fri, 11 Dec 2026 09:50:28 GMT",
    "ts": 1796982628.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bykcbrfxqe",
@@ -77,8 +79,7 @@
    "url": "https://www.ynet.co.il/news/article/bykcbrfxqe",
    "time": "Fri, 11 Dec 2026 11:47:12 +0200",
    "ts": 1796982432.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-syfl0nyxqg",
@@ -87,8 +88,7 @@
    "url": "https://www.ynet.co.il/news/article/syfl0nyxqg",
    "time": "Fri, 11 Dec 2026 11:40:56 +0200",
    "ts": 1796982056.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018579-יועץ-התקשורת-מעריך-זה-היום-בו-נתניהו",
@@ -97,8 +97,7 @@
    "url": "https://www.srugim.co.il/101018579-יועץ-התקשורת-מעריך-זה-היום-בו-נתניהו",
    "time": "Fri, 11 Dec 2026 09:39:01 GMT",
    "ts": 1796981941.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383965569",
@@ -107,8 +106,7 @@
    "url": "https://www.walla.co.il/news/israel/383965569",
    "time": "Fri, 11 Dec 2026 09:36:29 GMT",
    "ts": 1796981789.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1397629",
@@ -117,18 +115,16 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397629",
    "time": "Fri, 11 Dec 2026 09:34:21 GMT",
    "ts": 1796981661.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-skmneefl7l",
-   "title": "ממפעל ג'ובים לניהול מקצועי: חילופי המשמרות הדרמטיים במשרד התחבורה",
+   "title": "סוף למפעל הג'ובים של רגב: חילופי המשמרות הדרמטיים במשרד התחבורה",
    "text": "קרן טרנר תיכנס בימים אלו ללשכת שרת התחבורה במקומה של מירי רגב, והיא מסמלת פתיחתה של תקופה חדשה באחד המשרדים המשפיעים ביותר על חיי היומיום של אזרחי ישראל, גוף שחולש על תקציבי עתק בהיקפים של עשרות מיליארדי שקלים בשנה. המעבר מפוליטיקאית בכירה ודומיננטית לאשת מקצוע שצמחה מתוך המערכת הציבורית מסמן ניסיון לעשות סדר חדש, כזה שנועד לנתק את קבלת ההחלטות משיקולים מפלגתיים ולהחזיר את שיקול הדעת המקצועי למרכז הבמה.    בשנים האחרונות הפכה הזירה התחבורתית בישראל לאחד מהמוקדים הפוליטיים והטעונים ביותר, מקום שבו כל צומת, מסילה או קו שירות הפכו לסמל של מאבקי כוח וסדרי עדיפויות. רגב ניגשה לתפקיד בשתי הקדנציות במשרד מתוך הבנה פוליטית חדה של מנופי ההשפעה העומדים לרשותה. במהלך כהונתה עלו טענות ציבוריות ותקשורתיות קשות, בין היתר סביב \"תחקיר היהלומים\", ולפיהן חלוקת התקציבים לרשויות המקומיות הושפעה לכאורה מזיקה פוליטית.  לפי אותן טענות, ראשי רשויות המזוהים עם מפלגת הליכוד זכו לעדיפות בתקצוב של כיכרות, תאורה, גשרים ותחנות, לצד טקסים חגיגיים רבים של גזירת סרטים, גם בפרויקטים שלא היה לרגב חלק בהם. עם זאת, יצוין כי בדיוק השבוע הודיעה היועצת המשפטית לממשלה גלי בהרב-מיארה על סגירת התיק בעניינה של רגב. בהודעתה ציינה היועמ\"שית כי \"הוחלט על סיום החקירה לאחר שנמצא כי אין בתשתית הראייתית שנאספה כדי להצדיק את המשכה\".  בתוך המשרד ובחברות הממשלתיות נרשמו לכאורה בשנים האחרונות שורת מינויים פוליטיים של מקורבים חסרי רקע מקצועי הולם לדרישות התפקיד. התהליך הזה לווה בגל עזיבה של אנשי מקצוע ותיקים ובהותרת תקנים מרכזיים בלתי מאוישים, מה שיצר פגיעה מתמשכת בתפקוד השוטף. מנגד, בסביבתה של רגב דחו לאורך הדרך את הביקורת והדגישו את מדיניות חיבור הפריפריה למרכז, בטענה שסדרי העדיפויות החדשים נועדו לתקן אפליה היסטורית בהקצאת משאבים. טרנר שוויתרה על תפקיד שרת האוצר הנחשק, מגיעה מעולם הפוך לחלוטין. כמי שכיהנה בעבר כמנכ\"לית משרד התחבורה ולאחר מכן כמנכ\"לית משרד האוצר, היא מכירה היטב את המערכת ואינה נדרשת לתקופת הסתגלות. הרקע המקצועי שלה מביא עימו תפיסת ניהול סדורה ומבוססת נתונים שעמלה עליה תקופה ארוכה, כזו שאינה מחויבת למרכז מפלגה או לבייס פוליטי. המשימה הראשונה והדחופה שלה תהיה להעביר את המשרד \"ניקיון פוליטי\" יסודי. טרנר תידרש לשקם את השדרה הניהולית שנפגעה, לאייש מחדש את התקנים החסרים ולהשיב את אנשי המקצוע לעמדות המפתח במשרד וברגולטורים השונים. לצד זאת, טרנר תקבל לידיה מרגב ירושה מורכבת במיוחד - מספר ההרוגים בתאונות הדרכים שבר שיאים מדאיגים, חסרים אלפי נהגי אוטובוס, פרויקטי תשתית לאומיים סובלים מעיכובים מתמשכים, הגודש בכבישים הפך לשגרה בלתי נסבלת עבור מיליוני נהגים, ותעריפי התחבורה הציבורית ניצבים בפני התייקרות נוספת שתכביד על יוקר המחיה. לכל אלה מתווספות אינספור עבודות תשתית שיתבצעו בשנים הקרובות על קווי רכבת קלה והמטרו של גוש דן - שצפויות לייצר שיבושים קשים ועומסים חריגים במרכז הארץ.  כמו כן, השינוי הפרסונלי בלשכת השרה צפוי לחולל מפנה חד גם במדיניות עצמה. במקום הקצאת משאבים המונעת משיקולים פוליטיים נקודתיים, טרנר צפויה להחזיר את המשרד לתכנון ארוך טווח ולהסתכלות מערכתית, תוך שיקום האמון ויחסי העבודה מול משרד האוצר. האתגר הגדול שלה יהיה להוכיח שניהול מקצועי וקפדני מסוגל לחלץ את המשרד מהמשבר העמוק שבו הוא שרוי, ולתרגם את הניסיון הרב שלה לתוצאות ממשיות עבור הציבור על הכבישים ועל המסילות.",
    "url": "https://www.ynet.co.il/news/article/skmneefl7l",
    "time": "Fri, 11 Dec 2026 11:27:27 +0200",
    "ts": 1796981247.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018578-יאיר-לפיד-בווידוי-אישי-אבא-שלי-היה-קם",
@@ -137,8 +133,7 @@
    "url": "https://www.srugim.co.il/101018578-יאיר-לפיד-בווידוי-אישי-אבא-שלי-היה-קם",
    "time": "Fri, 11 Dec 2026 09:26:35 GMT",
    "ts": 1796981195.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-walt-disney-60-years",
@@ -147,8 +142,7 @@
    "url": "https://www.i24news.co.il/news/weekend-magazine/walt-disney-60-years",
    "time": "Fri, 11 Dec 2026 09:22:35 GMT",
    "ts": 1796980955.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383965568",
@@ -157,8 +151,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965568",
    "time": "Fri, 11 Dec 2026 09:18:10 GMT",
    "ts": 1796980690.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-s1r8unkeqe",
@@ -167,8 +160,7 @@
    "url": "https://www.ynet.co.il/news/article/s1r8unkeqe",
    "time": "Fri, 11 Dec 2026 11:16:40 +0200",
    "ts": 1796980600.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397626",
@@ -177,8 +169,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397626",
    "time": "Fri, 11 Dec 2026 09:15:29 GMT",
    "ts": 1796980529.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018577-שלמה-פילבר-נקווה-מאוד-שהתרחיש-הזה-לא",
@@ -187,8 +178,7 @@
    "url": "https://www.srugim.co.il/101018577-שלמה-פילבר-נקווה-מאוד-שהתרחיש-הזה-לא",
    "time": "Fri, 11 Dec 2026 09:13:38 GMT",
    "ts": 1796980418.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hjgztekgxl",
@@ -197,8 +187,7 @@
    "url": "https://www.ynet.co.il/news/article/hjgztekgxl",
    "time": "Fri, 11 Dec 2026 11:11:42 +0200",
    "ts": 1796980302.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rjv2jntlme",
@@ -207,8 +196,7 @@
    "url": "https://www.ynet.co.il/news/article/rjv2jntlme",
    "time": "Fri, 11 Dec 2026 11:07:05 +0200",
    "ts": 1796980025.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rjnpy4klqe",
@@ -217,8 +205,7 @@
    "url": "https://www.ynet.co.il/news/article/rjnpy4klqe",
    "time": "Fri, 11 Dec 2026 11:04:06 +0200",
    "ts": 1796979846.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018576-חשש-כבד-בליכוד-זה-המהלך-המתוכנן-נגד",
@@ -227,8 +214,7 @@
    "url": "https://www.srugim.co.il/101018576-חשש-כבד-בליכוד-זה-המהלך-המתוכנן-נגד",
    "time": "Fri, 11 Dec 2026 09:03:23 GMT",
    "ts": 1796979803.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bkckuydgme",
@@ -237,8 +223,7 @@
    "url": "https://www.ynet.co.il/news/article/bkckuydgme",
    "time": "Fri, 11 Dec 2026 10:59:34 +0200",
    "ts": 1796979574.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397624",
@@ -247,8 +232,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397624",
    "time": "Fri, 11 Dec 2026 08:57:42 GMT",
    "ts": 1796979462.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hjjxyvygme",
@@ -257,8 +241,7 @@
    "url": "https://www.ynet.co.il/news/article/hjjxyvygme",
    "time": "Fri, 11 Dec 2026 10:55:22 +0200",
    "ts": 1796979322.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14984752",
@@ -267,8 +250,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14984752",
    "time": "Fri, 11 Dec 2026 10:54:02 +0200",
    "ts": 1796979242.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965565",
@@ -277,8 +259,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965565",
    "time": "Fri, 11 Dec 2026 08:52:19 GMT",
    "ts": 1796979139.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-yokra14985360",
@@ -287,8 +268,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14985360",
    "time": "Fri, 11 Dec 2026 10:50:30 +0200",
    "ts": 1796979030.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14984851",
@@ -297,8 +277,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14984851",
    "time": "Fri, 11 Dec 2026 10:49:11 +0200",
    "ts": 1796978951.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-ariel-daycare-whistleblower-miriam-levy",
@@ -307,8 +286,7 @@
    "url": "https://www.i24news.co.il/news/news/ariel-daycare-whistleblower-miriam-levy",
    "time": "Fri, 11 Dec 2026 08:47:05 GMT",
    "ts": 1796978825.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-bym2vvygmg",
@@ -317,8 +295,7 @@
    "url": "https://www.ynet.co.il/news/article/bym2vvygmg",
    "time": "Fri, 11 Dec 2026 10:46:08 +0200",
    "ts": 1796978768.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018575-מיכאל-שמש-חוזר-בו-מהביקורת-לא-מובן-מאליו",
@@ -327,8 +304,7 @@
    "url": "https://www.srugim.co.il/101018575-מיכאל-שמש-חוזר-בו-מהביקורת-לא-מובן-מאליו",
    "time": "Fri, 11 Dec 2026 08:45:33 GMT",
    "ts": 1796978733.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-yokra14986011",
@@ -337,8 +313,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14986011",
    "time": "Fri, 11 Dec 2026 10:41:11 +0200",
    "ts": 1796978471.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018574-יממה-אחרי-ההשבעה-איילה-חסון-זה-יהיה-שלב",
@@ -347,8 +322,7 @@
    "url": "https://www.srugim.co.il/101018574-יממה-אחרי-ההשבעה-איילה-חסון-זה-יהיה-שלב",
    "time": "Fri, 11 Dec 2026 08:38:55 GMT",
    "ts": 1796978335.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1397619",
@@ -357,8 +331,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1397619",
    "time": "Fri, 11 Dec 2026 08:36:48 GMT",
    "ts": 1796978208.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-yokra14986004",
@@ -367,8 +340,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14986004",
    "time": "Fri, 11 Dec 2026 10:35:13 +0200",
    "ts": 1796978113.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-passport-data-leak-gates-johnson-exposed",
@@ -377,8 +349,7 @@
    "url": "https://www.i24news.co.il/news/international/passport-data-leak-gates-johnson-exposed",
    "time": "Fri, 11 Dec 2026 08:34:53 GMT",
    "ts": 1796978093.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-b14wv4kg7e",
@@ -387,8 +358,7 @@
    "url": "https://www.ynet.co.il/news/article/b14wv4kg7e",
    "time": "Fri, 11 Dec 2026 10:34:38 +0200",
    "ts": 1796978078.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965563",
@@ -397,8 +367,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965563",
    "time": "Fri, 11 Dec 2026 08:33:30 GMT",
    "ts": 1796978010.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101018563-מכת-מחץ-בלי-הכרעה-תמונת-המצב-האמיתית",
@@ -407,8 +376,7 @@
    "url": "https://www.srugim.co.il/101018563-מכת-מחץ-בלי-הכרעה-תמונת-המצב-האמיתית",
    "time": "Fri, 11 Dec 2026 08:30:44 GMT",
    "ts": 1796977844.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hkfmv4txxx",
@@ -417,8 +385,7 @@
    "url": "https://www.ynet.co.il/news/article/hkfmv4txxx",
    "time": "Fri, 11 Dec 2026 10:29:45 +0200",
    "ts": 1796977785.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkvz1nkeml",
@@ -427,8 +394,7 @@
    "url": "https://www.ynet.co.il/news/article/rkvz1nkeml",
    "time": "Fri, 11 Dec 2026 10:22:56 +0200",
    "ts": 1796977376.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018573-התפטרות-משמעותית-ראשונה-אחרי-השבעת-ממשלת",
@@ -437,8 +403,7 @@
    "url": "https://www.srugim.co.il/101018573-התפטרות-משמעותית-ראשונה-אחרי-השבעת-ממשלת",
    "time": "Fri, 11 Dec 2026 08:22:19 GMT",
    "ts": 1796977339.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-b18dlvkx7g",
@@ -447,8 +412,7 @@
    "url": "https://www.ynet.co.il/news/article/b18dlvkx7g",
    "time": "Fri, 11 Dec 2026 10:18:27 +0200",
    "ts": 1796977107.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hj600tqkg7e",
@@ -457,8 +421,7 @@
    "url": "https://www.ynet.co.il/news/article/hj600tqkg7e",
    "time": "Fri, 11 Dec 2026 10:17:13 +0200",
    "ts": 1796977033.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-syyr0qtgmg",
@@ -468,8 +431,7 @@
    "time": "Fri, 11 Dec 2026 10:11:27 +0200",
    "ts": 1796976687.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-s1ooi7fgme",
@@ -479,8 +441,7 @@
    "time": "Fri, 11 Dec 2026 10:10:46 +0200",
    "ts": 1796976646.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101018571-סגולת-הפתק-בחנוכיה-איך-בדיוק-עושים-את-זה",
@@ -489,8 +450,7 @@
    "url": "https://www.srugim.co.il/101018571-סגולת-הפתק-בחנוכיה-איך-בדיוק-עושים-את-זה",
    "time": "Fri, 11 Dec 2026 08:09:58 GMT",
    "ts": 1796976598.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-companies-leave-finance-minister-husband",
@@ -499,8 +459,7 @@
    "url": "https://www.i24news.co.il/news/economic/companies-leave-finance-minister-husband",
    "time": "Fri, 11 Dec 2026 08:09:20 GMT",
    "ts": 1796976560.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1397613",
@@ -509,8 +468,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397613",
    "time": "Fri, 11 Dec 2026 08:08:42 GMT",
    "ts": 1796976522.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-netanyahu-returns-opposition-leader",
@@ -519,8 +477,7 @@
    "url": "https://www.i24news.co.il/news/news/politics/netanyahu-returns-opposition-leader",
    "time": "Fri, 11 Dec 2026 08:08:37 GMT",
    "ts": 1796976517.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101018572-תג-המחיר-מיליון-דולר-הכישרון-בן-ה-20",
@@ -529,8 +486,7 @@
    "url": "https://www.srugim.co.il/101018572-תג-המחיר-מיליון-דולר-הכישרון-בן-ה-20",
    "time": "Fri, 11 Dec 2026 08:08:34 GMT",
    "ts": 1796976514.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383965559",
@@ -539,8 +495,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965559",
    "time": "Fri, 11 Dec 2026 08:06:34 GMT",
    "ts": 1796976394.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-r1511v7ye7e",
@@ -549,8 +504,7 @@
    "url": "https://www.ynet.co.il/news/article/r1511v7ye7e",
    "time": "Fri, 11 Dec 2026 10:05:16 +0200",
    "ts": 1796976316.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018570-כן-קראתם-נכון-המסר-של-נתניהו-למתנגדי",
@@ -559,8 +513,7 @@
    "url": "https://www.srugim.co.il/101018570-כן-קראתם-נכון-המסר-של-נתניהו-למתנגדי",
    "time": "Fri, 11 Dec 2026 08:02:37 GMT",
    "ts": 1796976157.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hjv3zodxmx",
@@ -570,8 +523,7 @@
    "time": "Fri, 11 Dec 2026 10:00:07 +0200",
    "ts": 1796976007.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-b1euvqul7l",
@@ -581,8 +533,7 @@
    "time": "Fri, 11 Dec 2026 10:00:00 +0200",
    "ts": 1796976000.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1397610",
@@ -591,8 +542,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1397610",
    "time": "Fri, 11 Dec 2026 07:59:54 GMT",
    "ts": 1796975994.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-age-18",
@@ -601,8 +551,7 @@
    "url": "https://www.i24news.co.il/news/weekend-magazine/age-18",
    "time": "Fri, 11 Dec 2026 07:59:22 GMT",
    "ts": 1796975962.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101018569-פיקוד-העורף-עדכון-חשוב-לשעות-הקרובות",
@@ -13700,15 +13649,6 @@
    "time": "Wed, 09 Dec 2026 04:00:44 GMT",
    "ts": 1796788844.0,
    "src": "maariv"
-  },
-  {
-   "id": "i24-google-year-in-search-2026",
-   "title": "איראן, הבחירות והמונדיאל: אלה הדברים שהישראלים חיפשו בגוגל ב-2026",
-   "text": "גוגל מפרסמת את סיכום החיפושים השנתי בישראל, וחושפת אילו אירועים, אנשים ותופעות העסיקו את הישראלים בשנה החולפת • גדי איזנקוט בראש רשימת האנשים, \"הבריחה\" היא סדרת השנה ו-Gemini בצמרת החיפושים בזירת הטכנולוגיה",
-   "url": "https://www.i24news.co.il/news/science-and-technology/google-year-in-search-2026",
-   "time": "Wed, 09 Dec 2026 04:00:00 GMT",
-   "ts": 1796788800.0,
-   "src": "i24"
   }
  ]
 }
