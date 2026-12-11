@@ -8,7 +8,8 @@
    "time": "Fri, 11 Dec 2026 07:00:00 GMT",
    "ts": 1796954201.1424866,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-383965540",
@@ -17,7 +18,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965540",
    "time": "Fri, 11 Dec 2026 00:33:11 GMT",
    "ts": 1796949191.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-hyyuxp00xxx",
@@ -26,7 +28,8 @@
    "url": "https://www.ynet.co.il/news/article/hyyuxp00xxx",
    "time": "Fri, 11 Dec 2026 02:15:37 +0200",
    "ts": 1796948137.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-s1vce9ugml",
@@ -35,7 +38,8 @@
    "url": "https://www.ynet.co.il/news/article/s1vce9ugml",
    "time": "Fri, 11 Dec 2026 01:54:42 +0200",
    "ts": 1796946882.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-bjvvihol7x",
@@ -44,7 +48,8 @@
    "url": "https://www.ynet.co.il/news/article/bjvvihol7x",
    "time": "Fri, 11 Dec 2026 01:53:24 +0200",
    "ts": 1796946804.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-s1yhq3uemx",
@@ -53,7 +58,8 @@
    "url": "https://www.ynet.co.il/news/article/s1yhq3uemx",
    "time": "Fri, 11 Dec 2026 01:51:00 +0200",
    "ts": 1796946660.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-s1ive5dlxe",
@@ -63,7 +69,8 @@
    "time": "Fri, 11 Dec 2026 01:30:00 +0200",
    "ts": 1796945400.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "ynet-hjv3zodxmx",
@@ -73,7 +80,8 @@
    "time": "Fri, 11 Dec 2026 01:30:00 +0200",
    "ts": 1796945400.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-383965536",
@@ -82,7 +90,8 @@
    "url": "https://www.walla.co.il/news/israel/383965536",
    "time": "Thu, 10 Dec 2026 23:23:32 GMT",
    "ts": 1796945012.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "i24-government-holds-first-meeting-approves-cabinet",
@@ -91,7 +100,8 @@
    "url": "https://www.i24news.co.il/news/news/politics/government-holds-first-meeting-approves-cabinet",
    "time": "Thu, 10 Dec 2026 23:21:13 GMT",
    "ts": 1796944873.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "ynet-hy1fm3ol7l",
@@ -100,7 +110,8 @@
    "url": "https://www.ynet.co.il/news/article/hy1fm3ol7l",
    "time": "Fri, 11 Dec 2026 01:20:06 +0200",
    "ts": 1796944806.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397568",
@@ -109,7 +120,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397568",
    "time": "Thu, 10 Dec 2026 23:19:28 GMT",
    "ts": 1796944768.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383965535",
@@ -118,7 +130,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965535",
    "time": "Thu, 10 Dec 2026 23:14:24 GMT",
    "ts": 1796944464.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-bki9znol7e",
@@ -127,7 +140,8 @@
    "url": "https://www.ynet.co.il/news/article/bki9znol7e",
    "time": "Fri, 11 Dec 2026 01:14:05 +0200",
    "ts": 1796944445.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397567",
@@ -136,7 +150,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397567",
    "time": "Thu, 10 Dec 2026 23:13:24 GMT",
    "ts": 1796944404.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-sjuskhdg7l",
@@ -145,7 +160,8 @@
    "url": "https://www.ynet.co.il/news/article/sjuskhdg7l",
    "time": "Fri, 11 Dec 2026 01:04:00 +0200",
    "ts": 1796943840.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-b1a7jhogme",
@@ -154,7 +170,8 @@
    "url": "https://www.ynet.co.il/news/article/b1a7jhogme",
    "time": "Fri, 11 Dec 2026 01:02:48 +0200",
    "ts": 1796943768.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397566",
@@ -163,7 +180,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397566",
    "time": "Thu, 10 Dec 2026 23:00:28 GMT",
    "ts": 1796943628.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-b1ircjulml",
@@ -172,7 +190,8 @@
    "url": "https://www.ynet.co.il/news/article/b1ircjulml",
    "time": "Fri, 11 Dec 2026 01:00:27 +0200",
    "ts": 1796943627.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-syhf0j00emg",
@@ -181,7 +200,8 @@
    "url": "https://www.ynet.co.il/news/article/syhf0j00emg",
    "time": "Fri, 11 Dec 2026 00:59:25 +0200",
    "ts": 1796943565.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-hjxs6jdl7e",
@@ -190,7 +210,8 @@
    "url": "https://www.ynet.co.il/news/article/hjxs6jdl7e",
    "time": "Fri, 11 Dec 2026 00:55:27 +0200",
    "ts": 1796943327.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397565",
@@ -199,7 +220,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397565",
    "time": "Thu, 10 Dec 2026 22:52:42 GMT",
    "ts": 1796943162.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383965534",
@@ -208,7 +230,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965534",
    "time": "Thu, 10 Dec 2026 22:52:27 GMT",
    "ts": 1796943147.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397564",
@@ -217,7 +240,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397564",
    "time": "Thu, 10 Dec 2026 22:50:31 GMT",
    "ts": 1796943031.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397563",
@@ -226,7 +250,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1397563",
    "time": "Thu, 10 Dec 2026 22:39:12 GMT",
    "ts": 1796942352.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-rkpxh9uxqg",
@@ -235,7 +260,8 @@
    "url": "https://www.ynet.co.il/news/article/rkpxh9uxqg",
    "time": "Fri, 11 Dec 2026 00:37:33 +0200",
    "ts": 1796942253.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383965533",
@@ -244,7 +270,8 @@
    "url": "https://www.walla.co.il/news/israel/383965533",
    "time": "Thu, 10 Dec 2026 22:37:16 GMT",
    "ts": 1796942236.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-sjwseu00gql",
@@ -253,7 +280,8 @@
    "url": "https://www.ynet.co.il/news/article/sjwseu00gql",
    "time": "Fri, 11 Dec 2026 00:29:46 +0200",
    "ts": 1796941786.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-rysriodxxe",
@@ -262,7 +290,8 @@
    "url": "https://www.ynet.co.il/news/article/rysriodxxe",
    "time": "Fri, 11 Dec 2026 00:26:59 +0200",
    "ts": 1796941619.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-hyd9afogqx",
@@ -271,7 +300,8 @@
    "url": "https://www.ynet.co.il/news/article/hyd9afogqx",
    "time": "Fri, 11 Dec 2026 00:26:24 +0200",
    "ts": 1796941584.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397562",
@@ -280,7 +310,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397562",
    "time": "Thu, 10 Dec 2026 22:23:08 GMT",
    "ts": 1796941388.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397561",
@@ -289,7 +320,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397561",
    "time": "Thu, 10 Dec 2026 22:21:38 GMT",
    "ts": 1796941298.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-syq9ri00lme",
@@ -298,7 +330,8 @@
    "url": "https://www.ynet.co.il/news/article/syq9ri00lme",
    "time": "Fri, 11 Dec 2026 00:21:24 +0200",
    "ts": 1796941284.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397559",
@@ -307,7 +340,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397559",
    "time": "Thu, 10 Dec 2026 22:19:42 GMT",
    "ts": 1796941182.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397558",
@@ -316,7 +350,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397558",
    "time": "Thu, 10 Dec 2026 22:15:43 GMT",
    "ts": 1796940943.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397557",
@@ -325,7 +360,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397557",
    "time": "Thu, 10 Dec 2026 22:08:36 GMT",
    "ts": 1796940516.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-byqwzsul7g",
@@ -334,7 +370,8 @@
    "url": "https://www.ynet.co.il/news/article/byqwzsul7g",
    "time": "Fri, 11 Dec 2026 00:04:04 +0200",
    "ts": 1796940244.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-ryo411ougxg",
@@ -343,7 +380,8 @@
    "url": "https://www.ynet.co.il/news/article/ryo411ougxg",
    "time": "Fri, 11 Dec 2026 00:03:06 +0200",
    "ts": 1796940186.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-yokra14983426",
@@ -352,7 +390,8 @@
    "url": "https://www.ynet.co.il/news/article/yokra14983426",
    "time": "Fri, 11 Dec 2026 00:00:00 +0200",
    "ts": 1796940000.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-yokra14975884",
@@ -361,7 +400,8 @@
    "url": "https://www.ynet.co.il/news/article/yokra14975884",
    "time": "Fri, 11 Dec 2026 00:00:00 +0200",
    "ts": 1796940000.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-z36rgv2dw",
@@ -370,7 +410,8 @@
    "url": "https://www.ynet.co.il/news/article/z36rgv2dw",
    "time": "Fri, 11 Dec 2026 00:00:00 +0200",
    "ts": 1796940000.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-yokra14980998",
@@ -379,7 +420,8 @@
    "url": "https://www.ynet.co.il/news/article/yokra14980998",
    "time": "Fri, 11 Dec 2026 00:00:00 +0200",
    "ts": 1796940000.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-yokra14985705",
@@ -388,7 +430,8 @@
    "url": "https://www.ynet.co.il/news/article/yokra14985705",
    "time": "Fri, 11 Dec 2026 00:00:00 +0200",
    "ts": 1796940000.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-yokra14984808",
@@ -397,7 +440,8 @@
    "url": "https://www.ynet.co.il/news/article/yokra14984808",
    "time": "Fri, 11 Dec 2026 00:00:00 +0200",
    "ts": 1796940000.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-yokra14978744",
@@ -407,7 +451,8 @@
    "time": "Fri, 11 Dec 2026 00:00:00 +0200",
    "ts": 1796940000.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "ynet-yokra14971128",
@@ -417,7 +462,8 @@
    "time": "Fri, 11 Dec 2026 00:00:00 +0200",
    "ts": 1796940000.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "ynet-yokra14983439",
@@ -427,7 +473,8 @@
    "time": "Fri, 11 Dec 2026 00:00:00 +0200",
    "ts": 1796940000.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "ynet-one541279",
@@ -437,7 +484,8 @@
    "time": "Thu, 10 Dec 2026 23:59:21 +0200",
    "ts": 1796939961.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "ynet-541276",
@@ -447,7 +495,8 @@
    "time": "Thu, 10 Dec 2026 23:58:49 +0200",
    "ts": 1796939929.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "ynet-sjzs1o00e7x",
@@ -456,7 +505,8 @@
    "url": "https://www.ynet.co.il/news/article/sjzs1o00e7x",
    "time": "Thu, 10 Dec 2026 23:56:29 +0200",
    "ts": 1796939789.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-rkks6500xqg",
@@ -465,7 +515,8 @@
    "url": "https://www.ynet.co.il/news/article/rkks6500xqg",
    "time": "Thu, 10 Dec 2026 23:49:35 +0200",
    "ts": 1796939375.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "i24-live-news-2026-12-10",
@@ -474,7 +525,8 @@
    "url": "https://www.i24news.co.il/news/real-time-news/live-news-2026-12-10",
    "time": "Thu, 10 Dec 2026 21:46:50 GMT",
    "ts": 1796939210.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "i24-don-mclean-singer-dies-at-81",
@@ -483,7 +535,8 @@
    "url": "https://www.i24news.co.il/news/culture/music/don-mclean-singer-dies-at-81",
    "time": "Thu, 10 Dec 2026 21:41:31 GMT",
    "ts": 1796938891.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "i24-arab-world-reacts-new-israeli-government",
@@ -492,7 +545,8 @@
    "url": "https://www.i24news.co.il/news/i24news-shows/main-edition/arab-world-reacts-new-israeli-government",
    "time": "Thu, 10 Dec 2026 21:39:14 GMT",
    "ts": 1796938754.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "ynet-h1juo5dxxl",
@@ -501,7 +555,8 @@
    "url": "https://www.ynet.co.il/news/article/h1juo5dxxl",
    "time": "Thu, 10 Dec 2026 23:38:15 +0200",
    "ts": 1796938695.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383965531",
@@ -510,7 +565,8 @@
    "url": "https://www.walla.co.il/news/israel/383965531",
    "time": "Thu, 10 Dec 2026 21:38:07 GMT",
    "ts": 1796938687.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397553",
@@ -519,7 +575,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397553",
    "time": "Thu, 10 Dec 2026 21:37:11 GMT",
    "ts": 1796938631.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-b1dxi5ug7e",
@@ -528,7 +585,8 @@
    "url": "https://www.ynet.co.il/news/article/b1dxi5ug7e",
    "time": "Thu, 10 Dec 2026 23:35:35 +0200",
    "ts": 1796938535.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397552",
@@ -537,7 +595,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397552",
    "time": "Thu, 10 Dec 2026 21:34:56 GMT",
    "ts": 1796938496.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-sywc95ue7e",
@@ -546,7 +605,8 @@
    "url": "https://www.ynet.co.il/news/article/sywc95ue7e",
    "time": "Thu, 10 Dec 2026 23:34:19 +0200",
    "ts": 1796938459.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1397551",
