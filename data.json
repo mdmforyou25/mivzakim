@@ -1,14 +1,31 @@
 {
  "items": [
   {
+   "id": "ynet-rjvfxqtg7l",
+   "title": "רוכב אופנוע נפצע אנוש בתאונה עם רכב בכביש 4, הנהג במצב קשה",
+   "text": "רוכב אופנוע כבן 40 נפצע באורח אנוש בתאונת דרכים עם רכב פרטי בכביש 4 סמוך לצומת לימן. נהג הרכב, גבר כבן 30, נפצע באורח קשה. צוותי מד\"א פינו את השניים למרכז הרפואי לגליל בנהריה, תוך כדי ביצוע פעולות החייאה ברוכב האופנוע.",
+   "url": "https://www.ynet.co.il/news/article/rjvfxqtg7l",
+   "time": "Fri, 11 Dec 2026 17:19:52 +0200",
+   "ts": 1797002392.0,
+   "src": "ynet"
+  },
+  {
+   "id": "walla-383965608",
+   "title": "רוכב אופנוע נפצע אנוש ונהג רכב נפצע קשה בתאונה בכביש 4",
+   "text": "רוכב אופנוע כבן 40 נפצע היום (שישי) באורח אנוש ונהג רכב כבן 30 נפצע באורח קשה בתאונת דרכים בין אופנוע לרכב פרטי בכביש 4, סמוך לצומת לימן. צוותי מד\"א פינו את השניים למרכז הרפואי לגליל בנהריה, תוך ביצוע פעולות החייאה ברוכב האופנוע, שסובל מחבלה רב-מערכתית. נהג הרכב סובל מחבלה בחזה.",
+   "url": "https://www.walla.co.il/news/breaking-news/383965608",
+   "time": "Fri, 11 Dec 2026 15:18:31 GMT",
+   "ts": 1797002311.0,
+   "src": "walla"
+  },
+  {
    "id": "walla-383965606",
    "title": "שלושה פצועים בתאונת דרכים בכביש 40 סמוך למחלף ירקון",
    "text": "גבר כבן 25 נפצע היום (שישי) באורח בינוני ושני בני אדם נוספים נפצעו באורח קל בתאונת דרכים בין שני כלי רכב בכביש 40, סמוך למחלף ירקון. צוותי מד\"א העניקו לפצועים טיפול רפואי ופינו אותם לבית החולים בילינסון בפתח תקווה. הפצוע באורח בינוני סובל מחבלה בבטנו.",
    "url": "https://www.walla.co.il/news/breaking-news/383965606",
    "time": "Fri, 11 Dec 2026 15:07:42 GMT",
    "ts": 1797001662.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bkfuityxqg",
@@ -17,8 +34,7 @@
    "url": "https://www.ynet.co.il/news/article/bkfuityxqg",
    "time": "Fri, 11 Dec 2026 17:03:34 +0200",
    "ts": 1797001414.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-golani-soldier-eisenkot-incitement-house-arrest",
@@ -27,8 +43,7 @@
    "url": "https://www.i24news.co.il/news/news/criminal/golani-soldier-eisenkot-incitement-house-arrest",
    "time": "Fri, 11 Dec 2026 15:01:45 GMT",
    "ts": 1797001305.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-rks3wyfgxx",
@@ -37,8 +52,7 @@
    "url": "https://www.ynet.co.il/news/article/rks3wyfgxx",
    "time": "Fri, 11 Dec 2026 17:01:38 +0200",
    "ts": 1797001298.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-s1ive5dlxe",
@@ -48,8 +62,7 @@
    "time": "Fri, 11 Dec 2026 17:01:31 +0200",
    "ts": 1797001291.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383965605",
@@ -58,8 +71,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965605",
    "time": "Fri, 11 Dec 2026 14:59:52 GMT",
    "ts": 1797001192.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1397707",
@@ -68,8 +80,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1397707",
    "time": "Fri, 11 Dec 2026 14:51:11 GMT",
    "ts": 1797000671.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bk6xhyyxqe",
@@ -78,8 +89,7 @@
    "url": "https://www.ynet.co.il/news/article/bk6xhyyxqe",
    "time": "Fri, 11 Dec 2026 16:49:37 +0200",
    "ts": 1797000577.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397708",
@@ -88,8 +98,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1397708",
    "time": "Fri, 11 Dec 2026 14:47:41 GMT",
    "ts": 1797000461.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397706",
@@ -98,8 +107,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397706",
    "time": "Fri, 11 Dec 2026 14:36:05 GMT",
    "ts": 1796999765.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397703",
@@ -108,8 +116,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1397703",
    "time": "Fri, 11 Dec 2026 14:29:48 GMT",
    "ts": 1796999388.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rkrrokye7g",
@@ -118,8 +125,7 @@
    "url": "https://www.ynet.co.il/news/article/rkrrokye7g",
    "time": "Fri, 11 Dec 2026 16:29:40 +0200",
    "ts": 1796999380.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965603",
@@ -128,8 +134,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965603",
    "time": "Fri, 11 Dec 2026 14:27:16 GMT",
    "ts": 1796999236.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-eisenkot-first-day-prime-minister",
@@ -138,8 +143,7 @@
    "url": "https://www.i24news.co.il/news/news/politics/eisenkot-first-day-prime-minister",
    "time": "Fri, 11 Dec 2026 14:25:50 GMT",
    "ts": 1796999150.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-b1obiffe7x",
@@ -148,8 +152,7 @@
    "url": "https://www.ynet.co.il/news/article/b1obiffe7x",
    "time": "Fri, 11 Dec 2026 16:24:31 +0200",
    "ts": 1796999071.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-syx04kklxl",
@@ -158,8 +161,7 @@
    "url": "https://www.ynet.co.il/news/article/syx04kklxl",
    "time": "Fri, 11 Dec 2026 16:18:03 +0200",
    "ts": 1796998683.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397702",
@@ -168,8 +170,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397702",
    "time": "Fri, 11 Dec 2026 14:15:33 GMT",
    "ts": 1796998533.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397701",
@@ -178,8 +179,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397701",
    "time": "Fri, 11 Dec 2026 14:13:08 GMT",
    "ts": 1796998388.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-byjqzfylxl",
@@ -188,8 +188,7 @@
    "url": "https://www.ynet.co.il/news/article/byjqzfylxl",
    "time": "Fri, 11 Dec 2026 16:11:38 +0200",
    "ts": 1796998298.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397696",
@@ -198,8 +197,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1397696",
    "time": "Fri, 11 Dec 2026 14:05:29 GMT",
    "ts": 1796997929.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383965601",
@@ -208,8 +206,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965601",
    "time": "Fri, 11 Dec 2026 14:04:52 GMT",
    "ts": 1796997892.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1397697",
@@ -218,8 +215,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397697",
    "time": "Fri, 11 Dec 2026 14:02:36 GMT",
    "ts": 1796997756.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-yokra14978744",
@@ -229,8 +225,7 @@
    "time": "Fri, 11 Dec 2026 16:00:05 +0200",
    "ts": 1796997605.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-skwvnadgqe",
@@ -240,8 +235,7 @@
    "time": "Fri, 11 Dec 2026 16:00:00 +0200",
    "ts": 1796997600.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-ryf21tfgmg",
@@ -250,8 +244,7 @@
    "url": "https://www.ynet.co.il/news/article/ryf21tfgmg",
    "time": "Fri, 11 Dec 2026 15:59:06 +0200",
    "ts": 1796997546.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965600",
@@ -260,8 +253,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965600",
    "time": "Fri, 11 Dec 2026 13:58:46 GMT",
    "ts": 1796997526.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hklcjkfxxe",
@@ -270,8 +262,7 @@
    "url": "https://www.ynet.co.il/news/article/hklcjkfxxe",
    "time": "Fri, 11 Dec 2026 15:55:48 +0200",
    "ts": 1796997348.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018595-השבעת-ממשלת-איזנקוט-שגריר-ראשון-הודיע-על",
@@ -280,8 +271,7 @@
    "url": "https://www.srugim.co.il/101018595-השבעת-ממשלת-איזנקוט-שגריר-ראשון-הודיע-על",
    "time": "Fri, 11 Dec 2026 13:52:29 GMT",
    "ts": 1796997149.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1397693",
@@ -290,8 +280,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1397693",
    "time": "Fri, 11 Dec 2026 13:50:44 GMT",
    "ts": 1796997044.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397695",
@@ -300,8 +289,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397695",
    "time": "Fri, 11 Dec 2026 13:50:25 GMT",
    "ts": 1796997025.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1ifadfeql",
@@ -310,8 +298,7 @@
    "url": "https://www.ynet.co.il/news/article/b1ifadfeql",
    "time": "Fri, 11 Dec 2026 15:47:06 +0200",
    "ts": 1796996826.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397692",
@@ -320,8 +307,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397692",
    "time": "Fri, 11 Dec 2026 13:44:31 GMT",
    "ts": 1796996671.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397691",
@@ -330,8 +316,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397691",
    "time": "Fri, 11 Dec 2026 13:43:41 GMT",
    "ts": 1796996621.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-ryhna00flqe",
@@ -340,8 +325,7 @@
    "url": "https://www.ynet.co.il/news/article/ryhna00flqe",
    "time": "Fri, 11 Dec 2026 15:43:20 +0200",
    "ts": 1796996600.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-israeli-ambassador-tells-eisenkot-he-resigns",
@@ -350,8 +334,7 @@
    "url": "https://www.i24news.co.il/news/news/diplomacy/israeli-ambassador-tells-eisenkot-he-resigns",
    "time": "Fri, 11 Dec 2026 13:42:46 GMT",
    "ts": 1796996566.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383965597",
@@ -360,8 +343,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965597",
    "time": "Fri, 11 Dec 2026 13:41:34 GMT",
    "ts": 1796996494.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rkvtj00kxxx",
@@ -370,8 +352,7 @@
    "url": "https://www.ynet.co.il/news/article/rkvtj00kxxx",
    "time": "Fri, 11 Dec 2026 15:40:42 +0200",
    "ts": 1796996442.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397686",
@@ -380,8 +361,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1397686",
    "time": "Fri, 11 Dec 2026 13:36:36 GMT",
    "ts": 1796996196.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018594-איזנקוט-מתחייב-על-קבר-בנו-אני-האחרון",
@@ -390,8 +370,7 @@
    "url": "https://www.srugim.co.il/101018594-איזנקוט-מתחייב-על-קבר-בנו-אני-האחרון",
    "time": "Fri, 11 Dec 2026 13:36:25 GMT",
    "ts": 1796996185.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-r1x9ydkeqg",
@@ -400,8 +379,7 @@
    "url": "https://www.ynet.co.il/news/article/r1x9ydkeqg",
    "time": "Fri, 11 Dec 2026 15:29:18 +0200",
    "ts": 1796995758.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-HkeaFdFlXg",
@@ -410,8 +388,7 @@
    "url": "https://www.ynet.co.il/news/article/HkeaFdFlXg",
    "time": "Fri, 11 Dec 2026 15:25:11 +0200",
    "ts": 1796995511.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397688",
@@ -420,8 +397,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397688",
    "time": "Fri, 11 Dec 2026 13:24:09 GMT",
    "ts": 1796995449.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397687",
@@ -440,8 +416,7 @@
    "url": "https://www.i24news.co.il/news/weekend-magazine/age-18",
    "time": "Fri, 11 Dec 2026 13:15:04 GMT",
    "ts": 1796994904.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-r1q008otlqx",
@@ -450,8 +425,7 @@
    "url": "https://www.ynet.co.il/news/article/r1q008otlqx",
    "time": "Fri, 11 Dec 2026 15:12:58 +0200",
    "ts": 1796994778.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965595",
@@ -460,8 +434,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965595",
    "time": "Fri, 11 Dec 2026 13:12:15 GMT",
    "ts": 1796994735.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101018593-החכ-ממפלגתו-של-איזנקוט-מטיל-פצצה-אני",
@@ -470,8 +443,7 @@
    "url": "https://www.srugim.co.il/101018593-החכ-ממפלגתו-של-איזנקוט-מטיל-פצצה-אני",
    "time": "Fri, 11 Dec 2026 13:11:01 GMT",
    "ts": 1796994661.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1397685",
@@ -480,8 +452,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1397685",
    "time": "Fri, 11 Dec 2026 13:09:44 GMT",
    "ts": 1796994584.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397684",
@@ -490,8 +461,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1397684",
    "time": "Fri, 11 Dec 2026 13:05:51 GMT",
    "ts": 1796994351.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-trump-administration-pressures-cuban-officials",
@@ -500,8 +470,7 @@
    "url": "https://www.i24news.co.il/news/international/trump-administration-pressures-cuban-officials",
    "time": "Fri, 11 Dec 2026 13:05:43 GMT",
    "ts": 1796994343.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1397682",
@@ -510,8 +479,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397682",
    "time": "Fri, 11 Dec 2026 13:04:19 GMT",
    "ts": 1796994259.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-one541380",
@@ -521,8 +489,7 @@
    "time": "Fri, 11 Dec 2026 15:00:17 +0200",
    "ts": 1796994017.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1397665",
@@ -531,8 +498,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1397665",
    "time": "Fri, 11 Dec 2026 12:59:10 GMT",
    "ts": 1796993950.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-liberia-considers-joining-gaza-multinational-force",
@@ -541,8 +507,7 @@
    "url": "https://www.i24news.co.il/news/news/diplomacy/liberia-considers-joining-gaza-multinational-force",
    "time": "Fri, 11 Dec 2026 12:59:03 GMT",
    "ts": 1796993943.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-3879190",
@@ -552,8 +517,7 @@
    "time": "Fri, 11 Dec 2026 12:56:00 GMT",
    "ts": 1796993760.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1397681",
@@ -562,8 +526,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1397681",
    "time": "Fri, 11 Dec 2026 12:55:36 GMT",
    "ts": 1796993736.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397679",
@@ -572,8 +535,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397679",
    "time": "Fri, 11 Dec 2026 12:54:07 GMT",
    "ts": 1796993647.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hyuvgokemx",
@@ -582,8 +544,7 @@
    "url": "https://www.ynet.co.il/news/article/hyuvgokemx",
    "time": "Fri, 11 Dec 2026 14:54:03 +0200",
    "ts": 1796993643.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-tpvcvrlive-politics-2026-12-11",
@@ -592,8 +553,7 @@
    "url": "https://www.i24news.co.il/news/real-time-news/tpvcvrlive-politics-2026-12-11",
    "time": "Fri, 11 Dec 2026 12:53:57 GMT",
    "ts": 1796993637.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-syku7wyeqx",
@@ -602,8 +562,7 @@
    "url": "https://www.ynet.co.il/news/article/syku7wyeqx",
    "time": "Fri, 11 Dec 2026 14:52:37 +0200",
    "ts": 1796993557.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965593",
@@ -13685,25 +13644,6 @@
    "time": "Wed, 09 Dec 2026 08:49:04 GMT",
    "ts": 1796806144.0,
    "src": "maariv"
-  },
-  {
-   "id": "i24-petark-rabies-alert-app-israel",
-   "title": "\"צבע אדום\" לכלבת: אפליקציה ישראלית משיקה התראות חירום נגד המחלה",
-   "text": "מעל 120 מקרי כלבת מאומתים מתחילת השנה, נתון שיא • האפליקציה תתריע למשתמשים באזור שבו אותר בעל חיים נגוע • השירות ניתן בחינם לכל המשתמשים",
-   "url": "https://www.i24news.co.il/news/news/petark-rabies-alert-app-israel",
-   "time": "Wed, 09 Dec 2026 08:49:01 GMT",
-   "ts": 1796806141.0,
-   "src": "i24"
-  },
-  {
-   "id": "ynet-b1nimqlg7l",
-   "title": "אנשי השנה: האיש שהעלה את המטרו על הפסים \"המטרו הוא הפרויקט הציוני  והחברתי החשוב של דורנו\"",
-   "text": "ההחלטה המשמעותית ביותר בחייו של איתמר בן מאיר הייתה לוותר על הנוחות של המגזר הפרטי לטובת כיסא המנכ\"ל בנת\"ע (נתיבי תחבורה עירוניים), החברה הממשלתית האמונה על הקמת המטרו - פרויקט התשתיות הגדול בישראל מאז ומעולם - ועל פרויקט רשת הרכבות הקלות בגוש דן. אירועי שבעה באוקטובר לא הותירו בו מקום לספק. \"הדור שלנו לקח את המדינה כמובנת מאליה, כל אחד בד’ אמותיו. החלטתי שאני רוצה לחזור כדי להניח את התשתיות עבור דור העתיד\". עם כניסתו לתפקיד הוא החל במהלך נועז שזכה לכינוי NTA Restart: גיבוש מבנה ארגוני חדש, היפרדות מחלק מהעובדים וגיוס חדשים, ובניית חטיבת טכנולוגיה והנדסה שתהיה מוקד ידע לאומי בתחום. המטרה הייתה להפוך את נת\"ע מארגון של פרויקט אחד לארגון שמסוגל לנהל מגה-פרויקטים במקביל. \"בנינו סיירת עם סכין בין השיניים כדי להביא את בשורת המטרו כמה שיותר מהר\", הוא מספר.    ובאמת, קשה מאוד להמעיט בהשפעתם הצפויה של שני הפרויקטים על התחבורה בישראל. מדי בוקר מאות אלפי נהגים בגוש דן מביטים בייאוש באורות הבלם האדומים שלפניהם ובטור המכוניות שזז באיטיות. נסיעה שאמורה לארוך דקות ספורות הופכת למסע מתיש, ששואב שעות יקרות מחיי המשפחה וגוזל גם שעות עבודה במשק. \"כיום, כדי להגיע מביתי שבהר אדר למשרד בחולון, אני מבלה על הכביש שעה ורבע\", מאשר בן מאיר. \"אם אצא בשתיים בלילה, זה ייקח 40 דקות מדלת לדלת. הגודש מכפיל את זמן הנסיעה שלנו. בסופו של דבר זו גיאומטריה פשוטה: כמות הכבישים נתונה, והיא לא צומחת בקצב הגידול של האוכלוסייה וכלי הרכב. הפרויקטים שאנחנו מובילים, דוגמת פרויקט הרכבת הקלה ופרויקט המטרו בגוש דן, הם לא משהו ש’נחמד שיהיה’ - הם הכרח קיומי\". בתוך המציאות הצפופה הזו אנשי נת\"ע פועלים מתוך תחושת שליחות עמוקה, כמעט חלוצית. \"אנחנו לא מתביישים לומר שזו הציונות החדשה, שזו בניית הארץ בימינו\", מדגיש בן מאיר. \"אני אומר לעובדים שלי להשאיר את הציניות בחוץ. אנחנו מתקנים טעויות של דורות אחורה, והחלטנו לא לבכות על מר גורלנו אלא להיות בצד שעושה. אנחנו בונים את עמוד השדרה התחבורתי, שיאפשר למטרופולין לצמוח משלושה וחצי מיליון תושבים לשבעה מיליון עד שנת 2050, ויאפשר לו להמשיך ולהיות המוקד התעסוקתי והתרבותי של ישראל\". שלושה קווי מטרו במקביל במדינות רבות בעולם מקימים את המטרו לפני הרכבות הקלות. בישראל התהליך הפוך: נת\"ע כבר מפעילה בהצלחה את הקו האדום של הרכבת הקלה, שכבר הגיע ל-157 אלף נסיעות ביום ולשביעות רצון של יותר מ-95%, בעוד העבודות על הקווים הסגול והירוק נמשכות. פרויקט המטרו, מספר בן מאיר, הוא מיזם התשתית הגדול ביותר בתולדות המדינה ואחד מחמשת הגדולים בעולם כולו, שכן כמעט אין תקדים להקמת שלושה קווי מטרו במקביל. הרשת התת-קרקעית תשתרע על פני 150 קילומטרים ו-109 תחנות ב-24 רשויות מקומיות: מכפר סבא ורעננה בצפון, דרך פתח תקווה במזרח ועד רחובות ולוד בדרום. \"כדי לסבר את האוזן, אציין שהקמת המוביל הארצי, שנחשב לפרויקט העל ההיסטורי של המדינה, עלתה בערכים של היום כ-4 מיליארד שקלים. המטרו לבדו מוערך ב-180 מיליארד שקלים. אנחנו מביאים לכאן את חזית הטכנולוגיה העולמית: רכבות אוטונומיות לחלוטין, ללא נהג, שיאפשרו תדירות של רכבת כל 90 שניות. הנוסע ירד לרציף ברוגע, בלי לרוץ אחרי הרכבת, כי בעוד דקה וחצי תגיע הבאה\". הקמת מערכת בעומק של 25 עד 30 מטרים מתחת לפני הקרקע דורשת היערכות הנדסית וכלכלית חסרת תקדים. העבודות בשטח כבר החלו בהיקף של יותר ממיליארד שקל, בהעתקת תשתיות ובהקמת מתחמי דיפו, והמסה הקריטית של החפירות תצא לדרך ב-2029. \"כדי לעמוד באתגר נפעיל במקביל 24 מכונות כרייה (TBM) ענקיות ונזדקק למיליון ו-250 אלף סגמנטים (פלטות בטון לדיפון המנהרות). כל המפעלים הטרומיים בישראל יחד מסוגלים לייצר כיום רק 10% מהכמות הזו, כך שאנחנו מובילים הקמת מפעלים והכפלת קווי ייצור בארץ. זה ממחיש שפרויקט המטרו הוא גם מנוע צמיחה גדול לכלכלה ולמשק הישראלי\". האתגר ממשיך גם מתחת לקרקע ומעליה: החפירות יפיקו 47 מיליון קוב של עודפי עפר - כמות השקולה לנפחו של הר מצדה - שיופנו למילוי ולשיקום של עשרות מחצבות נטושות ברחבי הארץ. במקביל, נערכת החברה להבאתם ולהלנתם של כ-20 אלף עובדי כפיים ולהקמת תחנת כוח ייעודית ושבע תחנות משנה, כחלק מהשאיפה לעצמאות אנרגטית של המערכת. המאמץ האדיר הזה מכוון לכך שמערכת המטרו תייצר אקו-סיסטם תחבורתי שלם, שיחבר בין רכבות כבדות, רכבות קלות, אוטובוסים ושבילי אופניים, בתכנון הממוקד בחוויית הנוסע מדלת לדלת. התכנון צופה פני עתיד עשרות שנים קדימה, כאשר הוא מביא בחשבון את שכונות המגורים ואת מתחמי התעסוקה הקיימים והעתידיים. \"בסופו של דבר אנחנו משנים את קו הרקיע של גוש דן, ומאפשרים התחדשות אורבנית במטרופולין\", מדגיש בן מאיר. סיוע לתושבים ולעסקים פרויקט המטרו כבר רשם ציון דרך משמעותי עם סיומו המוצלח של שלב המיון המוקדם (PQ) בשלב \"אינפרה 1\" (חפירת המנהרות ובניית קופסאות התחנות), שבו מתמודדים לא פחות מ-19 קונסורציומים בין-לאומיים, המשלבים את מיטב השחקנים העולמיים לצד קבלנים ישראלים מובילים. שלב ה-PQ השני (\"אינפרה 2\") מתקיים כעת ויתמקד בהתקנת המערכות הרכבתיות, החשמל, האיתות והרכבות עצמן. ברמה הכלכלית, תקציב המטרו מעוגן בחוק ומחולק לשניים: 50% מתקציב המדינה ו-50% ממקורות ייעודיים, ובהם אגרות גודש, מיסוי מטרופוליני והשבחת קרקעות לאורך התוואי. \"התועלת המשקית של המטרו מוערכת בכ-35 מיליארד שקלים בשנה, ולכן קיים קונצנזוס מלא במשרדי האוצר והתחבורה לגבי נחיצותו\", מסביר המנכ\"ל. בן מאיר ער היטב למחיר שישלמו התושבים ובעלי העסקים בשנות ההקמה, ומבהיר כי נת\"ע הפיקה לקחים מהעבודות על הקו האדום. \"אנחנו לא יכולים לתת לחולה למות בזמן הניתוח\", הוא אומר בכנות. \"עוד לפני הנפת המכוש הראשון, נשקיע כשלושה מיליארד שקלים במיגון אקוסטי של 27 אלף דירות, כולל החלפת חלונות בחלונות כפולים והתקנת מזגנים על חשבוננו. בנוסף, המדינה גם הקצתה חצי מיליארד שקל לפיצוי עסקים סמוכים. הפעם המנגנון יהיה פשוט ושוטף: מענקי סיוע והשתתפות בארנונה תוך כדי תנועה, בלי בירוקרטיה מיותרת שתגרום לבעלי העסקים לחכות לכסף שנים\". מהפכה חברתית לדברי בן מאיר, המהפכה שהוא מוביל, ביחד עם שותפתו יו\"ר הדירקטוריון, יודפת אפק ארזי, ועם העובדים כולם, היא בראש ובראשונה חברתית, כי היא מייצרת מוביליות אמיתית. \"המטרו יאפשר לכל צעיר ולכל משפחה לבחור היכן לגור, היכן ללמוד והיכן לעבוד. כשהרכבות הראשונות יתחילו לנוע ב-2037, יגדל כאן ‘דור המטרו’ שלא יצטרך להוציא רישיון נהיגה ולא יזדקק לרכב פרטי כדי לצאת לבלות או להגיע לעבודה. בדיוק כפי שאיש מאיתנו לא חושב לשכור רכב כשהוא מבקר בלונדון או ברומא, כך ייראו החיים שלנו כאן. אנחנו משאירים לילדים שלנו מדינה מחוברת, מתקדמת ונושמת\". למתחם אנשי השנה 2027 היכנסו>>",
-   "url": "https://www.ynet.co.il/economy/article/b1nimqlg7l",
-   "time": "Wed, 09 Dec 2026 10:45:17 +0200",
-   "ts": 1796805917.0,
-   "src": "ynet",
-   "cat": "כלכלה"
   }
  ]
 }
