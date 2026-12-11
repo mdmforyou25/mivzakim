@@ -1,14 +1,31 @@
 {
  "items": [
   {
+   "id": "srugim-101018579-יועץ-התקשורת-מעריך-זה-היום-בו-נתניהו",
+   "title": "יועץ התקשורת מעריך: זה היום בו נתניהו יתפטר",
+   "text": "יועץ התקשורת שקרא לגוש השינוי להקים ממשלה עם מי שצריך העיקר להדיח את ראש הממשלה נתניהו, וחזה את הרכב הממשלה שקמה - מעריך מתי נתניהו יתפטר מתפקידו",
+   "url": "https://www.srugim.co.il/101018579-יועץ-התקשורת-מעריך-זה-היום-בו-נתניהו",
+   "time": "Fri, 11 Dec 2026 09:39:01 GMT",
+   "ts": 1796981941.0,
+   "src": "srugim"
+  },
+  {
+   "id": "walla-383965569",
+   "title": "בעקבות חשיפת וואלה: חוקיות המחסומים בנצרת עומדת למבחן",
+   "text": "בעקבות הפרסום בוואלה על מצוקתם של תושבי שכונת אל-פאחורה בנצרת, שנקלעו למלחמה בין ארגוני פשיעה היורים זה על זה ממרומי בנינים, דורשת היום (חמישי) האגודה לזכויות האזרח להסיר לאלתר את מחסומי הבטון שהציבה המשטרה בדרכי הגישה לשכונה. בפנייה דחופה ליועצת המשפטית לממשלה גלי בהרב-מיארה, למפכ\"ל רב-ניצב דני לוי וליועץ המשפטי של המשטרה ניצב עו\"ד עירן נהון, טוענת האגודה כי המחסומים הוצבו ללא מקור סמכות בחוק.",
+   "url": "https://www.walla.co.il/news/israel/383965569",
+   "time": "Fri, 11 Dec 2026 09:36:29 GMT",
+   "ts": 1796981789.0,
+   "src": "walla"
+  },
+  {
    "id": "maariv-article-1397629",
    "title": "אריאלה ורטהיימר פתחה את הסטודיו: ערב התרמה למען Make-A-Wish",
    "text": "האמנית אריאלה ורטהיימר אירחה בסטודיו שלה אירוע התרמה בשיתוף שי-לי ליפא למען עמותת Make-a-wish. ליפא משמשת כיו\"ר חברת הידידים של העמותה ובמסגרת האירוע נמכרו מיצירותיה של ורטהיימר, כאשר כל ההכנסות הוקדשו להגשמת משאלותיהם של ילדים המתמודדים עם מחלות מסכנות חיים של עמותת Make-A-Wish ישראל.  באירוע נכחו סלבס רבים שבאו לתמוך באירוע המרגש במהלכו נמכרו רבים מיצירותיה של ורטהיימר ביניהם: ליאור כלפון, דביר בנדק (המשמש גם כנשיא העמותה), ניב עשת כהן ועוד.  דניס בר אהרון מנכ\"לית ומייסדת העמותה מסרה: \"אני נרגשת מהחיבור עם אריאלה ורטהיימר, שפתחה בפנינו את הסטודיו ואת ליבה. תודה לאריאלה ולשי לי ליפא על אירוע מרגש ומלא נתינה למען ילדי העמותה.\"",
    "url": "https://www.maariv.co.il/breaking-news/article-1397629",
    "time": "Fri, 11 Dec 2026 09:34:21 GMT",
    "ts": 1796981661.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-skmneefl7l",
@@ -17,8 +34,7 @@
    "url": "https://www.ynet.co.il/news/article/skmneefl7l",
    "time": "Fri, 11 Dec 2026 11:27:27 +0200",
    "ts": 1796981247.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018578-יאיר-לפיד-בווידוי-אישי-אבא-שלי-היה-קם",
@@ -27,8 +43,7 @@
    "url": "https://www.srugim.co.il/101018578-יאיר-לפיד-בווידוי-אישי-אבא-שלי-היה-קם",
    "time": "Fri, 11 Dec 2026 09:26:35 GMT",
    "ts": 1796981195.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-walt-disney-60-years",
@@ -37,8 +52,7 @@
    "url": "https://www.i24news.co.il/news/weekend-magazine/walt-disney-60-years",
    "time": "Fri, 11 Dec 2026 09:22:35 GMT",
    "ts": 1796980955.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383965568",
@@ -47,8 +61,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965568",
    "time": "Fri, 11 Dec 2026 09:18:10 GMT",
    "ts": 1796980690.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-s1r8unkeqe",
@@ -57,8 +70,7 @@
    "url": "https://www.ynet.co.il/news/article/s1r8unkeqe",
    "time": "Fri, 11 Dec 2026 11:16:40 +0200",
    "ts": 1796980600.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397626",
@@ -67,8 +79,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397626",
    "time": "Fri, 11 Dec 2026 09:15:29 GMT",
    "ts": 1796980529.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018577-שלמה-פילבר-נקווה-מאוד-שהתרחיש-הזה-לא",
@@ -77,8 +88,7 @@
    "url": "https://www.srugim.co.il/101018577-שלמה-פילבר-נקווה-מאוד-שהתרחיש-הזה-לא",
    "time": "Fri, 11 Dec 2026 09:13:38 GMT",
    "ts": 1796980418.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hjgztekgxl",
@@ -87,8 +97,7 @@
    "url": "https://www.ynet.co.il/news/article/hjgztekgxl",
    "time": "Fri, 11 Dec 2026 11:11:42 +0200",
    "ts": 1796980302.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rjv2jntlme",
@@ -97,8 +106,7 @@
    "url": "https://www.ynet.co.il/news/article/rjv2jntlme",
    "time": "Fri, 11 Dec 2026 11:07:05 +0200",
    "ts": 1796980025.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rjnpy4klqe",
@@ -107,8 +115,7 @@
    "url": "https://www.ynet.co.il/news/article/rjnpy4klqe",
    "time": "Fri, 11 Dec 2026 11:04:06 +0200",
    "ts": 1796979846.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018576-חשש-כבד-בליכוד-זה-המהלך-המתוכנן-נגד",
@@ -117,8 +124,7 @@
    "url": "https://www.srugim.co.il/101018576-חשש-כבד-בליכוד-זה-המהלך-המתוכנן-נגד",
    "time": "Fri, 11 Dec 2026 09:03:23 GMT",
    "ts": 1796979803.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bkckuydgme",
@@ -127,8 +133,7 @@
    "url": "https://www.ynet.co.il/news/article/bkckuydgme",
    "time": "Fri, 11 Dec 2026 10:59:34 +0200",
    "ts": 1796979574.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397624",
@@ -137,8 +142,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397624",
    "time": "Fri, 11 Dec 2026 08:57:42 GMT",
    "ts": 1796979462.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hjjxyvygme",
@@ -147,8 +151,7 @@
    "url": "https://www.ynet.co.il/news/article/hjjxyvygme",
    "time": "Fri, 11 Dec 2026 10:55:22 +0200",
    "ts": 1796979322.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14984752",
@@ -157,8 +160,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14984752",
    "time": "Fri, 11 Dec 2026 10:54:02 +0200",
    "ts": 1796979242.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965565",
@@ -167,8 +169,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965565",
    "time": "Fri, 11 Dec 2026 08:52:19 GMT",
    "ts": 1796979139.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-yokra14985360",
@@ -177,8 +178,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14985360",
    "time": "Fri, 11 Dec 2026 10:50:30 +0200",
    "ts": 1796979030.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14984851",
@@ -187,8 +187,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14984851",
    "time": "Fri, 11 Dec 2026 10:49:11 +0200",
    "ts": 1796978951.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-ariel-daycare-whistleblower-miriam-levy",
@@ -197,8 +196,7 @@
    "url": "https://www.i24news.co.il/news/news/ariel-daycare-whistleblower-miriam-levy",
    "time": "Fri, 11 Dec 2026 08:47:05 GMT",
    "ts": 1796978825.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-bym2vvygmg",
@@ -207,8 +205,7 @@
    "url": "https://www.ynet.co.il/news/article/bym2vvygmg",
    "time": "Fri, 11 Dec 2026 10:46:08 +0200",
    "ts": 1796978768.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018575-מיכאל-שמש-חוזר-בו-מהביקורת-לא-מובן-מאליו",
@@ -217,8 +214,7 @@
    "url": "https://www.srugim.co.il/101018575-מיכאל-שמש-חוזר-בו-מהביקורת-לא-מובן-מאליו",
    "time": "Fri, 11 Dec 2026 08:45:33 GMT",
    "ts": 1796978733.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-yokra14986011",
@@ -227,8 +223,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14986011",
    "time": "Fri, 11 Dec 2026 10:41:11 +0200",
    "ts": 1796978471.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018574-יממה-אחרי-ההשבעה-איילה-חסון-זה-יהיה-שלב",
@@ -237,8 +232,7 @@
    "url": "https://www.srugim.co.il/101018574-יממה-אחרי-ההשבעה-איילה-חסון-זה-יהיה-שלב",
    "time": "Fri, 11 Dec 2026 08:38:55 GMT",
    "ts": 1796978335.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1397619",
@@ -247,8 +241,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1397619",
    "time": "Fri, 11 Dec 2026 08:36:48 GMT",
    "ts": 1796978208.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-yokra14986004",
@@ -257,8 +250,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14986004",
    "time": "Fri, 11 Dec 2026 10:35:13 +0200",
    "ts": 1796978113.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-passport-data-leak-gates-johnson-exposed",
@@ -267,8 +259,7 @@
    "url": "https://www.i24news.co.il/news/international/passport-data-leak-gates-johnson-exposed",
    "time": "Fri, 11 Dec 2026 08:34:53 GMT",
    "ts": 1796978093.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-b14wv4kg7e",
@@ -277,8 +268,7 @@
    "url": "https://www.ynet.co.il/news/article/b14wv4kg7e",
    "time": "Fri, 11 Dec 2026 10:34:38 +0200",
    "ts": 1796978078.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965563",
@@ -287,8 +277,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965563",
    "time": "Fri, 11 Dec 2026 08:33:30 GMT",
    "ts": 1796978010.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101018563-מכת-מחץ-בלי-הכרעה-תמונת-המצב-האמיתית",
@@ -297,8 +286,7 @@
    "url": "https://www.srugim.co.il/101018563-מכת-מחץ-בלי-הכרעה-תמונת-המצב-האמיתית",
    "time": "Fri, 11 Dec 2026 08:30:44 GMT",
    "ts": 1796977844.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hkfmv4txxx",
@@ -307,8 +295,7 @@
    "url": "https://www.ynet.co.il/news/article/hkfmv4txxx",
    "time": "Fri, 11 Dec 2026 10:29:45 +0200",
    "ts": 1796977785.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkvz1nkeml",
@@ -317,8 +304,7 @@
    "url": "https://www.ynet.co.il/news/article/rkvz1nkeml",
    "time": "Fri, 11 Dec 2026 10:22:56 +0200",
    "ts": 1796977376.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018573-התפטרות-משמעותית-ראשונה-אחרי-השבעת-ממשלת",
@@ -327,8 +313,7 @@
    "url": "https://www.srugim.co.il/101018573-התפטרות-משמעותית-ראשונה-אחרי-השבעת-ממשלת",
    "time": "Fri, 11 Dec 2026 08:22:19 GMT",
    "ts": 1796977339.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-b18dlvkx7g",
@@ -337,8 +322,7 @@
    "url": "https://www.ynet.co.il/news/article/b18dlvkx7g",
    "time": "Fri, 11 Dec 2026 10:18:27 +0200",
    "ts": 1796977107.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hj600tqkg7e",
@@ -347,8 +331,7 @@
    "url": "https://www.ynet.co.il/news/article/hj600tqkg7e",
    "time": "Fri, 11 Dec 2026 10:17:13 +0200",
    "ts": 1796977033.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-syyr0qtgmg",
@@ -358,8 +341,7 @@
    "time": "Fri, 11 Dec 2026 10:11:27 +0200",
    "ts": 1796976687.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-s1ooi7fgme",
@@ -369,8 +351,7 @@
    "time": "Fri, 11 Dec 2026 10:10:46 +0200",
    "ts": 1796976646.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101018571-סגולת-הפתק-בחנוכיה-איך-בדיוק-עושים-את-זה",
@@ -379,8 +360,7 @@
    "url": "https://www.srugim.co.il/101018571-סגולת-הפתק-בחנוכיה-איך-בדיוק-עושים-את-זה",
    "time": "Fri, 11 Dec 2026 08:09:58 GMT",
    "ts": 1796976598.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-companies-leave-finance-minister-husband",
@@ -389,8 +369,7 @@
    "url": "https://www.i24news.co.il/news/economic/companies-leave-finance-minister-husband",
    "time": "Fri, 11 Dec 2026 08:09:20 GMT",
    "ts": 1796976560.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1397613",
@@ -399,8 +378,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397613",
    "time": "Fri, 11 Dec 2026 08:08:42 GMT",
    "ts": 1796976522.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-netanyahu-returns-opposition-leader",
@@ -409,8 +387,7 @@
    "url": "https://www.i24news.co.il/news/news/politics/netanyahu-returns-opposition-leader",
    "time": "Fri, 11 Dec 2026 08:08:37 GMT",
    "ts": 1796976517.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101018572-תג-המחיר-מיליון-דולר-הכישרון-בן-ה-20",
@@ -419,8 +396,7 @@
    "url": "https://www.srugim.co.il/101018572-תג-המחיר-מיליון-דולר-הכישרון-בן-ה-20",
    "time": "Fri, 11 Dec 2026 08:08:34 GMT",
    "ts": 1796976514.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383965559",
@@ -429,8 +405,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965559",
    "time": "Fri, 11 Dec 2026 08:06:34 GMT",
    "ts": 1796976394.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-r1511v7ye7e",
@@ -439,8 +414,7 @@
    "url": "https://www.ynet.co.il/news/article/r1511v7ye7e",
    "time": "Fri, 11 Dec 2026 10:05:16 +0200",
    "ts": 1796976316.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018570-כן-קראתם-נכון-המסר-של-נתניהו-למתנגדי",
@@ -449,8 +423,7 @@
    "url": "https://www.srugim.co.il/101018570-כן-קראתם-נכון-המסר-של-נתניהו-למתנגדי",
    "time": "Fri, 11 Dec 2026 08:02:37 GMT",
    "ts": 1796976157.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hjv3zodxmx",
@@ -460,8 +433,7 @@
    "time": "Fri, 11 Dec 2026 10:00:07 +0200",
    "ts": 1796976007.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-b1euvqul7l",
@@ -471,8 +443,7 @@
    "time": "Fri, 11 Dec 2026 10:00:00 +0200",
    "ts": 1796976000.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1397610",
@@ -481,8 +452,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1397610",
    "time": "Fri, 11 Dec 2026 07:59:54 GMT",
    "ts": 1796975994.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-age-18",
@@ -491,8 +461,7 @@
    "url": "https://www.i24news.co.il/news/weekend-magazine/age-18",
    "time": "Fri, 11 Dec 2026 07:59:22 GMT",
    "ts": 1796975962.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101018569-פיקוד-העורף-עדכון-חשוב-לשעות-הקרובות",
@@ -501,8 +470,7 @@
    "url": "https://www.srugim.co.il/101018569-פיקוד-העורף-עדכון-חשוב-לשעות-הקרובות",
    "time": "Fri, 11 Dec 2026 07:57:50 GMT",
    "ts": 1796975870.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-byc9oxkxmx",
@@ -511,8 +479,7 @@
    "url": "https://www.ynet.co.il/news/article/byc9oxkxmx",
    "time": "Fri, 11 Dec 2026 09:56:12 +0200",
    "ts": 1796975772.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397611",
@@ -521,8 +488,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1397611",
    "time": "Fri, 11 Dec 2026 07:55:28 GMT",
    "ts": 1796975728.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-frozen-hotels",
@@ -531,8 +497,7 @@
    "url": "https://www.i24news.co.il/news/weekend-magazine/frozen-hotels",
    "time": "Fri, 11 Dec 2026 07:55:10 GMT",
    "ts": 1796975710.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-s1uz3qygxe",
@@ -541,8 +506,7 @@
    "url": "https://www.ynet.co.il/news/article/s1uz3qygxe",
    "time": "Fri, 11 Dec 2026 09:54:57 +0200",
    "ts": 1796975697.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018568-הקרע-בליכוד-יש-לך-המון-כסף-תקים-מפלגה",
@@ -551,8 +515,7 @@
    "url": "https://www.srugim.co.il/101018568-הקרע-בליכוד-יש-לך-המון-כסף-תקים-מפלגה",
    "time": "Fri, 11 Dec 2026 07:52:47 GMT",
    "ts": 1796975567.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-ryqkbmtxmx",
@@ -561,8 +524,7 @@
    "url": "https://www.ynet.co.il/news/article/ryqkbmtxmx",
    "time": "Fri, 11 Dec 2026 09:50:33 +0200",
    "ts": 1796975433.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397609",
@@ -571,8 +533,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397609",
    "time": "Fri, 11 Dec 2026 07:47:11 GMT",
    "ts": 1796975231.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018567-בעוד-10-ימים-המהלך-שיכול-לרסק-את-ממשלת",
@@ -581,8 +542,7 @@
    "url": "https://www.srugim.co.il/101018567-בעוד-10-ימים-המהלך-שיכול-לרסק-את-ממשלת",
    "time": "Fri, 11 Dec 2026 07:46:51 GMT",
    "ts": 1796975211.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-rubio-prepares-to-resign-launch-2028-presidential",
@@ -591,8 +551,7 @@
    "url": "https://www.i24news.co.il/news/international/usa-canada/rubio-prepares-to-resign-launch-2028-presidential",
    "time": "Fri, 11 Dec 2026 07:40:07 GMT",
    "ts": 1796974807.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1397604",
@@ -601,8 +560,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1397604",
    "time": "Fri, 11 Dec 2026 07:34:15 GMT",
    "ts": 1796974455.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-byvhlmtlqx",
@@ -13692,24 +13650,6 @@
    "url": "https://www.ynet.co.il/news/article/h1rjc18xqg",
    "time": "Wed, 09 Dec 2026 05:41:00 +0200",
    "ts": 1796787660.0,
-   "src": "ynet"
-  },
-  {
-   "id": "walla-383965219",
-   "title": "החורף נמשך: גשם בצפון ובמרכז, שלג קל צפוי בחרמון | התחזית",
-   "text": "מזג האוויר היום (רביעי) יוסיף להיות קר מהרגיל ושם ירד מדי פעם מצפון הארץ ועד צפון הנגב. שלג קל צפוי בחרמון וייתכן שגם בצפון רמת הגולן. מחר תחול עליה קלה בטמפרטורות, אך עדיין יהיה קר מהרגיל לעונה, כמו כן גשמים מקומיים ימשיכו לרדת בעיקר בצפון הארץ ובמישור החוף.",
-   "url": "https://www.walla.co.il/news/breaking-news/383965219",
-   "time": "Wed, 09 Dec 2026 03:29:26 GMT",
-   "ts": 1796786966.0,
-   "src": "walla"
-  },
-  {
-   "id": "ynet-bye11djuxqg",
-   "title": "יש בו משהו. משהו שלא פגשנו 20 שנה לפחות",
-   "text": "רפסודה שמתי לב שאיזנקוט מרגיע אותי. הוא מדבר אליי מהטלוויזיה. או מהטוויטר. מדבר במילים נעדרות הפאתוס שלו. בצרידות הקלה. בשברי כריזמטיות. בידיים הנטועות לצדי גופו. מדבר דרך הפגמים שלו.   אומר גודל השעה. אומר דרך ארוכה וקשה. עושה אההה כזה לפני. נעזר במילים נעדרות ליטוש כדי לחתור באיטיות, בביטחון, באוקיינוס ישראלי סוער ממילים פוצעות. מנווט בין מתלהמים וחוזי שחורות. בין נתניהו אחד, שמוכן להטביע למען כיסאו לכץ שני, שתקיפה באיראן היא עבורו אפיזודה פוליטית לבנט שלישי, שהיה הראשון להימלט בשחייה ליבשה לחברי כנסת שהבטיחו שינוי ועכשיו נאחזים בקרשים בלב ים. \"אללה בידו\", מלגלגים הגזענים ההיסטריה בערוץ הבית וברחוב משתוללת והוא, הרפסודה שלו יציבה. הינה, עוד משוכה. והיא, כמו יודעת את דרכה. טלה הוא לא היה ראש ממשלה אפילו יום, אבל יש בו משהו. משהו שלא פגשנו מזמן. 20 שנה לפחות. כמה זמן לא היה לנו אבא? מאז אריאל שרון, ההוא שנשא על כתפיו טלה כדי לשדר שהעדר, כלומר אנחנו, בידיים חומלות, מיומנות בניווט. מה אצל איזנקוט גורם לתחושה שאולי הוא יהיה ראש ממשלה מהסוג הזה? קודם המראה, אני מניח. כתפיים רחבות. גוף מוצק, יציב, מושך לקרקע. ויישוב דעת. של מישהו שחווה, ויהיה קשה לטלטל בסתם מציאות פוליטית. סבלנות, הוא כתב אחרי הודעת בנט, שנראתה לרבים כמו סוף חלום השינוי. ואותנטיות. כשהוא מולנו, הוא לא מציג ולא מוכר. הוא משקף. זו לא הממשלה שחלק גדול ייחל לה, אומר. אין אפשרות למה שרציתם, מוסיף. קודמו לעתיד, באותו מצב, היה משרטט לנו, בצבעים שהעין האנושית לא שזפה, מזרח תיכון של יונות שלום. ואמינות. גם אם אתה לא מסכים איתו, במיוחד אם אתה לא מסכים, אתה מרגיש בבפנים שהוא לטובתך. ועכשיו, קדימה. יש מדינה שמחכה. אחריות איזנקוט אומר: אני אשא באחריות המלאה למשמעויות – לרעה ולטובה. מוזר. לא ביקשנו אחריות. לא דיברנו על אחריות. אחריות, בכלל, זה ערך שהאוזן הישראלית לא מורגלת לשמוע. לפחות לא ב-19 שנות כהונת ראש הממשלה היוצא. בשנים האחרונות רדפנו באובססיביות קצת ילדותית, קצת מכמירת לב, אחרי שלוש המילים הללו: א-נ-י נושא באחריות. מה היה נותן לנו אם נתניהו היה נושא באחריות? כלום ועולם. מוזר. לא ביקשנו אחריות. לא דיברנו על אחריות. אחריות, בכלל, זה ערך שהאוזן הישראלית לא מורגלת לשמוע. לפחות לא ב-19 שנות כהונת ראש הממשלה היוצא היינו זוכים להכרה. הכרה שיש בעל בית שלוקח אחריות עלינו, על חיינו, על האסונות שאירעו לנו. הכרה שיש פה מנהיג מגונן, שיודע לעמוד מול הכאוס ולהכיל. והינה, בא אחד, עוד לא התמנה לכלום, וכבר אחריות על חשבונו. צ'ק פתוח. תגידו, לקיחת אחריות תיבחן כשיהיה על מה לקחת. נכון. ועדיין, יש פה מישהו שעוד לפני שביקשנו, כמו אומר: אני יודע מה הכי חסר לכם. אני יודע איך להיות אבא שלכם. סיפור אבא של גל, הילד שהקריב עצמו למדינה, יכול להיות אבא שלנו. אנחנו צריכים להסכים לזה. בקצת יותר מחודש, מאז הסתיימו הבחירות, כשתחתיו אדמה רועדת, צעדיו צועקים ביטחון. מנהיגות. כשמולו ממשלה שדירגה את נאמנות אזרחיה – בדרג הנמוך הערבים, ואז השמאלנים, ואז הימנים – הוא אומר: כולנו חלק מאותו סיפור. זו דרכו השקטה, הלא מאופרת, לשרטט לנו שמים ישראלים חדשים. תאפשרו לו.",
-   "url": "https://www.ynet.co.il/news/article/bye11djuxqg",
-   "time": "Wed, 09 Dec 2026 05:28:00 +0200",
-   "ts": 1796786880.0,
    "src": "ynet"
   }
  ]
