@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "id": "walla-383965644",
+   "title": "גבר בן 63 נפצע בינוני בהתהפכות באגי במשהד",
+   "text": "גבר בן 63 נפצע הבוקר (שבת) באורח בינוני כתוצאה מהתהפכות רכב באגי ביישוב משהד שבגליל התחתון. חובשים ופראמדיקים של מד\"א שהוזעקו לזירה העניקו לו טיפול רפואי ראשוני ופינו אותו להמשך טיפול במרכז רפואי צפון (פוריה), כשהוא סובל מחבלות בראש ובגפיים.",
+   "url": "https://www.walla.co.il/news/breaking-news/383965644",
+   "time": "Sat, 12 Dec 2026 07:04:16 GMT",
+   "ts": 1797059056.0,
+   "src": "walla"
+  },
+  {
    "id": "ynet-sj1mcwqgmx",
    "title": "בספרד מתלהבים מרוי רביבו: \"אחת ההפתעות הגדולות של העונה\"",
    "text": "רוי רביבו ממשיך לבסס את מעמדו באלצ'ה ולזכות להערכה בספרד. מגן נבחרת ישראל השלים 90 דקות בתיקו 0:0 מול סביליה, ובתקשורת המקומית עסקו בהופעתו, שהייתה טובה מבחינה הגנתית וכללה גם כמה ניסיונות לסייע לקבוצתו בחלק הקדמי. העיתונאי חונאי אמארו החמיא לישראלי וכתב: \"עוד הופעה מפלצתית של רוי רביבו. מרשים לראות איך הוא מנצח במאבקים, אבל בעיקר כמה טוב הוא בהובלת הכדור ובשבירת הלחץ של היריבה\". בהמשך הוסיף כי רביבו הוא ללא ספק \"ההחתמה הטובה ביותר של אלצ'ה בחלון ההעברות האחרון\", והעריך שאם הקבוצה תצליח להישאר בליגה, חלק משמעותי מהקרדיט על כך יגיע למגן.   גם אדריאן בלאנקו מרדיו מארקה הצטרף למחמאות והגדיר את רביבו כאחת ההפתעות הגדולות של העונה. עם זאת, לא כל הביקורות היו חיוביות באותה מידה: ב'אס' תיארו את הופעתו כ\"שקטה מאוד\", וציינו כי הוא לא התקשה במשימות ההגנתיות, אך גם לא תרם מספיק להתקפה. רביבו היה קרוב לכבוש בעצמו לקראת הסיום, אך בעיטתו נהדפה על ידי שחקן הגנה של סביליה סמוך לקו השער. הוא גם סייע לאלצ'ה לשמור על רשת נקייה מול יריבה שהגיעה למשחק בכושר הבקעה מצוין. בסיום זכה לציון 6.7 הן ב\"מארקה\" והן באתר Flashscore, בעוד שב-SofaScore העניקו לו ציון 7. אלצ'ה נמצאת עמוק במאבקי ההישרדות בליגה הספרדית, כשהיא עדיין מחפשת ניצחון ביתי ראשון העונה אחרי 16 מחזורים. הירוקים-לבנים שקועים במקום הלפני אחרון בטבלה, במרחק של נקודה מסלטה וחטאפה שמעל הקו האדום (לשתיהן יש משחק אחד פחות מאלצ'ה).",
@@ -8,8 +17,7 @@
    "time": "Sat, 12 Dec 2026 08:53:19 +0200",
    "ts": 1797058399.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1397799",
@@ -18,8 +26,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397799",
    "time": "Sat, 12 Dec 2026 06:53:09 GMT",
    "ts": 1797058389.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397798",
@@ -28,8 +35,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397798",
    "time": "Sat, 12 Dec 2026 06:52:13 GMT",
    "ts": 1797058333.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-belgrade-explosives-factory-blasts",
@@ -38,8 +44,7 @@
    "url": "https://www.i24news.co.il/news/international/europe/belgrade-explosives-factory-blasts",
    "time": "Sat, 12 Dec 2026 06:48:01 GMT",
    "ts": 1797058081.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1397796",
@@ -48,8 +53,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1397796",
    "time": "Sat, 12 Dec 2026 06:42:48 GMT",
    "ts": 1797057768.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397795",
@@ -58,18 +62,16 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397795",
    "time": "Sat, 12 Dec 2026 06:41:12 GMT",
    "ts": 1797057672.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bjhodpce7g",
-   "title": "פיצוץ אדיר החריד את בירת סרביה: מאות נפצעו",
+   "title": "פיצוץ אדיר החריד את בירת סרביה: מאות נפצעו, רעידת אדמה קלה הורגשה",
    "text": "פיצוץ אדיר החריד לפנות בוקר (שבת) את בירת סרביה בלגרד. הפיצוץ התרחש במתחם שבו שוכנים מפעלים כימיים, בהם מפעל ביטחוני לחומרי נפץ. בסרביה דווח כי עוצמת הפיצוץ הייתה אדירה ונשמעה למרחק של קילומטרים רבים.       הפיצוץ התרחש בבאריץ', מדרום-מערב לבירה הסרבית. הרשויות במקום קראו לתושבים להתפנות מבתיהם מחשש לפיצוצי משנה, ולתושבים אחרים הורו להישאר בתוך הבתים. באזור הוכרז מצב חירום.  אתר החדשות הסרבי N1 דיווח כי הפיצוץ התרחש במפעל \"פרבה איסקרה\", וכי במקום אותרו פצועים רבים. בבית חולים בבלגרד דיווחו כי מאות פנו לסיוע רפואי. לעת עתה לא דווח על הרוגים.  \"למקום נשלחו מיד יותר מ-60 צוותי כיבוי והצלה, לצד מספר עצום של אנשי משטרה, מחלקת החירום ומשירותי העיר בלגרד\", אמר בכיר מקומי. הוא הוסיף כי כוחות ההצלה מנסים לבלום את התפשטות האש לעבר מקום נוסף שבו  מנהלת המשטרה, מחלקת החירום ושירותי העיר בלגרד. הרגע הגיע גם המכון לבריאות הציבור. מדובר אפוא בפיצוץ עצום, סדרה של פיצוצים עוצמתיים מאוד שגרמו נזק\", אמר צ'ושיץ'. \"נכון לעכשיו אין לנו מידע על נפגעים שייתכן שנמצאים בשטח המפעל. אפשר לראות נזק שנגרם למבנים באזור\", אמר שר הפנים הסרבי איביצה דאצ'יץ'.",
    "url": "https://www.ynet.co.il/news/article/bjhodpce7g",
    "time": "Sat, 12 Dec 2026 08:41:10 +0200",
    "ts": 1797057670.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397760",
@@ -78,8 +80,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1397760",
    "time": "Sat, 12 Dec 2026 06:36:27 GMT",
    "ts": 1797057387.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rjn3ydqeme",
@@ -89,8 +90,7 @@
    "time": "Sat, 12 Dec 2026 08:35:55 +0200",
    "ts": 1797057355.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-bj11kruqxmg",
@@ -99,8 +99,7 @@
    "url": "https://www.ynet.co.il/news/article/bj11kruqxmg",
    "time": "Sat, 12 Dec 2026 08:28:34 +0200",
    "ts": 1797056914.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397794",
@@ -109,8 +108,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397794",
    "time": "Sat, 12 Dec 2026 06:26:01 GMT",
    "ts": 1797056761.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bk8aevqgqe",
@@ -120,8 +118,7 @@
    "time": "Sat, 12 Dec 2026 08:25:03 +0200",
    "ts": 1797056703.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-skkpswqlmx",
@@ -130,8 +127,7 @@
    "url": "https://www.ynet.co.il/news/article/skkpswqlmx",
    "time": "Sat, 12 Dec 2026 08:20:17 +0200",
    "ts": 1797056417.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397792",
@@ -140,8 +136,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1397792",
    "time": "Sat, 12 Dec 2026 06:16:41 GMT",
    "ts": 1797056201.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rysdwwcgqg",
@@ -150,8 +145,7 @@
    "url": "https://www.ynet.co.il/news/article/rysdwwcgqg",
    "time": "Sat, 12 Dec 2026 08:11:35 +0200",
    "ts": 1797055895.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397790",
@@ -160,8 +154,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397790",
    "time": "Sat, 12 Dec 2026 06:07:41 GMT",
    "ts": 1797055661.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bjwmev9lqx",
@@ -171,8 +164,7 @@
    "time": "Sat, 12 Dec 2026 08:03:00 +0200",
    "ts": 1797055380.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-s1ne6wnxme",
@@ -182,8 +174,7 @@
    "time": "Sat, 12 Dec 2026 08:00:13 +0200",
    "ts": 1797055213.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-p3luly5td",
@@ -193,8 +184,7 @@
    "time": "Sat, 12 Dec 2026 07:58:29 +0200",
    "ts": 1797055109.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-byiywp9lxg",
@@ -203,8 +193,7 @@
    "url": "https://www.ynet.co.il/news/article/byiywp9lxg",
    "time": "Sat, 12 Dec 2026 07:57:14 +0200",
    "ts": 1797055034.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-milwaukee-islamic-center-shooting-nazi",
@@ -213,8 +202,7 @@
    "url": "https://www.i24news.co.il/news/international/usa-canada/milwaukee-islamic-center-shooting-nazi",
    "time": "Sat, 12 Dec 2026 05:51:01 GMT",
    "ts": 1797054661.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1397787",
@@ -223,8 +211,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397787",
    "time": "Sat, 12 Dec 2026 05:28:30 GMT",
    "ts": 1797053310.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hy0ppicxqg",
@@ -234,8 +221,7 @@
    "time": "Sat, 12 Dec 2026 07:19:43 +0200",
    "ts": 1797052783.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-one541451",
@@ -245,8 +231,7 @@
    "time": "Sat, 12 Dec 2026 07:13:19 +0200",
    "ts": 1797052399.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1397785",
@@ -255,8 +240,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397785",
    "time": "Sat, 12 Dec 2026 05:07:22 GMT",
    "ts": 1797052042.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-skxcqtex7g",
@@ -266,8 +250,7 @@
    "time": "Sat, 12 Dec 2026 07:00:00 +0200",
    "ts": 1797051600.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383965643",
@@ -276,8 +259,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965643",
    "time": "Sat, 12 Dec 2026 04:57:29 GMT",
    "ts": 1797051449.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1397783",
@@ -286,8 +268,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397783",
    "time": "Sat, 12 Dec 2026 04:55:07 GMT",
    "ts": 1797051307.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397780",
@@ -296,8 +277,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397780",
    "time": "Sat, 12 Dec 2026 04:48:21 GMT",
    "ts": 1797050901.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-7roo14ano",
@@ -306,8 +286,7 @@
    "url": "https://www.ynet.co.il/news/article/7roo14ano",
    "time": "Sat, 12 Dec 2026 06:12:07 +0200",
    "ts": 1797048727.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h18bkbqgxe",
@@ -316,8 +295,7 @@
    "url": "https://www.ynet.co.il/news/article/h18bkbqgxe",
    "time": "Sat, 12 Dec 2026 06:10:23 +0200",
    "ts": 1797048623.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397734",
@@ -326,8 +304,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1397734",
    "time": "Sat, 12 Dec 2026 04:00:40 GMT",
    "ts": 1797048040.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397728",
@@ -336,8 +313,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1397728",
    "time": "Sat, 12 Dec 2026 04:00:40 GMT",
    "ts": 1797048040.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397724",
@@ -346,8 +322,7 @@
    "url": "https://www.maariv.co.il/news/weather/article-1397724",
    "time": "Sat, 12 Dec 2026 04:00:40 GMT",
    "ts": 1797048040.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397715",
@@ -356,8 +331,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1397715",
    "time": "Sat, 12 Dec 2026 04:00:40 GMT",
    "ts": 1797048040.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-weather-12-12-2026",
@@ -366,8 +340,7 @@
    "url": "https://www.i24news.co.il/news/weather/weather-12-12-2026",
    "time": "Sat, 12 Dec 2026 04:00:00 GMT",
    "ts": 1797048000.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-h1n114bqgml",
@@ -376,8 +349,7 @@
    "url": "https://www.ynet.co.il/news/article/h1n114bqgml",
    "time": "Sat, 12 Dec 2026 05:53:09 +0200",
    "ts": 1797047589.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965642",
@@ -386,8 +358,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965642",
    "time": "Sat, 12 Dec 2026 03:41:30 GMT",
    "ts": 1797046890.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bkkdomdxqg",
@@ -396,8 +367,7 @@
    "url": "https://www.ynet.co.il/news/article/bkkdomdxqg",
    "time": "Sat, 12 Dec 2026 05:24:00 +0200",
    "ts": 1797045840.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965641",
@@ -406,8 +376,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965641",
    "time": "Sat, 12 Dec 2026 02:35:47 GMT",
    "ts": 1797042947.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjgbjxqxqg",
@@ -416,8 +385,7 @@
    "url": "https://www.ynet.co.il/news/article/rjgbjxqxqg",
    "time": "Sat, 12 Dec 2026 04:05:43 +0200",
    "ts": 1797041143.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965640",
@@ -426,8 +394,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965640",
    "time": "Sat, 12 Dec 2026 01:44:08 GMT",
    "ts": 1797039848.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hknr6fceml",
@@ -436,8 +403,7 @@
    "url": "https://www.ynet.co.il/news/article/hknr6fceml",
    "time": "Sat, 12 Dec 2026 03:31:35 +0200",
    "ts": 1797039095.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965639",
@@ -446,8 +412,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965639",
    "time": "Sat, 12 Dec 2026 00:46:28 GMT",
    "ts": 1797036388.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bydyug9emx",
@@ -456,8 +421,7 @@
    "url": "https://www.ynet.co.il/news/article/bydyug9emx",
    "time": "Sat, 12 Dec 2026 02:46:11 +0200",
    "ts": 1797036371.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjubvzcx7g",
@@ -466,8 +430,7 @@
    "url": "https://www.ynet.co.il/news/article/bjubvzcx7g",
    "time": "Sat, 12 Dec 2026 02:39:33 +0200",
    "ts": 1797035973.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-syq78g5g7x",
@@ -476,8 +439,7 @@
    "url": "https://www.ynet.co.il/news/article/syq78g5g7x",
    "time": "Sat, 12 Dec 2026 02:34:59 +0200",
    "ts": 1797035699.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965637",
@@ -486,8 +448,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965637",
    "time": "Sat, 12 Dec 2026 00:20:22 GMT",
    "ts": 1797034822.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hjcrpz9gme",
@@ -496,8 +457,7 @@
    "url": "https://www.ynet.co.il/news/article/hjcrpz9gme",
    "time": "Sat, 12 Dec 2026 02:01:54 +0200",
    "ts": 1797033714.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-ryxoprtl7l",
@@ -506,8 +466,7 @@
    "url": "https://www.ynet.co.il/news/article/ryxoprtl7l",
    "time": "Sat, 12 Dec 2026 01:07:16 +0200",
    "ts": 1797030436.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hyql9lqgxx",
@@ -516,8 +475,7 @@
    "url": "https://www.ynet.co.il/news/article/hyql9lqgxx",
    "time": "Sat, 12 Dec 2026 01:00:15 +0200",
    "ts": 1797030015.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965634",
@@ -526,8 +484,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965634",
    "time": "Fri, 11 Dec 2026 22:51:44 GMT",
    "ts": 1797029504.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-b1sqwjfe7l",
@@ -536,8 +493,7 @@
    "url": "https://www.ynet.co.il/news/article/b1sqwjfe7l",
    "time": "Sat, 12 Dec 2026 00:41:47 +0200",
    "ts": 1797028907.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sy7c6cygxl",
@@ -546,8 +502,7 @@
    "url": "https://www.ynet.co.il/news/article/sy7c6cygxl",
    "time": "Sat, 12 Dec 2026 00:21:39 +0200",
    "ts": 1797027699.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hjfenlceqx",
@@ -556,8 +511,7 @@
    "url": "https://www.ynet.co.il/news/article/hjfenlceqx",
    "time": "Sat, 12 Dec 2026 00:16:00 +0200",
    "ts": 1797027360.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397778",
@@ -566,8 +520,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397778",
    "time": "Fri, 11 Dec 2026 22:15:27 GMT",
    "ts": 1797027327.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397777",
@@ -576,8 +529,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397777",
    "time": "Fri, 11 Dec 2026 22:12:38 GMT",
    "ts": 1797027158.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397776",
@@ -586,8 +538,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397776",
    "time": "Fri, 11 Dec 2026 22:10:47 GMT",
    "ts": 1797027047.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397774",
@@ -596,8 +547,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397774",
    "time": "Fri, 11 Dec 2026 22:01:27 GMT",
    "ts": 1797026487.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-541379",
@@ -607,8 +557,7 @@
    "time": "Sat, 12 Dec 2026 00:00:22 +0200",
    "ts": 1797026422.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1397772",
@@ -13681,15 +13630,6 @@
    "url": "https://www.srugim.co.il/101018351-ישי-כהן-נגד-גוש-השינוי-כזו-התפרקות-אני",
    "time": "Wed, 09 Dec 2026 12:25:23 GMT",
    "ts": 1796819123.0,
-   "src": "srugim"
-  },
-  {
-   "id": "srugim-101018348-מדינת-הלכה-העיקר-שהלך-ביבי-הניצחון-הכפול",
-   "title": "מדינת הלכה? העיקר שהלך ביבי: הניצחון הכפול של המפלגות החרדיות",
-   "text": "יהדות התורה השיגה מגוש השינוי את מה שלא הצליחה להשיג בממשלת נתניהו, וש״ס נהנית מההישגים מבלי לשלם את המחיר הפוליטי. ומי שהזהירו במשך שנים ממדינת הלכה? הם כבר חתומים על ההסכם",
-   "url": "https://www.srugim.co.il/101018348-מדינת-הלכה-העיקר-שהלך-ביבי-הניצחון-הכפול",
-   "time": "Wed, 09 Dec 2026 12:25:02 GMT",
-   "ts": 1796819102.0,
    "src": "srugim"
   }
  ]
