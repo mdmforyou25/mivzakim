@@ -1,14 +1,31 @@
 {
  "items": [
   {
+   "id": "walla-383965661",
+   "title": "האדריכל ששינה את קו הרקיע של ת\"א: אבנר ישר הלך לעולמו בגיל 70",
+   "text": "האדריכל אבנר ישר, מבכירי האדריכלים בישראל ומבעלי ההשפעה הגדולה על קו הרקיע של תל אביב וגוש דן, הלך היום (שבת) לעולמו בגיל 70 לאחר התמודדות עם מחלה קשה. כך הודיעו משפחתו ומשרד ישר אדריכלים, שאותו הוביל מאז 1997. במשך כארבעה עשורים תכנן עם שותפיו וצוותי המשרד כמה מהמגדלים הבולטים בישראל, ובהם מגדל רוטשילד 1, מגדלי גינדי TLV ומגדלי W בפארק צמרת.",
+   "url": "https://www.walla.co.il/news/israel/383965661",
+   "time": "Sat, 12 Dec 2026 14:04:38 GMT",
+   "ts": 1797084278.0,
+   "src": "walla"
+  },
+  {
+   "id": "i24-architect-avner-yashar-dies-at-70",
+   "title": "האדריכל אבנר ישר, מבכירי האדריכלים בישראל, הלך לעולמו בגיל 70",
+   "text": "ישר, הבעלים של משרד ישר אדריכלים, נפטר לאחר התמודדות עם מחלה קשה • רעייתו ספדה לו: \"הייתה בו תשוקה עצומה ליצור, ללמוד, לחלום ולהגשים, והוא ידע להדביק בה את כל מי שהיה לצדו\"",
+   "url": "https://www.i24news.co.il/news/news/local/architect-avner-yashar-dies-at-70",
+   "time": "Sat, 12 Dec 2026 14:02:12 GMT",
+   "ts": 1797084132.0,
+   "src": "i24"
+  },
+  {
    "id": "ynet-b16gy99l7x",
    "title": "פריצת ענק, גם לרשות הגרעין הבריטי: דלף מידע של חצי מיליון נוסעי חברות לואו-קוסט",
    "text": "במתקפות סייבר שדווחו אתמול (שישי) דלף מידע אישי של יותר מ-575 אלף נוסעים משלוש חברות תעופה אירופיות המפעילות טיסות לואו-קוסט: ריינאייר (Ryanair), וויז אייר (Wizz Air) וג'ט2 (Jet2). הפריצה התמקדה בחברה חיצונית בשם APEXX שמספקת שירותי עיבוד תשלומים. בין הפרטים שנחשפו: שמות, פרטי התקשרות ומספרי הזמנות.   חברת הלואו-קוסט וויז אייר הודיעה כי זיהתה גישה בלתי מורשית לחשבונות של לקוחותיה, אך לא מסרה כמה מהם נפגעו.  \"התרחש אירוע אבטחת מידע באתר\", נמסר מהחברה. \"צד שלישי בלתי מורשה השיג גישה למספר כתובות דוא\"ל. פרטי כרטיסי תשלום לא הושפעו. החברה פעלה באופן מיידי לאבטחת המערכת. כל עדכוני המערכת הנדרשים יושמו, והמערכות נמצאות תחת ניטור הדוק\". חברת התעופה ההונגרית ביקשה כאמצעי זהירות כי על הלקוחות שהושפעו לשנות את סיסמת החשבון שלהם ולגלות ערנות להודעות דוא\"ל, שיחות טלפון או הודעות טקסט בלתי צפויות המתיימרות להגיע מגורם רשמי בחברה. \"חשוב להדגיש, חברת התעופה לעולם לא תיצור קשר עם לקוחותיה כדי לבקש את סיסמתם, פרטי תשלום או פרטי בנק\", הבהירו בווייז אייר.  ריינאייר, שמרכזה באירלנד, מסרה כי כ-500 אלף מנוסעיה נפגעו מהפריצה וחברת התעופה הבריטית \"ג'ט2\" עדכנה כי כ-75 אלף לקוחות נפגעו מהפריצה לחברת תשלומים. \"האירוע התרחש במערכות APEXX ולא השפיע על מערכות המחשוב של ריינאייר\", מסרה חברת התעופה. \"אנחנו מודיעים לכל הלקוחות שנפגעו ונוקטים צעדים כדי להגן על ההזמנות מפני התערבות בלתי מורשית\". ב\"ג'ט2\" עדכנו כי פרטי התשלום של 23 לקוחות נחשפו. לא ברור בשלב זה מי עומד מאחורי מתקפת הסייבר. חברת התשלומים APEXX לא התייחסה לפריצת האבטחה.",
    "url": "https://www.ynet.co.il/news/article/b16gy99l7x",
    "time": "Sat, 12 Dec 2026 16:01:36 +0200",
    "ts": 1797084096.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rysdwwcgqg",
@@ -17,8 +34,7 @@
    "url": "https://www.ynet.co.il/news/article/rysdwwcgqg",
    "time": "Sat, 12 Dec 2026 15:53:49 +0200",
    "ts": 1797083629.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965659",
@@ -27,8 +43,7 @@
    "url": "https://www.walla.co.il/news/israel/383965659",
    "time": "Sat, 12 Dec 2026 13:49:55 GMT",
    "ts": 1797083395.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-yokra14975884",
@@ -37,8 +52,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14975884",
    "time": "Sat, 12 Dec 2026 15:46:46 +0200",
    "ts": 1797083206.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397854",
@@ -47,8 +61,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1397854",
    "time": "Sat, 12 Dec 2026 13:44:09 GMT",
    "ts": 1797083049.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bjrhoa5xql",
@@ -57,8 +70,7 @@
    "url": "https://www.ynet.co.il/news/article/bjrhoa5xql",
    "time": "Sat, 12 Dec 2026 15:38:59 +0200",
    "ts": 1797082739.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397852",
@@ -67,8 +79,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397852",
    "time": "Sat, 12 Dec 2026 13:35:39 GMT",
    "ts": 1797082539.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397850",
@@ -77,8 +88,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397850",
    "time": "Sat, 12 Dec 2026 13:31:10 GMT",
    "ts": 1797082270.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bybuotcl7l",
@@ -87,18 +97,16 @@
    "url": "https://www.ynet.co.il/news/article/bybuotcl7l",
    "time": "Sat, 12 Dec 2026 15:19:29 +0200",
    "ts": 1797081569.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-belgrade-explosives-factory-blasts",
    "title": "לפחות 7 הרוגים וכ-1,300 פצועים בפיצוץ בבלגרד; שר ההגנה: \"לא שוללים חבלה\"",
-   "text": "סדרת פיצוצים הרעידה לפנות בוקר מפעל לחומרי נפץ בפרברי בירת סרביה • אספקת הגז באזור נותקה מחשש לזיהום כימי, והתושבים פונו מבתיהם: \"בכביש זה היה נורא, בתים בערו\"",
+   "text": "סדרת פיצוצים הרעידה לפנות בוקר מפעל לחומרי נפץ בפרברי בירת סרביה • אספקת הגז באזור נותקה מחשש לזיהום כימי, והתושבים פונו מבתיהם: \"בכביש זה היה נורא, בתים עלו באש\"",
    "url": "https://www.i24news.co.il/news/international/europe/belgrade-explosives-factory-blasts",
    "time": "Sat, 12 Dec 2026 13:07:12 GMT",
    "ts": 1797080832.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1397848",
@@ -107,8 +115,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397848",
    "time": "Sat, 12 Dec 2026 13:07:10 GMT",
    "ts": 1797080830.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sy0kha9xqe",
@@ -117,8 +124,7 @@
    "url": "https://www.ynet.co.il/news/article/sy0kha9xqe",
    "time": "Sat, 12 Dec 2026 15:02:32 +0200",
    "ts": 1797080552.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965658",
@@ -127,8 +133,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965658",
    "time": "Sat, 12 Dec 2026 13:02:20 GMT",
    "ts": 1797080540.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1397847",
@@ -137,8 +142,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1397847",
    "time": "Sat, 12 Dec 2026 13:01:52 GMT",
    "ts": 1797080512.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-s1o9vp5xme",
@@ -147,8 +151,7 @@
    "url": "https://www.ynet.co.il/news/article/s1o9vp5xme",
    "time": "Sat, 12 Dec 2026 15:00:31 +0200",
    "ts": 1797080431.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sknbo39lml",
@@ -157,8 +160,7 @@
    "url": "https://www.ynet.co.il/news/article/sknbo39lml",
    "time": "Sat, 12 Dec 2026 14:59:49 +0200",
    "ts": 1797080389.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397846",
@@ -167,8 +169,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397846",
    "time": "Sat, 12 Dec 2026 12:57:57 GMT",
    "ts": 1797080277.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383965653",
@@ -177,8 +178,7 @@
    "url": "https://www.walla.co.il/news/israel/383965653",
    "time": "Sat, 12 Dec 2026 12:55:50 GMT",
    "ts": 1797080150.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-napoleon-sword-auction",
@@ -187,8 +187,7 @@
    "url": "https://www.i24news.co.il/news/international/europe/napoleon-sword-auction",
    "time": "Sat, 12 Dec 2026 12:54:00 GMT",
    "ts": 1797080040.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383965583",
@@ -197,8 +196,7 @@
    "url": "https://www.walla.co.il/news/israel/383965583",
    "time": "Sat, 12 Dec 2026 12:53:29 GMT",
    "ts": 1797080009.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-syekyhceqe",
@@ -207,8 +205,7 @@
    "url": "https://www.ynet.co.il/news/article/syekyhceqe",
    "time": "Sat, 12 Dec 2026 14:41:43 +0200",
    "ts": 1797079303.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397844",
@@ -217,8 +214,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1397844",
    "time": "Sat, 12 Dec 2026 12:36:28 GMT",
    "ts": 1797078988.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397843",
@@ -227,8 +223,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397843",
    "time": "Sat, 12 Dec 2026 12:32:46 GMT",
    "ts": 1797078766.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-yokra14986011",
@@ -237,8 +232,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14986011",
    "time": "Sat, 12 Dec 2026 14:27:35 +0200",
    "ts": 1797078455.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14985360",
@@ -247,8 +241,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14985360",
    "time": "Sat, 12 Dec 2026 14:27:23 +0200",
    "ts": 1797078443.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14984752",
@@ -257,8 +250,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14984752",
    "time": "Sat, 12 Dec 2026 14:26:49 +0200",
    "ts": 1797078409.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14986004",
@@ -267,8 +259,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14986004",
    "time": "Sat, 12 Dec 2026 14:26:37 +0200",
    "ts": 1797078397.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14984851",
@@ -277,8 +268,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14984851",
    "time": "Sat, 12 Dec 2026 14:26:22 +0200",
    "ts": 1797078382.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hyzekynl7g",
@@ -287,8 +277,7 @@
    "url": "https://www.ynet.co.il/news/article/hyzekynl7g",
    "time": "Sat, 12 Dec 2026 14:14:19 +0200",
    "ts": 1797077659.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397840",
@@ -297,8 +286,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397840",
    "time": "Sat, 12 Dec 2026 12:09:59 GMT",
    "ts": 1797077399.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rynrlh5xqg",
@@ -307,8 +295,7 @@
    "url": "https://www.ynet.co.il/news/article/rynrlh5xqg",
    "time": "Sat, 12 Dec 2026 14:00:32 +0200",
    "ts": 1797076832.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-amir-basharat-hamas-not-terror-organization",
@@ -317,8 +304,7 @@
    "url": "https://www.i24news.co.il/news/news/politics/amir-basharat-hamas-not-terror-organization",
    "time": "Sat, 12 Dec 2026 11:55:43 GMT",
    "ts": 1797076543.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383965655",
@@ -327,8 +313,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965655",
    "time": "Sat, 12 Dec 2026 11:50:55 GMT",
    "ts": 1797076255.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1397839",
@@ -337,8 +322,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397839",
    "time": "Sat, 12 Dec 2026 11:50:15 GMT",
    "ts": 1797076215.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1thmncx7e",
@@ -347,8 +331,7 @@
    "url": "https://www.ynet.co.il/news/article/b1thmncx7e",
    "time": "Sat, 12 Dec 2026 13:40:48 +0200",
    "ts": 1797075648.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-walt-disney-60-years",
@@ -357,8 +340,7 @@
    "url": "https://www.i24news.co.il/news/weekend-magazine/walt-disney-60-years",
    "time": "Sat, 12 Dec 2026 11:33:52 GMT",
    "ts": 1797075232.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383965654",
@@ -367,8 +349,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965654",
    "time": "Sat, 12 Dec 2026 11:31:31 GMT",
    "ts": 1797075091.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-syeqhs9gqe",
@@ -377,8 +358,7 @@
    "url": "https://www.ynet.co.il/news/article/syeqhs9gqe",
    "time": "Sat, 12 Dec 2026 13:29:32 +0200",
    "ts": 1797074972.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397836",
@@ -387,8 +367,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1397836",
    "time": "Sat, 12 Dec 2026 11:24:48 GMT",
    "ts": 1797074688.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rj8yni9gql",
@@ -397,8 +376,7 @@
    "url": "https://www.ynet.co.il/news/article/rj8yni9gql",
    "time": "Sat, 12 Dec 2026 13:24:02 +0200",
    "ts": 1797074642.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sy7c6cygxl",
@@ -407,8 +385,7 @@
    "url": "https://www.ynet.co.il/news/article/sy7c6cygxl",
    "time": "Sat, 12 Dec 2026 13:03:49 +0200",
    "ts": 1797073429.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-zvi-yehezkeli-arabists-full-episode-2026-12-10",
@@ -417,8 +394,7 @@
    "url": "https://www.i24news.co.il/news/i24news-shows/haaravistim/zvi-yehezkeli-arabists-full-episode-2026-12-10",
    "time": "Sat, 12 Dec 2026 10:59:14 GMT",
    "ts": 1797073154.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-3879247",
@@ -428,8 +404,7 @@
    "time": "Sat, 12 Dec 2026 10:57:00 GMT",
    "ts": 1797073020.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1397775",
@@ -438,8 +413,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1397775",
    "time": "Sat, 12 Dec 2026 10:56:29 GMT",
    "ts": 1797072989.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-live-news-2026-12-12",
@@ -448,8 +422,7 @@
    "url": "https://www.i24news.co.il/news/real-time-news/live-news-2026-12-12",
    "time": "Sat, 12 Dec 2026 10:49:45 GMT",
    "ts": 1797072585.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-3878977",
@@ -459,8 +432,7 @@
    "time": "Sat, 12 Dec 2026 10:48:00 GMT",
    "ts": 1797072480.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1397831",
@@ -469,8 +441,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397831",
    "time": "Sat, 12 Dec 2026 10:45:57 GMT",
    "ts": 1797072357.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-putin-ceasefire-holidays-ukraine",
@@ -479,8 +450,7 @@
    "url": "https://www.i24news.co.il/news/international/europe/putin-ceasefire-holidays-ukraine",
    "time": "Sat, 12 Dec 2026 10:41:39 GMT",
    "ts": 1797072099.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1397830",
@@ -489,8 +459,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397830",
    "time": "Sat, 12 Dec 2026 10:38:28 GMT",
    "ts": 1797071908.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397829",
@@ -499,8 +468,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397829",
    "time": "Sat, 12 Dec 2026 10:36:41 GMT",
    "ts": 1797071801.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rkl6zi5lql",
@@ -509,8 +477,7 @@
    "url": "https://www.ynet.co.il/news/article/rkl6zi5lql",
    "time": "Sat, 12 Dec 2026 12:30:25 +0200",
    "ts": 1797071425.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjpnwj9eme",
@@ -519,8 +486,7 @@
    "url": "https://www.ynet.co.il/news/article/bjpnwj9eme",
    "time": "Sat, 12 Dec 2026 12:28:04 +0200",
    "ts": 1797071284.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-death-penalty-coffee",
@@ -529,8 +495,7 @@
    "url": "https://www.i24news.co.il/news/weekend-magazine/death-penalty-coffee",
    "time": "Sat, 12 Dec 2026 10:24:15 GMT",
    "ts": 1797071055.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383965652",
@@ -539,8 +504,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965652",
    "time": "Sat, 12 Dec 2026 10:21:01 GMT",
    "ts": 1797070861.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hk5vao5xxe",
@@ -549,8 +513,7 @@
    "url": "https://www.ynet.co.il/news/article/hk5vao5xxe",
    "time": "Sat, 12 Dec 2026 12:13:04 +0200",
    "ts": 1797070384.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397827",
@@ -559,8 +522,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397827",
    "time": "Sat, 12 Dec 2026 10:10:02 GMT",
    "ts": 1797070202.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rykpi9qxqx",
@@ -569,8 +531,7 @@
    "url": "https://www.ynet.co.il/news/article/rykpi9qxqx",
    "time": "Sat, 12 Dec 2026 12:01:31 +0200",
    "ts": 1797069691.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1397821",
@@ -579,8 +540,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397821",
    "time": "Sat, 12 Dec 2026 09:58:22 GMT",
    "ts": 1797069502.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397779",
@@ -589,8 +549,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1397779",
    "time": "Sat, 12 Dec 2026 09:56:48 GMT",
    "ts": 1797069408.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397819",
@@ -599,8 +558,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1397819",
    "time": "Sat, 12 Dec 2026 09:48:02 GMT",
    "ts": 1797068882.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1397818",
@@ -13671,24 +13629,6 @@
    "url": "https://www.srugim.co.il/101018370-פרופ-משה-כהן-אליה-בדבר-אחד-אפשר-לסמוך-על",
    "time": "Wed, 09 Dec 2026 14:21:21 GMT",
    "ts": 1796826081.0,
-   "src": "srugim"
-  },
-  {
-   "id": "maariv-article-1397007",
-   "title": "תפקידי \"הדמוקרטים\" בממשלה: יאיר גולן יהיה סגן ראש הממשלה, יאיא פינק יהיה יו\"ר ועדת החוקה",
-   "text": "ממפלגת הדמוקרטים הוצגה רשימת התפקידים שקיבלו חברי המפלגה בממשלה שתוקם. אלו הם עיקרי התפקידים:  יאיר גולן &ndash; השר לביטחון הפנים וסגן ראש הממשלה יאיא פינק - יו\"ר ועדת החוקה, חוק ומשפט גלעד קריב &ndash; שר התרבות והספורט נעמה לזימי &ndash; שרת העבודה והרווחה אפרת רייטן &ndash; שרת התקשורת, נציגת הממשלה בוועדה לבחירת שופטים ואחריות על מערך הדיגיטל הלאומי",
-   "url": "https://www.maariv.co.il/breaking-news/article-1397007",
-   "time": "Wed, 09 Dec 2026 14:21:18 GMT",
-   "ts": 1796826078.0,
-   "src": "maariv"
-  },
-  {
-   "id": "srugim-101018372-לא-מחכה-איראן-משגרת-אזהרה-דחופה-לאיזנקוט",
-   "title": "לא מחכה: איראן משגרת אזהרה דחופה לאיזנקוט",
-   "text": "איראן לא מחכה להשבעת הממשלה הרשמית ומשגרת אזהרה חריפה לאיזנקוט, 'ללמוד מלקחי העבר', לפני שהוא בכלל נכנס לתפקיד",
-   "url": "https://www.srugim.co.il/101018372-לא-מחכה-איראן-משגרת-אזהרה-דחופה-לאיזנקוט",
-   "time": "Wed, 09 Dec 2026 14:21:00 GMT",
-   "ts": 1796826060.0,
    "src": "srugim"
   }
  ]
