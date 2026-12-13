@@ -1,26 +1,14 @@
 {
  "items": [
   {
-   "id": "walla-3879093",
-   "title": "הצצתם למייל של בן הזוג לפני הגירושין? זו עלולה להיות עבירה פלילית",
-   "text": "רבים מגיעים להליך גירושין בלי להכיר את התמונה הכלכלית המלאה, ואחרים מסבכים את עצמם בחיטוט במייל, בהודעות או באפליקציות מעקב. אילו מסמכים כלכליים כדאי לאסוף בשקט, למה הצצה למייל ולהודעות של בן הזוג עלולה להפוך לעבירה פלילית ואיך היערכות מוקדמת חוסכת כסף",
-   "url": "https://finance.walla.co.il/item/3879093",
-   "time": "Sun, 13 Dec 2026 10:20:00 GMT",
-   "ts": 1797157014.1449113,
-   "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
-  },
-  {
    "id": "walla-3879323",
    "title": "מיליוני סיגריות נזרקו לים: כתב אישום נגד רב החובל",
    "text": "טוראל אסלנאלי, אזרח אזרבייג'ן, מואשם בהברחת 8.9 מיליון סיגריות ממצרים בניסיון להתחמק מתשלום מסים בהיקף של כ-11 מיליון שקל. מכתב האישום עולה כי הסיגריות שנפלטו לחופי עכו ונהריה הושלכו מסירת המבריחים במהלך מרדף משטרתי. בתאו של הקפטן התגלו שטרי מטען קרועים",
    "url": "https://finance.walla.co.il/item/3879323",
    "time": "Sun, 13 Dec 2026 11:18:00 GMT",
-   "ts": 1797157014.1448812,
+   "ts": 1797157340.0791712,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-3879337",
@@ -28,10 +16,28 @@
    "text": "תעריפי המים והביוב יעלו בכ-5.8% מינואר 2027: תעריף לכמות המוכרת יעלה ל-9 שקלים למ\"ק והתעריף הרגיל ל-16.52 שקל למ\"ק החל מינואר 2027, בעקבות החלטת מועצת רשות המים. העלייה המאושרת עומדת על כ-5.8% בממוצע לעומת תכנון ראשוני של 2.3% בלבד",
    "url": "https://finance.walla.co.il/item/3879337",
    "time": "Sun, 13 Dec 2026 12:15:00 GMT",
-   "ts": 1797157014.1448429,
+   "ts": 1797157340.0791254,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
+  },
+  {
+   "id": "maariv-article-1398126",
+   "title": "איגוד ערים מפרץ חיפה קורא לציבור לתמוך בטיוטת התקנות החדשה לעדכון תקני איכות האוויר בישראל",
+   "text": "איגוד ערים מפרץ חיפה קורא לציבור לתמוך בטיוטת התקנות החדשה לעדכון תקני איכות האוויר בישראל. במוקד הטיוטה: ביטול ההיתר לשבע חריגות בשנה מערך הסביבה היממתי של בנזן, המוכר כמסרטן ודאי בבני אדם. מדובר בדרישה שאיגוד ערים מפרץ חיפה להגנת הסביבה וארגוני הסביבה והבריאות העלו במשך שנים.",
+   "url": "https://www.maariv.co.il/breaking-news/article-1398126",
+   "time": "Sun, 13 Dec 2026 10:20:33 GMT",
+   "ts": 1797157233.0,
+   "src": "maariv"
+  },
+  {
+   "id": "walla-3879093",
+   "title": "הצצתם למייל של בן הזוג לפני הגירושין? זו עלולה להיות עבירה פלילית",
+   "text": "רבים מגיעים להליך גירושין בלי להכיר את התמונה הכלכלית המלאה, ואחרים מסבכים את עצמם בחיטוט במייל, בהודעות או באפליקציות מעקב. אילו מסמכים כלכליים כדאי לאסוף בשקט, למה הצצה למייל ולהודעות של בן הזוג עלולה להפוך לעבירה פלילית ואיך היערכות מוקדמת חוסכת כסף",
+   "url": "https://finance.walla.co.il/item/3879093",
+   "time": "Sun, 13 Dec 2026 10:20:00 GMT",
+   "ts": 1797157200.0,
+   "src": "walla",
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1398121",
@@ -40,8 +46,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1398121",
    "time": "Sun, 13 Dec 2026 10:14:52 GMT",
    "ts": 1797156892.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398122",
@@ -50,8 +55,16 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398122",
    "time": "Sun, 13 Dec 2026 10:14:02 GMT",
    "ts": 1797156842.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
+  },
+  {
+   "id": "walla-383965743",
+   "title": "סוכל ניסיון גניבת רכב בגני תקווה: שוהה בלתי חוקי מחברון נעצר והוגש נגדו כתב אישום",
+   "text": "שוטרי תחנת מסובים עצרו שוהה בלתי חוקי בשנות ה-30 לחייו מחברון, בעת שניסה לגנוב רכב ברחוב דרך התקווה בגני תקווה. ברכב נתפסו כלי פריצה ואמצעים להנעת כלי רכב. בתום החקירה הוגש נגדו כתב אישום בגין ניסיון גניבה, החזקת כלי פריצה, חבלה ברכב ושהייה בלתי חוקית בישראל.",
+   "url": "https://www.walla.co.il/news/breaking-news/383965743",
+   "time": "Sun, 13 Dec 2026 10:12:41 GMT",
+   "ts": 1797156761.0,
+   "src": "walla"
   },
   {
    "id": "srugim-101018663-מזל-טוב-זוג-העיתונאים-הפכו-להורים-בפעם",
@@ -60,8 +73,7 @@
    "url": "https://www.srugim.co.il/101018663-מזל-טוב-זוג-העיתונאים-הפכו-להורים-בפעם",
    "time": "Sun, 13 Dec 2026 10:10:27 GMT",
    "ts": 1797156627.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-skti5knxml",
@@ -71,8 +83,7 @@
    "time": "Sun, 13 Dec 2026 12:09:08 +0200",
    "ts": 1797156548.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "walla-3879315",
@@ -82,8 +93,7 @@
    "time": "Sun, 13 Dec 2026 10:07:00 GMT",
    "ts": 1797156420.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-r1ir9eslqg",
@@ -93,8 +103,7 @@
    "time": "Sun, 13 Dec 2026 12:05:40 +0200",
    "ts": 1797156340.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-by12yj2eml",
@@ -103,8 +112,7 @@
    "url": "https://www.ynet.co.il/news/article/by12yj2eml",
    "time": "Sun, 13 Dec 2026 12:05:04 +0200",
    "ts": 1797156304.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965740",
@@ -113,8 +121,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965740",
    "time": "Sun, 13 Dec 2026 10:03:27 GMT",
    "ts": 1797156207.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1398118",
@@ -123,8 +130,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398118",
    "time": "Sun, 13 Dec 2026 10:03:19 GMT",
    "ts": 1797156199.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sjr8qk2x7e",
@@ -133,8 +139,7 @@
    "url": "https://www.ynet.co.il/news/article/sjr8qk2x7e",
    "time": "Sun, 13 Dec 2026 12:00:54 +0200",
    "ts": 1797156054.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1398107",
@@ -143,8 +148,7 @@
    "url": "https://www.maariv.co.il/news/health/article-1398107",
    "time": "Sun, 13 Dec 2026 10:00:40 GMT",
    "ts": 1797156040.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-s14g9y3xxl",
@@ -153,8 +157,7 @@
    "url": "https://www.ynet.co.il/news/article/s14g9y3xxl",
    "time": "Sun, 13 Dec 2026 11:56:34 +0200",
    "ts": 1797155794.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bj11oq1ngmx",
@@ -163,8 +166,7 @@
    "url": "https://www.ynet.co.il/news/article/bj11oq1ngmx",
    "time": "Sun, 13 Dec 2026 11:56:19 +0200",
    "ts": 1797155779.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965718",
@@ -174,8 +176,7 @@
    "time": "Sun, 13 Dec 2026 09:55:06 GMT",
    "ts": 1797155706.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "srugim-101018662-כבר-מחר-איזנקוט-עדכן-את-יצחק-עמית",
@@ -184,8 +185,7 @@
    "url": "https://www.srugim.co.il/101018662-כבר-מחר-איזנקוט-עדכן-את-יצחק-עמית",
    "time": "Sun, 13 Dec 2026 09:54:52 GMT",
    "ts": 1797155692.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-eisenkot-state-commission-inquiry-oct7",
@@ -194,8 +194,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/eisenkot-state-commission-inquiry-oct7",
    "time": "Sun, 13 Dec 2026 09:53:45 GMT",
    "ts": 1797155625.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1398115",
@@ -204,8 +203,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1398115",
    "time": "Sun, 13 Dec 2026 09:53:41 GMT",
    "ts": 1797155621.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398112",
@@ -214,8 +212,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1398112",
    "time": "Sun, 13 Dec 2026 09:53:07 GMT",
    "ts": 1797155587.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383965738",
@@ -224,8 +221,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965738",
    "time": "Sun, 13 Dec 2026 09:52:42 GMT",
    "ts": 1797155562.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101018661-שרת-התקשורת-הנכנסת-גוף-תקשורת-שיפר-את",
@@ -234,8 +230,7 @@
    "url": "https://www.srugim.co.il/101018661-שרת-התקשורת-הנכנסת-גוף-תקשורת-שיפר-את",
    "time": "Sun, 13 Dec 2026 09:52:06 GMT",
    "ts": 1797155526.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383965737",
@@ -244,8 +239,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965737",
    "time": "Sun, 13 Dec 2026 09:51:16 GMT",
    "ts": 1797155476.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-BkPD512l7l",
@@ -254,8 +248,7 @@
    "url": "https://www.ynet.co.il/news/article/BkPD512l7l",
    "time": "Sun, 13 Dec 2026 11:50:22 +0200",
    "ts": 1797155422.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1398114",
@@ -264,8 +257,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398114",
    "time": "Sun, 13 Dec 2026 09:49:49 GMT",
    "ts": 1797155389.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-aston-martin-staff-quit-ondas-drone-partnership",
@@ -274,8 +266,7 @@
    "url": "https://www.i24news.tv/he/news/international/europe/aston-martin-staff-quit-ondas-drone-partnership",
    "time": "Sun, 13 Dec 2026 09:48:34 GMT",
    "ts": 1797155314.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-skf1100jhl7g",
@@ -284,8 +275,7 @@
    "url": "https://www.ynet.co.il/news/article/skf1100jhl7g",
    "time": "Sun, 13 Dec 2026 11:47:11 +0200",
    "ts": 1797155231.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hjmlsjhemg",
@@ -294,8 +284,7 @@
    "url": "https://www.ynet.co.il/news/article/hjmlsjhemg",
    "time": "Sun, 13 Dec 2026 11:42:44 +0200",
    "ts": 1797154964.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hjg9b12g7g",
@@ -304,8 +293,7 @@
    "url": "https://www.ynet.co.il/news/article/hjg9b12g7g",
    "time": "Sun, 13 Dec 2026 11:38:59 +0200",
    "ts": 1797154739.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-s1fpiy3lqx",
@@ -314,8 +302,7 @@
    "url": "https://www.ynet.co.il/news/article/s1fpiy3lqx",
    "time": "Sun, 13 Dec 2026 11:38:48 +0200",
    "ts": 1797154728.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1398109",
@@ -324,8 +311,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398109",
    "time": "Sun, 13 Dec 2026 09:37:12 GMT",
    "ts": 1797154632.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018659-חוזרים-לשגרה-סלט-קינואה-עם-בטטה-צלויה",
@@ -334,8 +320,7 @@
    "url": "https://www.srugim.co.il/101018659-חוזרים-לשגרה-סלט-קינואה-עם-בטטה-צלויה",
    "time": "Sun, 13 Dec 2026 09:35:03 GMT",
    "ts": 1797154503.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-syb5n13eqg",
@@ -345,8 +330,7 @@
    "time": "Sun, 13 Dec 2026 11:34:22 +0200",
    "ts": 1797154462.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "maariv-article-1398065",
@@ -355,8 +339,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1398065",
    "time": "Sun, 13 Dec 2026 09:30:40 GMT",
    "ts": 1797154240.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-syria-weapons-smuggling-indictment",
@@ -365,8 +348,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/syria-weapons-smuggling-indictment",
    "time": "Sun, 13 Dec 2026 09:30:00 GMT",
    "ts": 1797154200.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-sjmheriexl",
@@ -375,8 +357,7 @@
    "url": "https://www.ynet.co.il/news/article/sjmheriexl",
    "time": "Sun, 13 Dec 2026 11:30:00 +0200",
    "ts": 1797154200.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018650-פרשה-ביטחונית-חמורה-בגבול-סוריה-חיילים",
@@ -385,8 +366,7 @@
    "url": "https://www.srugim.co.il/101018650-פרשה-ביטחונית-חמורה-בגבול-סוריה-חיילים",
    "time": "Sun, 13 Dec 2026 09:29:00 GMT",
    "ts": 1797154140.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bypqvjnxxx",
@@ -395,8 +375,7 @@
    "url": "https://www.ynet.co.il/news/article/bypqvjnxxx",
    "time": "Sun, 13 Dec 2026 11:28:33 +0200",
    "ts": 1797154113.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-b1n6sciemx",
@@ -405,8 +384,7 @@
    "url": "https://www.ynet.co.il/news/article/b1n6sciemx",
    "time": "Sun, 13 Dec 2026 11:28:19 +0200",
    "ts": 1797154099.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1398104",
@@ -415,8 +393,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398104",
    "time": "Sun, 13 Dec 2026 09:28:19 GMT",
    "ts": 1797154099.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018658-השירות-המטאורולוגי-עדכון-קריטי-לשעות",
@@ -425,8 +402,7 @@
    "url": "https://www.srugim.co.il/101018658-השירות-המטאורולוגי-עדכון-קריטי-לשעות",
    "time": "Sun, 13 Dec 2026 09:26:10 GMT",
    "ts": 1797153970.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hykrg12e7e",
@@ -436,8 +412,7 @@
    "time": "Sun, 13 Dec 2026 11:25:22 +0200",
    "ts": 1797153922.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "maariv-article-1398103",
@@ -446,8 +421,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1398103",
    "time": "Sun, 13 Dec 2026 09:22:49 GMT",
    "ts": 1797153769.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398101",
@@ -456,8 +430,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1398101",
    "time": "Sun, 13 Dec 2026 09:22:29 GMT",
    "ts": 1797153749.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-i24news-poll-eisenkot-government-satisfaction",
@@ -466,8 +439,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/i24news-poll-eisenkot-government-satisfaction",
    "time": "Sun, 13 Dec 2026 09:21:46 GMT",
    "ts": 1797153706.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101018657-מתקפה-במגזר-על-העלון-עולם-קטן-הנדסת",
@@ -476,8 +448,7 @@
    "url": "https://www.srugim.co.il/101018657-מתקפה-במגזר-על-העלון-עולם-קטן-הנדסת",
    "time": "Sun, 13 Dec 2026 09:19:12 GMT",
    "ts": 1797153552.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1398097",
@@ -486,8 +457,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1398097",
    "time": "Sun, 13 Dec 2026 09:17:29 GMT",
    "ts": 1797153449.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bjgubyngmg",
@@ -496,8 +466,7 @@
    "url": "https://www.ynet.co.il/news/article/bjgubyngmg",
    "time": "Sun, 13 Dec 2026 11:17:15 +0200",
    "ts": 1797153435.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-smart-glasses-privacy-warning",
@@ -506,8 +475,7 @@
    "url": "https://www.i24news.tv/he/news/science-and-technology/smart-glasses-privacy-warning",
    "time": "Sun, 13 Dec 2026 09:15:03 GMT",
    "ts": 1797153303.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101018655-שרה-ראשונה-ממפלגתו-של-איזנקוט-התפטרה",
@@ -516,8 +484,7 @@
    "url": "https://www.srugim.co.il/101018655-שרה-ראשונה-ממפלגתו-של-איזנקוט-התפטרה",
    "time": "Sun, 13 Dec 2026 09:14:56 GMT",
    "ts": 1797153296.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101018656-אייל-ברקוביץ-מודה-בכאב-אני-עצוב-שזה-קרה",
@@ -526,8 +493,7 @@
    "url": "https://www.srugim.co.il/101018656-אייל-ברקוביץ-מודה-בכאב-אני-עצוב-שזה-קרה",
    "time": "Sun, 13 Dec 2026 09:13:39 GMT",
    "ts": 1797153219.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-histadrut-launches-general-strike-state-service",
@@ -536,8 +502,7 @@
    "url": "https://www.i24news.tv/he/news/economic/histadrut-launches-general-strike-state-service",
    "time": "Sun, 13 Dec 2026 09:11:57 GMT",
    "ts": 1797153117.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-rjmkgjneqe",
@@ -546,8 +511,7 @@
    "url": "https://www.ynet.co.il/news/article/rjmkgjneqe",
    "time": "Sun, 13 Dec 2026 11:11:19 +0200",
    "ts": 1797153079.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965729",
@@ -556,8 +520,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965729",
    "time": "Sun, 13 Dec 2026 09:10:36 GMT",
    "ts": 1797153036.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1398096",
@@ -566,8 +529,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398096",
    "time": "Sun, 13 Dec 2026 09:10:10 GMT",
    "ts": 1797153010.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hj3mdaogql",
@@ -576,8 +538,7 @@
    "url": "https://www.ynet.co.il/news/article/hj3mdaogql",
    "time": "Sun, 13 Dec 2026 11:05:11 +0200",
    "ts": 1797152711.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h1lzy13xql",
@@ -586,8 +547,7 @@
    "url": "https://www.ynet.co.il/news/article/h1lzy13xql",
    "time": "Sun, 13 Dec 2026 11:04:16 +0200",
    "ts": 1797152656.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rjv45asgql",
@@ -596,8 +556,7 @@
    "url": "https://www.ynet.co.il/news/article/rjv45asgql",
    "time": "Sun, 13 Dec 2026 10:59:18 +0200",
    "ts": 1797152358.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkhqncigxx",
@@ -606,8 +565,7 @@
    "url": "https://www.ynet.co.il/news/article/rkhqncigxx",
    "time": "Sun, 13 Dec 2026 10:52:05 +0200",
    "ts": 1797151925.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965725",
@@ -13665,25 +13623,6 @@
    "time": "Thu, 10 Dec 2026 09:02:34 GMT",
    "ts": 1796893354.0,
    "src": "walla"
-  },
-  {
-   "id": "walla-383965433",
-   "title": "\"אני לא מסגיר אותך\": השיחות שנחשפו בין ChatGPT לרוצחת",
-   "text": "שמונה חודשים לפני שג'סי ואן רוטסלאר, בת 18, רצחה שמונה בני אדם בעיירה טאמבלר רידג' שבקנדה , גם במשרדי OpenAI, החברה שמפתחת את ChatGPT, זיהו סימני אזהרה. עובדים שנחשפו לשיחות שניהלה עם הצ'אט המליצו להעביר את המידע למשטרה, אך בכירי החברה החליטו שלא לעשות זאת.",
-   "url": "https://www.walla.co.il/tech/tech-news/383965433",
-   "time": "Thu, 10 Dec 2026 09:02:07 GMT",
-   "ts": 1796893327.0,
-   "src": "walla",
-   "cat": "תרבות"
-  },
-  {
-   "id": "i24-ben-gvir-police-announcement-before-leaving-office",
-   "title": "שעות לפני סיום תפקידו: הבשורה של בן גביר לשוטרים - והמתנה שהשאיר ליאיר גולן על השולחן במשרד",
-   "text": "השר הודיע על העלאת משכורות לשוטרים ונתן מענקים שנתיים • קיבל מעובדיו מתנה בדמות אקדח • על מחליפו בתפקיד, יאיר גולן: \"אם הוא יעז להחזיר אתכם אחורה הוא ימצא אותי ואת חבריי נחושים מתמיד\"",
-   "url": "https://www.i24news.co.il/news/news/politics/ben-gvir-police-announcement-before-leaving-office",
-   "time": "Thu, 10 Dec 2026 08:58:24 GMT",
-   "ts": 1796893104.0,
-   "src": "i24"
   }
  ]
 }
