@@ -1,14 +1,22 @@
 {
  "items": [
   {
+   "id": "ynet-bj3k9vnx7x",
+   "title": "התפתחות בחקירת ערן חייא: המשטרה תייחס לו גם את ניסיון הרצח של בן כהן",
+   "text": "בעקבות התפתחות בחקירה של ראש ארגון הפשע ערן חייא, שהוסגר בחודש שעבר מארה\"ב לישראל, המשטרה תייחס לו גם  את ניסיון הרצח של העבריין בן כהן, לצד החשד לניסיון חיסולו של יריבו, ראש ארגון הפשע אלי מוסלי. כמו כן, בית משפט השלום בתל אביב האריך פעם נוספת את מעצרו של חייא, בארבעה ימים.",
+   "url": "https://www.ynet.co.il/news/article/bj3k9vnx7x",
+   "time": "Sun, 13 Dec 2026 17:36:51 +0200",
+   "ts": 1797176211.0,
+   "src": "ynet"
+  },
+  {
    "id": "maariv-article-1398256",
    "title": "בדרך לרכבת אווירית | סופית: שרת החוץ של האיחוד האירופאי תנחת בישראל ביום שלישי כאורחת של לפיד",
    "text": "בדרך לרכבת אווירית | סופית: שרת החוץ של האיחוד האירופאי תנחת בישראל ביום שלישי כאורחת של לפיד.",
    "url": "https://www.maariv.co.il/breaking-news/article-1398256",
    "time": "Sun, 13 Dec 2026 15:32:09 GMT",
    "ts": 1797175929.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383965794",
@@ -17,8 +25,16 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965794",
    "time": "Sun, 13 Dec 2026 15:31:24 GMT",
    "ts": 1797175884.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
+  },
+  {
+   "id": "ynet-syduvvhxml",
+   "title": "סופית: שרת החוץ של האיחוד האירופי תבקר בישראל",
+   "text": "שרת החוץ של האיחוד האירופי קאיה קאלאס תנחת בשלישי בישראל, כאורחת של שר החוץ יאיר לפיד, ואחרי שהוחרמה על ידי שר החוץ הקודם גדעון סער. במשרד החוץ צופים רכבת אווירית בשבועות הקרובים.",
+   "url": "https://www.ynet.co.il/news/article/syduvvhxml",
+   "time": "Sun, 13 Dec 2026 17:29:32 +0200",
+   "ts": 1797175772.0,
+   "src": "ynet"
   },
   {
    "id": "ynet-sydz0q2xmg",
@@ -27,8 +43,7 @@
    "url": "https://www.ynet.co.il/news/article/sydz0q2xmg",
    "time": "Sun, 13 Dec 2026 17:26:12 +0200",
    "ts": 1797175572.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1398251",
@@ -37,8 +52,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398251",
    "time": "Sun, 13 Dec 2026 15:23:32 GMT",
    "ts": 1797175412.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-3879342",
@@ -48,8 +62,7 @@
    "time": "Sun, 13 Dec 2026 15:21:00 GMT",
    "ts": 1797175260.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1398250",
@@ -58,8 +71,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398250",
    "time": "Sun, 13 Dec 2026 15:20:36 GMT",
    "ts": 1797175236.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018713-ביטוח-לאומי-בבשורה-משמחת-מענק-של-מאות",
@@ -68,8 +80,7 @@
    "url": "https://www.srugim.co.il/101018713-ביטוח-לאומי-בבשורה-משמחת-מענק-של-מאות",
    "time": "Sun, 13 Dec 2026 15:16:54 GMT",
    "ts": 1797175014.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-by4mu113lqx",
@@ -78,8 +89,7 @@
    "url": "https://www.ynet.co.il/news/article/by4mu113lqx",
    "time": "Sun, 13 Dec 2026 17:16:08 +0200",
    "ts": 1797174968.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rj15ge3xql",
@@ -89,8 +99,7 @@
    "time": "Sun, 13 Dec 2026 17:15:43 +0200",
    "ts": 1797174943.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101018714-בדרך-החוצה-ברקת-קיים-פגישה-מחויכת-עם",
@@ -99,8 +108,7 @@
    "url": "https://www.srugim.co.il/101018714-בדרך-החוצה-ברקת-קיים-פגישה-מחויכת-עם",
    "time": "Sun, 13 Dec 2026 15:15:38 GMT",
    "ts": 1797174938.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383965793",
@@ -109,8 +117,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965793",
    "time": "Sun, 13 Dec 2026 15:15:32 GMT",
    "ts": 1797174932.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bjwxlvnlqx",
@@ -119,8 +126,7 @@
    "url": "https://www.ynet.co.il/news/article/bjwxlvnlqx",
    "time": "Sun, 13 Dec 2026 17:14:40 +0200",
    "ts": 1797174880.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965792",
@@ -129,8 +135,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965792",
    "time": "Sun, 13 Dec 2026 15:10:47 GMT",
    "ts": 1797174647.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-sy111enhgxe",
@@ -139,8 +144,7 @@
    "url": "https://www.ynet.co.il/news/article/sy111enhgxe",
    "time": "Sun, 13 Dec 2026 17:10:46 +0200",
    "ts": 1797174646.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1398248",
@@ -149,8 +153,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1398248",
    "time": "Sun, 13 Dec 2026 15:10:29 GMT",
    "ts": 1797174629.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018711-המשטרה-בבקשה-לציבור-זה-הסימן-שיעזור",
@@ -159,8 +162,7 @@
    "url": "https://www.srugim.co.il/101018711-המשטרה-בבקשה-לציבור-זה-הסימן-שיעזור",
    "time": "Sun, 13 Dec 2026 15:07:12 GMT",
    "ts": 1797174432.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1398247",
@@ -169,8 +171,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1398247",
    "time": "Sun, 13 Dec 2026 15:05:31 GMT",
    "ts": 1797174331.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bybim73lml",
@@ -179,8 +180,7 @@
    "url": "https://www.ynet.co.il/news/article/bybim73lml",
    "time": "Sun, 13 Dec 2026 17:04:53 +0200",
    "ts": 1797174293.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018712-שבוע-ראשון-לכהונת-ליברמן-3-בתים-נהרסו",
@@ -189,8 +189,7 @@
    "url": "https://www.srugim.co.il/101018712-שבוע-ראשון-לכהונת-ליברמן-3-בתים-נהרסו",
    "time": "Sun, 13 Dec 2026 15:03:25 GMT",
    "ts": 1797174205.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-b1ipgn3gxx",
@@ -199,8 +198,7 @@
    "url": "https://www.ynet.co.il/news/article/b1ipgn3gxx",
    "time": "Sun, 13 Dec 2026 17:02:08 +0200",
    "ts": 1797174128.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-lazio-roma-derby-antisemitic-chants-mussolini",
@@ -209,8 +207,7 @@
    "url": "https://www.i24news.tv/he/news/sport/lazio-roma-derby-antisemitic-chants-mussolini",
    "time": "Sun, 13 Dec 2026 15:01:31 GMT",
    "ts": 1797174091.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101018710-מינוי-ראשון-בתפקיד-זו-היועצת-החדשה-של",
@@ -219,8 +216,7 @@
    "url": "https://www.srugim.co.il/101018710-מינוי-ראשון-בתפקיד-זו-היועצת-החדשה-של",
    "time": "Sun, 13 Dec 2026 15:01:30 GMT",
    "ts": 1797174090.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-niv-gilboa-reviews-simo-skewer-restaurant",
@@ -229,8 +225,7 @@
    "url": "https://www.i24news.tv/he/news/food/niv-gilboa-reviews-simo-skewer-restaurant",
    "time": "Sun, 13 Dec 2026 15:00:00 GMT",
    "ts": 1797174000.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-3879365",
@@ -240,8 +235,7 @@
    "time": "Sun, 13 Dec 2026 14:58:00 GMT",
    "ts": 1797173880.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101018709-הדרמה-בליכוד-הוא-איבד-את-הבייס-של-המפלגה",
@@ -250,8 +244,7 @@
    "url": "https://www.srugim.co.il/101018709-הדרמה-בליכוד-הוא-איבד-את-הבייס-של-המפלגה",
    "time": "Sun, 13 Dec 2026 14:56:41 GMT",
    "ts": 1797173801.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-skemf72gqe",
@@ -260,8 +253,7 @@
    "url": "https://www.ynet.co.il/news/article/skemf72gqe",
    "time": "Sun, 13 Dec 2026 16:56:34 +0200",
    "ts": 1797173794.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-skqaev2xxx",
@@ -270,8 +262,7 @@
    "url": "https://www.ynet.co.il/news/article/skqaev2xxx",
    "time": "Sun, 13 Dec 2026 16:56:18 +0200",
    "ts": 1797173778.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965789",
@@ -281,8 +272,7 @@
    "time": "Sun, 13 Dec 2026 14:55:31 GMT",
    "ts": 1797173731.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "walla-383965788",
@@ -291,8 +281,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965788",
    "time": "Sun, 13 Dec 2026 14:54:06 GMT",
    "ts": 1797173646.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1398242",
@@ -301,8 +290,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398242",
    "time": "Sun, 13 Dec 2026 14:53:37 GMT",
    "ts": 1797173617.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398241",
@@ -311,8 +299,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1398241",
    "time": "Sun, 13 Dec 2026 14:52:01 GMT",
    "ts": 1797173521.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-r1rc8q3gme",
@@ -321,8 +308,7 @@
    "url": "https://www.ynet.co.il/news/article/r1rc8q3gme",
    "time": "Sun, 13 Dec 2026 16:50:12 +0200",
    "ts": 1797173412.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hy1ntx2l7g",
@@ -331,8 +317,7 @@
    "url": "https://www.ynet.co.il/news/article/hy1ntx2l7g",
    "time": "Sun, 13 Dec 2026 16:50:09 +0200",
    "ts": 1797173409.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965787",
@@ -341,8 +326,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965787",
    "time": "Sun, 13 Dec 2026 14:48:19 GMT",
    "ts": 1797173299.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101018708-החכית-ממפלגתו-של-איזנקוט-בווידוי-אישי",
@@ -351,8 +335,7 @@
    "url": "https://www.srugim.co.il/101018708-החכית-ממפלגתו-של-איזנקוט-בווידוי-אישי",
    "time": "Sun, 13 Dec 2026 14:46:31 GMT",
    "ts": 1797173191.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101018706-בכירת-האיחוד-האירופי-שוחחה-עם-איזנקוט",
@@ -361,8 +344,7 @@
    "url": "https://www.srugim.co.il/101018706-בכירת-האיחוד-האירופי-שוחחה-עם-איזנקוט",
    "time": "Sun, 13 Dec 2026 14:45:33 GMT",
    "ts": 1797173133.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-almog-cohen-i24news-police-kaplanists",
@@ -371,8 +353,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/almog-cohen-i24news-police-kaplanists",
    "time": "Sun, 13 Dec 2026 14:44:12 GMT",
    "ts": 1797173052.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-eisenkot-markizano-military-secretary",
@@ -381,8 +362,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/eisenkot-markizano-military-secretary",
    "time": "Sun, 13 Dec 2026 14:42:53 GMT",
    "ts": 1797172973.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1398238",
@@ -391,8 +371,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398238",
    "time": "Sun, 13 Dec 2026 14:42:39 GMT",
    "ts": 1797172959.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383965786",
@@ -401,8 +380,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965786",
    "time": "Sun, 13 Dec 2026 14:38:57 GMT",
    "ts": 1797172737.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101018707-שונאי-ישראל-חוגגים-אירלנד-מברכת-על-החלטת",
@@ -411,8 +389,7 @@
    "url": "https://www.srugim.co.il/101018707-שונאי-ישראל-חוגגים-אירלנד-מברכת-על-החלטת",
    "time": "Sun, 13 Dec 2026 14:38:05 GMT",
    "ts": 1797172685.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-sygtnmhgqg",
@@ -421,8 +398,7 @@
    "url": "https://www.ynet.co.il/news/article/sygtnmhgqg",
    "time": "Sun, 13 Dec 2026 16:37:07 +0200",
    "ts": 1797172627.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1398232",
@@ -431,8 +407,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1398232",
    "time": "Sun, 13 Dec 2026 14:35:39 GMT",
    "ts": 1797172539.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398227",
@@ -441,8 +416,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1398227",
    "time": "Sun, 13 Dec 2026 14:35:02 GMT",
    "ts": 1797172502.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398231",
@@ -451,8 +425,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1398231",
    "time": "Sun, 13 Dec 2026 14:34:36 GMT",
    "ts": 1797172476.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018704-זו-התשובה-של-אושר-כהן-לשאלה-של-קרן-פלס",
@@ -461,8 +434,7 @@
    "url": "https://www.srugim.co.il/101018704-זו-התשובה-של-אושר-כהן-לשאלה-של-קרן-פלס",
    "time": "Sun, 13 Dec 2026 14:33:08 GMT",
    "ts": 1797172388.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101018705-אייל-זמיר-בתגובה-ראשונה-לדרמה-הפוליטית",
@@ -471,8 +443,7 @@
    "url": "https://www.srugim.co.il/101018705-אייל-זמיר-בתגובה-ראשונה-לדרמה-הפוליטית",
    "time": "Sun, 13 Dec 2026 14:31:53 GMT",
    "ts": 1797172313.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1398235",
@@ -481,8 +452,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398235",
    "time": "Sun, 13 Dec 2026 14:31:06 GMT",
    "ts": 1797172266.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398234",
@@ -491,8 +461,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398234",
    "time": "Sun, 13 Dec 2026 14:30:56 GMT",
    "ts": 1797172256.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hyuucmng7l",
@@ -501,8 +470,7 @@
    "url": "https://www.ynet.co.il/news/article/hyuucmng7l",
    "time": "Sun, 13 Dec 2026 16:29:26 +0200",
    "ts": 1797172166.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hyl65m2exl",
@@ -511,8 +479,7 @@
    "url": "https://www.ynet.co.il/news/article/hyl65m2exl",
    "time": "Sun, 13 Dec 2026 16:28:25 +0200",
    "ts": 1797172105.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018703-ליברמן-יודע-החכית-מישראל-ביתנו-במסר-לגוש",
@@ -521,8 +488,7 @@
    "url": "https://www.srugim.co.il/101018703-ליברמן-יודע-החכית-מישראל-ביתנו-במסר-לגוש",
    "time": "Sun, 13 Dec 2026 14:26:32 GMT",
    "ts": 1797171992.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383965784",
@@ -531,8 +497,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965784",
    "time": "Sun, 13 Dec 2026 14:24:59 GMT",
    "ts": 1797171899.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101018694-השדכנית-שרה-פכטר-מודה-חרדים-סטנדרטיים-לא",
@@ -541,8 +506,7 @@
    "url": "https://www.srugim.co.il/101018694-השדכנית-שרה-פכטר-מודה-חרדים-סטנדרטיים-לא",
    "time": "Sun, 13 Dec 2026 14:23:02 GMT",
    "ts": 1797171782.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101018702-ליד-הקפה-או-אחרי-הארוחה-עוגת-שוקולד",
@@ -551,8 +515,7 @@
    "url": "https://www.srugim.co.il/101018702-ליד-הקפה-או-אחרי-הארוחה-עוגת-שוקולד",
    "time": "Sun, 13 Dec 2026 14:21:17 GMT",
    "ts": 1797171677.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-sjp9umhl7e",
@@ -561,8 +524,7 @@
    "url": "https://www.ynet.co.il/news/article/sjp9umhl7e",
    "time": "Sun, 13 Dec 2026 16:20:38 +0200",
    "ts": 1797171638.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018699-רגע-לפני-סיום-תפקידו-השגריר-היוצא-מברך",
@@ -571,8 +533,7 @@
    "url": "https://www.srugim.co.il/101018699-רגע-לפני-סיום-תפקידו-השגריר-היוצא-מברך",
    "time": "Sun, 13 Dec 2026 14:18:43 GMT",
    "ts": 1797171523.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101018700-העיתונאי-הבכיר-מעריך-זה-היורש-של-נתניהו",
@@ -581,8 +542,7 @@
    "url": "https://www.srugim.co.il/101018700-העיתונאי-הבכיר-מעריך-זה-היורש-של-נתניהו",
    "time": "Sun, 13 Dec 2026 14:18:27 GMT",
    "ts": 1797171507.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-paris-jewish-man-zvi-yehezkeli-interview",
@@ -591,8 +551,7 @@
    "url": "https://www.i24news.tv/he/news/international/europe/paris-jewish-man-zvi-yehezkeli-interview",
    "time": "Sun, 13 Dec 2026 14:18:10 GMT",
    "ts": 1797171490.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1398226",
@@ -601,8 +560,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398226",
    "time": "Sun, 13 Dec 2026 14:17:14 GMT",
    "ts": 1797171434.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018701-זעם-במערכת-הפוליטית-איזנקוט-עושה",
@@ -13667,24 +13625,6 @@
    "time": "Thu, 10 Dec 2026 13:54:33 GMT",
    "ts": 1796910873.0,
    "src": "srugim"
-  },
-  {
-   "id": "ynet-r1w1axul7e",
-   "title": "ח\"כ כמיל אבו רוקון מישר יצביע בעד הממשלה",
-   "text": "ח\"כ כמיל אבו רוקון (ישר) יצביע בעד הממשלה לאחר ששיחות המו\"מ שניהל עם המפלגה הסתיימו. בסופן הודיע שיתמוך בממשלה.",
-   "url": "https://www.ynet.co.il/news/article/r1w1axul7e",
-   "time": "Thu, 10 Dec 2026 15:52:07 +0200",
-   "ts": 1796910727.0,
-   "src": "ynet"
-  },
-  {
-   "id": "maariv-article-1397356",
-   "title": "לפיד יהיה חייב לשנס את מותניו, להתחיל לנקות את ההריסות | שלמה שמיר",
-   "text": "לשר החוץ בממשלה החדשה יאיר לפיד ממתין אתגר, ליתר דיוק, מחכה לו משימה שלא היתה לאף שר חוץ ישראלי. לא מדובר במטרה, ביעד או במהלך שלפיד קרוב לוודאי חושב עליהם. הכוונה היא למצב של תחום יחסי החוץ של ישראל עם ארצות חוץ - תחום שלפיד יגלה כגל של הריסות, ערימה ענקית של מפולות, שטח חרוב, שומם, מעלה ריח לא נעים. השר ייאלץ להניח הצידה תוכניות ויוזמות שעולות בדעתו להציע ולקדם בתחום יחסי החוץ של ישראל. לפיד יהיה חייב לשנס את מותניו, להתחיל לנקות את ההריסות, לסלק את ערימת הכשלונות, המחדלים והבזיונות שממלאים וכגודשים את תחום, את ערוצי יחסי החוץ של ישראל, במיוחד עם ארצות ידידותיות. זאת לא גוזמה ולא ספוקלציה. עוד לא היתה בישראל ממשלה, ליתר דיוק לא כיהן בישראל ראש ממשלה שהרס, חירב את יחסי החוץ של ישראל כפי שעשה זאת בנימין נתניהו בשנות כהונתו כראש ממשלה. דווקא ובמיוחד עם ארצות אירופיות שנחשבו ונודעו כידידותיות לישראל. נתניהו השתדל, התאמץ וטרח לערער יחסים, לשבש קשרים, לחסום מגעים שהיו קיימים, שמורים ומטופחים בין ישראל לארצות חוץ.  סגן ראש משלחת מערבית מרכזית במטה האו\"ם בניו יורק הגדיר פעם בשיחה פרטית את אופי יחסו של נתניהו כראש ממשלה לארצות חוץ כ\"התנהלות בריונית\". נתניהו כראש ממשלה גם עמל קשות והזיע במאמץ לנתק את היחסים בין ישראל לקהילה היהודית הגדולה בארה\"ב. הוא הצליח מעל למשוער. כדי להבין, לקלוט ולהפנים את עומק הנזק והחורבן שנתניהו כראש ממשלה גרם וגורם לתחום יחסי החוץ של ישראל, צריך לעקוב, להקשיב להצהרות של פוליטיקאים בכירים, של אישים בתפקידי מפתח בשלטון ובהשפעה של ארצות ידידותיות לישראל. מושל מדינת פנסילבניה, יהודי מסורתי, ג'וש שפירו, תקף לא כבר את נתניהו במילים חריפות וגינה אותו כ\"אסון לישראל\". חבר קונגרס ותיק ובכיר יהודי, ג'רלד נדלר, המייצג מחוז בחירה מנהטן שרובו מאוכלס ביהודים, ניצל את פרישתו מכהונתו, מתפרסמת הצהרה שדמוקרטי בכיר, חבר בוועדת החוץ של הקונגרס, ניסח והכין מסמך לקראת פתיחת הקונגרס החדש ב-3 בינואר, שתוכנו מזהיר ומתריע מפני שורה של צעדים ומהלכים נגד ישראל תוך הדגשה שרק השבעת איזנקוט כראש ממשלה חדש, תבלום יוזמה לפגיעה בסיוע הבטחוני האמריקאי בישראל. סקר דעת קהל שפורסם העלה שהרוב הגדול בקרב צעירים וצעירות בניו יורק מתנגד לישראל. בעת כתיבת שורות אלו, ליל רביעי, מתפרסמת הצהרה נוספת של הסנטור הפורש צ'אק שומר על חילופי הממשלות בישראל. \"אני מקווה שנתניהו כבר לא יהיה ראש ממשלה. הוא גרם נזק לישראל, בתוך ישראל, במזרח התיכון ובארצות הברית\". הצהרה קולעת ועוד מסנטור יהודי, ותיק ואוהב ישראל. שר החוץ החדש ודאי חושב ומתכונן להציע וליזום תוכניות בתחום יחסי החוץ של ישראל. הרבה יותר חשוב, קריטי וחיונישיתכונן לפעול במטרה לנקות, לבער, לטהר את ההריסות שבנימין נתניהו יצר, הגביר וטיפח בתחום יחסי החוץ של ישראל בארה\"ב - במיוחד עם ארצות ידידותיות כמו ארה\"ב.",
-   "url": "https://www.maariv.co.il/news/opinions/article-1397356",
-   "time": "Thu, 10 Dec 2026 13:51:08 GMT",
-   "ts": 1796910668.0,
-   "src": "maariv"
   }
  ]
 }
