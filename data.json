@@ -1,14 +1,40 @@
 {
  "items": [
   {
+   "id": "i24-eisenkot-to-appoint-nitzan-alon-national-security",
+   "title": "איזנקוט ימנה את ניצן אלון לתפקיד ראש המל\"ל",
+   "text": "ראש הממשלה גדי איזנקוט הודיע על כוונתו למנות את האלוף במיל' ניצן אלון לראש המל\"ל • שמואל בן עזרא יסיים את תפקידו בשבועות הקרובים • אלון, שכיהן כראש מפקדת השבויים והנעדרים במהלך המלחמה, נחשב לאיש אמונו של רה\"מ",
+   "url": "https://www.i24news.tv/he/news/news/politics/eisenkot-to-appoint-nitzan-alon-national-security",
+   "time": "Sun, 13 Dec 2026 17:11:40 GMT",
+   "ts": 1797181900.0,
+   "src": "i24"
+  },
+  {
+   "id": "walla-383965811",
+   "title": "בעקבות מעצר העריק החרדי: עשרות מפגינים חוסמים את צומת אשל הנשיא",
+   "text": "עשרות מפגינים הגיעו הערב (ראשון) לצומת אשל הנשיא שבדרום, במחאה על מעצרו של בן ישיבה, והחלו לחסום את נתיבי התנועה בכבישים 25 ו-264. כוחות המשטרה פועלים במקום להשבת הסדר הציבורי. הנהגים מתבקשים להימנע מהגעה לצומת ולנסוע בדרכים חלופיות.",
+   "url": "https://www.walla.co.il/news/breaking-news/383965811",
+   "time": "Sun, 13 Dec 2026 17:11:12 GMT",
+   "ts": 1797181872.0,
+   "src": "walla"
+  },
+  {
+   "id": "srugim-101018728-ענהאל-שמואלי-משתפת-בבשורה-הכואבת-הפעם",
+   "title": "ענהאל שמואלי משתפת בבשורה הכואבת: \"הפעם היה לי קשה\"",
+   "text": "כוכבת הרשת ענהאל שמואלי עדכנה כי ההיריון לא התפתח בפעם הרביעית – ודיברה על הכוח שבשיתוף גם כשאין סוף טוב באופק",
+   "url": "https://www.srugim.co.il/101018728-ענהאל-שמואלי-משתפת-בבשורה-הכואבת-הפעם",
+   "time": "Sun, 13 Dec 2026 17:05:37 GMT",
+   "ts": 1797181537.0,
+   "src": "srugim"
+  },
+  {
    "id": "i24-live-politics-2026-12-13",
    "title": "אחרי שהשוותה את ישראל למשטר האפרטהייד: שרת החוץ של האיחוד האירופי תגיע לביקור בארץ",
    "text": "שרי ממשלת איזנקוט קיימו פגישות חפיפה וטקסים עם כניסתם לתפקיד •  לפיד, תיבון ואלטשולר התפטרו מהכנסת במסגרת החוק הנורווגי • שרת האוצר הנכנסת: ישראל נפרדת מחזון ספרטה, נהפוך לכלכלה שהיא ליבו הפועם של המזרח התיכון • בן גביר: \"מה שמותר לשמאל, מותר גם לימין\"",
    "url": "https://www.i24news.tv/he/news/real-time-news/live-politics-2026-12-13",
    "time": "Sun, 13 Dec 2026 17:05:11 GMT",
    "ts": 1797181511.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-r1l008yne7x",
@@ -17,8 +43,7 @@
    "url": "https://www.ynet.co.il/news/article/r1l008yne7x",
    "time": "Sun, 13 Dec 2026 19:04:02 +0200",
    "ts": 1797181442.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hkgwah2emx",
@@ -27,8 +52,7 @@
    "url": "https://www.ynet.co.il/news/article/hkgwah2emx",
    "time": "Sun, 13 Dec 2026 19:03:51 +0200",
    "ts": 1797181431.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1398290",
@@ -37,8 +61,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1398290",
    "time": "Sun, 13 Dec 2026 17:03:50 GMT",
    "ts": 1797181430.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bjz02rhg7g",
@@ -47,8 +70,7 @@
    "url": "https://www.ynet.co.il/news/article/bjz02rhg7g",
    "time": "Sun, 13 Dec 2026 19:00:40 +0200",
    "ts": 1797181240.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018725-אברי-גלעד-טוען-אלה-האשמים-בטבח-השבעה",
@@ -57,18 +79,7 @@
    "url": "https://www.srugim.co.il/101018725-אברי-גלעד-טוען-אלה-האשמים-בטבח-השבעה",
    "time": "Sun, 13 Dec 2026 16:58:44 GMT",
    "ts": 1797181124.0,
-   "src": "srugim",
-   "audio": 1
-  },
-  {
-   "id": "i24-eisenkot-to-appoint-nitzan-alon-national-security",
-   "title": "איזנקוט ימנה את ניצן אלון לתפקיד ראש המל\"ל",
-   "text": "ראש הממשלה גדי איזנקוט הודיע על כוונתו למנות את האלוף במיל' ניצן אלון לראש המל\"ל • שמואל בן עזרא יסיים את תפקידו בשבועות הקרובים • אלון, שכיהן כראש מפקדת השבויים והנעדרים במהלך המלחמה, נחשב לאיש אמונו של רה\"מ",
-   "url": "https://www.i24news.tv/he/news/news/politics/eisenkot-to-appoint-nitzan-alon-national-security",
-   "time": "Sun, 13 Dec 2026 16:58:01 GMT",
-   "ts": 1797181081.0,
-   "src": "i24",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1398289",
@@ -77,8 +88,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398289",
    "time": "Sun, 13 Dec 2026 16:57:55 GMT",
    "ts": 1797181075.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018727-עכשיו-זה-רשמי-ניצן-אלון-ימונה-לראשות",
@@ -87,8 +97,7 @@
    "url": "https://www.srugim.co.il/101018727-עכשיו-זה-רשמי-ניצן-אלון-ימונה-לראשות",
    "time": "Sun, 13 Dec 2026 16:57:51 GMT",
    "ts": 1797181071.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-ryj66s3xxx",
@@ -97,8 +106,7 @@
    "url": "https://www.ynet.co.il/news/article/ryj66s3xxx",
    "time": "Sun, 13 Dec 2026 18:57:04 +0200",
    "ts": 1797181024.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-byaear3lmx",
@@ -107,8 +115,7 @@
    "url": "https://www.ynet.co.il/news/article/byaear3lmx",
    "time": "Sun, 13 Dec 2026 18:55:56 +0200",
    "ts": 1797180956.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965808",
@@ -117,8 +124,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965808",
    "time": "Sun, 13 Dec 2026 16:55:18 GMT",
    "ts": 1797180918.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383965807",
@@ -127,8 +133,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965807",
    "time": "Sun, 13 Dec 2026 16:54:29 GMT",
    "ts": 1797180869.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101018726-משטרת-יאיר-גולן-המפכל-מאיים-בחריפות-על",
@@ -137,8 +142,7 @@
    "url": "https://www.srugim.co.il/101018726-משטרת-יאיר-גולן-המפכל-מאיים-בחריפות-על",
    "time": "Sun, 13 Dec 2026 16:52:43 GMT",
    "ts": 1797180763.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-r1ep00z2g7l",
@@ -147,8 +151,7 @@
    "url": "https://www.ynet.co.il/news/article/r1ep00z2g7l",
    "time": "Sun, 13 Dec 2026 18:52:26 +0200",
    "ts": 1797180746.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-by116sq2lxg",
@@ -157,8 +160,7 @@
    "url": "https://www.ynet.co.il/news/article/by116sq2lxg",
    "time": "Sun, 13 Dec 2026 18:50:30 +0200",
    "ts": 1797180630.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-haredi-deserter-arrested-handed-military-police",
@@ -167,19 +169,17 @@
    "url": "https://www.i24news.tv/he/news/news/politics/haredi-deserter-arrested-handed-military-police",
    "time": "Sun, 13 Dec 2026 16:48:25 GMT",
    "ts": 1797180505.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-one541535",
-   "title": "רבע 2, 06:57: נס ציונה - הפועל י-ם 30:25",
+   "title": "רבע 2, : נס ציונה - הפועל י-ם 32:28",
    "text": "עירוני נס ציונה, שהפסידה בשני משחקיה האחרונים, מארחת בשעה זו באולם לב המושבה את הפועל ירושלים, שמגיעה למחזור התשיעי בליגת ווינר סל עם מאזן מושלם של 0:8. בעונה שעברה בליגה ניצחה כל אחת פעם אחת את יריבתה: ירושלים רשמה 65:79 בפיס ארנה, ונס ציונה גמלה לה בסיבוב השני עם ניצחון 93:97 בלב המושבה.הקבוצה של פול קורסארו היא קבוצת \"נדנדה\" עד כה העונה: היא פתחה את הליגה עם שני הפסדים רצופים, התאוששה עם ארבעה ניצחונות רצופים, אך למשחק מול המוליכה היא מגיעה שוב אחרי רצף של שני הפסדים, שהעמיד את מאזנה על 4:4. המגמה הזאת באה לידי ביטוי גם בהפסד האחרון, 73:67 להפועל תל אביב: בשניים מארבעת הרבעים קלעה נס ציונה 20 ו-28 נקודות, אך בשניים האחרים הסתפקה בשבע ו-12 בלבד. החבורה בכתום תקווה לגלות יותר יציבות מול הירושלמים ולרשום את ניצחון הבית ה-100 בתולדותיה במסגרת העונה הסדירה של ליגת ווינר סל. אגב, במחזור הבא מצפה לה משחק בית נוסף, שלישי ברציפות, הפעם מול הפועל עירוני אילת.החבורה של סשה אוברדוביץ' לא נתנה לפגרה לעצור אותה, ובמשחק הראשון אחריה גברה 71:90 על בני הרצליה בחוץ, בדרך למאזן מושלם של 0:8 בליגת ווינר סל. יובל זוסמן מילא את דף הסטטיסטיקה וסיים ערב מרשים עם 17 נקודות, שמונה ריבאונדים, חמישה אסיסטים, ארבע חסימות ושלוש חטיפות, בדרך למדד 36. שלושה ימים מאוחר יותר שמרה ירושלים גם על מאזנה המושלם ביורוקאפ (0:9), כשגברה 59:85 על צדביטה אולימפיה לובליאנה - במשחק שעמד בסימן הופעת הבכורה של ג'ארד הארפר העונה. אף קבוצה בליגה המקומית עדיין לא הצליחה להגיע ל-80 נקודות מול האדומים מהבירה, שינסו להציג את אותה דומיננטיות גם מול עירוני נס ציונה.רק פעם אחת בתולדותיה פתחה הפועל ירושלים עונה עם מאזן של 0:9, והיא תוכל לשחזר זאת הערב בלב המושבה. הפעם הקודמת הייתה בעונת 2014/15, שבסיומה זכתה הקבוצה באליפות הראשונה בתולדותיה. אגב, הניצחון התשיעי באותו רצף היה 78:88 על עירוני נס ציונה, כשיותם הלפרין מוביל את קלעי ירושלים עם 15 נקודות.רבע ראשון:חמישיית עירוני נס ציונה: פריס לי, אדם אריאל, ג'וש כריסטופר, ג'קסון רואו ופרדי גילספי.חמישיית הפועל י-ם: ג'ארד הארפר, ג'יילן סמית', יובל זוסמן, נמרוד לוי וקני לופטון ג'וניור.החבורה מהבירה פתחה נהדר ועלתה ל-0:7 מהיר, אך האורחת לא הניחה לה לברוח והפכה את התוצאה עם 12 נקודות רצופות, כולל שתי שלשות של רואו. סל של הארפר עצר את המומנטום המקומי והעמיד את התוצאה על 9:12 לנס ציונה. 5 נוספות של החבורה של אוברדוביץ' הפכו את התוצאה.",
    "url": "https://www.ynet.co.il/sport/article/one541535",
    "time": "Sun, 13 Dec 2026 18:46:48 +0200",
    "ts": 1797180408.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-bjxk5shxmg",
@@ -188,8 +188,7 @@
    "url": "https://www.ynet.co.il/news/article/bjxk5shxmg",
    "time": "Sun, 13 Dec 2026 18:46:13 +0200",
    "ts": 1797180373.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1398278",
@@ -198,8 +197,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1398278",
    "time": "Sun, 13 Dec 2026 16:46:11 GMT",
    "ts": 1797180371.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398284",
@@ -208,8 +206,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1398284",
    "time": "Sun, 13 Dec 2026 16:44:07 GMT",
    "ts": 1797180247.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398285",
@@ -218,8 +215,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398285",
    "time": "Sun, 13 Dec 2026 16:43:56 GMT",
    "ts": 1797180236.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-skfocqnlmx",
@@ -228,8 +224,7 @@
    "url": "https://www.ynet.co.il/news/article/skfocqnlmx",
    "time": "Sun, 13 Dec 2026 18:41:15 +0200",
    "ts": 1797180075.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018724-תגובה-ראשונה-ביהדות-התורה-למעצר-העריק",
@@ -238,8 +233,7 @@
    "url": "https://www.srugim.co.il/101018724-תגובה-ראשונה-ביהדות-התורה-למעצר-העריק",
    "time": "Sun, 13 Dec 2026 16:40:32 GMT",
    "ts": 1797180032.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1398281",
@@ -248,8 +242,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1398281",
    "time": "Sun, 13 Dec 2026 16:40:20 GMT",
    "ts": 1797180020.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bkrdkb3g7g",
@@ -258,8 +251,7 @@
    "url": "https://www.ynet.co.il/news/article/bkrdkb3g7g",
    "time": "Sun, 13 Dec 2026 18:40:10 +0200",
    "ts": 1797180010.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rjoflmnx7x",
@@ -268,8 +260,7 @@
    "url": "https://www.ynet.co.il/news/article/rjoflmnx7x",
    "time": "Sun, 13 Dec 2026 18:39:57 +0200",
    "ts": 1797179997.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965805",
@@ -278,8 +269,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965805",
    "time": "Sun, 13 Dec 2026 16:39:56 GMT",
    "ts": 1797179996.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383965804",
@@ -288,8 +278,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965804",
    "time": "Sun, 13 Dec 2026 16:38:20 GMT",
    "ts": 1797179900.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1398279",
@@ -298,8 +287,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1398279",
    "time": "Sun, 13 Dec 2026 16:36:56 GMT",
    "ts": 1797179816.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018723-מבחן-ראשון-ליהדות-התורה-עריק-חרדי-נעצר",
@@ -308,8 +296,7 @@
    "url": "https://www.srugim.co.il/101018723-מבחן-ראשון-ליהדות-התורה-עריק-חרדי-נעצר",
    "time": "Sun, 13 Dec 2026 16:32:36 GMT",
    "ts": 1797179556.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101018722-החורף-חוזר-בגדול-גשם-רעמים-רוחות-והצפות",
@@ -318,8 +305,7 @@
    "url": "https://www.srugim.co.il/101018722-החורף-חוזר-בגדול-גשם-רעמים-רוחות-והצפות",
    "time": "Sun, 13 Dec 2026 16:23:18 GMT",
    "ts": 1797178998.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hjodqb3xml",
@@ -328,8 +314,7 @@
    "url": "https://www.ynet.co.il/news/article/hjodqb3xml",
    "time": "Sun, 13 Dec 2026 18:23:08 +0200",
    "ts": 1797178988.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965802",
@@ -338,8 +323,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965802",
    "time": "Sun, 13 Dec 2026 16:20:22 GMT",
    "ts": 1797178822.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-israel-returns-ambassadors-spain-ireland",
@@ -348,8 +332,7 @@
    "url": "https://www.i24news.tv/he/news/news/diplomacy/israel-returns-ambassadors-spain-ireland",
    "time": "Sun, 13 Dec 2026 16:19:21 GMT",
    "ts": 1797178761.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1398273",
@@ -358,8 +341,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398273",
    "time": "Sun, 13 Dec 2026 16:15:51 GMT",
    "ts": 1797178551.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398272",
@@ -368,8 +350,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398272",
    "time": "Sun, 13 Dec 2026 16:15:19 GMT",
    "ts": 1797178519.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sjpkrmngqg",
@@ -378,8 +359,7 @@
    "url": "https://www.ynet.co.il/news/article/sjpkrmngqg",
    "time": "Sun, 13 Dec 2026 18:14:53 +0200",
    "ts": 1797178493.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1398271",
@@ -388,8 +368,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398271",
    "time": "Sun, 13 Dec 2026 16:13:27 GMT",
    "ts": 1797178407.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398267",
@@ -398,8 +377,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1398267",
    "time": "Sun, 13 Dec 2026 16:13:10 GMT",
    "ts": 1797178390.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rk11lzbnlml",
@@ -409,8 +387,7 @@
    "time": "Sun, 13 Dec 2026 18:12:50 +0200",
    "ts": 1797178370.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "srugim-101018720-אירוע-בטחוני-ברצועת-עזה",
@@ -419,8 +396,7 @@
    "url": "https://www.srugim.co.il/101018720-אירוע-בטחוני-ברצועת-עזה",
    "time": "Sun, 13 Dec 2026 16:10:16 GMT",
    "ts": 1797178216.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rkk2fhhexl",
@@ -430,8 +406,7 @@
    "time": "Sun, 13 Dec 2026 18:09:58 +0200",
    "ts": 1797178198.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101018721-התאגיד-שובר-שמאלה-האיסור-החריג-לעיתונאים",
@@ -440,8 +415,7 @@
    "url": "https://www.srugim.co.il/101018721-התאגיד-שובר-שמאלה-האיסור-החריג-לעיתונאים",
    "time": "Sun, 13 Dec 2026 16:08:25 GMT",
    "ts": 1797178105.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383965801",
@@ -450,8 +424,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965801",
    "time": "Sun, 13 Dec 2026 16:07:22 GMT",
    "ts": 1797178042.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383965798",
@@ -460,8 +433,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965798",
    "time": "Sun, 13 Dec 2026 15:59:20 GMT",
    "ts": 1797177560.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bybhkhhgxl",
@@ -470,8 +442,7 @@
    "url": "https://www.ynet.co.il/news/article/bybhkhhgxl",
    "time": "Sun, 13 Dec 2026 17:59:20 +0200",
    "ts": 1797177560.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1398266",
@@ -480,8 +451,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398266",
    "time": "Sun, 13 Dec 2026 15:59:00 GMT",
    "ts": 1797177540.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018718-תוך-60-יום-ההנחיה-של-ליברמן-לקידום-חוק",
@@ -490,8 +460,7 @@
    "url": "https://www.srugim.co.il/101018718-תוך-60-יום-ההנחיה-של-ליברמן-לקידום-חוק",
    "time": "Sun, 13 Dec 2026 15:57:51 GMT",
    "ts": 1797177471.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101018719-קונה-יציבות-לממשלה-איזנקוט-בפגישה-ראשונה",
@@ -500,8 +469,7 @@
    "url": "https://www.srugim.co.il/101018719-קונה-יציבות-לממשלה-איזנקוט-בפגישה-ראשונה",
    "time": "Sun, 13 Dec 2026 15:56:55 GMT",
    "ts": 1797177415.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383965741",
@@ -511,8 +479,7 @@
    "time": "Sun, 13 Dec 2026 15:55:00 GMT",
    "ts": 1797177300.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "srugim-101018717-פיקוד-העורף-עדכון-חשוב-לאזרחי-ישראל",
@@ -521,8 +488,7 @@
    "url": "https://www.srugim.co.il/101018717-פיקוד-העורף-עדכון-חשוב-לאזרחי-ישראל",
    "time": "Sun, 13 Dec 2026 15:54:11 GMT",
    "ts": 1797177251.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-b10t043lqe",
@@ -531,8 +497,7 @@
    "url": "https://www.ynet.co.il/news/article/b10t043lqe",
    "time": "Sun, 13 Dec 2026 17:54:02 +0200",
    "ts": 1797177242.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1398265",
@@ -541,8 +506,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398265",
    "time": "Sun, 13 Dec 2026 15:54:00 GMT",
    "ts": 1797177240.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398262",
@@ -551,8 +515,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1398262",
    "time": "Sun, 13 Dec 2026 15:53:39 GMT",
    "ts": 1797177219.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-court-rejects-yigal-amir-request-visit-ill-father",
@@ -561,8 +524,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/court-rejects-yigal-amir-request-visit-ill-father",
    "time": "Sun, 13 Dec 2026 15:52:22 GMT",
    "ts": 1797177142.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383965797",
@@ -571,8 +533,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965797",
    "time": "Sun, 13 Dec 2026 15:49:28 GMT",
    "ts": 1797176968.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bkl3jnhx7e",
@@ -581,8 +542,7 @@
    "url": "https://www.ynet.co.il/news/article/bkl3jnhx7e",
    "time": "Sun, 13 Dec 2026 17:48:56 +0200",
    "ts": 1797176936.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-s1gnnenlxe",
@@ -591,8 +551,7 @@
    "url": "https://www.ynet.co.il/news/article/s1gnnenlxe",
    "time": "Sun, 13 Dec 2026 17:45:40 +0200",
    "ts": 1797176740.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1398259",
@@ -601,8 +560,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1398259",
    "time": "Sun, 13 Dec 2026 15:43:13 GMT",
    "ts": 1797176593.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383965796",
@@ -1069,7 +1027,7 @@
   },
   {
    "id": "maariv-article-1398232",
-   "title": "האב נרדם, בן ה-9 לקח את רכבו - והמשטרה פתחה במרדף",
+   "title": "השוטרים רדפו אחרי רכב השטח - ולא האמינו מי ישב בהגה",
    "text": "מרדף משטרתי בעיר שריבפורט שבלואיזיאנה, ארה\"ב, הסתיים בגילוי מפתיע: מאחורי ההגה של רכב שטח שנסע במהירות שהגיעה לכמעט 97 קמ\"ש ישב ילד בן תשע בלבד. אביו סיפר לשוטרים כי ישן בביתו ולא ידע שבנו לקח את הרכב ויצא לנסיעה. כך דיווחה תחנת הטלוויזיה המקומית KSLA. האירוע התרחש לפנות בוקר ביום שישי האחרון, כאשר שוטר הבחין ברכב שטח כחול מדגם ניסאן פאת'פיינדר שסוטה בין נתיבי הנסיעה. בעקבות זאת התפתח מרדף משטרתי, שבמהלכו מהירות הרכב לא עלתה על 97 קמ\"ש.  המרדף הסתיים במתחם תחנת דלק, שם גילו השוטרים את גילו הצעיר של הנהג. בתחילה מסרה המשטרה כי מדובר בילד בן שמונה, אולם בהמשך תיקנה את הדיווח והבהירה כי מדובר בילד בן תשע. השוטרים יצרו קשר עם אביו של הילד, שסיפר להם כי הלך לישון ב-21:00 ולא היה מודע לכך שבנו לקח את רכב השטח ויצא לנסיעה ברחובות העיר בשעות הלילה. בעקבות התקרית, שבה היו מעורבים גם אנשי משרד השריף של מחוז קאדו, נתפס הרכב והועבר למגרש אחסנה. כמו כן, הודעה על האירוע הועברה לשירותי הגנת הילד במדינת לואיזיאנה. הילד הוחזר בהמשך לחזקת אביו. בשלב זה טרם התברר מה הניע אותו לקחת את הרכב ולצאת לנסיעה בשעת לילה מאוחרת, מבלי שאביו הבחין בכך.",
    "url": "https://www.maariv.co.il/news/viral/article-1398232",
    "time": "Sun, 13 Dec 2026 14:35:39 GMT",
@@ -13665,24 +13623,6 @@
    "time": "Thu, 10 Dec 2026 17:32:55 +0200",
    "ts": 1796916775.0,
    "src": "ynet"
-  },
-  {
-   "id": "maariv-article-1397401",
-   "title": "גבר בן 67 פצוע באורח בינוני בתאונת דרכים בכביש 6535 סמוך לצומת מי עמי",
-   "text": "גבר בן 67 נפצע באורח בינוני, עם חבלות בראש ובגפיים, בתאונת דרכים בין שני כלי רכב בכביש 6535 בסמוך לצומת מי עמי. צוותי מגן דוד אדום העניקו טיפול בזירה ופינו את הפצוע הבינוני לבית החולים רמב\"ם, ופצוע קל נוסף לבית החולים הלל יפה.",
-   "url": "https://www.maariv.co.il/breaking-news/article-1397401",
-   "time": "Thu, 10 Dec 2026 15:30:59 GMT",
-   "ts": 1796916659.0,
-   "src": "maariv"
-  },
-  {
-   "id": "srugim-101018518-מכה-לנתניהו-בגץ-דחה-את-העתירה-נגד",
-   "title": "מכה לנתניהו: בג״ץ דחה את העתירה נגד איזנקוט",
-   "text": "״הצהרות בתקשורת אינו ראיה״: בג\"ץ דחה את עתירת רגבים שדרשה לחשוף את הסיכומים הפוליטיים בין אייזנקוט לרע\"מ והמשותפת",
-   "url": "https://www.srugim.co.il/101018518-מכה-לנתניהו-בגץ-דחה-את-העתירה-נגד",
-   "time": "Thu, 10 Dec 2026 15:30:24 GMT",
-   "ts": 1796916624.0,
-   "src": "srugim"
   }
  ]
 }
