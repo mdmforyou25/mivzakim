@@ -1,26 +1,14 @@
 {
  "items": [
   {
-   "id": "walla-3879432",
-   "title": "תחקיר: המאהבת של מנכ\"ל אנבידיה המשיכה לנהל בחשאי את הברחות השבבים לסין",
-   "text": "מסמכים ועדויות חושפים כי אליס הואנג המשיכה לשלוט בחשאיות בחברה החשודה בהברחת שבבים לסין מווילה יוקרתית בשנגחאי - עד ששותפה ניצל את מעצר בעלה וביצע הפיכה תאגידית. ימים לאחר ההדחה, היא כבר ביקשה עבודה באנבידיה",
-   "url": "https://finance.walla.co.il/item/3879432",
-   "time": "Mon, 14 Dec 2026 09:50:00 GMT",
-   "ts": 1797241758.35579,
-   "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
-  },
-  {
    "id": "walla-3879437",
    "title": "תביעת המיליארדים שמטלטלת את וול-סטריט - והמשמעות למשקיע הישראלי",
    "text": "תביעת הענק של ה-SEC נגד ענקית הברוקראז' Freedom Holding בחשד להונאת ענק חושפת מציאות מטרידה: בזמן שהונאות השוק שוברות שיאים והאכיפה נחלשת, ישראלים שסוחרים באפליקציות זרות עלולים לגלות ברגע האמת שהמספרים על המסך היו רק תפאורה | דעה",
    "url": "https://finance.walla.co.il/item/3879437",
    "time": "Mon, 14 Dec 2026 10:23:00 GMT",
-   "ts": 1797241758.3557487,
+   "ts": 1797242035.2374282,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-3879443",
@@ -28,10 +16,9 @@
    "text": "הלילה, אחרי יותר משש שנים של שקט, מישהו הזיז ביטקוין בשווי 186 מיליון דולר. הוא מצטרף לגל העברות חריג שכולל אפילו מטבעות מימיה הראשונים של הרשת. מה הקשר לתגלית של חברות הבינה המלאכותית, ולמה כדאי לשים לב דווקא לתשע העברות של חמישה דולרים?",
    "url": "https://finance.walla.co.il/item/3879443",
    "time": "Mon, 14 Dec 2026 10:45:00 GMT",
-   "ts": 1797241758.3557067,
+   "ts": 1797242035.2374058,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-3879444",
@@ -39,10 +26,9 @@
    "text": "החברה דיווחה הבוקר לבורסה על חוזה חדש לצה\"ל \"עבור מערכות הגנה מתקדמות\", מבלי לפרט את תוכנו",
    "url": "https://finance.walla.co.il/item/3879444",
    "time": "Mon, 14 Dec 2026 10:55:00 GMT",
-   "ts": 1797241758.355658,
+   "ts": 1797242035.2373798,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-3879384",
@@ -50,10 +36,46 @@
    "text": "מי שמגיש ראשון את הבקשה ליישוב סכסוך יכול להשפיע על השאלה איפה יתנהל התיק. זה רק אחד הדברים שכדאי להכיר לפני שנפרדים: מה עושה עורך דין גירושין, ומה לבדוק לפני שבוחרים אחד",
    "url": "https://finance.walla.co.il/item/3879384",
    "time": "Mon, 14 Dec 2026 12:37:00 GMT",
-   "ts": 1797241758.3555937,
+   "ts": 1797242035.237345,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
+  },
+  {
+   "id": "walla-3879432",
+   "title": "תחקיר: המאהבת של מנכ\"ל אנבידיה המשיכה לנהל בחשאי את הברחות השבבים לסין",
+   "text": "מסמכים ועדויות חושפים כי אליס הואנג המשיכה לשלוט בחשאיות בחברה החשודה בהברחת שבבים לסין מווילה יוקרתית בשנגחאי - עד ששותפה ניצל את מעצר בעלה וביצע הפיכה תאגידית. ימים לאחר ההדחה, היא כבר ביקשה עבודה באנבידיה",
+   "url": "https://finance.walla.co.il/item/3879432",
+   "time": "Mon, 14 Dec 2026 09:50:00 GMT",
+   "ts": 1797241800.0,
+   "src": "walla",
+   "cat": "ספורט"
+  },
+  {
+   "id": "srugim-101018794-החכ-מהליכוד-זועם-הם-מבקשים-לקבור-את-האמת",
+   "title": "הח\"כ מהליכוד זועם: \"הם מבקשים לקבור את האמת\"",
+   "text": "ח\"כ דוד פטר מהליכוד תקף את הקמת ועדת החקירה הממלכתית לבדיקת טבח ה-7 באוקטובר, כשהציג את הגדרות סמכויות הוועדה והסביר מדוע לטענתו מדובר בוועדה פוליטית",
+   "url": "https://www.srugim.co.il/101018794-החכ-מהליכוד-זועם-הם-מבקשים-לקבור-את-האמת",
+   "time": "Mon, 14 Dec 2026 09:48:28 GMT",
+   "ts": 1797241708.0,
+   "src": "srugim"
+  },
+  {
+   "id": "srugim-101018796-כץ-מאשים-את-איזנקוט-עצר-תקיפה-משותפת",
+   "title": "כ\"ץ מאשים את איזנקוט: עצר תקיפה משותפת באיראן",
+   "text": "שר הביטחון לשעבר טוען כי צה\"ל ופיקוד המרכז האמריקאי היו ערוכים לתקיפה שנבלמה על ידי איזנקוט • הוא קורא לרה\"מ להקשיב למערכת הביטחון לפני הפגישה עם טראמפ",
+   "url": "https://www.srugim.co.il/101018796-כץ-מאשים-את-איזנקוט-עצר-תקיפה-משותפת",
+   "time": "Mon, 14 Dec 2026 09:45:22 GMT",
+   "ts": 1797241522.0,
+   "src": "srugim"
+  },
+  {
+   "id": "i24-gaza-border-residents-welcome-state-inquiry-ben",
+   "title": "בעוטף מברכים על הקמת ועדת חקירה ממלכתית ל-7 באוקטובר; בן גביר תוקף: \"הרצחת וגם ירשת\"",
+   "text": "ממשלתו של גדי איזנקוט אישרה הקמת גוף חוקר לטבח שהתרחש בדרום בבוקר שמחת תורה • ההחלטה התקבלה 1,164 ימים לאחר האירועים הקשים • קיבוצי העוטף בירכו על ההחלטה - בעוד שגורמים באופוזיציה גינו אותה בחריפות",
+   "url": "https://www.i24news.tv/he/news/news/politics/gaza-border-residents-welcome-state-inquiry-ben",
+   "time": "Mon, 14 Dec 2026 09:44:43 GMT",
+   "ts": 1797241483.0,
+   "src": "i24"
   },
   {
    "id": "maariv-article-1398512",
@@ -62,8 +84,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398512",
    "time": "Mon, 14 Dec 2026 09:42:53 GMT",
    "ts": 1797241373.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398511",
@@ -72,8 +93,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398511",
    "time": "Mon, 14 Dec 2026 09:42:35 GMT",
    "ts": 1797241355.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-s1nqtetlml",
@@ -82,8 +102,7 @@
    "url": "https://www.ynet.co.il/news/article/s1nqtetlml",
    "time": "Mon, 14 Dec 2026 11:41:03 +0200",
    "ts": 1797241263.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-eisenkot-government-approves-oct-7-inquiry",
@@ -92,8 +111,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/eisenkot-government-approves-oct-7-inquiry",
    "time": "Mon, 14 Dec 2026 09:40:23 GMT",
    "ts": 1797241223.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1398507",
@@ -102,8 +120,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398507",
    "time": "Mon, 14 Dec 2026 09:39:43 GMT",
    "ts": 1797241183.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018793-פסטה-בולונז-ב-30-דקות-ארוחת-צהריים-מהירה",
@@ -112,8 +129,7 @@
    "url": "https://www.srugim.co.il/101018793-פסטה-בולונז-ב-30-דקות-ארוחת-צהריים-מהירה",
    "time": "Mon, 14 Dec 2026 09:38:36 GMT",
    "ts": 1797241116.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1398506",
@@ -122,8 +138,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398506",
    "time": "Mon, 14 Dec 2026 09:37:36 GMT",
    "ts": 1797241056.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383965914",
@@ -132,8 +147,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965914",
    "time": "Mon, 14 Dec 2026 09:35:51 GMT",
    "ts": 1797240951.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101018792-אחרי-ההחלטה-על-ועדת-החקירה-זו-הדרישה-של",
@@ -142,8 +156,7 @@
    "url": "https://www.srugim.co.il/101018792-אחרי-ההחלטה-על-ועדת-החקירה-זו-הדרישה-של",
    "time": "Mon, 14 Dec 2026 09:35:24 GMT",
    "ts": 1797240924.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hjb3weaemg",
@@ -152,8 +165,7 @@
    "url": "https://www.ynet.co.il/news/article/hjb3weaemg",
    "time": "Mon, 14 Dec 2026 11:35:14 +0200",
    "ts": 1797240914.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1398505",
@@ -162,8 +174,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1398505",
    "time": "Mon, 14 Dec 2026 09:34:20 GMT",
    "ts": 1797240860.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-hezbollah-protests-target-lebanon-central-bank",
@@ -172,8 +183,7 @@
    "url": "https://www.i24news.tv/he/news/international/middle-east/hezbollah-protests-target-lebanon-central-bank",
    "time": "Mon, 14 Dec 2026 09:32:30 GMT",
    "ts": 1797240750.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-r1dpiepemg",
@@ -182,8 +192,7 @@
    "url": "https://www.ynet.co.il/news/article/r1dpiepemg",
    "time": "Mon, 14 Dec 2026 11:31:12 +0200",
    "ts": 1797240672.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1398499",
@@ -192,8 +201,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1398499",
    "time": "Mon, 14 Dec 2026 09:29:26 GMT",
    "ts": 1797240566.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018790-פה-אחד-הממשלה-אישרה-הקמת-ועדת-חקירה",
@@ -202,8 +210,7 @@
    "url": "https://www.srugim.co.il/101018790-פה-אחד-הממשלה-אישרה-הקמת-ועדת-חקירה",
    "time": "Mon, 14 Dec 2026 09:27:29 GMT",
    "ts": 1797240449.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383965913",
@@ -212,8 +219,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965913",
    "time": "Mon, 14 Dec 2026 09:25:51 GMT",
    "ts": 1797240351.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101017021-גם-את-יכולה-כך-תתגייסי-לצהל-גם-בגיל-40",
@@ -222,8 +228,7 @@
    "url": "https://www.srugim.co.il/101017021-גם-את-יכולה-כך-תתגייסי-לצהל-גם-בגיל-40",
    "time": "Mon, 14 Dec 2026 09:25:32 GMT",
    "ts": 1797240332.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1398498",
@@ -232,8 +237,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398498",
    "time": "Mon, 14 Dec 2026 09:24:48 GMT",
    "ts": 1797240288.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383965912",
@@ -242,8 +246,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965912",
    "time": "Mon, 14 Dec 2026 09:24:08 GMT",
    "ts": 1797240248.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-maccabi-epitomme-obesity-capsule",
@@ -252,8 +255,7 @@
    "url": "https://www.i24news.tv/he/news/news/maccabi-epitomme-obesity-capsule",
    "time": "Mon, 14 Dec 2026 09:23:48 GMT",
    "ts": 1797240228.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101018789-הלב-שלנו-שבור-הפרידה-של-לירון-וייסמן",
@@ -262,8 +264,7 @@
    "url": "https://www.srugim.co.il/101018789-הלב-שלנו-שבור-הפרידה-של-לירון-וייסמן",
    "time": "Mon, 14 Dec 2026 09:23:39 GMT",
    "ts": 1797240219.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-HJ600rE6lXl",
@@ -272,8 +273,7 @@
    "url": "https://www.ynet.co.il/news/article/HJ600rE6lXl",
    "time": "Mon, 14 Dec 2026 11:23:01 +0200",
    "ts": 1797240181.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hy4rkzteqg",
@@ -282,8 +282,7 @@
    "url": "https://www.ynet.co.il/news/article/hy4rkzteqg",
    "time": "Mon, 14 Dec 2026 11:22:32 +0200",
    "ts": 1797240152.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965911",
@@ -292,8 +291,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965911",
    "time": "Mon, 14 Dec 2026 09:21:47 GMT",
    "ts": 1797240107.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1398495",
@@ -302,8 +300,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398495",
    "time": "Mon, 14 Dec 2026 09:20:52 GMT",
    "ts": 1797240052.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398494",
@@ -312,8 +309,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1398494",
    "time": "Mon, 14 Dec 2026 09:20:05 GMT",
    "ts": 1797240005.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-idf-launches-west-bank-operation-hamas-200",
@@ -322,8 +318,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/idf-launches-west-bank-operation-hamas-200",
    "time": "Mon, 14 Dec 2026 09:18:02 GMT",
    "ts": 1797239882.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-3879429",
@@ -333,8 +328,7 @@
    "time": "Mon, 14 Dec 2026 09:17:00 GMT",
    "ts": 1797239820.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-ryh5rxal7l",
@@ -343,8 +337,7 @@
    "url": "https://www.ynet.co.il/news/article/ryh5rxal7l",
    "time": "Mon, 14 Dec 2026 11:12:50 +0200",
    "ts": 1797239570.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018788-אף-אחת-אף-פעם-המערכון-האחרון-של-לירית",
@@ -353,8 +346,7 @@
    "url": "https://www.srugim.co.il/101018788-אף-אחת-אף-פעם-המערכון-האחרון-של-לירית",
    "time": "Mon, 14 Dec 2026 09:09:01 GMT",
    "ts": 1797239341.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-s1yqnmtxxe",
@@ -363,8 +355,7 @@
    "url": "https://www.ynet.co.il/news/article/s1yqnmtxxe",
    "time": "Mon, 14 Dec 2026 11:08:37 +0200",
    "ts": 1797239317.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hkn81146gxg",
@@ -373,8 +364,7 @@
    "url": "https://www.ynet.co.il/news/article/hkn81146gxg",
    "time": "Mon, 14 Dec 2026 11:08:29 +0200",
    "ts": 1797239309.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018787-חגי-לובר-מציע-זו-הדרך-להפיל-את-הממשלה",
@@ -383,8 +373,7 @@
    "url": "https://www.srugim.co.il/101018787-חגי-לובר-מציע-זו-הדרך-להפיל-את-הממשלה",
    "time": "Mon, 14 Dec 2026 09:07:50 GMT",
    "ts": 1797239270.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hybbxvpemx",
@@ -393,8 +382,7 @@
    "url": "https://www.ynet.co.il/news/article/hybbxvpemx",
    "time": "Mon, 14 Dec 2026 11:05:50 +0200",
    "ts": 1797239150.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965908",
@@ -403,8 +391,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965908",
    "time": "Mon, 14 Dec 2026 09:05:42 GMT",
    "ts": 1797239142.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1398491",
@@ -413,8 +400,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1398491",
    "time": "Mon, 14 Dec 2026 09:05:39 GMT",
    "ts": 1797239139.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398488",
@@ -423,8 +409,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398488",
    "time": "Mon, 14 Dec 2026 09:02:00 GMT",
    "ts": 1797238920.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383965906",
@@ -433,8 +418,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965906",
    "time": "Mon, 14 Dec 2026 08:57:27 GMT",
    "ts": 1797238647.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1398484",
@@ -443,8 +427,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398484",
    "time": "Mon, 14 Dec 2026 08:56:14 GMT",
    "ts": 1797238574.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018786-חני-נחמיאס-נפרדת-הלם-גדול-אבידה-גדולה",
@@ -453,8 +436,7 @@
    "url": "https://www.srugim.co.il/101018786-חני-נחמיאס-נפרדת-הלם-גדול-אבידה-גדולה",
    "time": "Mon, 14 Dec 2026 08:56:00 GMT",
    "ts": 1797238560.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1398480",
@@ -463,8 +445,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1398480",
    "time": "Mon, 14 Dec 2026 08:55:22 GMT",
    "ts": 1797238522.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-guggenheim-abu-dhabi-opens",
@@ -473,8 +454,7 @@
    "url": "https://www.i24news.tv/he/news/international/middle-east/guggenheim-abu-dhabi-opens",
    "time": "Mon, 14 Dec 2026 08:54:59 GMT",
    "ts": 1797238499.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383965905",
@@ -483,8 +463,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965905",
    "time": "Mon, 14 Dec 2026 08:54:16 GMT",
    "ts": 1797238456.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjotnq6lxx",
@@ -493,8 +472,7 @@
    "url": "https://www.ynet.co.il/news/article/rjotnq6lxx",
    "time": "Mon, 14 Dec 2026 10:53:50 +0200",
    "ts": 1797238430.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bybk37temx",
@@ -504,8 +482,7 @@
    "time": "Mon, 14 Dec 2026 10:53:25 +0200",
    "ts": 1797238405.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101018784-דודו-ארז-נפרד-בכאב-הלב-נשבר",
@@ -514,8 +491,7 @@
    "url": "https://www.srugim.co.il/101018784-דודו-ארז-נפרד-בכאב-הלב-נשבר",
    "time": "Mon, 14 Dec 2026 08:51:45 GMT",
    "ts": 1797238305.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bk3d6mtxmx",
@@ -524,8 +500,7 @@
    "url": "https://www.ynet.co.il/news/article/bk3d6mtxmx",
    "time": "Mon, 14 Dec 2026 10:51:41 +0200",
    "ts": 1797238301.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018785-איזה-חיוך-היועמשית-ואיזנקוט-נפגשו-לפגישת",
@@ -534,8 +509,7 @@
    "url": "https://www.srugim.co.il/101018785-איזה-חיוך-היועמשית-ואיזנקוט-נפגשו-לפגישת",
    "time": "Mon, 14 Dec 2026 08:50:58 GMT",
    "ts": 1797238258.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1398473",
@@ -544,8 +518,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1398473",
    "time": "Mon, 14 Dec 2026 08:50:01 GMT",
    "ts": 1797238201.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383965902",
@@ -554,8 +527,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965902",
    "time": "Mon, 14 Dec 2026 08:49:46 GMT",
    "ts": 1797238186.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383965901",
@@ -564,8 +536,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965901",
    "time": "Mon, 14 Dec 2026 08:47:06 GMT",
    "ts": 1797238026.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjjpnx6lxl",
@@ -574,8 +545,7 @@
    "url": "https://www.ynet.co.il/news/article/rjjpnx6lxl",
    "time": "Mon, 14 Dec 2026 10:46:27 +0200",
    "ts": 1797237987.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018783-חסימת-כבישים-וסגירת-רחובות-משטרת-ישראל",
@@ -584,8 +554,7 @@
    "url": "https://www.srugim.co.il/101018783-חסימת-כבישים-וסגירת-רחובות-משטרת-ישראל",
    "time": "Mon, 14 Dec 2026 08:46:09 GMT",
    "ts": 1797237969.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-tq11o6",
@@ -594,8 +563,7 @@
    "url": "https://www.i24news.tv/he/news/news/law/tq11o6",
    "time": "Mon, 14 Dec 2026 08:45:42 GMT",
    "ts": 1797237942.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101018781-אחרי-הביקורת-החכיות-מוותרות-על-תפקיד-סגן",
@@ -604,8 +572,7 @@
    "url": "https://www.srugim.co.il/101018781-אחרי-הביקורת-החכיות-מוותרות-על-תפקיד-סגן",
    "time": "Mon, 14 Dec 2026 08:44:26 GMT",
    "ts": 1797237866.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hyldsmtxme",
@@ -13661,34 +13628,6 @@
    "time": "Fri, 11 Dec 2026 08:22:19 GMT",
    "ts": 1796977339.0,
    "src": "srugim"
-  },
-  {
-   "id": "ynet-b18dlvkx7g",
-   "title": "האלוף אמיר ברעם לליברמן: אסיים את תפקידי כמנכ\"ל משרד הביטחון",
-   "text": "מנכ\"ל משרד הביטחון, אלוף אמיר ברעם, הודיע לשר הביטחון אביגדור ליברמן כי בכוונתו לסיים את תפקידו, עם השבעתה של הממשלה החדשה. ליברמן קיבל את הבקשה והשניים סיכמו כי ברעם ימשיך בתפקידו עד למינוי מחליף ולהעברה מסודרת של התפקיד בשבועות הקרובים.",
-   "url": "https://www.ynet.co.il/news/article/b18dlvkx7g",
-   "time": "Fri, 11 Dec 2026 10:18:27 +0200",
-   "ts": 1796977107.0,
-   "src": "ynet"
-  },
-  {
-   "id": "ynet-hj600tqkg7e",
-   "title": "מחשש לניגוד עניינים: המשרד שמוביל בעלה של שרת האוצר החדשה נפרד מחברות במשק",
-   "text": "משרד יחסי הציבור \"בן-חורין-אלכסנדרוביץ'\" שבבעלות איתי בן-חורין, בעלה של שרת האוצר לירן אבישר בן-חורין, הודיע כי ערך בחינה מעמיקה של רשימת הלקוחות שלו בשל החשש לניגוד עניינים אחרי כניסתה לתפקיד עם השבעת הממשלה החדשה. כתוצאה מכך סיים המשרד את עבודתו המשותפת עם שלושה לקוחות: בנק מזרחי-טפחות, קבוצת שטראוס ואיגוד לשכות המסחר. \"צעד זה נעשה באופן וולונטרי עוד לפני הסדר ניגוד העניינים. שיושלם ההסדר כנהוג אנו כמובן נפעל על פיו\", נמסר.",
-   "url": "https://www.ynet.co.il/news/article/hj600tqkg7e",
-   "time": "Fri, 11 Dec 2026 10:17:13 +0200",
-   "ts": 1796977033.0,
-   "src": "ynet"
-  },
-  {
-   "id": "ynet-syyr0qtgmg",
-   "title": "אחרי מינוי אשתו לשרת האוצר: בן חורין מוותר רשמית על שטראוס ומזרחי טפחות",
-   "text": "משרד יחסי הציבור בן-חורין אלכסנדרוביץ הודיע היום (שישי) כי הוא מסיים את ההתקשרות עם שלושה מלקוחותיו המרכזיים - בנק מזרחי-טפחות, קבוצת שטראוס ואיגוד לשכות המסחר - בעקבות כניסתה של ח\"כ לירן אבישר בן-חורין, אשתו של איתי בן חורין, אחד מבעלי המשרד, לתפקיד שרת האוצר. במשרד הדגישו כי מדובר בצעד שנעשה באופן וולונטרי, עוד לפני גיבוש הסדר ניגוד העניינים של השרה. בגלל ניגוד העניינים: מזרחי טפחות שוקל לעזוב את בן-חורין אלכסנדרוביץ' \"היום נבקש לעדכן כי בעקבות מינויה של לירן ערכנו בחינה מעמיקה של רשימת הלקוחות שלנו והחשש לניגוד עניינים\", נמסר ממשרד בן-חורין אלכסנדרוביץ. \"ישנם שלושה לקוחות מרכזיים ואהובים, שביקשנו בדיאלוג ובהסכמה איתם לסיים את העבודה המשותפת - בנק מזרחי-טפחות, קבוצת שטראוס ואיגוד לשכות המסחר\".   במשרד הוסיפו כי המהלך בוצע מיוזמתם בטרם נקבעו המגבלות הרשמיות על השרה החדשה: \"צעד זה נעשה באופן וולונטרי עוד לפני הסדר ניגוד העניינים. כאשר יושלם ההסדר כנהוג - אנו כמובן נפעל על פיו ונקפיד על קוצו של יוד. \"זו החלטה קשה עבורנו לאור הקשר שלנו עם הלקוחות הוותיקים, והדרך הטובה המשותפת אך החלטנו שכך ראוי. אנו מעריכים ומודים להם על ההבנה של הסיטואציה. יש כאן השפעה כלכלית על החברה שבנינו בעמל רב במשך 19 שנים. יחד עם זאת, תמיד נהגנו וננהג ביושרה ובהקפדה אתית מקסימלית. יש דיון ציבורי לגיטימי, והוא צריך להיות מבוסס על עובדות, ועל החוק ולתת משקל לחובה לשלב בתפקידים ציבוריים אנשים ראויים ומנוסים\". איתי בן-חורין, בעלה של שרת האוצר, מחזיק ב-50% ממשרד בן-חורין אלכסנדרוביץ, הנחשב לאחד ממשרדי יחסי הציבור הגדולים בישראל. המינוי העלה חשש לניגודי עניינים משמעותיים והביא לכך שעוד לפני ההודעה של משרד היח\"צ, שטראוס ומזרחי טפחות שקלו לסיים איתו את ההתקשרות.   עבור המשרד מדובר בפגיעה בלקוחות משמעותיים ובהפסד כספי לא קטן. ייצוג ביחסי ציבור וייעוץ מדיניות לחברה גדולה, כמו בנק או חברה מתחום המזון, מכניסים למשרדי יח\"צ סכומי כסף משמעותיים מאוד.  החשש לניגוד עניינים נובע מכך ששרת האוצר מקבלת החלטות המשפיעות ישירות על הבנקים, על שוק ההון, על ענף המזון ועל ענפים רבים נוספים במשק, שבהם פועלים חלק מלקוחות המשרד של בעלה. במסגרת כניסתה לתפקיד צפויה אבישר בן-חורין להידרש להסדר ניגוד עניינים רחב שיגבש הייעוץ המשפטי לממשלה, ושעשוי למנוע ממנה לעסוק בנושאים הנוגעים ללקוחות מסוימים.",
-   "url": "https://www.ynet.co.il/economy/article/syyr0qtgmg",
-   "time": "Fri, 11 Dec 2026 10:11:27 +0200",
-   "ts": 1796976687.0,
-   "src": "ynet",
-   "cat": "כלכלה"
   }
  ]
 }
