@@ -6,10 +6,9 @@
    "text": "365 ימים יש בלוח השנה, אבל מעבר הדירה של שרת התחבורה לשעבר נקבע בדיוק ליום החפיפה עם קרן טרנר. הגיע הזמן לומר לפוליטיקאים משני הצדדים: תתבגרו, המשרד לא שייך לאבא שלכם",
    "url": "https://finance.walla.co.il/item/3879429",
    "time": "Mon, 14 Dec 2026 09:17:00 GMT",
-   "ts": 1797232299.0001178,
+   "ts": 1797232618.0348365,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-3879432",
@@ -17,10 +16,54 @@
    "text": "מסמכים ועדויות חושפים כי אליס הואנג המשיכה לשלוט בחשאיות בחברה החשודה בהברחת שבבים לסין מווילה יוקרתית בשנגחאי - עד ששותפה ניצל את מעצר בעלה וביצע הפיכה תאגידית. ימים לאחר ההדחה, היא כבר ביקשה עבודה באנבידיה",
    "url": "https://finance.walla.co.il/item/3879432",
    "time": "Mon, 14 Dec 2026 09:50:00 GMT",
-   "ts": 1797232299.0000844,
+   "ts": 1797232618.0348055,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
+  },
+  {
+   "id": "srugim-101018765-היועץ-הבכיר-מעריך-זה-הזמן-שממשלת-איזנקוט",
+   "title": "היועץ הבכיר מעריך: זה הזמן שממשלת איזנקוט תחזיק מעמד",
+   "text": "היועץ הבכיר התייחס להקמת ממשל  איזנקוט כנגד כל הסיכויים, ונתן הערכה משלו על אורך התקופה בה היא תצליח לשרוד",
+   "url": "https://www.srugim.co.il/101018765-היועץ-הבכיר-מעריך-זה-הזמן-שממשלת-איזנקוט",
+   "time": "Mon, 14 Dec 2026 07:15:34 GMT",
+   "ts": 1797232534.0,
+   "src": "srugim"
+  },
+  {
+   "id": "i24-liat-balban-actress-dies-at-55",
+   "title": "החשחקנית לירית בלבן הלכה לעולמה בגיל 55",
+   "text": "השחקנית והקומיקאית, שהייתה מוכרת לקהל בזכות תפקידיה ב\"הבורר\", \"חברות\" ו\"כראמל\", מתה לאחר מאבק במחלת הסרטן • לאורך הקריירה גילמה דמויות בלתי נשכחות, הופיעה בתיאטרון ובטלוויזיה ובשנים האחרונות גם עלתה לראשונה עם מופע סטנדאפ אישי",
+   "url": "https://www.i24news.tv/he/news/culture/liat-balban-actress-dies-at-55",
+   "time": "Mon, 14 Dec 2026 07:13:53 GMT",
+   "ts": 1797232433.0,
+   "src": "i24"
+  },
+  {
+   "id": "srugim-101018763-טראמפ-במסר-לסעודיה-עם-איזנקוט-הסיכויים",
+   "title": "טראמפ במסר לסעודיה: \"עם איזנקוט הסיכויים טובים יותר\"",
+   "text": "נשיא ארה\"ב דונלד טראמפ אישר כי ביקש מסעודיה להצטרף להסכמי אברהם, ואמר כי \"הסיכויים טובים יותר\" בעקבות חילופי השלטון בישראל וכניסתו של ראש הממשלה גדי איזנקוט",
+   "url": "https://www.srugim.co.il/101018763-טראמפ-במסר-לסעודיה-עם-איזנקוט-הסיכויים",
+   "time": "Mon, 14 Dec 2026 07:13:37 GMT",
+   "ts": 1797232417.0,
+   "src": "srugim"
+  },
+  {
+   "id": "ynet-b1ichfaemg",
+   "title": "התאונה בירושלים שבה נפצע קשה הולך רגל - חשד לפגע וברח",
+   "text": "המשטרה פתחה בחקירת התאונה בה נפגע הולך הרגל בשדרות שז\"ר בירושלים מרכב, בחשד כי נהג הרכב הפוגע נמלט מהזירה. הולך הרגל, גבר כבן 70, נפצע באורח קשה ופונה לבית החולים שערי צדק בעיר.",
+   "url": "https://www.ynet.co.il/news/article/b1ichfaemg",
+   "time": "Mon, 14 Dec 2026 09:12:32 +0200",
+   "ts": 1797232352.0,
+   "src": "ynet"
+  },
+  {
+   "id": "maariv-article-1398431",
+   "title": "בגיל 55: השחקנית לירית בלבן הלכה לעולמה",
+   "text": "השחקנית לירית בלבן הלכה לעולמה בגיל 55.",
+   "url": "https://www.maariv.co.il/breaking-news/article-1398431",
+   "time": "Mon, 14 Dec 2026 07:12:04 GMT",
+   "ts": 1797232324.0,
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398430",
@@ -29,8 +72,16 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398430",
    "time": "Mon, 14 Dec 2026 07:11:16 GMT",
    "ts": 1797232276.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
+  },
+  {
+   "id": "ynet-syqzfz6gme",
+   "title": "אליסף פרץ לאנשי ישר: לא עזבתי את המפלגה, אפעל במשמעת קואליציונית",
+   "text": "ח\"כ אליסף פרץ (ישר), שהצביע נגד הקמת הממשלה בראשות יו\"ר מפלגתו גדי איזנקוט, אמר לאנשי המפלגה: \"לא עזבתי את הסיעה, מתכוון להגיע לישיבה היום ולהיות תחת משמעת קואליציונית\".",
+   "url": "https://www.ynet.co.il/news/article/syqzfz6gme",
+   "time": "Mon, 14 Dec 2026 09:10:12 +0200",
+   "ts": 1797232212.0,
+   "src": "ynet"
   },
   {
    "id": "ynet-hjfozm6g7g",
@@ -39,8 +90,7 @@
    "url": "https://www.ynet.co.il/news/article/hjfozm6g7g",
    "time": "Mon, 14 Dec 2026 09:09:35 +0200",
    "ts": 1797232175.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965884",
@@ -49,8 +99,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965884",
    "time": "Mon, 14 Dec 2026 07:07:42 GMT",
    "ts": 1797232062.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101018764-ירון-אברהם-נגד-הממשלה-החדשה-זה-נראה",
@@ -59,8 +108,7 @@
    "url": "https://www.srugim.co.il/101018764-ירון-אברהם-נגד-הממשלה-החדשה-זה-נראה",
    "time": "Mon, 14 Dec 2026 07:06:55 GMT",
    "ts": 1797232015.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rjg5vgplxl",
@@ -69,8 +117,7 @@
    "url": "https://www.ynet.co.il/news/article/rjg5vgplxl",
    "time": "Mon, 14 Dec 2026 09:05:44 +0200",
    "ts": 1797231944.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965883",
@@ -79,8 +126,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965883",
    "time": "Mon, 14 Dec 2026 07:05:04 GMT",
    "ts": 1797231904.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383965882",
@@ -89,8 +135,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965882",
    "time": "Mon, 14 Dec 2026 07:02:34 GMT",
    "ts": 1797231754.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101018762-קרע-ראשון-בממשלת-איזנקוט-אנחנו-לא-מרוצים",
@@ -99,8 +144,7 @@
    "url": "https://www.srugim.co.il/101018762-קרע-ראשון-בממשלת-איזנקוט-אנחנו-לא-מרוצים",
    "time": "Mon, 14 Dec 2026 07:01:31 GMT",
    "ts": 1797231691.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-sjod0thx7g",
@@ -110,8 +154,7 @@
    "time": "Mon, 14 Dec 2026 09:00:04 +0200",
    "ts": 1797231604.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1398428",
@@ -120,8 +163,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1398428",
    "time": "Mon, 14 Dec 2026 06:59:59 GMT",
    "ts": 1797231599.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-ryvaffpemx",
@@ -130,8 +172,7 @@
    "url": "https://www.ynet.co.il/news/article/ryvaffpemx",
    "time": "Mon, 14 Dec 2026 08:58:50 +0200",
    "ts": 1797231530.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bkvrwmpgmg",
@@ -140,8 +181,7 @@
    "url": "https://www.ynet.co.il/news/article/bkvrwmpgmg",
    "time": "Mon, 14 Dec 2026 08:57:09 +0200",
    "ts": 1797231429.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018761-מזל-טוב-איש-התקשורת-החרדי-התחתן",
@@ -150,8 +190,7 @@
    "url": "https://www.srugim.co.il/101018761-מזל-טוב-איש-התקשורת-החרדי-התחתן",
    "time": "Mon, 14 Dec 2026 06:56:14 GMT",
    "ts": 1797231374.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1398426",
@@ -160,8 +199,7 @@
    "url": "https://www.maariv.co.il/news/health/article-1398426",
    "time": "Mon, 14 Dec 2026 06:55:00 GMT",
    "ts": 1797231300.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398424",
@@ -170,8 +208,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1398424",
    "time": "Mon, 14 Dec 2026 06:54:36 GMT",
    "ts": 1797231276.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383965881",
@@ -180,8 +217,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965881",
    "time": "Mon, 14 Dec 2026 06:54:21 GMT",
    "ts": 1797231261.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1398425",
@@ -190,8 +226,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1398425",
    "time": "Mon, 14 Dec 2026 06:53:17 GMT",
    "ts": 1797231197.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-byj9kz6xqg",
@@ -200,8 +235,7 @@
    "url": "https://www.ynet.co.il/news/article/byj9kz6xqg",
    "time": "Mon, 14 Dec 2026 08:49:33 +0200",
    "ts": 1797230973.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-live-news-2026-12-14",
@@ -210,8 +244,7 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-14",
    "time": "Mon, 14 Dec 2026 06:49:02 GMT",
    "ts": 1797230942.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383965879",
@@ -220,8 +253,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965879",
    "time": "Mon, 14 Dec 2026 06:48:29 GMT",
    "ts": 1797230909.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-r1j9tzpg7l",
@@ -230,8 +262,7 @@
    "url": "https://www.ynet.co.il/news/article/r1j9tzpg7l",
    "time": "Mon, 14 Dec 2026 08:47:50 +0200",
    "ts": 1797230870.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018760-פיקוד-העורף-משנה-את-מדיניות-ההתגוננות",
@@ -240,8 +271,7 @@
    "url": "https://www.srugim.co.il/101018760-פיקוד-העורף-משנה-את-מדיניות-ההתגוננות",
    "time": "Mon, 14 Dec 2026 06:46:43 GMT",
    "ts": 1797230803.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101018759-בנימין-נתניהו-בתביעת-ענק-נגד-מקורבו-ואיש",
@@ -250,8 +280,7 @@
    "url": "https://www.srugim.co.il/101018759-בנימין-נתניהו-בתביעת-ענק-נגד-מקורבו-ואיש",
    "time": "Mon, 14 Dec 2026 06:42:14 GMT",
    "ts": 1797230534.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1398422",
@@ -260,8 +289,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398422",
    "time": "Mon, 14 Dec 2026 06:38:03 GMT",
    "ts": 1797230283.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383965878",
@@ -270,8 +298,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965878",
    "time": "Mon, 14 Dec 2026 06:37:52 GMT",
    "ts": 1797230272.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hyzm4002eme",
@@ -280,8 +307,7 @@
    "url": "https://www.ynet.co.il/news/article/hyzm4002eme",
    "time": "Mon, 14 Dec 2026 08:37:35 +0200",
    "ts": 1797230255.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rjps0zagxl",
@@ -290,8 +316,7 @@
    "url": "https://www.ynet.co.il/news/article/rjps0zagxl",
    "time": "Mon, 14 Dec 2026 08:37:02 +0200",
    "ts": 1797230222.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hkpn311tlqe",
@@ -300,8 +325,7 @@
    "url": "https://www.ynet.co.il/news/article/hkpn311tlqe",
    "time": "Mon, 14 Dec 2026 08:31:34 +0200",
    "ts": 1797229894.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965877",
@@ -310,8 +334,7 @@
    "url": "https://www.walla.co.il/news/israel/383965877",
    "time": "Mon, 14 Dec 2026 06:30:57 GMT",
    "ts": 1797229857.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383965876",
@@ -320,8 +343,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965876",
    "time": "Mon, 14 Dec 2026 06:28:39 GMT",
    "ts": 1797229719.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101018758-סוף-סוף-מענק-חדש-של-אלפי-שקלים-מי-זכאי",
@@ -330,8 +352,7 @@
    "url": "https://www.srugim.co.il/101018758-סוף-סוף-מענק-חדש-של-אלפי-שקלים-מי-זכאי",
    "time": "Mon, 14 Dec 2026 06:27:03 GMT",
    "ts": 1797229623.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1398421",
@@ -340,8 +361,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1398421",
    "time": "Mon, 14 Dec 2026 06:23:10 GMT",
    "ts": 1797229390.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018756-מזל-טוב-הדסה-בן-ארי-בבשורה-משמחת",
@@ -350,8 +370,7 @@
    "url": "https://www.srugim.co.il/101018756-מזל-טוב-הדסה-בן-ארי-בבשורה-משמחת",
    "time": "Mon, 14 Dec 2026 06:18:25 GMT",
    "ts": 1797229105.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-israel-iran-strikes-trump-depends-on-them",
@@ -360,8 +379,7 @@
    "url": "https://www.i24news.tv/he/news/international/usa-canada/israel-iran-strikes-trump-depends-on-them",
    "time": "Mon, 14 Dec 2026 06:14:14 GMT",
    "ts": 1797228854.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-eisenkot-government-approves-oct-7-inquiry",
@@ -370,8 +388,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/eisenkot-government-approves-oct-7-inquiry",
    "time": "Mon, 14 Dec 2026 06:14:03 GMT",
    "ts": 1797228843.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101018755-עדן-הראל-בבשורה-מרגשת-מאוד-המתנה-הכי",
@@ -380,8 +397,7 @@
    "url": "https://www.srugim.co.il/101018755-עדן-הראל-בבשורה-מרגשת-מאוד-המתנה-הכי",
    "time": "Mon, 14 Dec 2026 06:12:49 GMT",
    "ts": 1797228769.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101018753-אחרי-הסערה-הקואליציה-של-איזנקוט-צפויה",
@@ -390,8 +406,7 @@
    "url": "https://www.srugim.co.il/101018753-אחרי-הסערה-הקואליציה-של-איזנקוט-צפויה",
    "time": "Mon, 14 Dec 2026 06:11:28 GMT",
    "ts": 1797228688.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1398417",
@@ -400,8 +415,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1398417",
    "time": "Mon, 14 Dec 2026 06:04:48 GMT",
    "ts": 1797228288.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-h111jqbtgmg",
@@ -410,8 +424,7 @@
    "url": "https://www.ynet.co.il/news/article/h111jqbtgmg",
    "time": "Mon, 14 Dec 2026 08:01:53 +0200",
    "ts": 1797228113.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bj600bwag7e",
@@ -420,8 +433,7 @@
    "url": "https://www.ynet.co.il/news/article/bj600bwag7e",
    "time": "Mon, 14 Dec 2026 08:00:41 +0200",
    "ts": 1797228041.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h1fzmwaxql",
@@ -431,8 +443,7 @@
    "time": "Mon, 14 Dec 2026 07:53:15 +0200",
    "ts": 1797227595.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-rjnhgwpxmg",
@@ -442,8 +453,7 @@
    "time": "Mon, 14 Dec 2026 07:52:48 +0200",
    "ts": 1797227568.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-ryou11zpxxe",
@@ -453,8 +463,7 @@
    "time": "Mon, 14 Dec 2026 07:52:18 +0200",
    "ts": 1797227538.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-sy6qgzpgxe",
@@ -463,8 +472,7 @@
    "url": "https://www.ynet.co.il/news/article/sy6qgzpgxe",
    "time": "Mon, 14 Dec 2026 07:48:44 +0200",
    "ts": 1797227324.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1398415",
@@ -473,8 +481,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1398415",
    "time": "Mon, 14 Dec 2026 05:48:22 GMT",
    "ts": 1797227302.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-china-earthquake-kills-at-least-61",
@@ -483,8 +490,7 @@
    "url": "https://www.i24news.tv/he/news/international/asia/china-earthquake-kills-at-least-61",
    "time": "Mon, 14 Dec 2026 05:47:23 GMT",
    "ts": 1797227243.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101018752-תקלה-נרחבת-במטא-שיבושים-בוואטסאפ",
@@ -493,8 +499,7 @@
    "url": "https://www.srugim.co.il/101018752-תקלה-נרחבת-במטא-שיבושים-בוואטסאפ",
    "time": "Mon, 14 Dec 2026 05:44:00 GMT",
    "ts": 1797227040.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101018751-היועץ-לשעבר-של-נתניהו-ובנט-זו-השגיאה-של",
@@ -503,8 +508,7 @@
    "url": "https://www.srugim.co.il/101018751-היועץ-לשעבר-של-נתניהו-ובנט-זו-השגיאה-של",
    "time": "Mon, 14 Dec 2026 05:39:00 GMT",
    "ts": 1797226740.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-kafr-qara-double-murder-two-killed",
@@ -513,8 +517,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/kafr-qara-double-murder-two-killed",
    "time": "Mon, 14 Dec 2026 05:38:26 GMT",
    "ts": 1797226706.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383965873",
@@ -523,8 +526,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965873",
    "time": "Mon, 14 Dec 2026 05:36:09 GMT",
    "ts": 1797226569.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101018750-219-קורבנות-מתחילת-השנה-המבחן-של-יאיר",
@@ -533,8 +535,7 @@
    "url": "https://www.srugim.co.il/101018750-219-קורבנות-מתחילת-השנה-המבחן-של-יאיר",
    "time": "Mon, 14 Dec 2026 05:34:50 GMT",
    "ts": 1797226490.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1398412",
@@ -543,8 +544,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1398412",
    "time": "Mon, 14 Dec 2026 05:31:40 GMT",
    "ts": 1797226300.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398408",
@@ -553,8 +553,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1398408",
    "time": "Mon, 14 Dec 2026 05:30:53 GMT",
    "ts": 1797226253.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-yokra14989399",
@@ -563,8 +562,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14989399",
    "time": "Mon, 14 Dec 2026 07:28:06 +0200",
    "ts": 1797226086.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383965872",
@@ -574,8 +572,7 @@
    "time": "Mon, 14 Dec 2026 05:26:58 GMT",
    "ts": 1797226018.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "ynet-yokra14989392",
@@ -584,8 +581,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14989392",
    "time": "Mon, 14 Dec 2026 07:25:48 +0200",
    "ts": 1797225948.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-meta-global-outage-whatsapp-facebook-instagram",
@@ -594,8 +590,7 @@
    "url": "https://www.i24news.tv/he/news/science-and-technology/meta-global-outage-whatsapp-facebook-instagram",
    "time": "Mon, 14 Dec 2026 05:20:30 GMT",
    "ts": 1797225630.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383965871",
@@ -604,8 +599,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383965871",
    "time": "Mon, 14 Dec 2026 05:19:53 GMT",
    "ts": 1797225593.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-skpfieaxml",
@@ -13642,60 +13636,6 @@
    "time": "Fri, 11 Dec 2026 01:00:27 +0200",
    "ts": 1796943627.0,
    "src": "ynet"
-  },
-  {
-   "id": "ynet-syhf0j00emg",
-   "title": "רוביו שוחח עם לפיד: סיכמו להיפגש בקרוב",
-   "text": "מזכיר המדינה האמריקני מרקו רוביו שוחח עם שר החוץ הנכנס יאיר לפיד. מטעמו של לפיד נמסר כי \"השניים ניהלו שיחה חמה, שבמהלכה הביעו ציפייה לעבודה משותפת בהתמודדות עם האתגרים השונים ובמימוש ההזדמנויות באזור. השניים סיכמו להיפגש בקרוב\".",
-   "url": "https://www.ynet.co.il/news/article/syhf0j00emg",
-   "time": "Fri, 11 Dec 2026 00:59:25 +0200",
-   "ts": 1796943565.0,
-   "src": "ynet"
-  },
-  {
-   "id": "ynet-hjxs6jdl7e",
-   "title": "לשכת רה\"מ בהודעה ראשונה: איזנקוט וטראמפ סיכמו לשמור על קשר שוטף",
-   "text": "לשכתו של ראש הממשלה גדי איזנקוט פרסמה הודעה ראשונה מאז השבעת הממשלה ה-38. בהודעה נכתב כי \"ראש הממשלה גדי איזנקוט שוחח הערב, עם כניסתו לתפקיד, עם נשיא ארצות הברית דונלד טראמפ. בשיחה עמדו השניים על חשיבותה של הברית האסטרטגית והידידות העמוקה בין ישראל לארצות הברית ועל מחויבותם להמשיך ולחזק את שיתוף הפעולה בין המדינות. ראש הממשלה איזנקוט הודה לנשיא טראמפ על מחויבותו לביטחון ישראל, והדגיש כי ישראל רואה בארצות הברית שותפה מרכזית בהתמודדות עם האתגרים הביטחוניים והמדיניים באזור. ראש הממשלה איזנקוט והנשיא טראמפ סיכמו לשמור על קשר שוטף והדוק ולפעול יחד למען האינטרסים המשותפים של שתי המדינות\".",
-   "url": "https://www.ynet.co.il/news/article/hjxs6jdl7e",
-   "time": "Fri, 11 Dec 2026 00:55:27 +0200",
-   "ts": 1796943327.0,
-   "src": "ynet"
-  },
-  {
-   "id": "maariv-article-1397565",
-   "title": "טראמפ על השיחה עם איזנקוט: \"הוא אדם נחמד מאוד. אנחנו צפויים להיפגש בקרוב מאוד\"",
-   "text": "על פי דיווח של חדשות 12, נשיא ארצות הברית דונלד טראמפ אמר על השיחה עם ראש הממשלה גדי איזנקוט: \"זו הייתה שיחה נהדרת. בירכתי אותו. אני חושב שהוא אדם נחמד מאוד. אנחנו צפויים להיפגש בקרוב מאוד\".",
-   "url": "https://www.maariv.co.il/breaking-news/article-1397565",
-   "time": "Thu, 10 Dec 2026 22:52:42 GMT",
-   "ts": 1796943162.0,
-   "src": "maariv"
-  },
-  {
-   "id": "walla-383965534",
-   "title": "גבר בן 79 פונה לבית החולים לאחר ששאף חומר רעיל, מצבו קשה",
-   "text": "גבר בן 79 שאף ככל הנראה חומר רעיל בשכונת קריית יובל בירושלים הלילה (שישי). צוותי מד״א העניקו לו טיפול רפואי ופינו אותו לבית החולים שערי צדק כשמצבו קשה והוא מחוסר הכרה.",
-   "url": "https://www.walla.co.il/news/breaking-news/383965534",
-   "time": "Thu, 10 Dec 2026 22:52:27 GMT",
-   "ts": 1796943147.0,
-   "src": "walla"
-  },
-  {
-   "id": "maariv-article-1397564",
-   "title": "גבר בן 79 במצב קשה ומחוסר הכרה בירושלים - ככל הנראה שאף חומר רעיל",
-   "text": "גבר בן 79 במצב קשה ומחוסר הכרה לאחר שככל הנראה שאף חומר רעיל בשכונת קריית יובל בירושלים. חובשים ופרמדיקים של מד\"א העניקו לו טיפול רפואי ופינו אותו לבית החולים שערי צדק. פרמדיק מד\"א איזי בנדהן סיפר: \"הוציאו אלינו גבר בן 79 כשהוא מחוסר הכרה, לאחר שככל הנררה שאף חומר רעיל. הענקנו לו טיפול רפואי מציל חיים שכלל מתן סיוע נשימתי ופינינו אותו בניידת טיפול נמרץ של מד\"א לבית החולים כשמצבו קשה\".",
-   "url": "https://www.maariv.co.il/breaking-news/article-1397564",
-   "time": "Thu, 10 Dec 2026 22:50:31 GMT",
-   "ts": 1796943031.0,
-   "src": "maariv"
-  },
-  {
-   "id": "maariv-article-1397563",
-   "title": "הנורבגים בכנסת ישראל: כל השרים שהתפטרו לאחר השבעת הממשלה ה-38",
-   "text": "לאחר השבעתה של ממשלת ישראל ה-38 אמש (חמישי), היו חברי כנסת המיועדים להיות שרים שהגישו מייד מכתבי התפטרות מהכנסת, כדי לאפשר לחברי סיעתם להצטרף במסגרת החוק הנורבגי. הראשון שהגיש מכתב התפטרות הוא ח\"כ יצחק גולדקנופף (יהדות התורה), המכהן כשר הבינוי והשיכון. במקומו ייכנס לכנסת יעקב טסלר. כמה דקות לאחר התפטרותו של גולדקנופף, גם ח\"כ עודד פורר (ישראל ביתנו), המכהן כשר המשפטים, הגיש את התפטרותו. במסגרת החוק הנורווגי, ייכנס לכנסת יבגני סובה.  במפלגת הדמוקרטים, נעמה לזימי (שרת העבודה והרווחה), אפרת רייטן (שרת התקשורת) וגלעד קריב (שר התרבות והספורט) חתמו הערב על מכתבי התפטרות מהכנסת במסגרת החוק הנורבגי, לקראת כניסתם לתפקידיהם בממשלה. במקומם ייכנסו לכנסת משה רדמן, סומיה בשיר ונמרוד שפר. החוק הנורווגי החוק הנורווגי (המעוגן בחוק יסוד: הכנסת, ובפרט בתיקון מס' 49 מ-2020) מאפשר לשרים ולסגני שרים להתפטר מחברותם בכנסת ולפנות את מקומם לבאים בתור ברשימת המפלגה &ndash; ולחזור לכהן בה אם יסיימו את תפקידם בממשלה. החוק מפנה יותר חברי כנסת לעבודה פרלמנטרית ולוועדות (במקום ששרים יחזיקו בכפל תפקידים), ומונע מצב שבו שרים עסוקים בחקיקה ובדיוני ועדות על חשבון ניהול המשרד. מצד שני, החוק מגדיל את הוצאות הכנסת (שכר, לשכות ועוזרים), ויוצר מצב של ח\"כים \"על תנאי\" שתלויים בהחלטת השר לשוב.",
-   "url": "https://www.maariv.co.il/news/politics/article-1397563",
-   "time": "Thu, 10 Dec 2026 22:39:12 GMT",
-   "ts": 1796942352.0,
-   "src": "maariv"
   }
  ]
 }
