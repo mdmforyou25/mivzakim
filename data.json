@@ -6,10 +6,37 @@
    "text": "יותר מ-20 שנה לאחר שהמטבע האירופי נכנס למחזור, הבנק המרכזי האירופי חשף את העיצוב החדש של שטרות האירו, בהשראת הטבע של היבשת. השטרות הראשונים צפויים להיכנס לשימוש בתחילת העשור הבא",
    "url": "https://finance.walla.co.il/item/3879518",
    "time": "Mon, 14 Dec 2026 23:18:00 GMT",
-   "ts": 1797281274.483831,
+   "ts": 1797281567.0338452,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
+  },
+  {
+   "id": "maariv-article-1398755",
+   "title": "טראמפ הכריז על עסקה למכירת מטוסי F-35 לטורקיה",
+   "text": "טראמפ הכריז על עסקה למכירת מטוסי F-35 לטורקיה.",
+   "url": "https://www.maariv.co.il/breaking-news/article-1398755",
+   "time": "Mon, 14 Dec 2026 20:50:57 GMT",
+   "ts": 1797281457.0,
+   "src": "maariv"
+  },
+  {
+   "id": "srugim-101018882-יועץ-התקשורת-מעריך-זה-המועד-בו-נתניהו",
+   "title": "יועץ התקשורת מעריך: זה המועד בו נתניהו ינסה להפיל את הממשלה",
+   "text": "יועץ התקשורת קרא לגוש השינוי לא להפסיק את המאבק משום שלטענתו נתניהו ינסה בכל דרך לנסות להפיל את הממשלה, ונקב בחלון הזדמנויות מצומצם בו לטענתו ראש הממשלה לשעבר ינסה לעשות הכל בכדי לגרום לזה לקרות",
+   "url": "https://www.srugim.co.il/101018882-יועץ-התקשורת-מעריך-זה-המועד-בו-נתניהו",
+   "time": "Mon, 14 Dec 2026 20:48:25 GMT",
+   "ts": 1797281305.0,
+   "src": "srugim"
+  },
+  {
+   "id": "ynet-b1srr0pl7g",
+   "title": "אירוע חמור: מאות אוהדי בית\"ר ירושלים פרצו לכר הדשא בטדי | צפו בתיעוד",
+   "text": "אירוע חמורים בטדי: מאות מאוהדי בית\"ר ירושלים פרצו לכר הדשא אחרי המשחק מול הפועל ת\"א, בו בית\"ר ירושלים ניצחה 0:1. שחלקם אף רצו לעבר היציעים שבהם ישבו אוהדי הקבוצה האורחת. כוחות המשטרה, בהם גם שוטרים רכובים על סוסים, נכנסו לכר הדשא במטרה לפנות את האוהדים ולמנוע עימות בין מחנות האוהדים. גם בעלי בית\"ר, ברק אברמוב, ירד לכר הדשא וביקש מהאוהדים לשוב ליציעים. בעקבות האירועים, בית\"ר ירושלים צפויה לעמוד לדין משמעתי ועלולה לספוג עונש כבד.",
+   "url": "https://www.ynet.co.il/sport/israelisoccer/article/b1srr0pl7g",
+   "time": "Mon, 14 Dec 2026 22:47:57 +0200",
+   "ts": 1797281277.0,
+   "src": "ynet",
+   "cat": "ספורט"
   },
   {
    "id": "walla-383966024",
@@ -18,8 +45,16 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966024",
    "time": "Mon, 14 Dec 2026 20:46:56 GMT",
    "ts": 1797281216.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
+  },
+  {
+   "id": "i24-beitar-jerusalem-fans-storm-pitch-hapoel-tel-aviv",
+   "title": "בתום המשחק: אוהדי בית\"ר י-ם התפרצו למגרש כדי להתעמת עם אוהדי הפועל ת\"א",
+   "text": "האירוע החריג התרחש בתום משחק בו ניצחה בית\"ר במגרשה הביתי בטדי במסגרת המחזור ה-14 של ליגת העל",
+   "url": "https://www.i24news.tv/he/news/sport/beitar-jerusalem-fans-storm-pitch-hapoel-tel-aviv",
+   "time": "Mon, 14 Dec 2026 20:42:44 GMT",
+   "ts": 1797280964.0,
+   "src": "i24"
   },
   {
    "id": "i24-live-news-2026-12-14",
@@ -28,8 +63,7 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-14",
    "time": "Mon, 14 Dec 2026 20:38:52 GMT",
    "ts": 1797280732.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1398751",
@@ -38,8 +72,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398751",
    "time": "Mon, 14 Dec 2026 20:34:00 GMT",
    "ts": 1797280440.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966022",
@@ -48,8 +81,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966022",
    "time": "Mon, 14 Dec 2026 20:33:59 GMT",
    "ts": 1797280439.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-euroleague-games-return-to-israel",
@@ -58,8 +90,7 @@
    "url": "https://www.i24news.tv/he/news/sport/euroleague-games-return-to-israel",
    "time": "Mon, 14 Dec 2026 20:32:00 GMT",
    "ts": 1797280320.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-rjcr9waeml",
@@ -69,8 +100,7 @@
    "time": "Mon, 14 Dec 2026 22:31:03 +0200",
    "ts": 1797280263.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-s1royctl7x",
@@ -79,8 +109,7 @@
    "url": "https://www.ynet.co.il/news/article/s1royctl7x",
    "time": "Mon, 14 Dec 2026 22:27:37 +0200",
    "ts": 1797280057.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1398750",
@@ -89,8 +118,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398750",
    "time": "Mon, 14 Dec 2026 20:24:01 GMT",
    "ts": 1797279841.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966020",
@@ -99,8 +127,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966020",
    "time": "Mon, 14 Dec 2026 20:20:35 GMT",
    "ts": 1797279635.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bjwsmapx7e",
@@ -109,8 +136,7 @@
    "url": "https://www.ynet.co.il/news/article/bjwsmapx7e",
    "time": "Mon, 14 Dec 2026 22:16:49 +0200",
    "ts": 1797279409.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h1k4a2peml",
@@ -119,8 +145,7 @@
    "url": "https://www.ynet.co.il/news/article/h1k4a2peml",
    "time": "Mon, 14 Dec 2026 22:12:42 +0200",
    "ts": 1797279162.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1iuhp6xql",
@@ -129,8 +154,7 @@
    "url": "https://www.ynet.co.il/news/article/r1iuhp6xql",
    "time": "Mon, 14 Dec 2026 22:12:16 +0200",
    "ts": 1797279136.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1398740",
@@ -139,8 +163,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1398740",
    "time": "Mon, 14 Dec 2026 20:08:45 GMT",
    "ts": 1797278925.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bytttp6lxx",
@@ -149,8 +172,7 @@
    "url": "https://www.ynet.co.il/news/article/bytttp6lxx",
    "time": "Mon, 14 Dec 2026 22:06:19 +0200",
    "ts": 1797278779.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966019",
@@ -159,8 +181,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966019",
    "time": "Mon, 14 Dec 2026 20:06:02 GMT",
    "ts": 1797278762.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1398744",
@@ -169,8 +190,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398744",
    "time": "Mon, 14 Dec 2026 20:06:00 GMT",
    "ts": 1797278760.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hyerta6g7x",
@@ -179,8 +199,7 @@
    "url": "https://www.ynet.co.il/news/article/hyerta6g7x",
    "time": "Mon, 14 Dec 2026 22:03:51 +0200",
    "ts": 1797278631.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018881-לראשונה-המדינה-המוסלמית-שולחת-שגריר",
@@ -189,8 +208,7 @@
    "url": "https://www.srugim.co.il/101018881-לראשונה-המדינה-המוסלמית-שולחת-שגריר",
    "time": "Mon, 14 Dec 2026 20:00:48 GMT",
    "ts": 1797278448.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383966018",
@@ -199,8 +217,7 @@
    "url": "https://www.walla.co.il/news/israel/383966018",
    "time": "Mon, 14 Dec 2026 20:00:13 GMT",
    "ts": 1797278413.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-ry3out6gmx",
@@ -209,8 +226,7 @@
    "url": "https://www.ynet.co.il/news/article/ry3out6gmx",
    "time": "Mon, 14 Dec 2026 21:58:49 +0200",
    "ts": 1797278329.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hjquhc6exx",
@@ -219,8 +235,7 @@
    "url": "https://www.ynet.co.il/news/article/hjquhc6exx",
    "time": "Mon, 14 Dec 2026 21:54:36 +0200",
    "ts": 1797278076.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkf2saaexl",
@@ -229,8 +244,7 @@
    "url": "https://www.ynet.co.il/news/article/rkf2saaexl",
    "time": "Mon, 14 Dec 2026 21:53:44 +0200",
    "ts": 1797278024.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018880-רונן-בר-מאשים-הוא-מנע-ממני-לדבר-עם",
@@ -239,8 +253,7 @@
    "url": "https://www.srugim.co.il/101018880-רונן-בר-מאשים-הוא-מנע-ממני-לדבר-עם",
    "time": "Mon, 14 Dec 2026 19:53:02 GMT",
    "ts": 1797277982.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-morocco-embassy-israel-upgrade",
@@ -249,8 +262,7 @@
    "url": "https://www.i24news.tv/he/news/news/diplomacy/morocco-embassy-israel-upgrade",
    "time": "Mon, 14 Dec 2026 19:50:43 GMT",
    "ts": 1797277843.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1398738",
@@ -259,8 +271,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398738",
    "time": "Mon, 14 Dec 2026 19:49:54 GMT",
    "ts": 1797277794.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-BJmDvppgml",
@@ -269,8 +280,7 @@
    "url": "https://www.ynet.co.il/news/article/BJmDvppgml",
    "time": "Mon, 14 Dec 2026 21:45:31 +0200",
    "ts": 1797277531.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-byw2zoalme",
@@ -279,8 +289,7 @@
    "url": "https://www.ynet.co.il/news/article/byw2zoalme",
    "time": "Mon, 14 Dec 2026 21:43:38 +0200",
    "ts": 1797277418.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966016",
@@ -289,8 +298,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966016",
    "time": "Mon, 14 Dec 2026 19:43:12 GMT",
    "ts": 1797277392.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383966015",
@@ -299,8 +307,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966015",
    "time": "Mon, 14 Dec 2026 19:40:42 GMT",
    "ts": 1797277242.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bkezmpae7x",
@@ -309,8 +316,7 @@
    "url": "https://www.ynet.co.il/news/article/bkezmpae7x",
    "time": "Mon, 14 Dec 2026 21:37:19 +0200",
    "ts": 1797277039.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1398734",
@@ -319,8 +325,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398734",
    "time": "Mon, 14 Dec 2026 19:34:25 GMT",
    "ts": 1797276865.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966014",
@@ -329,8 +334,7 @@
    "url": "https://www.walla.co.il/news/israel/383966014",
    "time": "Mon, 14 Dec 2026 19:33:23 GMT",
    "ts": 1797276803.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101018878-עינב-בובליל-מאיימת-בתביעת-ענק-נגד-מגיש",
@@ -339,8 +343,7 @@
    "url": "https://www.srugim.co.il/101018878-עינב-בובליל-מאיימת-בתביעת-ענק-נגד-מגיש",
    "time": "Mon, 14 Dec 2026 19:29:26 GMT",
    "ts": 1797276566.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-israel-approves-gaza-police-force-egypt",
@@ -349,8 +352,7 @@
    "url": "https://www.i24news.tv/he/news/news/diplomacy/israel-approves-gaza-police-force-egypt",
    "time": "Mon, 14 Dec 2026 19:27:27 GMT",
    "ts": 1797276447.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-sjp5xp6gxe",
@@ -359,8 +361,7 @@
    "url": "https://www.ynet.co.il/news/article/sjp5xp6gxe",
    "time": "Mon, 14 Dec 2026 21:23:34 +0200",
    "ts": 1797276214.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1398731",
@@ -369,8 +370,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398731",
    "time": "Mon, 14 Dec 2026 19:21:50 GMT",
    "ts": 1797276110.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966013",
@@ -379,8 +379,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966013",
    "time": "Mon, 14 Dec 2026 19:18:37 GMT",
    "ts": 1797275917.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-s1y11ea6lxl",
@@ -389,8 +388,7 @@
    "url": "https://www.ynet.co.il/news/article/s1y11ea6lxl",
    "time": "Mon, 14 Dec 2026 21:16:28 +0200",
    "ts": 1797275788.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hylrrnteqx",
@@ -399,8 +397,7 @@
    "url": "https://www.ynet.co.il/news/article/hylrrnteqx",
    "time": "Mon, 14 Dec 2026 21:13:45 +0200",
    "ts": 1797275625.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-shilat-hota-house-arrest",
@@ -409,8 +406,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/shilat-hota-house-arrest",
    "time": "Mon, 14 Dec 2026 19:06:29 GMT",
    "ts": 1797275189.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-bjwr3haxmg",
@@ -419,8 +415,7 @@
    "url": "https://www.ynet.co.il/news/article/bjwr3haxmg",
    "time": "Mon, 14 Dec 2026 21:06:06 +0200",
    "ts": 1797275166.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1398725",
@@ -429,8 +424,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1398725",
    "time": "Mon, 14 Dec 2026 19:06:05 GMT",
    "ts": 1797275165.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966010",
@@ -439,8 +433,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966010",
    "time": "Mon, 14 Dec 2026 19:01:19 GMT",
    "ts": 1797274879.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101018879-משה-ליאון-בתגובה-ראשונה-לסערה-סביבו",
@@ -449,8 +442,7 @@
    "url": "https://www.srugim.co.il/101018879-משה-ליאון-בתגובה-ראשונה-לסערה-סביבו",
    "time": "Mon, 14 Dec 2026 19:00:07 GMT",
    "ts": 1797274807.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-yitzhak-yosef-eisenkot-government",
@@ -459,8 +451,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/yitzhak-yosef-eisenkot-government",
    "time": "Mon, 14 Dec 2026 18:59:57 GMT",
    "ts": 1797274797.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-trump-envoy-renew-dialogue-with-syria",
@@ -469,8 +460,7 @@
    "url": "https://www.i24news.tv/he/news/news/diplomacy/trump-envoy-renew-dialogue-with-syria",
    "time": "Mon, 14 Dec 2026 18:57:15 GMT",
    "ts": 1797274635.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-bjlgyh6eqx",
@@ -479,8 +469,7 @@
    "url": "https://www.ynet.co.il/news/article/bjlgyh6eqx",
    "time": "Mon, 14 Dec 2026 20:54:52 +0200",
    "ts": 1797274492.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966009",
@@ -489,8 +478,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966009",
    "time": "Mon, 14 Dec 2026 18:48:01 GMT",
    "ts": 1797274081.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-eisenkot-no-intention-to-fire-zini-gofman",
@@ -499,8 +487,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/eisenkot-no-intention-to-fire-zini-gofman",
    "time": "Mon, 14 Dec 2026 18:44:29 GMT",
    "ts": 1797273869.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383966008",
@@ -509,8 +496,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966008",
    "time": "Mon, 14 Dec 2026 18:42:24 GMT",
    "ts": 1797273744.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-b1zub3peqx",
@@ -519,8 +505,7 @@
    "url": "https://www.ynet.co.il/news/article/b1zub3peqx",
    "time": "Mon, 14 Dec 2026 20:40:42 +0200",
    "ts": 1797273642.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018875-צחי-ברוורמן-פוטר-ממשרד-ראש-הממשלה",
@@ -529,8 +514,7 @@
    "url": "https://www.srugim.co.il/101018875-צחי-ברוורמן-פוטר-ממשרד-ראש-הממשלה",
    "time": "Mon, 14 Dec 2026 18:40:21 GMT",
    "ts": 1797273621.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-r11ux26gmg",
@@ -539,8 +523,7 @@
    "url": "https://www.ynet.co.il/news/article/r11ux26gmg",
    "time": "Mon, 14 Dec 2026 20:39:49 +0200",
    "ts": 1797273589.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018877-מפגש-צמרת-בטדי-ביתר-ירושלים-מארחת-את",
@@ -549,8 +532,7 @@
    "url": "https://www.srugim.co.il/101018877-מפגש-צמרת-בטדי-ביתר-ירושלים-מארחת-את",
    "time": "Mon, 14 Dec 2026 18:33:31 GMT",
    "ts": 1797273211.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hjfrsh6eme",
@@ -559,8 +541,7 @@
    "url": "https://www.ynet.co.il/news/article/hjfrsh6eme",
    "time": "Mon, 14 Dec 2026 20:33:03 +0200",
    "ts": 1797273183.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101018876-הרמטכל-במסר-חד-אני-לא-אתן-לאף-אחד-לגרור",
@@ -569,8 +550,7 @@
    "url": "https://www.srugim.co.il/101018876-הרמטכל-במסר-חד-אני-לא-אתן-לאף-אחד-לגרור",
    "time": "Mon, 14 Dec 2026 18:31:39 GMT",
    "ts": 1797273099.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-s1sd72pxxl",
@@ -579,8 +559,7 @@
    "url": "https://www.ynet.co.il/news/article/s1sd72pxxl",
    "time": "Mon, 14 Dec 2026 20:28:53 +0200",
    "ts": 1797272933.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966007",
@@ -589,8 +568,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966007",
    "time": "Mon, 14 Dec 2026 18:28:05 GMT",
    "ts": 1797272885.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-skqs11sag7x",
@@ -599,8 +577,7 @@
    "url": "https://www.ynet.co.il/news/article/skqs11sag7x",
    "time": "Mon, 14 Dec 2026 20:23:49 +0200",
    "ts": 1797272629.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1wdxn6gme",
@@ -13662,42 +13639,6 @@
    "url": "https://www.ynet.co.il/news/article/b1ogb05gxe",
    "time": "Sat, 12 Dec 2026 16:15:08 +0200",
    "ts": 1797084908.0,
-   "src": "ynet"
-  },
-  {
-   "id": "maariv-article-1397860",
-   "title": "ילד בן 9 נפצע באורח בינוני מפגיעת רכב בעת שרכב על אופניים ביער חורשים",
-   "text": "בשעה 15:38 התקבל דיווח במוקד 101 של מד\"א במרחב ירקון על ילד רוכב אופניים בן 9 במצב בינוני, שנפגע מרכב ביער חורשים. חובשים ופרמדיקים של מד\"א העניקו לו טיפול רפואי ופינו אותו לביה\"ח מאיר, כאשר הוא עם חבלות בפלג גופו העליון.",
-   "url": "https://www.maariv.co.il/breaking-news/article-1397860",
-   "time": "Sat, 12 Dec 2026 14:11:56 GMT",
-   "ts": 1797084716.0,
-   "src": "maariv"
-  },
-  {
-   "id": "walla-383965661",
-   "title": "האדריכל ששינה את קו הרקיע של ת\"א: אבנר ישר הלך לעולמו בגיל 70",
-   "text": "האדריכל אבנר ישר, מבכירי האדריכלים בישראל ומבעלי ההשפעה הגדולה על קו הרקיע של תל אביב וגוש דן, הלך היום (שבת) לעולמו בגיל 70 לאחר התמודדות עם מחלה קשה. כך הודיעו משפחתו ומשרד ישר אדריכלים, שאותו הוביל מאז 1997. במשך כארבעה עשורים תכנן עם שותפיו וצוותי המשרד כמה מהמגדלים הבולטים בישראל, ובהם מגדל רוטשילד 1, מגדלי גינדי TLV ומגדלי W בפארק צמרת.",
-   "url": "https://www.walla.co.il/news/israel/383965661",
-   "time": "Sat, 12 Dec 2026 14:04:38 GMT",
-   "ts": 1797084278.0,
-   "src": "walla"
-  },
-  {
-   "id": "i24-architect-avner-yashar-dies-at-70",
-   "title": "האדריכל אבנר ישר, מבכירי האדריכלים בישראל, הלך לעולמו בגיל 70",
-   "text": "ישר, הבעלים של משרד ישר אדריכלים, נפטר לאחר התמודדות עם מחלה קשה • רעייתו ספדה לו: \"הייתה בו תשוקה עצומה ליצור, ללמוד, לחלום ולהגשים, והוא ידע להדביק בה את כל מי שהיה לצדו\"",
-   "url": "https://www.i24news.tv/he/news/news/local/architect-avner-yashar-dies-at-70",
-   "time": "Sat, 12 Dec 2026 14:02:12 GMT",
-   "ts": 1797084132.0,
-   "src": "i24"
-  },
-  {
-   "id": "ynet-b16gy99l7x",
-   "title": "פריצת ענק, גם לרשות הגרעין הבריטי: דלף מידע של חצי מיליון נוסעי חברות לואו-קוסט",
-   "text": "במתקפות סייבר שדווחו אתמול (שישי) דלף מידע אישי של יותר מ-575 אלף נוסעים משלוש חברות תעופה אירופיות המפעילות טיסות לואו-קוסט: ריינאייר (Ryanair), וויז אייר (Wizz Air) וג'ט2 (Jet2). הפריצה התמקדה בחברה חיצונית בשם APEXX שמספקת שירותי עיבוד תשלומים. בין הפרטים שנחשפו: שמות, פרטי התקשרות ומספרי הזמנות.   חברת הלואו-קוסט וויז אייר הודיעה כי זיהתה גישה בלתי מורשית לחשבונות של לקוחותיה, אך לא מסרה כמה מהם נפגעו.  \"התרחש אירוע אבטחת מידע באתר\", נמסר מהחברה. \"צד שלישי בלתי מורשה השיג גישה למספר כתובות דוא\"ל. פרטי כרטיסי תשלום לא הושפעו. החברה פעלה באופן מיידי לאבטחת המערכת. כל עדכוני המערכת הנדרשים יושמו, והמערכות נמצאות תחת ניטור הדוק\". חברת התעופה ההונגרית ביקשה כאמצעי זהירות כי על הלקוחות שהושפעו לשנות את סיסמת החשבון שלהם ולגלות ערנות להודעות דוא\"ל, שיחות טלפון או הודעות טקסט בלתי צפויות המתיימרות להגיע מגורם רשמי בחברה. \"חשוב להדגיש, חברת התעופה לעולם לא תיצור קשר עם לקוחותיה כדי לבקש את סיסמתם, פרטי תשלום או פרטי בנק\", הבהירו בווייז אייר.  ריינאייר, שמרכזה באירלנד, מסרה כי כ-500 אלף מנוסעיה נפגעו מהפריצה וחברת התעופה הבריטית \"ג'ט2\" עדכנה כי כ-75 אלף לקוחות נפגעו מהפריצה לחברת תשלומים. \"האירוע התרחש במערכות APEXX ולא השפיע על מערכות המחשוב של ריינאייר\", מסרה חברת התעופה. \"אנחנו מודיעים לכל הלקוחות שנפגעו ונוקטים צעדים כדי להגן על ההזמנות מפני התערבות בלתי מורשית\". ב\"ג'ט2\" עדכנו כי פרטי התשלום של 23 לקוחות נחשפו. לא ברור בשלב זה מי עומד מאחורי מתקפת הסייבר. חברת התשלומים APEXX לא התייחסה לפריצת האבטחה.",
-   "url": "https://www.ynet.co.il/news/article/b16gy99l7x",
-   "time": "Sat, 12 Dec 2026 16:01:36 +0200",
-   "ts": 1797084096.0,
    "src": "ynet"
   }
  ]
