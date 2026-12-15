@@ -1,14 +1,22 @@
 {
  "items": [
   {
+   "id": "walla-383966050",
+   "title": "מזג האוויר החורפי נמשך: גשם מקומי וסופות רעמים בדרך | התחזית",
+   "text": "מזג האוויר היום (שלישי) יהיה מעונן חלקית ותחול עלייה קלה בטמפרטורות בעיקר בהרים ובפנים הארץ, אך הן יוסיפו להיות מעט נמוכות מהרגיל לעונה. במהלך היום ולאורך הלילה ייתכן גשם מקומי, ברובו קל, בצפון הארץ ולאורך מישור החוף, כשלקראת הבוקר הגשמים צפויים להתחזק בליווי סופות רעמים.",
+   "url": "https://www.walla.co.il/news/breaking-news/383966050",
+   "time": "Tue, 15 Dec 2026 04:13:31 GMT",
+   "ts": 1797308011.0,
+   "src": "walla"
+  },
+  {
    "id": "ynet-sygwh40e7x",
    "title": "התחזית: קר מהרגיל, ייתכן גשם מקומי בצפון ובמישור החוף",
    "text": "מזג האוויר יהיה מעונן חלקית וייתכן גשם מקומי, ברובו קל, בצפון ולאורך החוף. תחול עלייה קלה בטמפרטורות בעיקר בהרים ובפנים הארץ, אך הן יהיו עדיין נמוכות מהרגיל לעונה. בלילה צפוי לרדת גשם מדי פעם בצפון ולאורך מישור החוף שיתחזק לקראת הבוקר. הטמפרטורות החזויות היום והלילה: ירושלים 6-12, תל אביב 12-17, חיפה 13-17, צפת 8-12, קצרין 9-15, טבריה 11-17, נצרת 11-16, עפולה 10-18, בית שאן 11-18, לוד 10-17, אשדוד 10-17, עין גדי 13-18, באר שבע 6-15, מצפה רמון 7-13, אילת 12-21.",
    "url": "https://www.ynet.co.il/news/article/sygwh40e7x",
    "time": "Tue, 15 Dec 2026 06:09:36 +0200",
    "ts": 1797307776.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hjoa3nae7e",
@@ -17,8 +25,7 @@
    "url": "https://www.ynet.co.il/news/article/hjoa3nae7e",
    "time": "Tue, 15 Dec 2026 06:09:22 +0200",
    "ts": 1797307762.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1398752",
@@ -27,8 +34,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1398752",
    "time": "Tue, 15 Dec 2026 04:00:39 GMT",
    "ts": 1797307239.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398748",
@@ -37,8 +43,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1398748",
    "time": "Tue, 15 Dec 2026 04:00:39 GMT",
    "ts": 1797307239.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398739",
@@ -47,8 +52,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1398739",
    "time": "Tue, 15 Dec 2026 04:00:39 GMT",
    "ts": 1797307239.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398732",
@@ -57,8 +61,7 @@
    "url": "https://www.maariv.co.il/news/education/article-1398732",
    "time": "Tue, 15 Dec 2026 04:00:39 GMT",
    "ts": 1797307239.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398727",
@@ -67,8 +70,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1398727",
    "time": "Tue, 15 Dec 2026 04:00:39 GMT",
    "ts": 1797307239.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398723",
@@ -77,8 +79,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1398723",
    "time": "Tue, 15 Dec 2026 04:00:39 GMT",
    "ts": 1797307239.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398722",
@@ -87,8 +88,7 @@
    "url": "https://www.maariv.co.il/news/health/article-1398722",
    "time": "Tue, 15 Dec 2026 04:00:39 GMT",
    "ts": 1797307239.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398716",
@@ -97,8 +97,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1398716",
    "time": "Tue, 15 Dec 2026 04:00:39 GMT",
    "ts": 1797307239.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398715",
@@ -107,8 +106,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1398715",
    "time": "Tue, 15 Dec 2026 04:00:39 GMT",
    "ts": 1797307239.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398712",
@@ -117,8 +115,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1398712",
    "time": "Tue, 15 Dec 2026 04:00:39 GMT",
    "ts": 1797307239.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398711",
@@ -127,8 +124,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1398711",
    "time": "Tue, 15 Dec 2026 04:00:39 GMT",
    "ts": 1797307239.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398704",
@@ -137,8 +133,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1398704",
    "time": "Tue, 15 Dec 2026 04:00:39 GMT",
    "ts": 1797307239.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398703",
@@ -147,8 +142,7 @@
    "url": "https://www.maariv.co.il/news/weather/article-1398703",
    "time": "Tue, 15 Dec 2026 04:00:39 GMT",
    "ts": 1797307239.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966035",
@@ -158,8 +152,7 @@
    "time": "Tue, 15 Dec 2026 04:00:00 GMT",
    "ts": 1797307200.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "i24-latet-poverty-report-2026",
@@ -168,8 +161,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/latet-poverty-report-2026",
    "time": "Tue, 15 Dec 2026 04:00:00 GMT",
    "ts": 1797307200.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-israel-weather-rain-returns-floods",
@@ -178,8 +170,7 @@
    "url": "https://www.i24news.tv/he/news/weather/israel-weather-rain-returns-floods",
    "time": "Tue, 15 Dec 2026 04:00:00 GMT",
    "ts": 1797307200.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383966042",
@@ -188,8 +179,7 @@
    "url": "https://www.walla.co.il/news/israel/383966042",
    "time": "Tue, 15 Dec 2026 03:59:08 GMT",
    "ts": 1797307148.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-6677mueo6",
@@ -198,8 +188,7 @@
    "url": "https://www.ynet.co.il/news/article/6677mueo6",
    "time": "Tue, 15 Dec 2026 05:56:29 +0200",
    "ts": 1797306989.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966048",
@@ -208,8 +197,7 @@
    "url": "https://www.walla.co.il/news/israel/383966048",
    "time": "Tue, 15 Dec 2026 03:44:13 GMT",
    "ts": 1797306253.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383966047",
@@ -218,8 +206,7 @@
    "url": "https://www.walla.co.il/news/israel/383966047",
    "time": "Tue, 15 Dec 2026 03:30:02 GMT",
    "ts": 1797305402.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383966046",
@@ -228,8 +215,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966046",
    "time": "Tue, 15 Dec 2026 03:16:49 GMT",
    "ts": 1797304609.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hjedrq0xmg",
@@ -238,8 +224,7 @@
    "url": "https://www.ynet.co.il/news/article/hjedrq0xmg",
    "time": "Tue, 15 Dec 2026 05:13:14 +0200",
    "ts": 1797304394.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h1lrj4rg7e",
@@ -248,8 +233,7 @@
    "url": "https://www.ynet.co.il/news/article/h1lrj4rg7e",
    "time": "Tue, 15 Dec 2026 05:11:54 +0200",
    "ts": 1797304314.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h18znq0g7l",
@@ -258,8 +242,7 @@
    "url": "https://www.ynet.co.il/news/article/h18znq0g7l",
    "time": "Tue, 15 Dec 2026 05:00:47 +0200",
    "ts": 1797303647.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-gk6yxmbft",
@@ -268,8 +251,7 @@
    "url": "https://www.ynet.co.il/news/theheadline/article/gk6yxmbft",
    "time": "Tue, 15 Dec 2026 05:00:00 +0200",
    "ts": 1797303600.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-ryvbo7cl7g",
@@ -278,8 +260,7 @@
    "url": "https://www.ynet.co.il/news/article/ryvbo7cl7g",
    "time": "Tue, 15 Dec 2026 04:54:50 +0200",
    "ts": 1797303290.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hjkl6gcxml",
@@ -288,8 +269,7 @@
    "url": "https://www.ynet.co.il/news/article/hjkl6gcxml",
    "time": "Tue, 15 Dec 2026 03:53:43 +0200",
    "ts": 1797299623.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hyov3zrxxx",
@@ -298,8 +278,7 @@
    "url": "https://www.ynet.co.il/news/article/hyov3zrxxx",
    "time": "Tue, 15 Dec 2026 03:49:45 +0200",
    "ts": 1797299385.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkry0walme",
@@ -308,8 +287,7 @@
    "url": "https://www.ynet.co.il/news/article/rkry0walme",
    "time": "Tue, 15 Dec 2026 02:47:28 +0200",
    "ts": 1797295648.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sj1gnapgxg",
@@ -318,8 +296,7 @@
    "url": "https://www.ynet.co.il/news/article/sj1gnapgxg",
    "time": "Tue, 15 Dec 2026 02:28:04 +0200",
    "ts": 1797294484.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-jerusalem-high-rise-fire-people-trapped",
@@ -328,8 +305,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/jerusalem-high-rise-fire-people-trapped",
    "time": "Tue, 15 Dec 2026 00:20:17 GMT",
    "ts": 1797294017.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383966045",
@@ -338,8 +314,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966045",
    "time": "Tue, 15 Dec 2026 00:19:51 GMT",
    "ts": 1797293991.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-s1011bbaxqg",
@@ -348,8 +323,7 @@
    "url": "https://www.ynet.co.il/news/article/s1011bbaxqg",
    "time": "Tue, 15 Dec 2026 02:18:01 +0200",
    "ts": 1797293881.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rjzyxwaxmg",
@@ -358,8 +332,7 @@
    "url": "https://www.ynet.co.il/news/article/rjzyxwaxmg",
    "time": "Tue, 15 Dec 2026 01:48:45 +0200",
    "ts": 1797292125.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hk3fxkalme",
@@ -369,8 +342,7 @@
    "time": "Tue, 15 Dec 2026 01:30:00 +0200",
    "ts": 1797291000.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-byqf20peql",
@@ -380,8 +352,7 @@
    "time": "Tue, 15 Dec 2026 01:30:00 +0200",
    "ts": 1797291000.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-b1zp5lrxql",
@@ -390,8 +361,7 @@
    "url": "https://www.ynet.co.il/news/article/b1zp5lrxql",
    "time": "Tue, 15 Dec 2026 01:24:16 +0200",
    "ts": 1797290656.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hk8ufgaexx",
@@ -400,8 +370,7 @@
    "url": "https://www.ynet.co.il/news/article/hk8ufgaexx",
    "time": "Tue, 15 Dec 2026 01:22:52 +0200",
    "ts": 1797290572.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-3879518",
@@ -411,8 +380,7 @@
    "time": "Mon, 14 Dec 2026 23:18:00 GMT",
    "ts": 1797290280.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-ry3out6gmx",
@@ -421,8 +389,7 @@
    "url": "https://www.ynet.co.il/news/article/ry3out6gmx",
    "time": "Tue, 15 Dec 2026 01:11:02 +0200",
    "ts": 1797289862.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bkvaxyalme",
@@ -431,8 +398,7 @@
    "url": "https://www.ynet.co.il/news/article/bkvaxyalme",
    "time": "Tue, 15 Dec 2026 01:09:17 +0200",
    "ts": 1797289757.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-byxyc1ae7e",
@@ -441,8 +407,7 @@
    "url": "https://www.ynet.co.il/news/article/byxyc1ae7e",
    "time": "Tue, 15 Dec 2026 00:50:16 +0200",
    "ts": 1797288616.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966040",
@@ -451,8 +416,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966040",
    "time": "Mon, 14 Dec 2026 22:49:46 GMT",
    "ts": 1797288586.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1398779",
@@ -461,8 +425,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398779",
    "time": "Mon, 14 Dec 2026 22:39:23 GMT",
    "ts": 1797287963.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hkts2k0lql",
@@ -471,8 +434,7 @@
    "url": "https://www.ynet.co.il/news/article/hkts2k0lql",
    "time": "Tue, 15 Dec 2026 00:32:19 +0200",
    "ts": 1797287539.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1398772",
@@ -481,8 +443,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1398772",
    "time": "Mon, 14 Dec 2026 22:25:16 GMT",
    "ts": 1797287116.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hy0xkkre7g",
@@ -491,8 +452,7 @@
    "url": "https://www.ynet.co.il/news/article/hy0xkkre7g",
    "time": "Tue, 15 Dec 2026 00:22:24 +0200",
    "ts": 1797286944.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-beitar-jerusalem-fans-storm-pitch-hapoel-tel-aviv",
@@ -501,8 +461,7 @@
    "url": "https://www.i24news.tv/he/news/sport/beitar-jerusalem-fans-storm-pitch-hapoel-tel-aviv",
    "time": "Mon, 14 Dec 2026 22:21:14 GMT",
    "ts": 1797286874.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1398775",
@@ -511,8 +470,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398775",
    "time": "Mon, 14 Dec 2026 22:19:11 GMT",
    "ts": 1797286751.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-yokra14990488",
@@ -521,8 +479,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14990488",
    "time": "Tue, 15 Dec 2026 00:12:00 +0200",
    "ts": 1797286320.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14990594",
@@ -531,8 +488,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14990594",
    "time": "Tue, 15 Dec 2026 00:10:00 +0200",
    "ts": 1797286200.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14990804",
@@ -541,8 +497,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14990804",
    "time": "Tue, 15 Dec 2026 00:08:00 +0200",
    "ts": 1797286080.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkzywy0eqx",
@@ -551,8 +506,7 @@
    "url": "https://www.ynet.co.il/news/article/rkzywy0eqx",
    "time": "Tue, 15 Dec 2026 00:06:23 +0200",
    "ts": 1797285983.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14990811",
@@ -561,8 +515,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14990811",
    "time": "Tue, 15 Dec 2026 00:06:00 +0200",
    "ts": 1797285960.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14990309",
@@ -571,8 +524,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14990309",
    "time": "Tue, 15 Dec 2026 00:04:00 +0200",
    "ts": 1797285840.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14990591",
@@ -581,8 +533,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14990591",
    "time": "Tue, 15 Dec 2026 00:02:00 +0200",
    "ts": 1797285720.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14977087",
@@ -592,8 +543,7 @@
    "time": "Tue, 15 Dec 2026 00:00:00 +0200",
    "ts": 1797285600.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-yokra14989773",
@@ -603,8 +553,7 @@
    "time": "Tue, 15 Dec 2026 00:00:00 +0200",
    "ts": 1797285600.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-yokra14990096",
@@ -13693,15 +13642,6 @@
    "time": "Sat, 12 Dec 2026 18:11:10 GMT",
    "ts": 1797099070.0,
    "src": "i24"
-  },
-  {
-   "id": "maariv-article-1397926",
-   "title": "12 מחבלים חוסלו בעזה: צה\"ל מגביר את קצב התקיפות",
-   "text": "צה\"ל ושב\"כ תקפו במהלך היממה האחרונה במספר מרחבים ברצועת עזה וחיסלו שמונה מחבלים בזרוע הצבאית של ארגון הטרור חמאס. בין המחוסלים עבד אלוהאב גמאל רמדאן הסי, סגן ראש חוליית צליפה; צאלח מחמד סעיד אבו אלעטא, סגן ראש חוליה; וחסאן מוחמד רשדי חלו, סגן ראש חוליה. כמו כן, חוסלו עבדאללה מחמד אסעד מלכה, סגן ראש חוליה במערך הימי; עבאס מחמוד מסעוד עקאד, פעיל צליפה; ועבד אללה עבד אל ראוף אסמעיל כסכין, אחראי תחזוקה במערך הימי. בנוסף, חוסלו שני מחבלים נוספים מהזרוע הצבאית של חמאס. בתקיפות נוספות במהלך הלילה הותקפו ארבעה מחבלים מהזרוע הצבאית של ארגון הטרור חמאס.  בצה\"ל ציינו כי לאורך המלחמה, ובעת האחרונה בפרט, כלל המחבלים קידמו מתווי טרור נגד כוחות צה\"ל ואזרחי מדינת ישראל ופעלו לשיקום יכולות ארגוני הטרור ברצועה, תוך הפרה שיטתית של הפסקת האש. המחבלים חוסלו במטרה להסיר את האיום שהיוו. קודם לכן דיווח צה\"ל כי ביום שישי חיסל במרחב מחנות המרכז ברצועת עזה את מוסא חאלד עומר מוסא, סגן מפקד גזרה במרחב מחנות המרכז בארגון הטרור הג'יהאד האיסלאמי. חצו את הקו הצהוב והטמינו מטענים במקביל, דובר צה\"ל הודיע כי במהלך סוף השבוע זיהו כוחות צה\"ל הפועלים בצפון רצועת עזה שלושה מחבלים שחצו את הקו הצהוב והטמינו מטענים. בעקבות הזיהוי תקף צה\"ל את המחבלים מהאוויר, ואחד מהם חוסל. מחבלים מטמינים מטענים במרחב הקו בצהוב (צילום :דובר צה\"ל) באירוע נוסף, במרחב דרום רצועת עזה, זיהו כוחות צה\"ל שני מחבלים נוספים שחצו את הקו הצהוב והיוו איום מיידי על הכוחות. מיד לאחר הזיהוי חיסלו הכוחות את שני המחבלים במטרה להסיר את האיום. בצה\"ל הדגישו כי כוחות פיקוד הדרום פרוסים במרחב בהתאם להסכם, וכי ימשיכו לפעול להסרת כל איום מיידי.",
-   "url": "https://www.maariv.co.il/news/military/article-1397926",
-   "time": "Sat, 12 Dec 2026 18:06:32 GMT",
-   "ts": 1797098792.0,
-   "src": "maariv"
   }
  ]
 }
