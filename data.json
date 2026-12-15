@@ -1,14 +1,49 @@
 {
  "items": [
   {
+   "id": "maariv-article-1398790",
+   "title": "צעיר בן 23 נפצע באירוע אלימות בתל אביב",
+   "text": "צעיר בן 23 נפצע באירוע אלימות בשדרות וושינגטון בתל אביב. חובשים ופראמדיקים של מד\"א העניקו לו טיפול רפואי ופינו אותו לבי\"ח איכילוב במצב בינוני כשהוא סובל מפציעה חודרת.",
+   "url": "https://www.maariv.co.il/breaking-news/article-1398790",
+   "time": "Tue, 15 Dec 2026 05:18:45 GMT",
+   "ts": 1797311925.0,
+   "src": "maariv"
+  },
+  {
+   "id": "maariv-article-1398789",
+   "title": "נערה בת 16 נפצעה במהלך רכיבה על ריינג'ר סמוך לחותרים",
+   "text": "נערה בת 16 נפצעה במהלך רכיבה על ריינג'ר בשטח פתוח סמוך לחותרים. חובשים ופראמדיקים של מד\"א העניקו לה טיפול רפואי ופינו אותה לבי\"ח רמב\"ם במצב בינוני כשהיא סובלת מחבלת ראש.",
+   "url": "https://www.maariv.co.il/breaking-news/article-1398789",
+   "time": "Tue, 15 Dec 2026 05:16:58 GMT",
+   "ts": 1797311818.0,
+   "src": "maariv"
+  },
+  {
+   "id": "walla-383966051",
+   "title": "28 נפגעים בשריפה בירושלים, בהם שניים במצב קשה",
+   "text": "28 בני אדם נפגעו הלילה (שלישי) בשריפה בירושלים, בהם גבר ואישה כבני 70 במצב קשה לאחר ששאפו עשן, שמונה במצב בינוני ו-16 במצב קל. צוותי מד\"א פינו את הנפגעים לבתי החולים הדסה הר הצופים, הדסה עין כרם ושערי צדק.",
+   "url": "https://www.walla.co.il/news/breaking-news/383966051",
+   "time": "Tue, 15 Dec 2026 05:16:01 GMT",
+   "ts": 1797311761.0,
+   "src": "walla"
+  },
+  {
+   "id": "maariv-article-1398788",
+   "title": "שני רוכבי אופנוע נפצעו באופקים",
+   "text": "רוכב אופנוע בן 21 ורוכב אופנוע נוסף נפצעו במהלך רכיבה בדרך משה כחלון באופקים. חובשים ופראמדיקים של מד\"א העניקו להם טיפול רפואי ופינו אותם לבי\"ח סורוקה כשאחד מהם במצב בינוני וסובל מחבלת ראש והשני במצב קל.",
+   "url": "https://www.maariv.co.il/breaking-news/article-1398788",
+   "time": "Tue, 15 Dec 2026 05:15:33 GMT",
+   "ts": 1797311733.0,
+   "src": "maariv"
+  },
+  {
    "id": "maariv-article-1398787",
    "title": "השרפה בירושלים: 28 נפגעים פונו",
    "text": "חובשים ופראמדיקים של מד\"א העניקו טיפול רפואי ופינו לבתי החולים הר הצופים, עין כרם ושערי צדק. בסך הכל פונו 28 נפגעים, בהם: גבר ואישה כבני 70 במצב קשה, עם שאיפת עשן, 8 במצב בינוני ו-16 במצב קל. לכתבה המלאה",
    "url": "https://www.maariv.co.il/breaking-news/article-1398787",
    "time": "Tue, 15 Dec 2026 05:13:10 GMT",
    "ts": 1797311590.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966036",
@@ -18,8 +53,7 @@
    "time": "Tue, 15 Dec 2026 05:00:00 GMT",
    "ts": 1797310800.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "i24-regional-states-demands-new-government-withdrawal",
@@ -28,8 +62,7 @@
    "url": "https://www.i24news.tv/he/news/news/diplomacy/regional-states-demands-new-government-withdrawal",
    "time": "Tue, 15 Dec 2026 05:00:00 GMT",
    "ts": 1797310800.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-sk8x1n6l7l",
@@ -39,8 +72,7 @@
    "time": "Tue, 15 Dec 2026 06:54:25 +0200",
    "ts": 1797310465.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-r15j9etx7e",
@@ -50,8 +82,7 @@
    "time": "Tue, 15 Dec 2026 06:54:23 +0200",
    "ts": 1797310463.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-yokra14989773",
@@ -61,8 +92,7 @@
    "time": "Tue, 15 Dec 2026 06:54:17 +0200",
    "ts": 1797310457.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "i24-knesset-votes-repeal-attorney-general-split-law",
@@ -71,8 +101,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/knesset-votes-repeal-attorney-general-split-law",
    "time": "Tue, 15 Dec 2026 04:49:36 GMT",
    "ts": 1797310176.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-by11r8y0g7e",
@@ -82,8 +111,7 @@
    "time": "Tue, 15 Dec 2026 06:49:27 +0200",
    "ts": 1797310167.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101018888-יותר-מ-3-מיליון-ישראלים-חיים-בעוני",
@@ -92,8 +120,7 @@
    "url": "https://www.srugim.co.il/101018888-יותר-מ-3-מיליון-ישראלים-חיים-בעוני",
    "time": "Tue, 15 Dec 2026 04:47:14 GMT",
    "ts": 1797310034.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-yokra14990072",
@@ -102,8 +129,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14990072",
    "time": "Tue, 15 Dec 2026 06:39:56 +0200",
    "ts": 1797309596.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1398782",
@@ -112,8 +138,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398782",
    "time": "Tue, 15 Dec 2026 04:39:46 GMT",
    "ts": 1797309586.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101018887-29-נפגעים-בשריפה-בירושלים-שניים-מורדמים",
@@ -122,8 +147,7 @@
    "url": "https://www.srugim.co.il/101018887-29-נפגעים-בשריפה-בירושלים-שניים-מורדמים",
    "time": "Tue, 15 Dec 2026 04:35:44 GMT",
    "ts": 1797309344.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101018886-הכנסת-אישרה-סופית-זה-החוק-שבוטל-הלילה",
@@ -132,8 +156,7 @@
    "url": "https://www.srugim.co.il/101018886-הכנסת-אישרה-סופית-זה-החוק-שבוטל-הלילה",
    "time": "Tue, 15 Dec 2026 04:27:03 GMT",
    "ts": 1797308823.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383966050",
@@ -142,8 +165,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966050",
    "time": "Tue, 15 Dec 2026 04:13:31 GMT",
    "ts": 1797308011.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-sygwh40e7x",
@@ -152,8 +174,7 @@
    "url": "https://www.ynet.co.il/news/article/sygwh40e7x",
    "time": "Tue, 15 Dec 2026 06:09:36 +0200",
    "ts": 1797307776.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hjoa3nae7e",
@@ -162,8 +183,7 @@
    "url": "https://www.ynet.co.il/news/article/hjoa3nae7e",
    "time": "Tue, 15 Dec 2026 06:09:22 +0200",
    "ts": 1797307762.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1398752",
@@ -172,8 +192,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1398752",
    "time": "Tue, 15 Dec 2026 04:00:39 GMT",
    "ts": 1797307239.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398748",
@@ -182,8 +201,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1398748",
    "time": "Tue, 15 Dec 2026 04:00:39 GMT",
    "ts": 1797307239.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398739",
@@ -192,8 +210,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1398739",
    "time": "Tue, 15 Dec 2026 04:00:39 GMT",
    "ts": 1797307239.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398732",
@@ -202,8 +219,7 @@
    "url": "https://www.maariv.co.il/news/education/article-1398732",
    "time": "Tue, 15 Dec 2026 04:00:39 GMT",
    "ts": 1797307239.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398727",
@@ -212,8 +228,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1398727",
    "time": "Tue, 15 Dec 2026 04:00:39 GMT",
    "ts": 1797307239.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398723",
@@ -222,8 +237,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1398723",
    "time": "Tue, 15 Dec 2026 04:00:39 GMT",
    "ts": 1797307239.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398722",
@@ -232,8 +246,7 @@
    "url": "https://www.maariv.co.il/news/health/article-1398722",
    "time": "Tue, 15 Dec 2026 04:00:39 GMT",
    "ts": 1797307239.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398716",
@@ -242,8 +255,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1398716",
    "time": "Tue, 15 Dec 2026 04:00:39 GMT",
    "ts": 1797307239.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398715",
@@ -252,8 +264,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1398715",
    "time": "Tue, 15 Dec 2026 04:00:39 GMT",
    "ts": 1797307239.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398712",
@@ -262,8 +273,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1398712",
    "time": "Tue, 15 Dec 2026 04:00:39 GMT",
    "ts": 1797307239.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398711",
@@ -272,8 +282,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1398711",
    "time": "Tue, 15 Dec 2026 04:00:39 GMT",
    "ts": 1797307239.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398704",
@@ -282,8 +291,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1398704",
    "time": "Tue, 15 Dec 2026 04:00:39 GMT",
    "ts": 1797307239.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1398703",
@@ -292,8 +300,7 @@
    "url": "https://www.maariv.co.il/news/weather/article-1398703",
    "time": "Tue, 15 Dec 2026 04:00:39 GMT",
    "ts": 1797307239.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966035",
@@ -303,8 +310,7 @@
    "time": "Tue, 15 Dec 2026 04:00:00 GMT",
    "ts": 1797307200.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "i24-latet-poverty-report-2026",
@@ -313,8 +319,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/latet-poverty-report-2026",
    "time": "Tue, 15 Dec 2026 04:00:00 GMT",
    "ts": 1797307200.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-israel-weather-rain-returns-floods",
@@ -323,8 +328,7 @@
    "url": "https://www.i24news.tv/he/news/weather/israel-weather-rain-returns-floods",
    "time": "Tue, 15 Dec 2026 04:00:00 GMT",
    "ts": 1797307200.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383966042",
@@ -333,8 +337,7 @@
    "url": "https://www.walla.co.il/news/israel/383966042",
    "time": "Tue, 15 Dec 2026 03:59:08 GMT",
    "ts": 1797307148.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-6677mueo6",
@@ -343,8 +346,7 @@
    "url": "https://www.ynet.co.il/news/article/6677mueo6",
    "time": "Tue, 15 Dec 2026 05:56:29 +0200",
    "ts": 1797306989.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966048",
@@ -353,8 +355,7 @@
    "url": "https://www.walla.co.il/news/israel/383966048",
    "time": "Tue, 15 Dec 2026 03:44:13 GMT",
    "ts": 1797306253.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383966047",
@@ -363,8 +364,7 @@
    "url": "https://www.walla.co.il/news/israel/383966047",
    "time": "Tue, 15 Dec 2026 03:30:02 GMT",
    "ts": 1797305402.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383966046",
@@ -373,8 +373,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966046",
    "time": "Tue, 15 Dec 2026 03:16:49 GMT",
    "ts": 1797304609.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hjedrq0xmg",
@@ -383,8 +382,7 @@
    "url": "https://www.ynet.co.il/news/article/hjedrq0xmg",
    "time": "Tue, 15 Dec 2026 05:13:14 +0200",
    "ts": 1797304394.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h1lrj4rg7e",
@@ -393,8 +391,7 @@
    "url": "https://www.ynet.co.il/news/article/h1lrj4rg7e",
    "time": "Tue, 15 Dec 2026 05:11:54 +0200",
    "ts": 1797304314.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h18znq0g7l",
@@ -403,8 +400,7 @@
    "url": "https://www.ynet.co.il/news/article/h18znq0g7l",
    "time": "Tue, 15 Dec 2026 05:00:47 +0200",
    "ts": 1797303647.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-gk6yxmbft",
@@ -413,8 +409,7 @@
    "url": "https://www.ynet.co.il/news/theheadline/article/gk6yxmbft",
    "time": "Tue, 15 Dec 2026 05:00:00 +0200",
    "ts": 1797303600.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-ryvbo7cl7g",
@@ -423,8 +418,7 @@
    "url": "https://www.ynet.co.il/news/article/ryvbo7cl7g",
    "time": "Tue, 15 Dec 2026 04:54:50 +0200",
    "ts": 1797303290.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hjkl6gcxml",
@@ -433,8 +427,7 @@
    "url": "https://www.ynet.co.il/news/article/hjkl6gcxml",
    "time": "Tue, 15 Dec 2026 03:53:43 +0200",
    "ts": 1797299623.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hyov3zrxxx",
@@ -443,8 +436,7 @@
    "url": "https://www.ynet.co.il/news/article/hyov3zrxxx",
    "time": "Tue, 15 Dec 2026 03:49:45 +0200",
    "ts": 1797299385.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkry0walme",
@@ -453,8 +445,7 @@
    "url": "https://www.ynet.co.il/news/article/rkry0walme",
    "time": "Tue, 15 Dec 2026 02:47:28 +0200",
    "ts": 1797295648.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sj1gnapgxg",
@@ -463,8 +454,7 @@
    "url": "https://www.ynet.co.il/news/article/sj1gnapgxg",
    "time": "Tue, 15 Dec 2026 02:28:04 +0200",
    "ts": 1797294484.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-jerusalem-high-rise-fire-people-trapped",
@@ -473,8 +463,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/jerusalem-high-rise-fire-people-trapped",
    "time": "Tue, 15 Dec 2026 00:20:17 GMT",
    "ts": 1797294017.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383966045",
@@ -483,8 +472,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966045",
    "time": "Tue, 15 Dec 2026 00:19:51 GMT",
    "ts": 1797293991.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-s1011bbaxqg",
@@ -493,8 +481,7 @@
    "url": "https://www.ynet.co.il/news/article/s1011bbaxqg",
    "time": "Tue, 15 Dec 2026 02:18:01 +0200",
    "ts": 1797293881.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rjzyxwaxmg",
@@ -503,8 +490,7 @@
    "url": "https://www.ynet.co.il/news/article/rjzyxwaxmg",
    "time": "Tue, 15 Dec 2026 01:48:45 +0200",
    "ts": 1797292125.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hk3fxkalme",
@@ -514,8 +500,7 @@
    "time": "Tue, 15 Dec 2026 01:30:00 +0200",
    "ts": 1797291000.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-byqf20peql",
@@ -525,8 +510,7 @@
    "time": "Tue, 15 Dec 2026 01:30:00 +0200",
    "ts": 1797291000.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-b1zp5lrxql",
@@ -535,8 +519,7 @@
    "url": "https://www.ynet.co.il/news/article/b1zp5lrxql",
    "time": "Tue, 15 Dec 2026 01:24:16 +0200",
    "ts": 1797290656.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hk8ufgaexx",
@@ -545,8 +528,7 @@
    "url": "https://www.ynet.co.il/news/article/hk8ufgaexx",
    "time": "Tue, 15 Dec 2026 01:22:52 +0200",
    "ts": 1797290572.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-3879518",
@@ -556,8 +538,7 @@
    "time": "Mon, 14 Dec 2026 23:18:00 GMT",
    "ts": 1797290280.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-ry3out6gmx",
@@ -566,8 +547,7 @@
    "url": "https://www.ynet.co.il/news/article/ry3out6gmx",
    "time": "Tue, 15 Dec 2026 01:11:02 +0200",
    "ts": 1797289862.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bkvaxyalme",
@@ -576,8 +556,7 @@
    "url": "https://www.ynet.co.il/news/article/bkvaxyalme",
    "time": "Tue, 15 Dec 2026 01:09:17 +0200",
    "ts": 1797289757.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-byxyc1ae7e",
@@ -586,8 +565,7 @@
    "url": "https://www.ynet.co.il/news/article/byxyc1ae7e",
    "time": "Tue, 15 Dec 2026 00:50:16 +0200",
    "ts": 1797288616.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966040",
@@ -596,8 +574,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966040",
    "time": "Mon, 14 Dec 2026 22:49:46 GMT",
    "ts": 1797288586.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1398779",
@@ -606,8 +583,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1398779",
    "time": "Mon, 14 Dec 2026 22:39:23 GMT",
    "ts": 1797287963.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hkts2k0lql",
@@ -13669,42 +13645,6 @@
    "url": "https://www.srugim.co.il/101018614-מכבי-חיפה-ניצחה-מכבי-תל-אביב-התקשתה-מול",
    "time": "Sat, 12 Dec 2026 18:54:04 GMT",
    "ts": 1797101644.0,
-   "src": "srugim"
-  },
-  {
-   "id": "ynet-bkrygmilme",
-   "title": "שרים מהדמוקרטים בעצרת בכיכר החטופים: \"תם עידן נתניהו\"",
-   "text": "השרים ממפלגת הדמוקרטים, שרת הרווחה והביטחון החברתי נעמה לזימי, שרת התקשורת אפרת רייטן, ושר התרבות והספורט גלעד קריב, נשאו דברים בעצרת התמיכה בגדי אינזקוט בכיכר החטופים. לזימי קראה: \"תם עידן בנימין נתניהו. תודה לכל אחד ואחת מכם, ישראל היפה. הדמוקרטיה ניצחה את הרודנות, את הדיקטטורה\". קריב אמר: \"עשינו את זה ביחד, תודה למשפחות מועצת אוקטובר שהם המצפן שלנו\".",
-   "url": "https://www.ynet.co.il/news/article/bkrygmilme",
-   "time": "Sat, 12 Dec 2026 20:48:38 +0200",
-   "ts": 1797101318.0,
-   "src": "ynet"
-  },
-  {
-   "id": "walla-383965684",
-   "title": "אלפים מפגינים בכיכר החטופים - במקביל: תומכי נתניהו מפגינים בקפלן",
-   "text": "בתל אביב מתקיימות כעת שתי מחאות: בקפלן מפגינים מאות תומכי נתניהו נגד ממשלת איזנקוט, ובמקביל בכיכר החטופים מתקיימת עצרת תמיכה בממשלה וקריאה להקמת ועדת חקירה ממלכתית. המפכ\"ל קרא להימנע מאלימות והפרות סדר.",
-   "url": "https://www.walla.co.il/news/breaking-news/383965684",
-   "time": "Sat, 12 Dec 2026 18:45:52 GMT",
-   "ts": 1797101152.0,
-   "src": "walla"
-  },
-  {
-   "id": "srugim-101018613-חכ-פייגלין-על-הודעת-המפכל-פקודה-בלתי",
-   "title": "ח\"כ פייגלין על הודעת המפכ\"ל: \"פקודה בלתי חוקית בעליל\"",
-   "text": "משה פייגלין טוען כי כוונת המשטרה לנהוג ב\"יד קשה\" בהפגנות הערב בתל אביב מכשירה מראש אלימות כלפי אזרחים, וקורא לשוטרים: \"אל תרימו יד על אחיכם\"",
-   "url": "https://www.srugim.co.il/101018613-חכ-פייגלין-על-הודעת-המפכל-פקודה-בלתי",
-   "time": "Sat, 12 Dec 2026 18:45:21 GMT",
-   "ts": 1797101121.0,
-   "src": "srugim"
-  },
-  {
-   "id": "srugim-101018612-אוהדי-ווסטהאם-מתלהבים-מסולומון-זה-השחקן",
-   "title": "אוהדי ווסטהאם על סולומון: \"זה השחקן שהבטיחו לנו\"",
-   "text": "אחרי תקופה של ביקורת, הקשר הישראלי היה אחראי לשני השערים ב-0:2 על בריסטול סיטי, ובעמודי האוהדים התקשו להסתיר את ההתלהבות",
-   "url": "https://www.srugim.co.il/101018612-אוהדי-ווסטהאם-מתלהבים-מסולומון-זה-השחקן",
-   "time": "Sat, 12 Dec 2026 18:45:02 GMT",
-   "ts": 1797101102.0,
    "src": "srugim"
   }
  ]
