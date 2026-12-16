@@ -6,10 +6,9 @@
    "text": "הסטטיסטיקה אולי לא משקרת, אבל במקרה הזה היא עלולה להטעות: הירידה במחירי הדיור מקלה בעיקר על העשירים, לעומת זאת העלייה בשכר הדירה מכה בכיס של מי שיכולים רק לחלום עליה",
    "url": "https://finance.walla.co.il/item/3879682",
    "time": "Wed, 16 Dec 2026 13:45:00 GMT",
-   "ts": 1797427761.5028126,
+   "ts": 1797428083.8150141,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-3879691",
@@ -17,10 +16,9 @@
    "text": "היועצת המשפטית לכנסת, עו\"ד שגית אפיק, פרסמה את המועדים הקובעים לאישור תקציב 2027: הממשלה תידרש להניח אותו עד 6 במרץ, והכנסת תצטרך לאשר אותו עד תחילת מאי כדי למנוע התפזרות אוטומטית",
    "url": "https://finance.walla.co.il/item/3879691",
    "time": "Wed, 16 Dec 2026 13:57:00 GMT",
-   "ts": 1797427761.5027783,
+   "ts": 1797428083.8149688,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-3879706",
@@ -28,10 +26,9 @@
    "text": "גלידת מגנום ישראל ורשת נייט קוקי משיקות שיתוף פעולה בהשראת טרנד העוגייה החמה והגלידה: גלידת קרמיסימו במתנה ברכישת מארז עוגיות עד סוף השנה",
    "url": "https://finance.walla.co.il/item/3879706",
    "time": "Wed, 16 Dec 2026 15:25:00 GMT",
-   "ts": 1797427761.502749,
+   "ts": 1797428083.8149278,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-3879702",
@@ -39,10 +36,9 @@
    "text": "חברת אבטחת המידע הארגוני סיטרה נטוורקס רוכשת את ITsMine המקומית בכ-10 מיליון דולר לאחר שגייסה במהלך השנים 7 מיליון דולר. העסקה נועדה להרחיב את השליטה במידע רגיש מחוץ לרשת הארגונית, לנטרל דלף מסמכים ולחסום גישה של סוכני בינה מלאכותית",
    "url": "https://finance.walla.co.il/item/3879702",
    "time": "Wed, 16 Dec 2026 16:00:00 GMT",
-   "ts": 1797427761.5027156,
+   "ts": 1797428083.8148878,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-3879401",
@@ -50,10 +46,18 @@
    "text": "ניתוח גיאוגרפי של שבע רשתות הצעצועים הגדולות מצביע על כך שרוב הסניפים מרוכזים בקניונים, בפתח תקווה תמצאו את המגוון הרחב ביותר, ובערים כמו בני ברק ולוד אין אף סניף של רשת ארצית",
    "url": "https://finance.walla.co.il/item/3879401",
    "time": "Wed, 16 Dec 2026 16:05:00 GMT",
-   "ts": 1797427761.5026708,
+   "ts": 1797428083.8148313,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
+  },
+  {
+   "id": "maariv-article-1399354",
+   "title": "פועל בן 67 נפצע בינוני לאחר שנפל מגובה בפתח תקווה",
+   "text": "פועל בן 67 נפצע בינוני לאחר שנפל מגובה במהלך עבודתו במפעל באזור התעשייה פתח תקווה. חובשים ופראמדיקים של מד\"א העניקו לו טיפול רפואי ופינו אותו לבית החולים בילינסון.",
+   "url": "https://www.maariv.co.il/breaking-news/article-1399354",
+   "time": "Wed, 16 Dec 2026 13:31:21 GMT",
+   "ts": 1797427881.0,
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1399351",
@@ -62,8 +66,16 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399351",
    "time": "Wed, 16 Dec 2026 13:27:59 GMT",
    "ts": 1797427679.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
+  },
+  {
+   "id": "i24-trump-eisenkot-summit-pm-meets-us-ambassador",
+   "title": "לקראת פסגת טראמפ-איזנקוט: רה\"מ ייפגש עם השגריר האמריקני",
+   "text": "השניים צפויים להיפגש ימים לפני הטיסה לפלורידה • הנשיא טראמפ אמר בפסגת G20: \"ראש הממשלה החדש של ישראל לא יאפשר לאיראן להשיג נשק גרעיני\"",
+   "url": "https://www.i24news.tv/he/news/news/diplomacy/trump-eisenkot-summit-pm-meets-us-ambassador",
+   "time": "Wed, 16 Dec 2026 13:27:53 GMT",
+   "ts": 1797427673.0,
+   "src": "i24"
   },
   {
    "id": "walla-383966328",
@@ -72,8 +84,17 @@
    "url": "https://www.walla.co.il/news/israel/383966328",
    "time": "Wed, 16 Dec 2026 13:26:58 GMT",
    "ts": 1797427618.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
+  },
+  {
+   "id": "ynet-bjyp0bg11qg",
+   "title": "הפועל חיפה בסכנת פירוק: דרוקר סיכם בהפועל ת\"א",
+   "text": "שרון דרוקר סיכם עקרונית את תנאיו בהפועל ת\"א כעוזרו של סרג'יו סקאריולו, שצפוי להחליף את דימיטריס איטודיס. כמה אנשי כדורסל הציעו את עצמם לתפקיד, אבל המאמן האיטלקי מעדיף את דרוקר, שעמו יש לו היכרות מוקדמת. ההפסד הביתי אמש (שלישי) למכבי פ\"ת בהיכל רוממה עשוי להתברר כמשחקו האחרון של דרוקר על הקווים בהפועל חיפה.  בחיפה, בינתיים, השאלה הדחופה היא אם השחקנים יעלו למשחק הליגה הבא מול רמת השרון. המועדון קיבל ארכה עד תחילת השבוע הבא לשלם את המשכורות המתעכבות, ובשבוע הבא צפוי איגוד הכדורסל להכריע בעניין המשך דרכה של הקבוצה בליגה הלאומית. לפי גורמים המקורבים למועדון, בחוזים של חלק מהשחקנים יש סעיף שמאפשר להם לעזוב במקרה של אי תשלום שכר, בעוד שאחרים קיבלו תשלום מראש.   הקשיים בחיפה נמשכים כבר כמה חודשים. כפי שפורסם ב־ynet, שכר ספטמבר שולם בצ'ק דחוי ורק בחלקו, ובהמשך התעכבו גם משכורות אוקטובר ותשלומי שכר הדירה. העיכובים פגעו גם באנשי הצוות המקצועי. בתחילת החודש, בזמן שהבעלים אדיר סבג ניסה לגייס נותן חסות נוסף, חלק מהשחקנים הישראלים כבר החלו לבדוק אפשרויות בקבוצות אחרות.",
+   "url": "https://www.ynet.co.il/sport/israelibasketball/article/bjyp0bg11qg",
+   "time": "Wed, 16 Dec 2026 15:26:10 +0200",
+   "ts": 1797427570.0,
+   "src": "ynet",
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1399349",
@@ -82,8 +103,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399349",
    "time": "Wed, 16 Dec 2026 13:25:31 GMT",
    "ts": 1797427531.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-skb4gmez7l",
@@ -92,18 +112,16 @@
    "url": "https://www.ynet.co.il/news/article/skb4gmez7l",
    "time": "Wed, 16 Dec 2026 15:25:12 +0200",
    "ts": 1797427512.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-draft-exemption-law-rabbi-hirsch-haredim-army",
    "title": "מכשול בדרך לחוק הפטור מגיוס? הרב הירש מבהיר: אין מקום לאף חרדי בצבא\"",
-   "text": "פרטים נוספים מייד • פרטים נוספים מייד",
+   "text": "האמירה מגיעה בצל מתווה הפטור מגיוס של ממשלת איזנקוט שבמסגרתו רבנים חרדים צפויים לקרוא לצעירים שאינם לומדים תורה להתגייס לצה\"ל",
    "url": "https://www.i24news.tv/he/news/news/politics/draft-exemption-law-rabbi-hirsch-haredim-army",
    "time": "Wed, 16 Dec 2026 13:22:04 GMT",
    "ts": 1797427324.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hyaac11gz7e",
@@ -113,18 +131,7 @@
    "time": "Wed, 16 Dec 2026 15:21:20 +0200",
    "ts": 1797427280.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
-  },
-  {
-   "id": "i24-trump-eisenkot-summit-pm-meets-us-ambassador",
-   "title": "לקראת פסגת טראמפ-איזנקוט: רה\"מ ייפגש עם השגריר האמריקני",
-   "text": "השניים צפויים להיפגש ימים לפני הטיסה לפלורידה • הנשיא טראמפ אמר בפסגת G20: \"ראש הממשלה החדש של ישראל לא יאפשר לאיראן להשיג נשק גרעיני\"",
-   "url": "https://www.i24news.tv/he/news/news/diplomacy/trump-eisenkot-summit-pm-meets-us-ambassador",
-   "time": "Wed, 16 Dec 2026 13:19:54 GMT",
-   "ts": 1797427194.0,
-   "src": "i24",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-sklmkzl11xg",
@@ -133,8 +140,7 @@
    "url": "https://www.ynet.co.il/news/article/sklmkzl11xg",
    "time": "Wed, 16 Dec 2026 15:17:38 +0200",
    "ts": 1797427058.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966315",
@@ -143,8 +149,7 @@
    "url": "https://www.walla.co.il/news/israel/383966315",
    "time": "Wed, 16 Dec 2026 13:17:32 GMT",
    "ts": 1797427052.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383966324",
@@ -153,8 +158,7 @@
    "url": "https://www.walla.co.il/news/israel/383966324",
    "time": "Wed, 16 Dec 2026 13:17:29 GMT",
    "ts": 1797427049.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019073-עוגת-שוקולד-דובאי-פרווה-המתכון-שכבש-את",
@@ -163,8 +167,7 @@
    "url": "https://www.srugim.co.il/101019073-עוגת-שוקולד-דובאי-פרווה-המתכון-שכבש-את",
    "time": "Wed, 16 Dec 2026 13:16:00 GMT",
    "ts": 1797426960.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-sy8c6bxbxl",
@@ -173,8 +176,7 @@
    "url": "https://www.ynet.co.il/news/article/sy8c6bxbxl",
    "time": "Wed, 16 Dec 2026 15:15:52 +0200",
    "ts": 1797426952.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-ry00gcbxwxg",
@@ -183,8 +185,7 @@
    "url": "https://www.ynet.co.il/news/article/ry00gcbxwxg",
    "time": "Wed, 16 Dec 2026 15:15:38 +0200",
    "ts": 1797426938.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1399345",
@@ -193,8 +194,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1399345",
    "time": "Wed, 16 Dec 2026 13:13:55 GMT",
    "ts": 1797426835.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966325",
@@ -203,8 +203,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966325",
    "time": "Wed, 16 Dec 2026 13:13:27 GMT",
    "ts": 1797426807.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1399346",
@@ -213,8 +212,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399346",
    "time": "Wed, 16 Dec 2026 13:12:04 GMT",
    "ts": 1797426724.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966323",
@@ -223,8 +221,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966323",
    "time": "Wed, 16 Dec 2026 13:10:50 GMT",
    "ts": 1797426650.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019072-איזנקוט-החליט-האיש-מאחורי-הנסיגות-בדרך",
@@ -233,8 +230,7 @@
    "url": "https://www.srugim.co.il/101019072-איזנקוט-החליט-האיש-מאחורי-הנסיגות-בדרך",
    "time": "Wed, 16 Dec 2026 13:10:01 GMT",
    "ts": 1797426601.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-r1frtwewqx",
@@ -243,8 +239,7 @@
    "url": "https://www.ynet.co.il/news/article/r1frtwewqx",
    "time": "Wed, 16 Dec 2026 15:09:45 +0200",
    "ts": 1797426585.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-3879685",
@@ -254,8 +249,7 @@
    "time": "Wed, 16 Dec 2026 13:06:00 GMT",
    "ts": 1797426360.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383966322",
@@ -264,8 +258,7 @@
    "url": "https://www.walla.co.il/news/israel/383966322",
    "time": "Wed, 16 Dec 2026 13:05:33 GMT",
    "ts": 1797426333.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1399344",
@@ -274,8 +267,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1399344",
    "time": "Wed, 16 Dec 2026 13:03:17 GMT",
    "ts": 1797426197.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019068-עימות-פומבי-בין-יאיר-גולן-לבן-גביר-יריקה",
@@ -284,8 +276,7 @@
    "url": "https://www.srugim.co.il/101019068-עימות-פומבי-בין-יאיר-גולן-לבן-גביר-יריקה",
    "time": "Wed, 16 Dec 2026 13:02:47 GMT",
    "ts": 1797426167.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-skc7sgkzxe",
@@ -295,8 +286,7 @@
    "time": "Wed, 16 Dec 2026 15:02:44 +0200",
    "ts": 1797426164.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383966319",
@@ -305,8 +295,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966319",
    "time": "Wed, 16 Dec 2026 12:59:25 GMT",
    "ts": 1797425965.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hjk1wgxzxe",
@@ -315,8 +304,7 @@
    "url": "https://www.ynet.co.il/news/article/hjk1wgxzxe",
    "time": "Wed, 16 Dec 2026 14:58:16 +0200",
    "ts": 1797425896.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019070-לא-מתרגשת-מחילופי-השלטון-סעודיה-מפנה-כתף",
@@ -325,8 +313,7 @@
    "url": "https://www.srugim.co.il/101019070-לא-מתרגשת-מחילופי-השלטון-סעודיה-מפנה-כתף",
    "time": "Wed, 16 Dec 2026 12:57:02 GMT",
    "ts": 1797425822.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bkdxy11eb7l",
@@ -335,8 +322,7 @@
    "url": "https://www.ynet.co.il/news/article/bkdxy11eb7l",
    "time": "Wed, 16 Dec 2026 14:54:28 +0200",
    "ts": 1797425668.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-bbc-reporter-netanyahu-oct-7-claim",
@@ -345,8 +331,7 @@
    "url": "https://www.i24news.tv/he/news/international/europe/bbc-reporter-netanyahu-oct-7-claim",
    "time": "Wed, 16 Dec 2026 12:53:34 GMT",
    "ts": 1797425614.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-3879709",
@@ -366,8 +351,7 @@
    "url": "https://www.ynet.co.il/news/article/bkkxjgezqx",
    "time": "Wed, 16 Dec 2026 14:50:22 +0200",
    "ts": 1797425422.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h1jdubewme",
@@ -376,8 +360,7 @@
    "url": "https://www.ynet.co.il/news/article/h1jdubewme",
    "time": "Wed, 16 Dec 2026 14:46:23 +0200",
    "ts": 1797425183.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1399342",
@@ -386,8 +369,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399342",
    "time": "Wed, 16 Dec 2026 12:46:21 GMT",
    "ts": 1797425181.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1399341",
@@ -396,8 +378,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399341",
    "time": "Wed, 16 Dec 2026 12:45:23 GMT",
    "ts": 1797425123.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019065-היתה-הזדמנות-פנטסטית-באיראן-שנבלמה-בגלל",
@@ -406,8 +387,7 @@
    "url": "https://www.srugim.co.il/101019065-היתה-הזדמנות-פנטסטית-באיראן-שנבלמה-בגלל",
    "time": "Wed, 16 Dec 2026 12:42:09 GMT",
    "ts": 1797424929.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383966314",
@@ -416,8 +396,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966314",
    "time": "Wed, 16 Dec 2026 12:41:03 GMT",
    "ts": 1797424863.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hkxmhbgwqg",
@@ -426,8 +405,7 @@
    "url": "https://www.ynet.co.il/news/article/hkxmhbgwqg",
    "time": "Wed, 16 Dec 2026 14:38:20 +0200",
    "ts": 1797424700.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkanwbezxg",
@@ -436,8 +414,7 @@
    "url": "https://www.ynet.co.il/news/article/rkanwbezxg",
    "time": "Wed, 16 Dec 2026 14:32:54 +0200",
    "ts": 1797424374.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1399337",
@@ -446,8 +423,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399337",
    "time": "Wed, 16 Dec 2026 12:32:22 GMT",
    "ts": 1797424342.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-eisenkot-public-visit-riyadh-saudi-condition",
@@ -456,8 +432,7 @@
    "url": "https://www.i24news.tv/he/news/news/diplomacy/eisenkot-public-visit-riyadh-saudi-condition",
    "time": "Wed, 16 Dec 2026 12:28:10 GMT",
    "ts": 1797424090.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383966313",
@@ -466,8 +441,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966313",
    "time": "Wed, 16 Dec 2026 12:26:32 GMT",
    "ts": 1797423992.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1399334",
@@ -476,8 +450,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399334",
    "time": "Wed, 16 Dec 2026 12:26:19 GMT",
    "ts": 1797423979.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1399330",
@@ -486,8 +459,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1399330",
    "time": "Wed, 16 Dec 2026 12:23:23 GMT",
    "ts": 1797423803.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1399329",
@@ -496,8 +468,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1399329",
    "time": "Wed, 16 Dec 2026 12:23:05 GMT",
    "ts": 1797423785.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rkjctle11qg",
@@ -506,8 +477,7 @@
    "url": "https://www.ynet.co.il/news/article/rkjctle11qg",
    "time": "Wed, 16 Dec 2026 14:21:24 +0200",
    "ts": 1797423684.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019064-יום-הולדת-שמח-עשרה-דברים-שלא-ידעתם-על",
@@ -516,8 +486,7 @@
    "url": "https://www.srugim.co.il/101019064-יום-הולדת-שמח-עשרה-דברים-שלא-ידעתם-על",
    "time": "Wed, 16 Dec 2026 12:19:12 GMT",
    "ts": 1797423552.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101019063-דיווח-אלו-המועמדים-לתפקיד-הבכיר-במשרד",
@@ -526,8 +495,7 @@
    "url": "https://www.srugim.co.il/101019063-דיווח-אלו-המועמדים-לתפקיד-הבכיר-במשרד",
    "time": "Wed, 16 Dec 2026 12:18:40 GMT",
    "ts": 1797423520.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-ske0allb7x",
@@ -536,8 +504,7 @@
    "url": "https://www.ynet.co.il/news/article/ske0allb7x",
    "time": "Wed, 16 Dec 2026 14:16:06 +0200",
    "ts": 1797423366.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1399321",
@@ -546,8 +513,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1399321",
    "time": "Wed, 16 Dec 2026 12:14:42 GMT",
    "ts": 1797423282.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-3879680",
@@ -557,8 +523,7 @@
    "time": "Wed, 16 Dec 2026 12:13:00 GMT",
    "ts": 1797423180.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1399325",
@@ -567,8 +532,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399325",
    "time": "Wed, 16 Dec 2026 12:07:47 GMT",
    "ts": 1797422867.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1399322",
@@ -577,8 +541,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399322",
    "time": "Wed, 16 Dec 2026 12:07:17 GMT",
    "ts": 1797422837.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019062-ניצחון-ראשון-לימין-נבלם-המהלך-האנטי",
@@ -587,8 +550,7 @@
    "url": "https://www.srugim.co.il/101019062-ניצחון-ראשון-לימין-נבלם-המהלך-האנטי",
    "time": "Wed, 16 Dec 2026 12:06:08 GMT",
    "ts": 1797422768.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-3879679",
@@ -598,8 +560,7 @@
    "time": "Wed, 16 Dec 2026 12:04:00 GMT",
    "ts": 1797422640.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101019060-טלי-גוטליב-מתחננת-אל-תתפטרו-ליבי-אתכם",
@@ -608,8 +569,7 @@
    "url": "https://www.srugim.co.il/101019060-טלי-גוטליב-מתחננת-אל-תתפטרו-ליבי-אתכם",
    "time": "Wed, 16 Dec 2026 12:02:42 GMT",
    "ts": 1797422562.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383966310",
@@ -13715,24 +13675,6 @@
    "time": "Mon, 14 Dec 2026 09:32:30 GMT",
    "ts": 1797240750.0,
    "src": "i24"
-  },
-  {
-   "id": "ynet-r1dpiepemg",
-   "title": "קיבוץ כפר עזה בירכו על הקמת ועדת החקירה: \"חובה מוסרית\"",
-   "text": "בקיבוץ כפר עזה בירכו על אישור הקמת ועדת החקירה הממלכתית בישיבת הממשלה, ומסרו כי \"מדובר בצעד חיוני ומתבקש, שהגיע באיחור בלתי נתפס של למעלה משלוש שנים. אנו מצרים על כך שהממשלה הקודמת לא השכילה למלא את חובתה המוסרית והציבורית כלפי משפחות הנרצחים והנופלים, החטופים וקהילות העוטף\". מיכל עוזיהו, ראש המועצה האזורית אשכול, הוסיפה כי \"למדינת ישראל יש חובה מוסרית כלפי אזרחיה לחקור לעומק את תהליכי קבלת ההחלטות, את דפוסי החשיבה, את התפיסות ואת הכשלים לאורך השנים שקדמו לאותו יום\".",
-   "url": "https://www.ynet.co.il/news/article/r1dpiepemg",
-   "time": "Mon, 14 Dec 2026 11:31:12 +0200",
-   "ts": 1797240672.0,
-   "src": "ynet"
-  },
-  {
-   "id": "maariv-article-1398499",
-   "title": "המנוע עדיין פעל, הנהג נעלם: תעלומת שרידי האדם במשאית הגנובה",
-   "text": "חקירת גניבת רכב בעיר טורנס שבמחוז לוס אנג'לס קיבלה תפנית מצמררת, לאחר שבתוך משאית הובלות גנובה התגלו שרידיהם של 28 בני אדם. כך דיווחה אתמול (ראשון) רשת NBC לוס אנג'לס, בהסתמך על גורמים ברשויות אכיפת החוק. האירוע החל ביום שישי האחרון, בסביבות השעה 17:00, כאשר שוטרים הוזעקו לסמטה מאחורי בית מגורים ברחוב גרמרסי בעיר, בעקבות דיווח על משאית הובלות שעמדה במקום כשמנועה עדיין פועל. בבדיקה שערכו השוטרים התברר כי הרכב דווח כגנוב מאזור סמוך זמן קצר לפני שאותר.  במהלך הבדיקה הראשונית הבחינו השוטרים בתוך המשאית בארגזים גדולים מהסוג המשמש להובלת גופות, ועלה החשד כי הם מכילים שרידי אדם. השוטרים אבטחו את הרכב והזעיקו למקום חוקרים ואנשי זיהוי פלילי. לאחר קבלת צו חיפוש התברר כי הארגזים אכן מכילים שרידי אדם. על פי גורמים ברשויות אכיפת החוק ששוחחו עם NBC, במשאית נמצאו שרידיהם של 15 בני אדם במצב ריקבון, לצד 13 כדים שהכילו אפר של נפטרים לאחר שריפת גופותיהם. המשאית נגררה למתקן המכון לרפואה משפטית של מחוז לוס אנג'לס לצורך המשך הבדיקות. החוקרים פועלים לזיהוי הנפטרים וליצירת קשר עם בני משפחותיהם. אין עצורים או קצה חוט בשלב זה טרם פורסם מהיכן הגיעו שרידי האדם, מה היה יעד הנסיעה של המשאית וכמה זמן שהו בתוכה. כמו כן, לא ידוע אם מי שגנב את המשאית היה מודע לתכולתה. לפי שעה, לא בוצעו מעצרים במסגרת החקירה. בהודעה שפרסמה המשטרה נמסר כי אף שהאירוע עלול לעורר דאגה בקרב התושבים, המידע שבידי החוקרים אינו מצביע על איום מתמשך על ביטחון הציבור. המשטרה ביקשה מכל אדם המחזיק במידע על המקרה לפנות לחוקריה.",
-   "url": "https://www.maariv.co.il/news/viral/article-1398499",
-   "time": "Mon, 14 Dec 2026 09:29:26 GMT",
-   "ts": 1797240566.0,
-   "src": "maariv"
   }
  ]
 }
