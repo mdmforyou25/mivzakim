@@ -8,7 +8,8 @@
    "time": "Wed, 16 Dec 2026 10:40:00 GMT",
    "ts": 1797415544.1946864,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3879676",
@@ -18,7 +19,8 @@
    "time": "Wed, 16 Dec 2026 11:37:00 GMT",
    "ts": 1797415544.1946456,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3879678",
@@ -28,7 +30,8 @@
    "time": "Wed, 16 Dec 2026 11:53:00 GMT",
    "ts": 1797415544.1945956,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3879679",
@@ -38,7 +41,8 @@
    "time": "Wed, 16 Dec 2026 12:04:00 GMT",
    "ts": 1797415544.1945338,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3879680",
@@ -48,7 +52,8 @@
    "time": "Wed, 16 Dec 2026 12:13:00 GMT",
    "ts": 1797415544.1944346,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "maariv-article-1399283",
@@ -57,7 +62,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1399283",
    "time": "Wed, 16 Dec 2026 10:05:17 GMT",
    "ts": 1797415517.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1399282",
@@ -66,7 +72,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399282",
    "time": "Wed, 16 Dec 2026 10:03:26 GMT",
    "ts": 1797415406.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1399281",
@@ -75,7 +82,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399281",
    "time": "Wed, 16 Dec 2026 10:02:55 GMT",
    "ts": 1797415375.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1399278",
@@ -84,7 +92,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399278",
    "time": "Wed, 16 Dec 2026 10:02:11 GMT",
    "ts": 1797415331.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1399268",
@@ -93,7 +102,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1399268",
    "time": "Wed, 16 Dec 2026 10:01:09 GMT",
    "ts": 1797415269.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-yokra14992447",
@@ -102,7 +112,8 @@
    "url": "https://www.ynet.co.il/news/article/yokra14992447",
    "time": "Wed, 16 Dec 2026 12:00:08 +0200",
    "ts": 1797415208.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1399276",
@@ -111,7 +122,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399276",
    "time": "Wed, 16 Dec 2026 09:58:03 GMT",
    "ts": 1797415083.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1399274",
@@ -120,7 +132,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1399274",
    "time": "Wed, 16 Dec 2026 09:57:12 GMT",
    "ts": 1797415032.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383966282",
@@ -129,7 +142,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966282",
    "time": "Wed, 16 Dec 2026 09:55:53 GMT",
    "ts": 1797414953.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-bk8isakbql",
@@ -138,7 +152,8 @@
    "url": "https://www.ynet.co.il/news/article/bk8isakbql",
    "time": "Wed, 16 Dec 2026 11:54:49 +0200",
    "ts": 1797414889.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101019039-חיים-לוינסון-הפסיד-לערוץ-14-זה-הצעד-הבא",
@@ -147,7 +162,8 @@
    "url": "https://www.srugim.co.il/101019039-חיים-לוינסון-הפסיד-לערוץ-14-זה-הצעד-הבא",
    "time": "Wed, 16 Dec 2026 09:52:54 GMT",
    "ts": 1797414774.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-bygb1ylb7e",
@@ -156,7 +172,8 @@
    "url": "https://www.ynet.co.il/news/article/bygb1ylb7e",
    "time": "Wed, 16 Dec 2026 11:52:43 +0200",
    "ts": 1797414763.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-sybz1jgwmx",
@@ -165,7 +182,8 @@
    "url": "https://www.ynet.co.il/news/article/sybz1jgwmx",
    "time": "Wed, 16 Dec 2026 11:51:48 +0200",
    "ts": 1797414708.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383966280",
@@ -174,7 +192,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966280",
    "time": "Wed, 16 Dec 2026 09:50:24 GMT",
    "ts": 1797414624.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "i24-amit-meets-hayut-vogelman-inquiry-commission",
@@ -183,7 +202,8 @@
    "url": "https://www.i24news.tv/he/news/news/law/amit-meets-hayut-vogelman-inquiry-commission",
    "time": "Wed, 16 Dec 2026 09:50:15 GMT",
    "ts": 1797414615.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "walla-3879661",
@@ -193,7 +213,8 @@
    "time": "Wed, 16 Dec 2026 09:50:00 GMT",
    "ts": 1797414600.0,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "maariv-article-1399271",
@@ -202,7 +223,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399271",
    "time": "Wed, 16 Dec 2026 09:47:36 GMT",
    "ts": 1797414456.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-s1vu601zqx",
@@ -211,7 +233,8 @@
    "url": "https://www.ynet.co.il/news/article/s1vu601zqx",
    "time": "Wed, 16 Dec 2026 11:47:06 +0200",
    "ts": 1797414426.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-sk64k0jw7l",
@@ -220,7 +243,8 @@
    "url": "https://www.ynet.co.il/news/article/sk64k0jw7l",
    "time": "Wed, 16 Dec 2026 11:45:28 +0200",
    "ts": 1797414328.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-bjh8vrkzml",
@@ -229,7 +253,8 @@
    "url": "https://www.ynet.co.il/news/article/bjh8vrkzml",
    "time": "Wed, 16 Dec 2026 11:45:00 +0200",
    "ts": 1797414300.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "i24-idf-new-medical-profile-for-recruits",
@@ -238,7 +263,8 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/idf-new-medical-profile-for-recruits",
    "time": "Wed, 16 Dec 2026 09:44:54 GMT",
    "ts": 1797414294.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "maariv-article-1399267",
@@ -247,7 +273,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399267",
    "time": "Wed, 16 Dec 2026 09:41:08 GMT",
    "ts": 1797414068.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383966279",
@@ -256,7 +283,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966279",
    "time": "Wed, 16 Dec 2026 09:40:19 GMT",
    "ts": 1797414019.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "walla-383966278",
@@ -265,7 +293,8 @@
    "url": "https://www.walla.co.il/sheva/israel/383966278",
    "time": "Wed, 16 Dec 2026 09:38:58 GMT",
    "ts": 1797413938.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "i24-military-official-warns-unprepared-for-drone",
@@ -274,7 +303,8 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/military-official-warns-unprepared-for-drone",
    "time": "Wed, 16 Dec 2026 09:37:58 GMT",
    "ts": 1797413878.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "walla-383966277",
@@ -283,7 +313,8 @@
    "url": "https://www.walla.co.il/news/israel/383966277",
    "time": "Wed, 16 Dec 2026 09:37:36 GMT",
    "ts": 1797413856.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101019035-אלפי-מילואימניקים-בסכנת-חובות-רוטמן",
@@ -292,7 +323,8 @@
    "url": "https://www.srugim.co.il/101019035-אלפי-מילואימניקים-בסכנת-חובות-רוטמן",
    "time": "Wed, 16 Dec 2026 09:35:36 GMT",
    "ts": 1797413736.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1399265",
@@ -301,7 +333,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399265",
    "time": "Wed, 16 Dec 2026 09:35:35 GMT",
    "ts": 1797413735.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383966276",
@@ -310,7 +343,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966276",
    "time": "Wed, 16 Dec 2026 09:34:42 GMT",
    "ts": 1797413682.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1399264",
@@ -319,7 +353,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399264",
    "time": "Wed, 16 Dec 2026 09:34:23 GMT",
    "ts": 1797413663.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-bknjpt111xe",
@@ -328,7 +363,8 @@
    "url": "https://www.ynet.co.il/news/article/bknjpt111xe",
    "time": "Wed, 16 Dec 2026 11:34:21 +0200",
    "ts": 1797413661.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1399263",
@@ -337,7 +373,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399263",
    "time": "Wed, 16 Dec 2026 09:32:38 GMT",
    "ts": 1797413558.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383966267",
@@ -346,7 +383,8 @@
    "url": "https://www.walla.co.il/news/israel/383966267",
    "time": "Wed, 16 Dec 2026 09:31:12 GMT",
    "ts": 1797413472.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "walla-383966275",
@@ -355,7 +393,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966275",
    "time": "Wed, 16 Dec 2026 09:31:10 GMT",
    "ts": 1797413470.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101019036-אילנה-דיין-נגד-עמית-סגל-מותר-לנו-להגיד",
@@ -364,7 +403,8 @@
    "url": "https://www.srugim.co.il/101019036-אילנה-דיין-נגד-עמית-סגל-מותר-לנו-להגיד",
    "time": "Wed, 16 Dec 2026 09:28:19 GMT",
    "ts": 1797413299.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "i24-israeli-arab-arrested-shooting-palestinian-village",
@@ -373,7 +413,8 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/israeli-arab-arrested-shooting-palestinian-village",
    "time": "Wed, 16 Dec 2026 09:27:59 GMT",
    "ts": 1797413279.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "i24-super-pharm-supplier-data-breach-phishing-warning",
@@ -382,7 +423,8 @@
    "url": "https://www.i24news.tv/he/news/science-and-technology/super-pharm-supplier-data-breach-phishing-warning",
    "time": "Wed, 16 Dec 2026 09:27:23 GMT",
    "ts": 1797413243.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "i24-nova-festival-survivor-wins-lottery-jackpot",
@@ -391,7 +433,8 @@
    "url": "https://www.i24news.tv/he/news/news/local/nova-festival-survivor-wins-lottery-jackpot",
    "time": "Wed, 16 Dec 2026 09:26:19 GMT",
    "ts": 1797413179.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "srugim-101019037-פסטה-ברוטב-עגבניות-ושמנת-עם-מוצרלה",
@@ -400,7 +443,8 @@
    "url": "https://www.srugim.co.il/101019037-פסטה-ברוטב-עגבניות-ושמנת-עם-מוצרלה",
    "time": "Wed, 16 Dec 2026 09:25:00 GMT",
    "ts": 1797413100.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383966273",
@@ -409,7 +453,8 @@
    "url": "https://www.walla.co.il/sheva/israel/383966273",
    "time": "Wed, 16 Dec 2026 09:24:18 GMT",
    "ts": 1797413058.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-yokra14991423",
@@ -418,7 +463,8 @@
    "url": "https://www.ynet.co.il/news/article/yokra14991423",
    "time": "Wed, 16 Dec 2026 11:21:22 +0200",
    "ts": 1797412882.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1399258",
@@ -427,7 +473,8 @@
    "url": "https://www.maariv.co.il/news/israel/article-1399258",
    "time": "Wed, 16 Dec 2026 09:21:11 GMT",
    "ts": 1797412871.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1399257",
@@ -436,7 +483,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1399257",
    "time": "Wed, 16 Dec 2026 09:19:14 GMT",
    "ts": 1797412754.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1399255",
@@ -445,7 +493,8 @@
    "url": "https://www.maariv.co.il/news/israel/article-1399255",
    "time": "Wed, 16 Dec 2026 09:15:01 GMT",
    "ts": 1797412501.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1399256",
@@ -454,7 +503,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399256",
    "time": "Wed, 16 Dec 2026 09:13:52 GMT",
    "ts": 1797412432.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "i24-fda-approves-first-blood-test-cancer-detection",
@@ -463,7 +513,8 @@
    "url": "https://www.i24news.tv/he/news/news/health/fda-approves-first-blood-test-cancer-detection",
    "time": "Wed, 16 Dec 2026 09:13:06 GMT",
    "ts": 1797412386.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "walla-383966272",
@@ -472,7 +523,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966272",
    "time": "Wed, 16 Dec 2026 09:10:47 GMT",
    "ts": 1797412247.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-yokra14992131",
@@ -481,7 +533,8 @@
    "url": "https://www.ynet.co.il/news/article/yokra14992131",
    "time": "Wed, 16 Dec 2026 11:09:16 +0200",
    "ts": 1797412156.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101019034-השירות-המטאורולוגי-בעדכון-משמח",
@@ -490,7 +543,8 @@
    "url": "https://www.srugim.co.il/101019034-השירות-המטאורולוגי-בעדכון-משמח",
    "time": "Wed, 16 Dec 2026 09:08:22 GMT",
    "ts": 1797412102.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101019032-היועצת-לשעבר-של-נתניהו-חושפת-זה-מה-שהוא",
@@ -499,7 +553,8 @@
    "url": "https://www.srugim.co.il/101019032-היועצת-לשעבר-של-נתניהו-חושפת-זה-מה-שהוא",
    "time": "Wed, 16 Dec 2026 09:07:19 GMT",
    "ts": 1797412039.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383966270",
@@ -509,7 +564,8 @@
    "time": "Wed, 16 Dec 2026 09:05:26 GMT",
    "ts": 1797411926.0,
    "src": "walla",
-   "cat": "תרבות"
+   "cat": "תרבות",
+   "audio": 1
   },
   {
    "id": "ynet-s1vd6aywxx",
@@ -518,7 +574,8 @@
    "url": "https://www.ynet.co.il/news/article/s1vd6aywxx",
    "time": "Wed, 16 Dec 2026 11:03:50 +0200",
    "ts": 1797411830.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-bkd5g01zme",
@@ -527,7 +584,8 @@
    "url": "https://www.ynet.co.il/news/article/bkd5g01zme",
    "time": "Wed, 16 Dec 2026 11:02:40 +0200",
    "ts": 1797411760.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-bjn001rjbqe",
@@ -536,7 +594,8 @@
    "url": "https://www.ynet.co.il/news/article/bjn001rjbqe",
    "time": "Wed, 16 Dec 2026 10:54:05 +0200",
    "ts": 1797411245.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-bkukxrjbxx",
@@ -546,7 +605,8 @@
    "time": "Wed, 16 Dec 2026 10:53:56 +0200",
    "ts": 1797411236.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "maariv-article-1399249",
