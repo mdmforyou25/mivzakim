@@ -1,26 +1,14 @@
 {
  "items": [
   {
-   "id": "walla-3879714",
-   "title": "תרומת שיא של מיליארד דולר: מקנזי סקוט ממשיכה לשבור שיאים",
-   "text": "תרומת שיא של מיליארד דולר מגרושתו של ג'ף בזוס תתחלק בין יותר מ-250 בנקי מזון בארצות הברית ותביא את סך תרומותיה ליותר מ-26 מיליארד דולר",
-   "url": "https://finance.walla.co.il/item/3879714",
-   "time": "Wed, 16 Dec 2026 16:27:00 GMT",
-   "ts": 1797438211.1256428,
-   "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
-  },
-  {
    "id": "walla-3879693",
    "title": "\"כל הרעיון של עידנ'ס תמיד היה משפחה\": הצצה לעסק שמלווה אירועים כבר יותר מעשרים שנה",
    "text": "הוא התחיל ממשחקיות לילדים, עבר לג'ימבורי ולמתנפחים קטנים, והפך לכתובת מוכרת לציוד אירועים בשרון. היום את עידנ'ס מנווה ימין מובילים לירן ורועי. שיחה על לוגיסטיקה, על מילואים ועל שירות, שהוא לדבריהם כל הסיפור",
    "url": "https://finance.walla.co.il/item/3879693",
    "time": "Wed, 16 Dec 2026 17:47:00 GMT",
-   "ts": 1797438211.1255994,
+   "ts": 1797438530.0202184,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-3879721",
@@ -28,10 +16,37 @@
    "text": "מחקר חדש של ענקית הטכנולוגיה, המבוסס על נתוני שימוש מ-151 מדינות, חושף כיצד השתלב ה-AI בשגרת העבודה שלנו, מה מחפשים בו חשמלאים ומכונאים, ומדוע דווקא הרחק מהמשרד מתרחש רוב השימוש בבינה מלאכותית",
    "url": "https://career.walla.co.il/item/3879721",
    "time": "Wed, 16 Dec 2026 18:00:00 GMT",
-   "ts": 1797438211.1255436,
+   "ts": 1797438530.0201669,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
+  },
+  {
+   "id": "walla-3879714",
+   "title": "תרומת שיא של מיליארד דולר: מקנזי סקוט ממשיכה לשבור שיאים",
+   "text": "תרומת שיא של מיליארד דולר מגרושתו של ג'ף בזוס תתחלק בין יותר מ-250 בנקי מזון בארצות הברית ותביא את סך תרומותיה ליותר מ-26 מיליארד דולר",
+   "url": "https://finance.walla.co.il/item/3879714",
+   "time": "Wed, 16 Dec 2026 16:27:00 GMT",
+   "ts": 1797438420.0,
+   "src": "walla",
+   "cat": "ספורט"
+  },
+  {
+   "id": "maariv-article-1399435",
+   "title": "בדיקת דם שמזהה סרטן: למה לא כולם יוכלו לעשות אותה",
+   "text": "ה-FDA אישר לראשונה בדיקת דם לגילוי סרטן. פרופ' עידו וולף, מנהל המערך האונקולוגי במרכז הרפואי איכילוב, שוחח על כך עם ענת דוידוב ב-103FM והביא את כל הפרטים. \"הבדיקה למעשה קיימת איתנו כבר שנתיים-שלוש\", אמר פרופ' וולף בראשית דבריו והוסיף: \"עכשיו היא סוף סוף עברה אישור של רשות המזון והתרופות האמריקאית. זו בדיקת דם פשוטה, אבל הבדיקה מסוגלת לאתר בתוך הדם חלקיקים קטנטנים של DNA של התא הסרטני ולזהות אותם שם ברגישות שלעולם לא ידענו שניתן לעשות\". \"לא רק להגיד שיש בדם רמזים לסרטן, אלא איזה סוג סרטן מתוך 50 סוגים שונים. למשל יש רמז של סרטן מעי גס וצריך לעשות קולונוסקופיה\", ציין וולף והבהיר: \"אלו מה שנקרא החמישים הגדולים, ורוב הדברים שמדברים עליהם כמו לבלב, מעי גס וכדומה\". האם הבדיקה מומלצת לכולם? פרופ' וולף השיב: \"הבדיקה מומלצת מגיל חמישים שבו הסיכון לסרטן עולה. בגדול כנראה צריך לעשות אותה פעם בשנה והבעיה היא נושא המחיר כי היא יקרה\". לדבריו על האפשרות לספק את הבדיקה היקרה לכולם טען: \"ממש לא כי אם נעשה חישוב של 2 מיליון אנשים בישראל בגילאי 50-75 ונעשה להם בדיקות שעולה 1,000 דולר ייצא 7 מיליארד דולר בשנה רק לבדיקה הזו\".  (function(){const e=document.querySelector('iframe[src*=\"103\"]');let t=!1;const n={title:document.title,url:window.location.href,referrer:document.referrer};e&&!t&&\"postMessage\"in window&&(e.onload=function(){e.contentWindow.postMessage(n,\"https://103embed.maariv.co.il\"),t=!0})})();  \"יש כמה מגבלות לבדיקה. הראשונה שהיא לא נותנת את מקרי הסרטן אלא חלק מהם. נבדוק 1,000 אנשים ומתוכם 9 יקבלו תשובה חיובית ומתוכם יהיו כאלו שאין להם סרטן\", הסביר על דיוק הבדיקה והוסיף: \"מתוך 1,000 אנשים גילינו חיובי אצל 7-9 ולרובם יש באמת סרטן\". \"בשלב הזה אפשר גם באיכילוב וגם חברה מסחרית משווקת אותה ובעוד מקומות\", על זמינות הבדיקה אמר: \"היא מגיעה תוך שבועיים-שלושה, והבדיקה מגיעה בנוסף לקולונוסקופיה ולממוגרפיה ולא כתחליף\".",
+   "url": "https://www.maariv.co.il/news/health/article-1399435",
+   "time": "Wed, 16 Dec 2026 16:26:55 GMT",
+   "ts": 1797438415.0,
+   "src": "maariv"
+  },
+  {
+   "id": "maariv-article-1399433",
+   "title": "נשיא בית המשפט העליון יצחק עמית ושר המשפטים עודד פורר קיימו פגישת עבודה ראשונה",
+   "text": "נשיא בית המשפט העליון, השופט יצחק עמית, ושר המשפטים, ח\"כ עודד פורר, קיימו הערב פגישת עבודה ראשונה. זאת כחלק מהשיח המקצועי השוטף בין הרשויות ומתוך הכרה בחשיבות שיתוף הפעולה ביניהן.",
+   "url": "https://www.maariv.co.il/breaking-news/article-1399433",
+   "time": "Wed, 16 Dec 2026 16:24:21 GMT",
+   "ts": 1797438261.0,
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1399421",
@@ -40,8 +55,17 @@
    "url": "https://www.maariv.co.il/news/law/article-1399421",
    "time": "Wed, 16 Dec 2026 16:22:23 GMT",
    "ts": 1797438143.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
+  },
+  {
+   "id": "ynet-s1a73fgbmg",
+   "title": "אחרי שלושה חודשים שהתפקיד לא אויש: הפועל ת\"א מצאה מנכ\"לית חדשה",
+   "text": "אחרי שלושה חודשים ללא מנכ\"ל, הפועל ת\"א תמנה את שרון תמם לתפקיד. תמם, שעבדה במשך 12 שנה במכבי ת\"א בכדורגל, שם שימשה במספר תפקידים - האחרון שבהם היה כמנכ\"לית בשנים 2021-2023. ההכרזה הרשמית על מינויה צפויה להתפרסם במהלך השבוע. המנכ\"ל האחרון של הפועל ת\"א היה אורן חסון, שמונה בתחילת חודש ספטמבר, אך עזב את תפקידו אחרי תשעה ימים בלבד. לפני כן, כיהן חסון כיו\"ר המועדון, ולאחר שעבר לעמדת המנכ\"ל סתיו שחם תפס את מקומו. כפי שפורסם ב-ynet, לפני הפרידה מחסון התפתח עימות בינו לבין שחם במהלך פגישה. לאחר עזיבתו הודיעה הפועל כי שחם יקבל את האחריות לניהול המועדון עד למינוי מנכ״ל קבוע.   כפי שפורסם לראשונה ב-ynet, סתיו שחם צפוי לסיים את תפקידו כיו\"ר הפועל ת\"א עקב האכזבה מתפקודו בשלל נושאים. נכון לעכשיו במועדון לא מתכוונים לאייש את תפקיד היו\"ר.",
+   "url": "https://www.ynet.co.il/sport/israelibasketball/article/s1a73fgbmg",
+   "time": "Wed, 16 Dec 2026 18:22:00 +0200",
+   "ts": 1797438120.0,
+   "src": "ynet",
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1399432",
@@ -50,8 +74,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399432",
    "time": "Wed, 16 Dec 2026 16:19:46 GMT",
    "ts": 1797437986.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966369",
@@ -60,8 +83,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966369",
    "time": "Wed, 16 Dec 2026 16:17:29 GMT",
    "ts": 1797437849.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1399430",
@@ -70,8 +92,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399430",
    "time": "Wed, 16 Dec 2026 16:14:47 GMT",
    "ts": 1797437687.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019092-עמית-סגל-זה-הצעד-שיוציא-מאות-אלפי-ימנים",
@@ -80,8 +101,7 @@
    "url": "https://www.srugim.co.il/101019092-עמית-סגל-זה-הצעד-שיוציא-מאות-אלפי-ימנים",
    "time": "Wed, 16 Dec 2026 16:13:25 GMT",
    "ts": 1797437605.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-live-news-2026-12-16",
@@ -90,8 +110,7 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-16",
    "time": "Wed, 16 Dec 2026 16:11:51 GMT",
    "ts": 1797437511.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-bydeinx117g",
@@ -100,8 +119,7 @@
    "url": "https://www.ynet.co.il/news/article/bydeinx117g",
    "time": "Wed, 16 Dec 2026 18:11:50 +0200",
    "ts": 1797437510.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966367",
@@ -110,8 +128,7 @@
    "url": "https://www.walla.co.il/news/israel/383966367",
    "time": "Wed, 16 Dec 2026 16:11:24 GMT",
    "ts": 1797437484.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019091-פרשת-ויגש-מנהיגות-אחריות-אמת-וצדק",
@@ -120,8 +137,7 @@
    "url": "https://www.srugim.co.il/101019091-פרשת-ויגש-מנהיגות-אחריות-אמת-וצדק",
    "time": "Wed, 16 Dec 2026 16:10:52 GMT",
    "ts": 1797437452.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hjcninewql",
@@ -131,8 +147,7 @@
    "time": "Wed, 16 Dec 2026 18:10:16 +0200",
    "ts": 1797437416.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-bkpjdng11mg",
@@ -141,8 +156,7 @@
    "url": "https://www.ynet.co.il/news/article/bkpjdng11mg",
    "time": "Wed, 16 Dec 2026 18:08:28 +0200",
    "ts": 1797437308.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1399427",
@@ -151,8 +165,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1399427",
    "time": "Wed, 16 Dec 2026 16:07:44 GMT",
    "ts": 1797437264.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966366",
@@ -161,8 +174,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966366",
    "time": "Wed, 16 Dec 2026 16:07:42 GMT",
    "ts": 1797437262.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383966365",
@@ -171,8 +183,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966365",
    "time": "Wed, 16 Dec 2026 16:06:01 GMT",
    "ts": 1797437161.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1399426",
@@ -181,8 +192,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399426",
    "time": "Wed, 16 Dec 2026 16:05:51 GMT",
    "ts": 1797437151.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bjyde4xbxg",
@@ -191,8 +201,7 @@
    "url": "https://www.ynet.co.il/news/article/bjyde4xbxg",
    "time": "Wed, 16 Dec 2026 18:05:46 +0200",
    "ts": 1797437146.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-3879401",
@@ -202,8 +211,7 @@
    "time": "Wed, 16 Dec 2026 16:05:00 GMT",
    "ts": 1797437100.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-bytuqmgwml",
@@ -212,8 +220,7 @@
    "url": "https://www.ynet.co.il/news/article/bytuqmgwml",
    "time": "Wed, 16 Dec 2026 18:03:44 +0200",
    "ts": 1797437024.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1399423",
@@ -222,8 +229,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399423",
    "time": "Wed, 16 Dec 2026 16:03:08 GMT",
    "ts": 1797436988.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019089-חכ-יעקב-אשר-תוקף-את-מגיש-כאן-מה-אתה-מחנך",
@@ -232,8 +238,7 @@
    "url": "https://www.srugim.co.il/101019089-חכ-יעקב-אשר-תוקף-את-מגיש-כאן-מה-אתה-מחנך",
    "time": "Wed, 16 Dec 2026 16:02:31 GMT",
    "ts": 1797436951.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-ryluselz7x",
@@ -242,8 +247,7 @@
    "url": "https://www.ynet.co.il/news/article/ryluselz7x",
    "time": "Wed, 16 Dec 2026 18:01:49 +0200",
    "ts": 1797436909.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-3879702",
@@ -253,8 +257,7 @@
    "time": "Wed, 16 Dec 2026 16:00:00 GMT",
    "ts": 1797436800.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-hjhjenl11ml",
@@ -263,8 +266,7 @@
    "url": "https://www.ynet.co.il/news/article/hjhjenl11ml",
    "time": "Wed, 16 Dec 2026 17:58:28 +0200",
    "ts": 1797436708.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1399416",
@@ -273,8 +275,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1399416",
    "time": "Wed, 16 Dec 2026 15:56:34 GMT",
    "ts": 1797436594.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1399419",
@@ -283,8 +284,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399419",
    "time": "Wed, 16 Dec 2026 15:56:18 GMT",
    "ts": 1797436578.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019088-סוריה-בגינוי-לישראל-הפרה-בוטה-של-המשפט",
@@ -293,8 +293,7 @@
    "url": "https://www.srugim.co.il/101019088-סוריה-בגינוי-לישראל-הפרה-בוטה-של-המשפט",
    "time": "Wed, 16 Dec 2026 15:53:14 GMT",
    "ts": 1797436394.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-b1uafegbqg",
@@ -303,8 +302,7 @@
    "url": "https://www.ynet.co.il/news/article/b1uafegbqg",
    "time": "Wed, 16 Dec 2026 17:53:04 +0200",
    "ts": 1797436384.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966363",
@@ -313,8 +311,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966363",
    "time": "Wed, 16 Dec 2026 15:52:56 GMT",
    "ts": 1797436376.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383966362",
@@ -323,8 +320,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966362",
    "time": "Wed, 16 Dec 2026 15:50:58 GMT",
    "ts": 1797436258.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019087-ליטל-שוורץ-חושפת-זה-מה-שיקרה-לדמותה-של",
@@ -333,8 +329,7 @@
    "url": "https://www.srugim.co.il/101019087-ליטל-שוורץ-חושפת-זה-מה-שיקרה-לדמותה-של",
    "time": "Wed, 16 Dec 2026 15:50:41 GMT",
    "ts": 1797436241.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rkw7znlzqe",
@@ -344,8 +339,7 @@
    "time": "Wed, 16 Dec 2026 17:50:36 +0200",
    "ts": 1797436236.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-r1ehgelbme",
@@ -354,8 +348,7 @@
    "url": "https://www.ynet.co.il/news/article/r1ehgelbme",
    "time": "Wed, 16 Dec 2026 17:48:11 +0200",
    "ts": 1797436091.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1399417",
@@ -364,8 +357,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399417",
    "time": "Wed, 16 Dec 2026 15:48:05 GMT",
    "ts": 1797436085.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966361",
@@ -374,8 +366,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966361",
    "time": "Wed, 16 Dec 2026 15:47:27 GMT",
    "ts": 1797436047.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383966360",
@@ -384,8 +375,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966360",
    "time": "Wed, 16 Dec 2026 15:39:42 GMT",
    "ts": 1797435582.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1399411",
@@ -394,8 +384,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399411",
    "time": "Wed, 16 Dec 2026 15:38:30 GMT",
    "ts": 1797435510.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-h1kxrqxbmg",
@@ -404,8 +393,7 @@
    "url": "https://www.ynet.co.il/news/article/h1kxrqxbmg",
    "time": "Wed, 16 Dec 2026 17:36:36 +0200",
    "ts": 1797435396.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966359",
@@ -414,8 +402,7 @@
    "url": "https://www.walla.co.il/news/israel/383966359",
    "time": "Wed, 16 Dec 2026 15:35:40 GMT",
    "ts": 1797435340.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1399410",
@@ -424,8 +411,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1399410",
    "time": "Wed, 16 Dec 2026 15:35:23 GMT",
    "ts": 1797435323.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-eisenkot-faces-e1-construction-state-position",
@@ -434,8 +420,7 @@
    "url": "https://www.i24news.tv/he/general/eisenkot-faces-e1-construction-state-position",
    "time": "Wed, 16 Dec 2026 15:32:31 GMT",
    "ts": 1797435151.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383966358",
@@ -444,8 +429,7 @@
    "url": "https://www.walla.co.il/news/israel/383966358",
    "time": "Wed, 16 Dec 2026 15:31:31 GMT",
    "ts": 1797435091.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rkdfpxx117e",
@@ -454,8 +438,7 @@
    "url": "https://www.ynet.co.il/news/article/rkdfpxx117e",
    "time": "Wed, 16 Dec 2026 17:29:39 +0200",
    "ts": 1797434979.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1399408",
@@ -464,8 +447,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399408",
    "time": "Wed, 16 Dec 2026 15:29:36 GMT",
    "ts": 1797434976.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966301",
@@ -475,8 +457,7 @@
    "time": "Wed, 16 Dec 2026 15:29:00 GMT",
    "ts": 1797434940.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "srugim-101019086-דיווח-התוכנית-של-נתניהו-להפלת-ממשלת",
@@ -485,8 +466,7 @@
    "url": "https://www.srugim.co.il/101019086-דיווח-התוכנית-של-נתניהו-להפלת-ממשלת",
    "time": "Wed, 16 Dec 2026 15:28:18 GMT",
    "ts": 1797434898.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-r1opy7xwqg",
@@ -496,8 +476,7 @@
    "time": "Wed, 16 Dec 2026 17:26:13 +0200",
    "ts": 1797434773.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "walla-3879706",
@@ -507,8 +486,7 @@
    "time": "Wed, 16 Dec 2026 15:25:00 GMT",
    "ts": 1797434700.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-hyut5xxwxg",
@@ -517,8 +495,7 @@
    "url": "https://www.ynet.co.il/news/article/hyut5xxwxg",
    "time": "Wed, 16 Dec 2026 17:23:42 +0200",
    "ts": 1797434622.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-eli-sharabi-partner-first-interview-found",
@@ -527,8 +504,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/eli-sharabi-partner-first-interview-found",
    "time": "Wed, 16 Dec 2026 15:23:24 GMT",
    "ts": 1797434604.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1399401",
@@ -537,8 +513,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1399401",
    "time": "Wed, 16 Dec 2026 15:20:21 GMT",
    "ts": 1797434421.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hywhdqlbxl",
@@ -547,8 +522,7 @@
    "url": "https://www.ynet.co.il/news/article/hywhdqlbxl",
    "time": "Wed, 16 Dec 2026 17:20:20 +0200",
    "ts": 1797434420.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966357",
@@ -557,8 +531,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966357",
    "time": "Wed, 16 Dec 2026 15:19:50 GMT",
    "ts": 1797434390.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019085-פאודה-במוקד-צמד-הזמרים-בתביעת-ענק",
@@ -567,8 +540,7 @@
    "url": "https://www.srugim.co.il/101019085-פאודה-במוקד-צמד-הזמרים-בתביעת-ענק",
    "time": "Wed, 16 Dec 2026 15:19:42 GMT",
    "ts": 1797434382.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101019084-תקרית-בינלאומית-ישראל-מתנצלת-על-הפגיעה",
@@ -577,8 +549,7 @@
    "url": "https://www.srugim.co.il/101019084-תקרית-בינלאומית-ישראל-מתנצלת-על-הפגיעה",
    "time": "Wed, 16 Dec 2026 15:16:55 GMT",
    "ts": 1797434215.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-b1xdvzgbqx",
@@ -587,8 +558,7 @@
    "url": "https://www.ynet.co.il/news/article/b1xdvzgbqx",
    "time": "Wed, 16 Dec 2026 17:15:53 +0200",
    "ts": 1797434153.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966355",
@@ -597,8 +567,7 @@
    "url": "https://www.walla.co.il/sheva/israel/383966355",
    "time": "Wed, 16 Dec 2026 15:11:45 GMT",
    "ts": 1797433905.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019083-רותם-סלע-וקשת-12-בהישג-ענק-מקדמים-שיח-של",
@@ -607,8 +576,7 @@
    "url": "https://www.srugim.co.il/101019083-רותם-סלע-וקשת-12-בהישג-ענק-מקדמים-שיח-של",
    "time": "Wed, 16 Dec 2026 15:11:21 GMT",
    "ts": 1797433881.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1399403",
@@ -13695,33 +13663,6 @@
    "time": "Mon, 14 Dec 2026 11:58:32 GMT",
    "ts": 1797249512.0,
    "src": "maariv"
-  },
-  {
-   "id": "maariv-article-1398577",
-   "title": "אלביט ומשרד הביטחון חתמו על עסקת ענק - אבל שומרים על שתיקה",
-   "text": "העסקה הסודית של מערכת הביטחון: חברת אלביט מערכות הודיעה הבוקר (שני) כי זכתה בחוזה של כ-500 מיליון דולר ממשרד הביטחון הישראלי עבור מערכות הגנה מתקדמות. באלביט ובמשרד הביטחון מסרבים לציין מה כולל הרכש בעסקה. אלביט הודיעה היום לבורסה בתל אביב כי זכתה בחוזה של כ-500 מיליון דולר ממשרד הביטחון הישראלי, לאספקה של פתרונות הגנה מתקדמים. החוזה יבוצע על פני תקופה של ארבע שנים. במשרד הביטחון אישרו כי נחתם הסכם רכש עם אלביט, אך כמו בחברת אלביט, כך גם במשרד הביטחון אומרים כי לא ניתן לציין מה כוללת עסקת הרכש ובאילו מוצרים. הפיתרון של אלביט לרחפני הטרור (צילום :באדיבות אלביט) בצלאל (בוצי) מכליס, נשיא ומנכ\"ל אלביט מערכות: \"זכייה זו משקפת את עוצמת הטכנולוגיה שלנו, את מסירות הצוות שלנו ואת האמון המתמשך שניתן בנו לספק פתרונות הגנה מתקדמים למשימות לאומיות. אנו גאים להיות שותף מהימן של משרד הביטחון הישראלי, ומחויבים להמשיך לספק פתרונות חדשניים, אמינים ומוכנים למשימה, העומדים בסטנדרטים הגבוהים ביותר של ביצועים וביטחון\". בתוך כך, אתמול פורסם כי צבא גרמניה מתקרב לאחת מעסקאות החימוש הגדולות בתולדותיו, ובמרכזה רקטות ארטילריות מתוצרת חברת אלביט מערכות הישראלית. על פי דיווח באתר הביטחוני הגרמני hartpunkt, הבונדסוור מתכנן רכש נרחב של תחמושת ארטילרית ורקטית בהיקף כולל של יותר משמונה מיליארד יורו, והתקציבים הדרושים לכך צפויים לעלות השבוע לדיון בוועדת התקציב של הבונדסטאג.",
-   "url": "https://www.maariv.co.il/news/military/article-1398577",
-   "time": "Mon, 14 Dec 2026 11:58:27 GMT",
-   "ts": 1797249507.0,
-   "src": "maariv"
-  },
-  {
-   "id": "i24-kariv-sports-minister-stadium-violence",
-   "title": "קריב נכנס לתפקיד ומסמן יעדים: מיגור האלימות במגרשים וחזרת המשחקים לארץ",
-   "text": "בטקס החילופים עם מיקי זוהר אמר קריב כי סיכם עם השר יאיר גולן על צוותי עבודה • והבטיח לגבות את המאמץ להשבת אירועי הספורט לישראל • שר התרבות והספורט הנכנס התחייב לפעול להנגשת הספורט לכל ילד • ואמר כי יעמוד על הגדלת ההשקעה הממשלתית",
-   "url": "https://www.i24news.tv/he/news/sport/kariv-sports-minister-stadium-violence",
-   "time": "Mon, 14 Dec 2026 11:58:27 GMT",
-   "ts": 1797249507.0,
-   "src": "i24"
-  },
-  {
-   "id": "srugim-101018815-הנציבות-הודיעה-תביעה-נגד-מפעילת-בלומפילד",
-   "title": "הנציבות הודיעה: תביעה נגד מפעילת בלומפילד",
-   "text": "חמישה אנשים עם מוגבלות התלוננו על שדה ראייה מוסתר, חניונים שנמנעה אליהם כניסה ומעלית שלא פעלה. אחד מהם נאלץ לצפות בגמר דרך הטלפון",
-   "url": "https://www.srugim.co.il/101018815-הנציבות-הודיעה-תביעה-נגד-מפעילת-בלומפילד",
-   "time": "Mon, 14 Dec 2026 11:56:04 GMT",
-   "ts": 1797249364.0,
-   "src": "srugim"
   }
  ]
 }
