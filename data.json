@@ -1,14 +1,40 @@
 {
  "items": [
   {
+   "id": "i24-husband-recordings-murder-of-naynia-malda",
+   "title": "\"אני רוצח את אמא\": הקלטות הבעל שהרג את נאיניה מלדה ז\"ל - והתיעוד הבלעדי מהחקירה",
+   "text": "אנאניה מלדה ניסתה לשדר נורמליות אבל כשנרצחה על ידי בעלה, נחשף סוד גדול של התעללות ממושכת • השוטר שחקר את פרשת הרצח סיפר ל-i24NEWS: \"הייתה פה אלימות ממושכת במשך המון שנים\"",
+   "url": "https://www.i24news.tv/he/news/news/law/husband-recordings-murder-of-naynia-malda",
+   "time": "Wed, 16 Dec 2026 20:17:12 GMT",
+   "ts": 1797452232.0,
+   "src": "i24"
+  },
+  {
+   "id": "srugim-101019113-הרב-לוינשטיין-אם-לשמאל-מותר-לחסום-כבישים",
+   "title": "הרב לוינשטיין: \"אם לשמאל מותר לחסום כבישים - גם לימין מותר\"",
+   "text": "בעקבות הפעלת הכוח על המפגינים נגד ממשלת איזנקוט, הרב יגאל לוינשטיין דוחה את הטענות על צביעות מצד הימין: \"אנחנו לא מתהפכים, אלה הם מתהפכים\". לדבריו, אם מערכת המשפט מתירה חסימת כבישים - ההיתר חייב לחול על כולם",
+   "url": "https://www.srugim.co.il/101019113-הרב-לוינשטיין-אם-לשמאל-מותר-לחסום-כבישים",
+   "time": "Wed, 16 Dec 2026 20:15:19 GMT",
+   "ts": 1797452119.0,
+   "src": "srugim"
+  },
+  {
+   "id": "walla-383966404",
+   "title": "נער נדרס סמוך להפגנת ימין בצומת קריית אתא | צפו בתיעוד",
+   "text": "נער נדרס הערב (רביעי) סמוך להפגנת הימין בצומת קריית אתא. בתיעוד מהאירוע נראה הנער על מכסה המנוע של רכב המנסה להיחלץ מהמקום, ובהמשך הוא נשמט ממנו ונופל לכביש.\n\n על פי אחד הדיווחים, הנער פונה לקבלת טיפול רפואי בבית החולים רמב\"ם בחיפה. עם זאת, המשטרה טרם איתרה את הנער או את נהג הרכב, ועד כה לא התקבלה תלונה בגין האירוע. המשטרה פתחה בחקירת נסיבות הדריסה.",
+   "url": "https://www.walla.co.il/news/israel/383966404",
+   "time": "Wed, 16 Dec 2026 20:11:27 GMT",
+   "ts": 1797451887.0,
+   "src": "walla"
+  },
+  {
    "id": "srugim-101019114-יוסי-מרשק-נגד-נתניהו-ותומכיו-חולה-מופרע",
    "title": "יוסי מרשק נגד נתניהו ותומכיו: \"חולה, מופרע ובעיקר מבעית\"",
    "text": "השחקן יוסי מרשק תקף את בנימין נתניהו ואת תומכיו בעקבות המשך הצגתו כראש הממשלה: \"אחד הדברים החולניים ביותר שקרו פה\"",
    "url": "https://www.srugim.co.il/101019114-יוסי-מרשק-נגד-נתניהו-ותומכיו-חולה-מופרע",
    "time": "Wed, 16 Dec 2026 20:11:11 GMT",
    "ts": 1797451871.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-board-of-peace-sees-end-of-netanyahu-era-speeding",
@@ -17,8 +43,7 @@
    "url": "https://www.i24news.tv/he/news/international/middle-east/board-of-peace-sees-end-of-netanyahu-era-speeding",
    "time": "Wed, 16 Dec 2026 20:07:05 GMT",
    "ts": 1797451625.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-sjqmhdlbxe",
@@ -27,8 +52,7 @@
    "url": "https://www.ynet.co.il/news/article/sjqmhdlbxe",
    "time": "Wed, 16 Dec 2026 22:02:05 +0200",
    "ts": 1797451325.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019112-אברי-גלעד-מי-שקורא-מוות-לערבים-עשוי",
@@ -37,8 +61,7 @@
    "url": "https://www.srugim.co.il/101019112-אברי-גלעד-מי-שקורא-מוות-לערבים-עשוי",
    "time": "Wed, 16 Dec 2026 20:01:27 GMT",
    "ts": 1797451287.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1399501",
@@ -47,8 +70,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399501",
    "time": "Wed, 16 Dec 2026 19:49:28 GMT",
    "ts": 1797450568.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966402",
@@ -57,8 +79,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966402",
    "time": "Wed, 16 Dec 2026 19:49:17 GMT",
    "ts": 1797450557.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-h1d2pixwxe",
@@ -67,8 +88,7 @@
    "url": "https://www.ynet.co.il/news/article/h1d2pixwxe",
    "time": "Wed, 16 Dec 2026 21:48:13 +0200",
    "ts": 1797450493.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-s1okaakzqx",
@@ -77,8 +97,7 @@
    "url": "https://www.ynet.co.il/news/article/s1okaakzqx",
    "time": "Wed, 16 Dec 2026 21:46:31 +0200",
    "ts": 1797450391.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rk6tzvxbmg",
@@ -87,8 +106,7 @@
    "url": "https://www.ynet.co.il/news/article/rk6tzvxbmg",
    "time": "Wed, 16 Dec 2026 21:43:54 +0200",
    "ts": 1797450234.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019111-מביך-יונתן-שלו-עומת-עם-הבטחותיו-כך-הוא",
@@ -97,8 +115,7 @@
    "url": "https://www.srugim.co.il/101019111-מביך-יונתן-שלו-עומת-עם-הבטחותיו-כך-הוא",
    "time": "Wed, 16 Dec 2026 19:43:52 GMT",
    "ts": 1797450232.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383966401",
@@ -107,8 +124,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966401",
    "time": "Wed, 16 Dec 2026 19:42:49 GMT",
    "ts": 1797450169.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-ryzrbvezxe",
@@ -117,8 +133,7 @@
    "url": "https://www.ynet.co.il/news/article/ryzrbvezxe",
    "time": "Wed, 16 Dec 2026 21:42:29 +0200",
    "ts": 1797450149.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966400",
@@ -127,8 +142,7 @@
    "url": "https://www.walla.co.il/news/israel/383966400",
    "time": "Wed, 16 Dec 2026 19:38:45 GMT",
    "ts": 1797449925.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1399497",
@@ -137,8 +151,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399497",
    "time": "Wed, 16 Dec 2026 19:36:32 GMT",
    "ts": 1797449792.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-police-prepare-right-wing-protest-racism-task",
@@ -147,8 +160,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/police-prepare-right-wing-protest-racism-task",
    "time": "Wed, 16 Dec 2026 19:34:41 GMT",
    "ts": 1797449681.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383966399",
@@ -157,8 +169,7 @@
    "url": "https://www.walla.co.il/news/israel/383966399",
    "time": "Wed, 16 Dec 2026 19:31:35 GMT",
    "ts": 1797449495.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019110-מארוול-נזכרה-איך-עושים-סרט-טוב-אבל-שכחה",
@@ -167,8 +178,7 @@
    "url": "https://www.srugim.co.il/101019110-מארוול-נזכרה-איך-עושים-סרט-טוב-אבל-שכחה",
    "time": "Wed, 16 Dec 2026 19:27:34 GMT",
    "ts": 1797449254.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1399437",
@@ -187,8 +197,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966398",
    "time": "Wed, 16 Dec 2026 19:21:09 GMT",
    "ts": 1797448869.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bybgfdg117e",
@@ -197,8 +206,7 @@
    "url": "https://www.ynet.co.il/news/article/bybgfdg117e",
    "time": "Wed, 16 Dec 2026 21:16:10 +0200",
    "ts": 1797448570.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-sohlberg-herzog-oppose-inquiry-commission-nominees",
@@ -207,8 +215,7 @@
    "url": "https://www.i24news.tv/he/news/news/law/sohlberg-herzog-oppose-inquiry-commission-nominees",
    "time": "Wed, 16 Dec 2026 19:11:28 GMT",
    "ts": 1797448288.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hkl1xwxw7x",
@@ -217,8 +224,7 @@
    "url": "https://www.ynet.co.il/news/article/hkl1xwxw7x",
    "time": "Wed, 16 Dec 2026 21:09:25 +0200",
    "ts": 1797448165.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019108-כמו-בסרטים-שודד-במסכת-פנים-מרוקן-חנות",
@@ -227,8 +233,7 @@
    "url": "https://www.srugim.co.il/101019108-כמו-בסרטים-שודד-במסכת-פנים-מרוקן-חנות",
    "time": "Wed, 16 Dec 2026 19:05:24 GMT",
    "ts": 1797447924.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101019107-עמית-סגל-מאבד-את-זה-אל-תפנה-אליי-חלאה",
@@ -237,8 +242,7 @@
    "url": "https://www.srugim.co.il/101019107-עמית-סגל-מאבד-את-זה-אל-תפנה-אליי-חלאה",
    "time": "Wed, 16 Dec 2026 19:04:37 GMT",
    "ts": 1797447877.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383966397",
@@ -247,8 +251,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966397",
    "time": "Wed, 16 Dec 2026 19:03:35 GMT",
    "ts": 1797447815.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-minister-gilad-karib-owes-hundreds-of-thousands",
@@ -257,8 +260,7 @@
    "url": "https://www.i24news.tv/he/news/i24news-shows/main-edition/minister-gilad-karib-owes-hundreds-of-thousands",
    "time": "Wed, 16 Dec 2026 19:00:15 GMT",
    "ts": 1797447615.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-one541855",
@@ -268,8 +270,7 @@
    "time": "Wed, 16 Dec 2026 21:00:13 +0200",
    "ts": 1797447613.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "i24-eisenkot-coalition-special-committees-mk-pay-raise",
@@ -278,8 +279,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/eisenkot-coalition-special-committees-mk-pay-raise",
    "time": "Wed, 16 Dec 2026 18:58:09 GMT",
    "ts": 1797447489.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1399486",
@@ -288,8 +288,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399486",
    "time": "Wed, 16 Dec 2026 18:56:49 GMT",
    "ts": 1797447409.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019106-עוד-3000-שקל-בחודש-לחכ-התוכנית-של",
@@ -298,8 +297,7 @@
    "url": "https://www.srugim.co.il/101019106-עוד-3000-שקל-בחודש-לחכ-התוכנית-של",
    "time": "Wed, 16 Dec 2026 18:56:28 GMT",
    "ts": 1797447388.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rk1kunlb7g",
@@ -308,8 +306,7 @@
    "url": "https://www.ynet.co.il/news/article/rk1kunlb7g",
    "time": "Wed, 16 Dec 2026 20:55:51 +0200",
    "ts": 1797447351.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1399485",
@@ -318,8 +315,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399485",
    "time": "Wed, 16 Dec 2026 18:55:39 GMT",
    "ts": 1797447339.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1399484",
@@ -328,8 +324,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1399484",
    "time": "Wed, 16 Dec 2026 18:51:07 GMT",
    "ts": 1797447067.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019105-יועץ-ראש-הממשלה-התפטר-מתפקידו",
@@ -338,8 +333,7 @@
    "url": "https://www.srugim.co.il/101019105-יועץ-ראש-הממשלה-התפטר-מתפקידו",
    "time": "Wed, 16 Dec 2026 18:49:35 GMT",
    "ts": 1797446975.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-s1casiezmg",
@@ -348,8 +342,7 @@
    "url": "https://www.ynet.co.il/news/article/s1casiezmg",
    "time": "Wed, 16 Dec 2026 20:48:25 +0200",
    "ts": 1797446905.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1399472",
@@ -358,8 +351,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1399472",
    "time": "Wed, 16 Dec 2026 18:48:11 GMT",
    "ts": 1797446891.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966395",
@@ -368,8 +360,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966395",
    "time": "Wed, 16 Dec 2026 18:46:25 GMT",
    "ts": 1797446785.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bjw3ciewmx",
@@ -378,8 +369,7 @@
    "url": "https://www.ynet.co.il/news/article/bjw3ciewmx",
    "time": "Wed, 16 Dec 2026 20:46:09 +0200",
    "ts": 1797446769.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966394",
@@ -388,8 +378,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966394",
    "time": "Wed, 16 Dec 2026 18:44:19 GMT",
    "ts": 1797446659.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjaacigwmg",
@@ -399,8 +388,7 @@
    "time": "Wed, 16 Dec 2026 20:44:11 +0200",
    "ts": 1797446651.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101019104-כריסטיאנו-רונאלדו-שבר-שיא-היסטורי-חדש",
@@ -409,8 +397,7 @@
    "url": "https://www.srugim.co.il/101019104-כריסטיאנו-רונאלדו-שבר-שיא-היסטורי-חדש",
    "time": "Wed, 16 Dec 2026 18:42:14 GMT",
    "ts": 1797446534.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383966392",
@@ -419,8 +406,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966392",
    "time": "Wed, 16 Dec 2026 18:40:14 GMT",
    "ts": 1797446414.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-s10qmlgzxx",
@@ -429,8 +415,7 @@
    "url": "https://www.ynet.co.il/news/article/s10qmlgzxx",
    "time": "Wed, 16 Dec 2026 20:39:51 +0200",
    "ts": 1797446391.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-HkvA98l11Xl",
@@ -439,8 +424,7 @@
    "url": "https://www.ynet.co.il/news/article/HkvA98l11Xl",
    "time": "Wed, 16 Dec 2026 20:39:11 +0200",
    "ts": 1797446351.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1399478",
@@ -449,8 +433,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399478",
    "time": "Wed, 16 Dec 2026 18:35:43 GMT",
    "ts": 1797446143.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-one541909",
@@ -460,8 +443,7 @@
    "time": "Wed, 16 Dec 2026 20:34:17 +0200",
    "ts": 1797446057.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1399475",
@@ -470,8 +452,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1399475",
    "time": "Wed, 16 Dec 2026 18:31:01 GMT",
    "ts": 1797445861.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-syj6sllzxe",
@@ -480,8 +461,7 @@
    "url": "https://www.ynet.co.il/news/article/syj6sllzxe",
    "time": "Wed, 16 Dec 2026 20:25:34 +0200",
    "ts": 1797445534.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-ryvrluewqe",
@@ -491,8 +471,7 @@
    "time": "Wed, 16 Dec 2026 20:25:13 +0200",
    "ts": 1797445513.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1399473",
@@ -501,8 +480,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399473",
    "time": "Wed, 16 Dec 2026 18:24:49 GMT",
    "ts": 1797445489.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019103-משה-סעדה-חושף-את-ההצעה-שקיבל-מאיזנקוט",
@@ -511,8 +489,7 @@
    "url": "https://www.srugim.co.il/101019103-משה-סעדה-חושף-את-ההצעה-שקיבל-מאיזנקוט",
    "time": "Wed, 16 Dec 2026 18:24:37 GMT",
    "ts": 1797445477.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bjwnfll11qx",
@@ -521,8 +498,7 @@
    "url": "https://www.ynet.co.il/news/article/bjwnfll11qx",
    "time": "Wed, 16 Dec 2026 20:23:32 +0200",
    "ts": 1797445412.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-idf-probe-un-post-shell-missed-target",
@@ -531,8 +507,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/idf-probe-un-post-shell-missed-target",
    "time": "Wed, 16 Dec 2026 18:23:30 GMT",
    "ts": 1797445410.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1399467",
@@ -541,8 +516,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1399467",
    "time": "Wed, 16 Dec 2026 18:19:50 GMT",
    "ts": 1797445190.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-s1abnle117l",
@@ -551,8 +525,7 @@
    "url": "https://www.ynet.co.il/news/article/s1abnle117l",
    "time": "Wed, 16 Dec 2026 20:16:13 +0200",
    "ts": 1797444973.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1399466",
@@ -561,8 +534,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399466",
    "time": "Wed, 16 Dec 2026 18:13:22 GMT",
    "ts": 1797444802.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966388",
@@ -571,8 +543,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966388",
    "time": "Wed, 16 Dec 2026 18:12:14 GMT",
    "ts": 1797444734.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-live-news-2026-12-16",
@@ -581,8 +552,7 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-16",
    "time": "Wed, 16 Dec 2026 18:11:34 GMT",
    "ts": 1797444694.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101019102-בגץ-קיבל-החלטה-בדרישה-החריגה-של-ממשלת",
@@ -591,8 +561,7 @@
    "url": "https://www.srugim.co.il/101019102-בגץ-קיבל-החלטה-בדרישה-החריגה-של-ממשלת",
    "time": "Wed, 16 Dec 2026 18:10:18 GMT",
    "ts": 1797444618.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-deputy-supreme-court-president-haredi-draft",
@@ -601,8 +570,7 @@
    "url": "https://www.i24news.tv/he/news/news/law/deputy-supreme-court-president-haredi-draft",
    "time": "Wed, 16 Dec 2026 18:09:24 GMT",
    "ts": 1797444564.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1399465",
@@ -13689,34 +13657,6 @@
    "time": "Mon, 14 Dec 2026 14:38:01 GMT",
    "ts": 1797259081.0,
    "src": "i24"
-  },
-  {
-   "id": "i24-jerusalem-teacher-filmed-shouting-at-student",
-   "title": "תיעוד מטריד מתיכון באזור ירושלים: מורה צולם צורח על תלמידה - ומצמיד אותה לקיר | צפו",
-   "text": "הסרטון הופץ בין ההורים, שלטענתם התריעו בעבר על התנהלותו של המורה • בעקבות האירוע הוא לא ישוב לבית הספר עד להשלמת הבירור • משרד החינוך: \"ההתנהלות העולה מהתיעוד אינה מתקבלת על הדעת\"",
-   "url": "https://www.i24news.tv/he/news/news/education/jerusalem-teacher-filmed-shouting-at-student",
-   "time": "Mon, 14 Dec 2026 14:37:33 GMT",
-   "ts": 1797259053.0,
-   "src": "i24"
-  },
-  {
-   "id": "walla-3879462",
-   "title": "שר הכלכלה הנכנס: \"המשק לא ישרוד סנקציות, אנחנו לא חוזרים לגן הילדים\"",
-   "text": "שר הכלכלה החדש מסמן תפנית במדיניות החוץ והכלכלה: בנאום מול הנספחים הכלכליים יצא מרידור נגד הקיצוניות מבית, קרא לנהל מחלוקות עם בעלות הברית בכלים דיפלומטיים והודיע כי ישראל חוזרת לשתף פעולה עם העולם",
-   "url": "https://finance.walla.co.il/item/3879462",
-   "time": "Mon, 14 Dec 2026 14:37:00 GMT",
-   "ts": 1797259020.0,
-   "src": "walla",
-   "cat": "ספורט"
-  },
-  {
-   "id": "maariv-article-1398642",
-   "title": "בן גביר מציב איום בפני הממשלה החדשה: \"מה שמותר לשמאל מותר לימין\"",
-   "text": "יו\"ר עוצמה יהודית והשר לביטחון לאומי לשעבר, ח\"כ איתמר בן גביר, תקף היום (שני) בחריפות את ממשלת גדי איזנקוט בריאיון לגדי נס ברדיו צפון 104.5FM. בן גביר התייחס להקמת ועדת החקירה הממלכתית, להחלטת ראש הממשלה להחליף בכירים במערכת הביטחון ולמחאת הימין שהתקיימה במוצאי שבת בתל אביב, והבהיר כי אינו שולל את האפשרות של השבתת המדינה במסגרת המאבק בממשלה החדשה. בהתייחסו להקמת ועדת החקירה הממלכתית אמר בן גביר: \"זה לא ממש מטריד אותי. מה שמטריד אותי יותר זה שהוועדה הזאת לא באמת רוצה לחקור. המשטרה בקדנציה שלי תפקדה הכי טוב בעולם, אבל אני לא חושב שיש ערך אמיתי לוועדת חקירה שמחריגה את מערכת המשפט, שמחריגה את היועמ\"שית. זה אולי הסיפור של הממשלה הזאת על רגל אחת. הם דיברו משהו אחד ועושים בדיוק הפוך\". בן גביר האשים את הממשלה בהפרת התחייבויותיה לבוחרים, בין היתר בסוגיית גיוס החרדים ובהסתמכותה על המפלגות הערביות. \"הבטיחו ממשלה שלא תיתן פטור &ndash; נותנים פטור מלא, הרבה יותר מהממשלה הקודמת\", טען.  בן גביר נגד החלפת המזכיר הצבאי: \"אחד האנשים הכי מקצוענים וזורקים אותו\" בהמשך התייחס בן גביר להחלטתו של איזנקוט להחליף את המזכיר הצבאי של ראש הממשלה, האלוף גיא מרקיזנו, ומתח ביקורת על חילופי הבכירים במערכת הביטחון. \"אני ישבתי לידו בשנתיים האחרונות אולי 500 פעם. עד היום אני לא יודע מה הדעות שלו ולמי הוא מצביע. אחד האנשים הכי מקצוענים וזורקים אותו. ראש מל\"ל &ndash; זורקים. תאר לך שהייתי נכנס למשרד וזורק את ראש המל\"ל ואלוף תוך דקה\", אמר. עוד תקף בן גביר את התנהלותם של השרים הנכנסים בטקסי חילופי השרים: \"הם קיימו טקסים ואפילו לא הזמינו אותנו. הם מדברים על ממלכתיות? יאיר גולן לא רצה לבוא לטקס ועשה טקס רק לעצמו\". \"אם צריך, גם נשתק את מדינת ישראל\" בהתייחסו למחאת הימין במוצאי שבת בקפלן, טען בן גביר כי שמע דיווחים על כוונה להחמיר את אמצעי פיזור ההפגנות ולהשתמש ברימוני גז בכינון ישיר נגד מפגינים. \"הם רוצים להתיז את הדבר הזה בכינון ישיר על נערים ונערות שכל חטאם הוא שיחסמו את קפלן? קורה כאן משהו לא טוב. וזה בזמן הכל כך קצר שהם נמצאים בשלטון\", אמר. בן גביר התייחס גם לתיעוד שלו עומד מול מכת\"זית במהלך ההפגנה: \"אומרים לי אנשים: 'היית שר, לפני דקה ניהלת את כל העניינים'. אמרתי: 'רבותיי, מנהיג לא רק אומר לאנשים בואו להפגין, אלא עומד בראש המפגינים'. וזה מה שעשיתי. הגעתי לשם כדי להגן על הנערים והנערות שהפגינו. יש להם בדיוק את אותן זכויות שיש לאנשי השמאל שהפגינו בקפלן\". בהמשך הצהיר כי הוא אינו שולל החרפה של צעדי המחאה: \"אם צריך, גם נשתק את מדינת ישראל. לא ניתן לתומכי טרור לנהל כאן את המדינה. מה שקפלן עשו &ndash; לשתק את מדינת ישראל. אם צריך, אנחנו נעשה את הדברים האלה\". בן גביר תקף גם את חברי מפלגת הדמוקרטים, ובהם יאיר גולן, נעמה לזימי וגלעד קריב, והאשים אותם ביחס עוין למדינה ולחיילי צה\"ל. \"באוהל של הבן שלי בסיירת יש ימנים, שמאלנים, דתיים וחילונים. מי שאומר על החיילים האלה שהם מזכירים לו את הנאצים לא אוהב את מדינת ישראל\", טען. באשר ליציבות הממשלה החדשה אמר: \"אני מאוד מקווה שהם לא יחזיקו מעמד. יש שם חיבורים לא טבעיים. אני מבטיח שכל עוד הם כאן אנחנו נעשה הכול כדי להעיף אותם. הם לא לגיטימיים, אין להם מנדט, זאת ממשלת נוכלות\". בן גביר נגד יאיר גולן: \"במקום להתעסק בשטיחים אדומים, כדאי שיתעסק בללכת לשטח\" בהמשך הריאיון האשים בן גביר את הממשלה באכיפה בררנית כלפי מפגיני הימין. \"הם מדברים על דמוקרטיה, אבל הם דיקטטורה אחת גדולה. ואתה רואה את זה בהפגנות. פתאום כשהימין חוסם, שלושים עצורים? מפעילים מכת\"זיות?\", תהה. השר לביטחון לאומי לשעבר הפנה ביקורת גם כלפי מחליפו בתפקיד, יאיר גולן, בעקבות מקרי הרצח שאירעו בימים האחרונים: \"רק הבוקר נרצחו שניים. הוא אומר את הדברים, והנה הבוקר עוד שניים. ובשבת עוד אחד. במקום להתעסק בשטיחים אדומים כדאי שיתעסק בללכת לשטח\". כשנדרש לפער בין עמדתו בעבר בנוגע לחסימות כבישים לבין השתתפותו במחאת הימין, אמר בן גביר: \"אני הייתי נגד לחסום כבישים. אני לא צבוע. גם לימין מותר. מה שמותר לשמאל מותר לימין. כנבחר ציבור אדאג לציבור שלי\". לקראת סיום הריאיון התייחס למעבר משולחן הממשלה לספסלי האופוזיציה: \"כשהייתי שר, אף פעם לא שכחתי מאיפה באתי ולאן אני הולך. אני נציג של הציבור שלי. אני אוהב את הציבור שלי ומשקיע למענו. מבחינתי זו גאווה גדולה לשרת אותו ולעבוד מהאופוזיציה. אני מקווה שזה יהיה כמה שפחות זמן\".",
-   "url": "https://www.maariv.co.il/news/politics/article-1398642",
-   "time": "Mon, 14 Dec 2026 14:35:08 GMT",
-   "ts": 1797258908.0,
-   "src": "maariv"
   }
  ]
 }
