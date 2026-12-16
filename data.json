@@ -1,14 +1,22 @@
 {
  "items": [
   {
+   "id": "ynet-rjjg2uew7l",
+   "title": "ליברמן שוחח עם הגסת' והשניים סיכמו להיפגש בקרוב",
+   "text": "שר הביטחון אביגדור ליברמן שוחח עם שר ההגנה האמריקני פיט הגסת'. השניים דנו בהמשך השותפות האסטרטגית בין המדינות וסיכמו לשמור על קשר רציף בכלל הסוגיות בדגש על הסוגיה האיראנית, כמו גם על סוגיות אזוריות חשובות נוספות. עוד נמסר כי \"ליברמן הביע את מחויבותו ואת מחויבות הממשלה לקידום יציבות אזורית, שגשוג ושינוי חיובי ברחבי המזרח התיכון ברוח חזונו ובהנהגתו של נשיא ארה\"ב דונלד טראמפ, והודה לממשל האמריקאי על המאמצים שהוא נוקט ביוזמות השונות\". השניים סיכמו להיפגש בקרוב בישראל או בוושינגטון.",
+   "url": "https://www.ynet.co.il/news/article/rjjg2uew7l",
+   "time": "Wed, 16 Dec 2026 23:05:12 +0200",
+   "ts": 1797455112.0,
+   "src": "ynet"
+  },
+  {
    "id": "walla-383966408",
    "title": "ליברמן שוחח עם הגסת': דנו בסוגיה האיראנית וסיכמו להיפגש בקרוב",
    "text": "שר הביטחון וממלא מקום ראש הממשלה אביגדור ליברמן שוחח הערב (רביעי) עם מזכיר המלחמה האמריקני פיט הגסת'. השניים דנו בהמשך השותפות האסטרטגית בין המדינות ובסוגיות אזוריות, בדגש על איראן. ליברמן הביע את מחויבות ישראל לקידום היציבות האזורית ברוח חזונו של הנשיא דונלד טראמפ. השניים סיכמו לשמור על קשר רציף ולהיפגש בקרוב בישראל או בוושינגטון.",
    "url": "https://www.walla.co.il/news/breaking-news/383966408",
    "time": "Wed, 16 Dec 2026 21:03:06 GMT",
    "ts": 1797454986.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1399519",
@@ -17,8 +25,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1399519",
    "time": "Wed, 16 Dec 2026 21:03:02 GMT",
    "ts": 1797454982.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bymwnwlzmx",
@@ -27,8 +34,7 @@
    "url": "https://www.ynet.co.il/news/article/bymwnwlzmx",
    "time": "Wed, 16 Dec 2026 22:59:47 +0200",
    "ts": 1797454787.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1399518",
@@ -37,8 +43,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399518",
    "time": "Wed, 16 Dec 2026 20:55:59 GMT",
    "ts": 1797454559.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1399516",
@@ -47,8 +52,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399516",
    "time": "Wed, 16 Dec 2026 20:52:31 GMT",
    "ts": 1797454351.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sjmddde11xx",
@@ -57,8 +61,16 @@
    "url": "https://www.ynet.co.il/news/article/sjmddde11xx",
    "time": "Wed, 16 Dec 2026 22:50:31 +0200",
    "ts": 1797454231.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
+  },
+  {
+   "id": "i24-arab-driver-attacked-northern-protests-ten",
+   "title": "נהג ערבי הותקף במחאות בצפון, עשרה נעצרו; השר גולן: \"טרור יהודי, נפעל ביד קשה\"",
+   "text": "הפגנות הימין שנערכו בצפון גלשו לפסים אלימים כאשר נהג ערבי הותקף, ונער שמחה במקום נדרס • עשרה חשודים נעצרו",
+   "url": "https://www.i24news.tv/he/news/news/local/arab-driver-attacked-northern-protests-ten",
+   "time": "Wed, 16 Dec 2026 20:49:46 GMT",
+   "ts": 1797454186.0,
+   "src": "i24"
   },
   {
    "id": "walla-383966407",
@@ -67,8 +79,7 @@
    "url": "https://www.walla.co.il/news/israel/383966407",
    "time": "Wed, 16 Dec 2026 20:46:05 GMT",
    "ts": 1797453965.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-ryqivulbxl",
@@ -77,8 +88,7 @@
    "url": "https://www.ynet.co.il/news/article/ryqivulbxl",
    "time": "Wed, 16 Dec 2026 22:45:26 +0200",
    "ts": 1797453926.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1399512",
@@ -87,8 +97,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399512",
    "time": "Wed, 16 Dec 2026 20:40:30 GMT",
    "ts": 1797453630.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-skphiuxwxe",
@@ -97,8 +106,7 @@
    "url": "https://www.ynet.co.il/news/article/skphiuxwxe",
    "time": "Wed, 16 Dec 2026 22:40:22 +0200",
    "ts": 1797453622.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hy11rruxzqg",
@@ -107,8 +115,7 @@
    "url": "https://www.ynet.co.il/news/article/hy11rruxzqg",
    "time": "Wed, 16 Dec 2026 22:40:08 +0200",
    "ts": 1797453608.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkhjedxzmg",
@@ -118,8 +125,7 @@
    "time": "Wed, 16 Dec 2026 22:39:15 +0200",
    "ts": 1797453555.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-r1yibugzxx",
@@ -128,8 +134,7 @@
    "url": "https://www.ynet.co.il/news/article/r1yibugzxx",
    "time": "Wed, 16 Dec 2026 22:38:04 +0200",
    "ts": 1797453484.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966406",
@@ -138,8 +143,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966406",
    "time": "Wed, 16 Dec 2026 20:36:11 GMT",
    "ts": 1797453371.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bjimxulbqg",
@@ -148,8 +152,7 @@
    "url": "https://www.ynet.co.il/news/article/bjimxulbqg",
    "time": "Wed, 16 Dec 2026 22:31:20 +0200",
    "ts": 1797453080.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-husband-recordings-murder-of-naynia-malda",
@@ -158,8 +161,7 @@
    "url": "https://www.i24news.tv/he/news/news/law/husband-recordings-murder-of-naynia-malda",
    "time": "Wed, 16 Dec 2026 20:17:12 GMT",
    "ts": 1797452232.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101019113-הרב-לוינשטיין-אם-לשמאל-מותר-לחסום-כבישים",
@@ -168,8 +170,7 @@
    "url": "https://www.srugim.co.il/101019113-הרב-לוינשטיין-אם-לשמאל-מותר-לחסום-כבישים",
    "time": "Wed, 16 Dec 2026 20:15:19 GMT",
    "ts": 1797452119.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383966404",
@@ -178,8 +179,7 @@
    "url": "https://www.walla.co.il/news/israel/383966404",
    "time": "Wed, 16 Dec 2026 20:11:27 GMT",
    "ts": 1797451887.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019114-יוסי-מרשק-נגד-נתניהו-ותומכיו-חולה-מופרע",
@@ -188,8 +188,7 @@
    "url": "https://www.srugim.co.il/101019114-יוסי-מרשק-נגד-נתניהו-ותומכיו-חולה-מופרע",
    "time": "Wed, 16 Dec 2026 20:11:11 GMT",
    "ts": 1797451871.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-board-of-peace-sees-end-of-netanyahu-era-speeding",
@@ -198,8 +197,7 @@
    "url": "https://www.i24news.tv/he/news/international/middle-east/board-of-peace-sees-end-of-netanyahu-era-speeding",
    "time": "Wed, 16 Dec 2026 20:07:05 GMT",
    "ts": 1797451625.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-sjqmhdlbxe",
@@ -208,8 +206,7 @@
    "url": "https://www.ynet.co.il/news/article/sjqmhdlbxe",
    "time": "Wed, 16 Dec 2026 22:02:05 +0200",
    "ts": 1797451325.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019112-אברי-גלעד-מי-שקורא-מוות-לערבים-עשוי",
@@ -218,8 +215,7 @@
    "url": "https://www.srugim.co.il/101019112-אברי-גלעד-מי-שקורא-מוות-לערבים-עשוי",
    "time": "Wed, 16 Dec 2026 20:01:27 GMT",
    "ts": 1797451287.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1399501",
@@ -228,8 +224,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399501",
    "time": "Wed, 16 Dec 2026 19:49:28 GMT",
    "ts": 1797450568.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966402",
@@ -238,8 +233,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966402",
    "time": "Wed, 16 Dec 2026 19:49:17 GMT",
    "ts": 1797450557.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-h1d2pixwxe",
@@ -248,8 +242,7 @@
    "url": "https://www.ynet.co.il/news/article/h1d2pixwxe",
    "time": "Wed, 16 Dec 2026 21:48:13 +0200",
    "ts": 1797450493.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-s1okaakzqx",
@@ -258,8 +251,7 @@
    "url": "https://www.ynet.co.il/news/article/s1okaakzqx",
    "time": "Wed, 16 Dec 2026 21:46:31 +0200",
    "ts": 1797450391.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rk6tzvxbmg",
@@ -268,8 +260,7 @@
    "url": "https://www.ynet.co.il/news/article/rk6tzvxbmg",
    "time": "Wed, 16 Dec 2026 21:43:54 +0200",
    "ts": 1797450234.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019111-מביך-יונתן-שלו-עומת-עם-הבטחותיו-כך-הוא",
@@ -278,8 +269,7 @@
    "url": "https://www.srugim.co.il/101019111-מביך-יונתן-שלו-עומת-עם-הבטחותיו-כך-הוא",
    "time": "Wed, 16 Dec 2026 19:43:52 GMT",
    "ts": 1797450232.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383966401",
@@ -288,8 +278,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966401",
    "time": "Wed, 16 Dec 2026 19:42:49 GMT",
    "ts": 1797450169.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-ryzrbvezxe",
@@ -298,8 +287,7 @@
    "url": "https://www.ynet.co.il/news/article/ryzrbvezxe",
    "time": "Wed, 16 Dec 2026 21:42:29 +0200",
    "ts": 1797450149.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966400",
@@ -308,8 +296,7 @@
    "url": "https://www.walla.co.il/news/israel/383966400",
    "time": "Wed, 16 Dec 2026 19:38:45 GMT",
    "ts": 1797449925.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1399497",
@@ -318,8 +305,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399497",
    "time": "Wed, 16 Dec 2026 19:36:32 GMT",
    "ts": 1797449792.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-police-prepare-right-wing-protest-racism-task",
@@ -328,8 +314,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/police-prepare-right-wing-protest-racism-task",
    "time": "Wed, 16 Dec 2026 19:34:41 GMT",
    "ts": 1797449681.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383966399",
@@ -338,8 +323,7 @@
    "url": "https://www.walla.co.il/news/israel/383966399",
    "time": "Wed, 16 Dec 2026 19:31:35 GMT",
    "ts": 1797449495.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019110-מארוול-נזכרה-איך-עושים-סרט-טוב-אבל-שכחה",
@@ -348,8 +332,7 @@
    "url": "https://www.srugim.co.il/101019110-מארוול-נזכרה-איך-עושים-סרט-טוב-אבל-שכחה",
    "time": "Wed, 16 Dec 2026 19:27:34 GMT",
    "ts": 1797449254.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1399437",
@@ -368,8 +351,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966398",
    "time": "Wed, 16 Dec 2026 19:21:09 GMT",
    "ts": 1797448869.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bybgfdg117e",
@@ -378,8 +360,7 @@
    "url": "https://www.ynet.co.il/news/article/bybgfdg117e",
    "time": "Wed, 16 Dec 2026 21:16:10 +0200",
    "ts": 1797448570.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-sohlberg-herzog-oppose-inquiry-commission-nominees",
@@ -388,8 +369,7 @@
    "url": "https://www.i24news.tv/he/news/news/law/sohlberg-herzog-oppose-inquiry-commission-nominees",
    "time": "Wed, 16 Dec 2026 19:11:28 GMT",
    "ts": 1797448288.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hkl1xwxw7x",
@@ -398,8 +378,7 @@
    "url": "https://www.ynet.co.il/news/article/hkl1xwxw7x",
    "time": "Wed, 16 Dec 2026 21:09:25 +0200",
    "ts": 1797448165.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019108-כמו-בסרטים-שודד-במסכת-פנים-מרוקן-חנות",
@@ -408,8 +387,7 @@
    "url": "https://www.srugim.co.il/101019108-כמו-בסרטים-שודד-במסכת-פנים-מרוקן-חנות",
    "time": "Wed, 16 Dec 2026 19:05:24 GMT",
    "ts": 1797447924.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101019107-עמית-סגל-מאבד-את-זה-אל-תפנה-אליי-חלאה",
@@ -418,8 +396,7 @@
    "url": "https://www.srugim.co.il/101019107-עמית-סגל-מאבד-את-זה-אל-תפנה-אליי-חלאה",
    "time": "Wed, 16 Dec 2026 19:04:37 GMT",
    "ts": 1797447877.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383966397",
@@ -428,8 +405,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966397",
    "time": "Wed, 16 Dec 2026 19:03:35 GMT",
    "ts": 1797447815.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-minister-gilad-karib-owes-hundreds-of-thousands",
@@ -438,8 +414,7 @@
    "url": "https://www.i24news.tv/he/news/i24news-shows/main-edition/minister-gilad-karib-owes-hundreds-of-thousands",
    "time": "Wed, 16 Dec 2026 19:00:15 GMT",
    "ts": 1797447615.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-one541855",
@@ -449,8 +424,7 @@
    "time": "Wed, 16 Dec 2026 21:00:13 +0200",
    "ts": 1797447613.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "i24-eisenkot-coalition-special-committees-mk-pay-raise",
@@ -459,8 +433,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/eisenkot-coalition-special-committees-mk-pay-raise",
    "time": "Wed, 16 Dec 2026 18:58:09 GMT",
    "ts": 1797447489.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1399486",
@@ -469,8 +442,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399486",
    "time": "Wed, 16 Dec 2026 18:56:49 GMT",
    "ts": 1797447409.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019106-עוד-3000-שקל-בחודש-לחכ-התוכנית-של",
@@ -479,8 +451,7 @@
    "url": "https://www.srugim.co.il/101019106-עוד-3000-שקל-בחודש-לחכ-התוכנית-של",
    "time": "Wed, 16 Dec 2026 18:56:28 GMT",
    "ts": 1797447388.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rk1kunlb7g",
@@ -489,8 +460,7 @@
    "url": "https://www.ynet.co.il/news/article/rk1kunlb7g",
    "time": "Wed, 16 Dec 2026 20:55:51 +0200",
    "ts": 1797447351.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1399485",
@@ -499,18 +469,16 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399485",
    "time": "Wed, 16 Dec 2026 18:55:39 GMT",
    "ts": 1797447339.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1399484",
-   "title": "לא רק בקלפי: הסקר שחושף עד כמה המחלוקות חדרו לחיים בישראל",
+   "title": "אחד מכל חמישה ישראלים צמצם או ניתק קשר - בגלל דבר אחד",
    "text": "הציבור הישראלי ממשיך להאמין ביכולתה של החברה להישאר מלוכדת, אך בחיי היומיום האמונה הזו מאתגרת לעיתים סביב שולחן המשפחה, בין חברים ובמקום העבודה. כך עולה מהפעימה השביעית של סקר \"ברומטר החברה הישראלית\" של המרכז לאימפקט יהודי, שנערך בתחילת החודש. על פי הסקר, 71% מהישראלים מדווחים כי המחלוקות הציבוריות חדרו בחודשים האחרונים למערכות היחסים האישיות שלהם. 51% נמנעו מלדבר על נושאים שעל סדר היום עם קרובים כדי לשמור על השקט, 41% נקלעו לוויכוח קשה עם בן משפחה או חבר קרוב, ו-38% הסתירו את דעותיהם בעבודה. 19% - כמעט אחד מכל חמישה - צמצמו או הפסיקו קשר עם מישהו בגלל עמדותיו. מערכת הבחירות נתפסת כגורם שהעמיק את השסעים ולא כגורם מאחד: 62% סבורים שהיא העמיקה את הפערים בחברה הישראלית, ורק 4% סבורים שהיא צמצמה אותם. תחושת שחיקה דומה עולה גם ביחס לערבות ההדדית: 56% סבורים שהיא נחלשה בשנה האחרונה, ורק 13% סבורים שהתחזקה. התחושה חריפה במיוחד בקרב בני 55 ומעלה (68%), אך גם מחצית מהצעירים בני 18&ndash;34 שותפים לה. לצד זאת, האמונה בלכידות כעיקרון נותרה איתנה. 73% מסכימים כי ישראל יכולה להיות חברה מלוכדת למרות הפערים החברתיים הקיימים בה - בדומה לשיא שנמדד באוגוסט ולעומת 63% בנובמבר 2024.  גם האמונה בדו-קיום בין יהודים לערבים עלתה, מ-35% בינואר ל-44% כיום, אך היא נותרת הנושא שבו הפערים בין הקבוצות הם החדים ביותר בברומטר: 74% במגזר הערבי ו-52% מהחילונים מאמינים בדו-קיום, לעומת 32% מהמסורתיים ו-17% בלבד בקרב דתיים וחרדים. מאחורי מצב רוח לאומי יציב מסתתרות תנועות הפוכות. 42% צופים שבחצי השנה הקרובה יהיה טוב יותר לחיות במדינה, בדומה לינואר. אולם, האופטימיות עלתה בקרב חילונים (מ-27% ל-41%) ובמגזר הערבי (מ-41% ל-63%), וירדה בקרב מסורתיים (מ-47% ל-32%) ובקרב דתיים וחרדים (מ-68% ל-41%). הסקר מצביע גם על כך שהחשיפה לאנטישמיות ברשת הפכה לשגרה. 68% מהישראלים נתקלו בשלושת החודשים האחרונים בתכנים אנטישמיים או מסיתים נגד יהודים ברשתות החברתיות, ו-43% נתקלים בהם לפחות פעם בשבוע. בקרב בני 18&ndash;34 שיעור החשיפה מגיע ל-76%. במקביל, 86% מסכימים כי המקום הבטוח ביותר ליהודים הוא מדינת ישראל, והחיבור למדינה מתחזק מחדש: 41% מרגישים יותר חיבור למוסדות המדינה וסמליה מאז 7 באוקטובר, לעומת 32% בנובמבר 2025, ושיעור המרגישים פחות חיבור ירד מ-35% ל-20%. \"הנתונים מציגים חברה שמאמינה בעצמה, אבל מתקשה לממש את האמונה הזו בחיי היומיום\", ציין יו\"ר המרכז לאימפקט יהודי, רוברט זינגר. \"כמעט שלושה מכל ארבעה ישראלים מאמינים שאנחנו יכולים להיות חברה מלוכדת, והחיבור למדינה מתחזק מחדש, וזהו מקור כוח של ממש. אבל כשאחד מכל חמישה ישראלים צמצם או ניתק קשר עם מישהו בגלל עמדותיו, ומחצית שותקים מול בני משפחתם רק כדי לשמור על השקט, זו נורה אדומה שאסור להתעלם ממנה\". הסקר נערך על ידי קבוצת גיאוקרטוגרפיה עבור המרכז לאימפקט יהודי. המחקר בוצע בקרב מדגם ארצי ומייצג של 500 משיבים (גברים ונשים בגילאי 18 ומעלה), כולל המגזר היהודי והמגזר הערבי על פי חלקם באוכלוסייה.",
    "url": "https://www.maariv.co.il/news/politics/article-1399484",
    "time": "Wed, 16 Dec 2026 18:51:07 GMT",
    "ts": 1797447067.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019105-יועץ-ראש-הממשלה-התפטר-מתפקידו",
@@ -519,8 +487,7 @@
    "url": "https://www.srugim.co.il/101019105-יועץ-ראש-הממשלה-התפטר-מתפקידו",
    "time": "Wed, 16 Dec 2026 18:49:35 GMT",
    "ts": 1797446975.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-s1casiezmg",
@@ -529,8 +496,7 @@
    "url": "https://www.ynet.co.il/news/article/s1casiezmg",
    "time": "Wed, 16 Dec 2026 20:48:25 +0200",
    "ts": 1797446905.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1399472",
@@ -539,8 +505,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1399472",
    "time": "Wed, 16 Dec 2026 18:48:11 GMT",
    "ts": 1797446891.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966395",
@@ -549,8 +514,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966395",
    "time": "Wed, 16 Dec 2026 18:46:25 GMT",
    "ts": 1797446785.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bjw3ciewmx",
@@ -559,8 +523,7 @@
    "url": "https://www.ynet.co.il/news/article/bjw3ciewmx",
    "time": "Wed, 16 Dec 2026 20:46:09 +0200",
    "ts": 1797446769.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966394",
@@ -569,8 +532,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966394",
    "time": "Wed, 16 Dec 2026 18:44:19 GMT",
    "ts": 1797446659.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjaacigwmg",
@@ -580,8 +542,7 @@
    "time": "Wed, 16 Dec 2026 20:44:11 +0200",
    "ts": 1797446651.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101019104-כריסטיאנו-רונאלדו-שבר-שיא-היסטורי-חדש",
@@ -590,8 +551,7 @@
    "url": "https://www.srugim.co.il/101019104-כריסטיאנו-רונאלדו-שבר-שיא-היסטורי-חדש",
    "time": "Wed, 16 Dec 2026 18:42:14 GMT",
    "ts": 1797446534.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383966392",
@@ -600,8 +560,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966392",
    "time": "Wed, 16 Dec 2026 18:40:14 GMT",
    "ts": 1797446414.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-s10qmlgzxx",
@@ -706,7 +665,7 @@
   },
   {
    "id": "maariv-article-1399467",
-   "title": "ההטבות למשתמטים מגיוס: בג\"ץ מציב לממשלה תאריך יעד",
+   "title": "ההטבות למשתמטים מגיוס: סולברג הציב לממשלה קו אדום",
    "text": "בג\"ץ נותן לממשלה עוד חודש בלבד להגיש לו עדכון בנוגע להנחות והטבות כלכליות למשתמטים מגיוס, ביניהן הנחה בארנונה ובתחבורה הציבורית. הוא מזכיר כי \"עמדות גורמי המקצוע לגבי ההטבות הללו, עקביות וברורות, לכל אורך חיי ההתדיינות בעתירות; ונטחנו עד דק\". נזכיר כי הממשלה, שר הביטחון והרמטכ\"ל ביקשו השבוע מבג\"ץ הארכה של 45 יום להגשת עדכון בנוגע להנחות ולהטבות הכלכליות למשתמטים מגיוס. בבקשה, שאותה הגישה הפרקליטות בשמם, נכתב כי בנושא האכיפה הפלילית תוגש הודעה נפרדת: \"באשר למישור האכיפה הפלילית, יגישו הגורמים הודעת עדכון נוספת, ובה פירוט לגבי הפעולות המתבצעות בהיבט זה, בדגש על שיתוף הפעולה בין גורמי הצבא לבין משטרת ישראל\".  המשנה לנשיא העליון, השופט נעם סולברג, מעניק היום לממשלה 30 יום בלבד לתגובה. כך כותב המשנה לנשיא העליון: \"בהינתן השתלשלות ההליך ואופייה הדוחק של הסוגיה שעל הפרק, הריהי מוקשית. בהחלטה מיום 11.11.2026 הורינו כי החלטת שר הפנים דאז, גדעון סער, תינתן בתוך 30 יום, 'בהתחשב בכך ששר פנים מונה אך היום, ועל מנת לאפשר את שקילת הדברים' (ארכה לשם קבלת החלטה ניתנה גם לשרת התחבורה ולשר האוצר דאז). נוכח האמור, בהתחשב בכך ששוב ניצבים לפנינו שרים שמונו זה עתה, ובשים לב לעמדות העותרים ביחס לבקשה, ניתנת בזאת ארכה של 30 יום, ולא עוד, כך שהודעת עדכון נוספת מטעם המשיבים תוגש עד יום 16.1.2027\". עוד כתב: \"נבקש להזכיר כי פסק הדין, שעניינו, כזכור, בעתירות יישומיות, ניתן כבר לפני למעלה משנה; כי ההחלטה בעניין ההטבות הספציפיות שעל הפרק ניתנה עוד ביום 26.4.2026; וכי עמדות גורמי המקצוע לגבי ההטבות דנן, עקביות וברורות, לכל אורך חיי ההתדיינות בעתירות; ונטחנו עד דק\".",
    "url": "https://www.maariv.co.il/news/law/article-1399467",
    "time": "Wed, 16 Dec 2026 18:19:50 GMT",
@@ -13697,24 +13656,6 @@
    "url": "https://www.srugim.co.il/101018847-הפרחים-לאיזנקוט-החלון-לתקיפה-באיראן-יכול",
    "time": "Mon, 14 Dec 2026 15:01:06 GMT",
    "ts": 1797260466.0,
-   "src": "srugim"
-  },
-  {
-   "id": "maariv-article-1398650",
-   "title": "השלכת הרימון לעיריית אור יהודה: הוארך מעצרו של אחד החשודים",
-   "text": "בית משפט השלום בתל אביב האריך היום בארבעה ימים, עד ליום חמישי, את מעצרו של דוד שמילוב, תושב אור יהודה, אחד מארבעת החשודים שנעצרו הבוקר בחשד למעורבות בהשלכת רימון לעבר בניין עיריית אור יהודה. בתום חקירתם בתחנת המשטרה שוחררו שלושה מארבעת החשודים, ואילו שמילוב הובא לדיון בבית המשפט, שכאמור הורה על הארכת מעצרו.",
-   "url": "https://www.maariv.co.il/breaking-news/article-1398650",
-   "time": "Mon, 14 Dec 2026 15:00:29 GMT",
-   "ts": 1797260429.0,
-   "src": "maariv"
-  },
-  {
-   "id": "srugim-101018851-יומיים-אחרי-שנכנס-לכנסת-נמרוד-שפר-צפוי",
-   "title": "יומיים אחרי שנכנס לכנסת: נמרוד שפר צפוי להתפטר",
-   "text": "חבר הכנסת נמרוד שפר, שמונה לסגן שר ביטחון הפנים, צפוי להתפטר במסגרת החוק הנורבגי ולהכניס לכנסת את מורן זר קצנשטיין ממפלגת הדמוקרטים",
-   "url": "https://www.srugim.co.il/101018851-יומיים-אחרי-שנכנס-לכנסת-נמרוד-שפר-צפוי",
-   "time": "Mon, 14 Dec 2026 14:58:49 GMT",
-   "ts": 1797260329.0,
    "src": "srugim"
   }
  ]
