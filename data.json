@@ -1,14 +1,22 @@
 {
  "items": [
   {
+   "id": "walla-383966589",
+   "title": "הוסרו החסימות בכביש 443 ובבאר שבע, צומת שער הנגב עדיין חסום",
+   "text": "המשטרה עדכנה הערב (חמישי) כי כביש 443 בצומת מודיעין וצומת המשחררים בשדרות רגר בבאר שבע נפתחו לתנועה לאחר שנחסמו בעקבות ההפגנות נגד הממשלה. צומת שער הנגב בכבישים 232 ו-34 נותר חסום. במשטרה קראו לנהגים להימנע מהגעה לכבישים החסומים ולהישמע להנחיות השוטרים.",
+   "url": "https://www.walla.co.il/news/breaking-news/383966589",
+   "time": "Thu, 17 Dec 2026 20:38:24 GMT",
+   "ts": 1797539904.0,
+   "src": "walla"
+  },
+  {
    "id": "maariv-article-1399914",
    "title": "שוטר תועד נוגח במפגין, בן גביר: \"אני מגנה בתוקף, במשך ארבע שנים נתתי את הנשמה למען שוטרי ישראל\"",
    "text": "אני מגנה בתוקף את ההתנהלות החמורה של השוטר שנראה בתיעוד נוגח במפגין ללא כל הצדקה. במשך ארבע שנים נתתי את הנשמה למען שוטרי ישראל, ואמשיך לעשות זאת, אבל אין ולא יהיה מקום לאלימות משטרתית כלפי מפגינים. רוב השוטרים נפלאים ופועלים מתוך שליחות למען עם ישראל, אבל אסור לעבור על האירוע החמור הזה לסדר היום. אני דורש שהמקרה ייבדק ויחקר באופן מיידי ושהשוטר ייתן את הדין על מעשיו. &mdash; איתמר בן גביר (@itamarbengvir) December 17, 2026",
    "url": "https://www.maariv.co.il/breaking-news/article-1399914",
    "time": "Thu, 17 Dec 2026 20:35:39 GMT",
    "ts": 1797539739.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hjwem211zmx",
@@ -17,8 +25,7 @@
    "url": "https://www.ynet.co.il/news/article/hjwem211zmx",
    "time": "Thu, 17 Dec 2026 22:32:33 +0200",
    "ts": 1797539553.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-live-news-2026-12-17",
@@ -27,8 +34,7 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-17",
    "time": "Thu, 17 Dec 2026 20:30:10 GMT",
    "ts": 1797539410.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1399908",
@@ -37,8 +43,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399908",
    "time": "Thu, 17 Dec 2026 20:17:39 GMT",
    "ts": 1797538659.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1rvgt11bme",
@@ -47,8 +52,7 @@
    "url": "https://www.ynet.co.il/news/article/b1rvgt11bme",
    "time": "Thu, 17 Dec 2026 22:17:00 +0200",
    "ts": 1797538620.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-skkiztww7l",
@@ -57,8 +61,7 @@
    "url": "https://www.ynet.co.il/news/article/skkiztww7l",
    "time": "Thu, 17 Dec 2026 22:12:35 +0200",
    "ts": 1797538355.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019235-פיקוד-העורף-בעדכון-חשוב",
@@ -67,8 +70,7 @@
    "url": "https://www.srugim.co.il/101019235-פיקוד-העורף-בעדכון-חשוב",
    "time": "Thu, 17 Dec 2026 20:12:34 GMT",
    "ts": 1797538354.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bkfrcyzbmx",
@@ -77,8 +79,7 @@
    "url": "https://www.ynet.co.il/news/article/bkfrcyzbmx",
    "time": "Thu, 17 Dec 2026 22:11:11 +0200",
    "ts": 1797538271.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-one541951",
@@ -88,8 +89,7 @@
    "time": "Thu, 17 Dec 2026 22:09:55 +0200",
    "ts": 1797538195.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383966587",
@@ -98,8 +98,7 @@
    "url": "https://www.walla.co.il/news/israel/383966587",
    "time": "Thu, 17 Dec 2026 20:08:59 GMT",
    "ts": 1797538139.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1399906",
@@ -108,8 +107,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1399906",
    "time": "Thu, 17 Dec 2026 20:08:07 GMT",
    "ts": 1797538087.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1399904",
@@ -118,8 +116,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399904",
    "time": "Thu, 17 Dec 2026 20:05:38 GMT",
    "ts": 1797537938.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1399903",
@@ -128,8 +125,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399903",
    "time": "Thu, 17 Dec 2026 20:05:10 GMT",
    "ts": 1797537910.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-syua1pzz7x",
@@ -138,8 +134,7 @@
    "url": "https://www.ynet.co.il/news/article/syua1pzz7x",
    "time": "Thu, 17 Dec 2026 22:02:56 +0200",
    "ts": 1797537776.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hk8dk6bbmx",
@@ -148,8 +143,16 @@
    "url": "https://www.ynet.co.il/news/article/hk8dk6bbmx",
    "time": "Thu, 17 Dec 2026 22:01:43 +0200",
    "ts": 1797537703.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
+  },
+  {
+   "id": "walla-383966586",
+   "title": "איזנקוט נפגש עם מפקד סנטקום ודן עמו באתגרים הביטחוניים באזור",
+   "text": "ראש הממשלה גדי איזנקוט נפגש הערב (חמישי) עם מפקד סנטקום, אדמירל בראד קופר, בלשכתו בירושלים, בהשתתפות הרמטכ\"ל אייל זמיר ושגריר ארצות הברית בישראל מייק האקבי. בפגישה דנו המשתתפים באתגרים הביטחוניים במזרח התיכון ובהמשך התיאום ושיתוף הפעולה בין הצבאות. איזנקוט הביע הערכה להישגים הצבאיים המשותפים והדגיש את חשיבות השותפות הביטחונית בין ישראל לארצות הברית.",
+   "url": "https://www.walla.co.il/news/breaking-news/383966586",
+   "time": "Thu, 17 Dec 2026 20:00:00 GMT",
+   "ts": 1797537600.0,
+   "src": "walla"
   },
   {
    "id": "srugim-101019234-ברקת-עונה-לפטר-אתה-תמנה-ותדיח-נבחרים",
@@ -158,8 +161,7 @@
    "url": "https://www.srugim.co.il/101019234-ברקת-עונה-לפטר-אתה-תמנה-ותדיח-נבחרים",
    "time": "Thu, 17 Dec 2026 19:56:45 GMT",
    "ts": 1797537405.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hy7hn2wzxg",
@@ -168,8 +170,7 @@
    "url": "https://www.ynet.co.il/news/article/hy7hn2wzxg",
    "time": "Thu, 17 Dec 2026 21:52:08 +0200",
    "ts": 1797537128.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-s10u721111qe",
@@ -178,8 +179,7 @@
    "url": "https://www.ynet.co.il/news/article/s10u721111qe",
    "time": "Thu, 17 Dec 2026 21:49:17 +0200",
    "ts": 1797536957.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-nationwide-protests-against-government-expected-to",
@@ -188,8 +188,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/nationwide-protests-against-government-expected-to",
    "time": "Thu, 17 Dec 2026 19:47:04 GMT",
    "ts": 1797536824.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-s1200sn11wxx",
@@ -198,8 +197,7 @@
    "url": "https://www.ynet.co.il/news/article/s1200sn11wxx",
    "time": "Thu, 17 Dec 2026 21:47:03 +0200",
    "ts": 1797536823.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966585",
@@ -208,8 +206,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966585",
    "time": "Thu, 17 Dec 2026 19:45:51 GMT",
    "ts": 1797536751.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-sjlnq2w117e",
@@ -218,8 +215,7 @@
    "url": "https://www.ynet.co.il/news/article/sjlnq2w117e",
    "time": "Thu, 17 Dec 2026 21:41:10 +0200",
    "ts": 1797536470.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-s1cilhbz7l",
@@ -228,8 +224,7 @@
    "url": "https://www.ynet.co.il/news/article/s1cilhbz7l",
    "time": "Thu, 17 Dec 2026 21:39:33 +0200",
    "ts": 1797536373.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-trump-vetoes-epstein-files-bill",
@@ -238,8 +233,7 @@
    "url": "https://www.i24news.tv/he/news/international/usa-canada/trump-vetoes-epstein-files-bill",
    "time": "Thu, 17 Dec 2026 19:38:07 GMT",
    "ts": 1797536287.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101019233-תגידו-מזל-טוב-נבחר-מפמר-מחשבת-ישראל-בחמד",
@@ -248,8 +242,7 @@
    "url": "https://www.srugim.co.il/101019233-תגידו-מזל-טוב-נבחר-מפמר-מחשבת-ישראל-בחמד",
    "time": "Thu, 17 Dec 2026 19:37:27 GMT",
    "ts": 1797536247.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-b1cuh211zmg",
@@ -258,8 +251,7 @@
    "url": "https://www.ynet.co.il/news/article/b1cuh211zmg",
    "time": "Thu, 17 Dec 2026 21:37:10 +0200",
    "ts": 1797536230.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966583",
@@ -268,8 +260,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966583",
    "time": "Thu, 17 Dec 2026 19:35:49 GMT",
    "ts": 1797536149.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1399893",
@@ -278,8 +269,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399893",
    "time": "Thu, 17 Dec 2026 19:33:28 GMT",
    "ts": 1797536008.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hycuu2wbxe",
@@ -288,8 +278,7 @@
    "url": "https://www.ynet.co.il/news/article/hycuu2wbxe",
    "time": "Thu, 17 Dec 2026 21:33:04 +0200",
    "ts": 1797535984.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-yinon-magal-right-wing-thinks-for-itself",
@@ -298,8 +287,7 @@
    "url": "https://www.i24news.tv/he/news/opinion-and-analysis/yinon-magal-right-wing-thinks-for-itself",
    "time": "Thu, 17 Dec 2026 19:31:24 GMT",
    "ts": 1797535884.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-yisrael-beytenu-mk-defends-haredi-draft-stance",
@@ -308,8 +296,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/yisrael-beytenu-mk-defends-haredi-draft-stance",
    "time": "Thu, 17 Dec 2026 19:28:16 GMT",
    "ts": 1797535696.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-rko1phbw7e",
@@ -318,8 +305,7 @@
    "url": "https://www.ynet.co.il/news/article/rko1phbw7e",
    "time": "Thu, 17 Dec 2026 21:26:20 +0200",
    "ts": 1797535580.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1399891",
@@ -328,8 +314,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399891",
    "time": "Thu, 17 Dec 2026 19:24:14 GMT",
    "ts": 1797535454.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bjdov311wxx",
@@ -339,8 +324,7 @@
    "time": "Thu, 17 Dec 2026 21:21:44 +0200",
    "ts": 1797535304.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1399889",
@@ -349,8 +333,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399889",
    "time": "Thu, 17 Dec 2026 19:16:57 GMT",
    "ts": 1797535017.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rko1ghww7x",
@@ -359,8 +342,7 @@
    "url": "https://www.ynet.co.il/news/article/rko1ghww7x",
    "time": "Thu, 17 Dec 2026 21:15:29 +0200",
    "ts": 1797534929.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1399888",
@@ -369,8 +351,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399888",
    "time": "Thu, 17 Dec 2026 19:14:00 GMT",
    "ts": 1797534840.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-s1u0z3zz7g",
@@ -379,8 +360,7 @@
    "url": "https://www.ynet.co.il/news/article/s1u0z3zz7g",
    "time": "Thu, 17 Dec 2026 21:11:42 +0200",
    "ts": 1797534702.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966582",
@@ -389,8 +369,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966582",
    "time": "Thu, 17 Dec 2026 19:10:35 GMT",
    "ts": 1797534635.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1399886",
@@ -399,8 +378,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399886",
    "time": "Thu, 17 Dec 2026 19:09:51 GMT",
    "ts": 1797534591.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966581",
@@ -409,8 +387,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966581",
    "time": "Thu, 17 Dec 2026 19:05:11 GMT",
    "ts": 1797534311.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-b1ewwnzbqg",
@@ -419,8 +396,7 @@
    "url": "https://www.ynet.co.il/news/article/b1ewwnzbqg",
    "time": "Thu, 17 Dec 2026 21:02:50 +0200",
    "ts": 1797534170.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1399882",
@@ -429,8 +405,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399882",
    "time": "Thu, 17 Dec 2026 19:02:49 GMT",
    "ts": 1797534169.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-one541954",
@@ -440,8 +415,7 @@
    "time": "Thu, 17 Dec 2026 20:58:26 +0200",
    "ts": 1797533906.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-r1zpxhb117g",
@@ -450,8 +424,7 @@
    "url": "https://www.ynet.co.il/news/article/r1zpxhb117g",
    "time": "Thu, 17 Dec 2026 20:57:44 +0200",
    "ts": 1797533864.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkarrowwqx",
@@ -460,8 +433,7 @@
    "url": "https://www.ynet.co.il/news/article/rkarrowwqx",
    "time": "Thu, 17 Dec 2026 20:54:07 +0200",
    "ts": 1797533647.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-joint-list-demands-from-eisenkot-safety-net",
@@ -470,8 +442,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/joint-list-demands-from-eisenkot-safety-net",
    "time": "Thu, 17 Dec 2026 18:49:33 GMT",
    "ts": 1797533373.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383966580",
@@ -480,8 +451,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966580",
    "time": "Thu, 17 Dec 2026 18:46:56 GMT",
    "ts": 1797533216.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1399879",
@@ -490,8 +460,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399879",
    "time": "Thu, 17 Dec 2026 18:43:23 GMT",
    "ts": 1797533003.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rkft2sww7g",
@@ -500,8 +469,7 @@
    "url": "https://www.ynet.co.il/news/article/rkft2sww7g",
    "time": "Thu, 17 Dec 2026 20:43:03 +0200",
    "ts": 1797532983.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019232-חסימת-כבישים-בירושלים-בנתיבי-איילון",
@@ -510,8 +478,7 @@
    "url": "https://www.srugim.co.il/101019232-חסימת-כבישים-בירושלים-בנתיבי-איילון",
    "time": "Thu, 17 Dec 2026 18:42:19 GMT",
    "ts": 1797532939.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bynuoiwz7x",
@@ -520,8 +487,7 @@
    "url": "https://www.ynet.co.il/news/article/bynuoiwz7x",
    "time": "Thu, 17 Dec 2026 20:40:40 +0200",
    "ts": 1797532840.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1399878",
@@ -530,8 +496,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399878",
    "time": "Thu, 17 Dec 2026 18:37:57 GMT",
    "ts": 1797532677.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-ben-gvir-says-protest-being-painted-to-prevent-it",
@@ -540,8 +505,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/ben-gvir-says-protest-being-painted-to-prevent-it",
    "time": "Thu, 17 Dec 2026 18:33:20 GMT",
    "ts": 1797532400.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-3877306",
@@ -551,8 +515,7 @@
    "time": "Thu, 17 Dec 2026 18:32:00 GMT",
    "ts": 1797532320.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-3877308",
@@ -562,8 +525,7 @@
    "time": "Thu, 17 Dec 2026 18:30:00 GMT",
    "ts": 1797532200.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-3877300",
@@ -573,8 +535,7 @@
    "time": "Thu, 17 Dec 2026 18:29:00 GMT",
    "ts": 1797532140.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-hk8ryibbml",
@@ -583,8 +544,7 @@
    "url": "https://www.ynet.co.il/news/article/hk8ryibbml",
    "time": "Thu, 17 Dec 2026 20:28:21 +0200",
    "ts": 1797532101.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1399876",
@@ -593,8 +553,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399876",
    "time": "Thu, 17 Dec 2026 18:26:07 GMT",
    "ts": 1797531967.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-skt8rib117g",
@@ -603,8 +562,7 @@
    "url": "https://www.ynet.co.il/news/article/skt8rib117g",
    "time": "Thu, 17 Dec 2026 20:26:02 +0200",
    "ts": 1797531962.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-3877297",
@@ -618,7 +576,7 @@
   },
   {
    "id": "maariv-article-1399869",
-   "title": "האסון הכבד בדרום סוריה: בצה\"ל הבינו את הסיבה שהובילה אליו",
+   "title": "לא רק טעות אנוש: הגורם שהוביל לאסון הכבד בדרום סוריה",
    "text": "בצה״ל מעריכים כי טעות אנוש בהקלדה של מהירות ירי הפגז למחשב התותח, הובילה לכך שהפגז הקטלני שנורה אתמול בחרמון על ידי סוללת תותחנים של צה״ל, יצא מקנה התותח במהירות גבוהה ביותר. בשל העובדה כי המטרה שנבחרה היתה בוואדי, הפגז השלים את הקשת הבליסטית ופגע במרחק של 1,400 מטרים רחוק מהמטרה בעמדה של האו״ם, שהיתה מוצבת בקצה הוואדי. בצה״ל מבינים לאחר תחקיר ראשוני, כי מכלול של מספר דברים הוביל לאסון. בחיל התותחנים מנסים ללמוד מהאירוע, וכבר כמעט ברור כי שולי הביטחון של משפך הירי לא היו רלוונטיים בתנאי השטח שבו הסוללה מבצעת ירי מעמדה גבוהה לעבר מדרון.  במהלך היום, נשמעה ביקורת נרחבת בתוך צה״ל על הנוהג של שימוש התותחים, לביצוע ירי לשיבוש והרתעה. בצה״ל אמרו כי הירי בוצע בתנאי ערפל כבד, והיה חשש לתנועה חשודה בוודאי, שבעבר שימש ציר לתנועה של מסתננים ומחבלים. לפני מספר חודשים, נע על הציר אדם שהגיע עד למוצב הישראלי בוואדי חאדר, טיפס על הסוללות ולאחר מכן נמלט על אותו ציר בוואדי. בצה״ל אומרים כי בטרם בוצע הירי, ניתן האישור לירי מהפיקוד של אוגדת הבשן, מפקד האוגדה גיבה את הירי להרתעה.  מסוקי קרב של צה\"ל יורים בדרום סוריה (צילום :שימוש לפי סעיף 27א') בצה״ל אומרים כי כלקח מהאירוע במשגב עם, אז ירו התותחנים חמישה פגזים ומהירי נהרג תושב הקיבוץ עופר (פושקו) מושקוביץ ז\"ל, חיל התותחנים קבע נוהל שבו לאחר ירי פגז ראשון עוצרים ובוחנים בעין כי הפגז נפל במטרה. רק אז ממשיכים את הירי. בצה״ל אמרו כי אין דימיון בין שתי התאונות הקטלניות במשגב עם ובחרמון. \"במשגב עם הפגזים נפלו לפני המטרה, אחרי שהם נורו ממדרון ופגעו בהר. כאן הפגז נורה ועבר את המטרה אחרי שירו מההר למדרון\", אומר גורם צבאי. בצה״ל ממשיכים את התחקיר, וניהלו שיחות עם לוחמי סוללת המילואים אשר מבצעים את הסבב המילואים השמיני.",
    "url": "https://www.maariv.co.il/news/military/article-1399869",
    "time": "Thu, 17 Dec 2026 18:24:20 GMT",
@@ -13699,24 +13657,6 @@
    "url": "https://www.srugim.co.il/101018978-עמיחי-שיקלי-מזהיר-אסור-לתת-לו-לחזור",
    "time": "Tue, 15 Dec 2026 14:58:21 GMT",
    "ts": 1797346701.0,
-   "src": "srugim"
-  },
-  {
-   "id": "ynet-rjnlqc0l7e",
-   "title": "בג\"ץ דחה את הבקשה להקפאת החוק המגביל את שכר הטרחה שגובים עורכי דין מפצועי צה\"ל",
-   "text": "אחרי שלשכת עורכי הדין עתרה לבג״ץ בנוגע להגבלה שנקבעה בחוק על שכר הטרחה שגובים עורכי דין בליווי פצועי צה״ל ונפגעי פעולות איבה, השופטת יעל וילנר דחתה את הבקשה להקפאת החוק בפעם השנייה. הדיון המרכזי בעתירה נקבע ל-4 בפברואר. יו״ר פורום \"יהלומי קרב\" נדב הירש מסר ל-ynet:״אנו מברכים על החלטת בג\"ץ. ראוי היה שלשכת עורכי הדין תעמוד לצידם של פצועי צה\"ל ולא תפעל לעיכוב השבת הכספים המגיעים להם מכוח החוק״. עו״ד ערן גולן, חבר המועצה הארצית בלשכת עורכי הדין, אמר: \"לאחר שבית המשפט העליון דחה פעמיים את בקשת הלשכה למנוע את כניסת החוק לתוקף, מוטב אילו הלשכה תמשוך את העתירה שהוגשה וזאת לאחר שכשלה משך כל תקופת המלחמה לערוך רגולציה פנימית למקרים שבהם נוצלו לרעה נפגעי המלחמה\".",
-   "url": "https://www.ynet.co.il/news/article/rjnlqc0l7e",
-   "time": "Tue, 15 Dec 2026 16:56:23 +0200",
-   "ts": 1797346583.0,
-   "src": "ynet"
-  },
-  {
-   "id": "srugim-101018976-קנס-וסנקציות-לחברת-הפרלמנט-האירופי",
-   "title": "קנס וסנקציות לחברת הפרלמנט האירופי שהשחיתה מיצג לזכר 7.10",
-   "text": "נשיאת הפרלמנט האירופי הודיעה על הטלת קנס כספי וסנקציות נגד חברת הפרלמנט רימה חסן, זאת לאחר שהיא השחיתה תערוכה שהוצבה בפרלמנט לזכר קרבנות ה-7 באוקטובר והשליכה לרצפה את דגלי ישראל שהוצבו במקום",
-   "url": "https://www.srugim.co.il/101018976-קנס-וסנקציות-לחברת-הפרלמנט-האירופי",
-   "time": "Tue, 15 Dec 2026 14:53:41 GMT",
-   "ts": 1797346421.0,
    "src": "srugim"
   }
  ]
