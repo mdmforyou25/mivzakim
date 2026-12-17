@@ -8,7 +8,8 @@
    "time": "Thu, 17 Dec 2026 10:05:00 GMT",
    "ts": 1797497255.8760295,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3879782",
@@ -18,7 +19,8 @@
    "time": "Thu, 17 Dec 2026 10:14:00 GMT",
    "ts": 1797497255.8760028,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3879788",
@@ -28,7 +30,8 @@
    "time": "Thu, 17 Dec 2026 10:30:00 GMT",
    "ts": 1797497255.875976,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3879793",
@@ -38,7 +41,8 @@
    "time": "Thu, 17 Dec 2026 11:37:00 GMT",
    "ts": 1797497255.8759413,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "ynet-bj1rrm11wql",
@@ -47,7 +51,8 @@
    "url": "https://www.ynet.co.il/news/article/bj1rrm11wql",
    "time": "Thu, 17 Dec 2026 10:45:49 +0200",
    "ts": 1797497149.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383966460",
@@ -56,7 +61,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966460",
    "time": "Thu, 17 Dec 2026 08:40:41 GMT",
    "ts": 1797496841.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "i24-netivot-daycare-operator-indicted-abusing-toddlers",
@@ -65,7 +71,8 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/netivot-daycare-operator-indicted-abusing-toddlers",
    "time": "Thu, 17 Dec 2026 08:39:49 GMT",
    "ts": 1797496789.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "srugim-101019158-ליברמן-אישר-הקמת-3028-יחידות-דיור-אושרו",
@@ -74,7 +81,8 @@
    "url": "https://www.srugim.co.il/101019158-ליברמן-אישר-הקמת-3028-יחידות-דיור-אושרו",
    "time": "Thu, 17 Dec 2026 08:38:57 GMT",
    "ts": 1797496737.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383966459",
@@ -83,7 +91,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966459",
    "time": "Thu, 17 Dec 2026 08:37:24 GMT",
    "ts": 1797496644.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "walla-383966455",
@@ -92,7 +101,8 @@
    "url": "https://www.walla.co.il/news/israel/383966455",
    "time": "Thu, 17 Dec 2026 08:34:59 GMT",
    "ts": 1797496499.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "walla-383966456",
@@ -101,7 +111,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966456",
    "time": "Thu, 17 Dec 2026 08:34:49 GMT",
    "ts": 1797496489.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101019155-חכ-מהרשימה-המשותפת-מצהיר-אנחנו-שלוחה-של",
@@ -110,7 +121,8 @@
    "url": "https://www.srugim.co.il/101019155-חכ-מהרשימה-המשותפת-מצהיר-אנחנו-שלוחה-של",
    "time": "Thu, 17 Dec 2026 08:32:11 GMT",
    "ts": 1797496331.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "i24-meta-muse-ai-agent-israel",
@@ -119,7 +131,8 @@
    "url": "https://www.i24news.tv/he/news/science-and-technology/meta-muse-ai-agent-israel",
    "time": "Thu, 17 Dec 2026 08:32:07 GMT",
    "ts": 1797496327.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "ynet-rkg7nm11wxe",
@@ -128,7 +141,8 @@
    "url": "https://www.ynet.co.il/news/article/rkg7nm11wxe",
    "time": "Thu, 17 Dec 2026 10:31:45 +0200",
    "ts": 1797496305.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-byfbnoe11mg",
@@ -138,7 +152,8 @@
    "time": "Thu, 17 Dec 2026 10:30:32 +0200",
    "ts": 1797496232.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "maariv-article-1399618",
@@ -147,7 +162,8 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1399618",
    "time": "Thu, 17 Dec 2026 08:29:07 GMT",
    "ts": 1797496147.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101019156-יאיא-פינק-תוקף-את-נפתלי-בנט-בושה",
@@ -156,7 +172,8 @@
    "url": "https://www.srugim.co.il/101019156-יאיא-פינק-תוקף-את-נפתלי-בנט-בושה",
    "time": "Thu, 17 Dec 2026 08:28:38 GMT",
    "ts": 1797496118.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1399616",
@@ -165,7 +182,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1399616",
    "time": "Thu, 17 Dec 2026 08:27:02 GMT",
    "ts": 1797496022.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101019153-מזל-טוב-הזמר-עקיבא-בבשורה-משמחת",
@@ -174,7 +192,8 @@
    "url": "https://www.srugim.co.il/101019153-מזל-טוב-הזמר-עקיבא-בבשורה-משמחת",
    "time": "Thu, 17 Dec 2026 08:25:10 GMT",
    "ts": 1797495910.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1399613",
@@ -183,7 +202,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1399613",
    "time": "Thu, 17 Dec 2026 08:23:46 GMT",
    "ts": 1797495826.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1399614",
@@ -192,7 +212,8 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1399614",
    "time": "Thu, 17 Dec 2026 08:23:01 GMT",
    "ts": 1797495781.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1399610",
@@ -201,7 +222,8 @@
    "url": "https://www.maariv.co.il/news/law/article-1399610",
    "time": "Thu, 17 Dec 2026 08:22:54 GMT",
    "ts": 1797495774.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101019152-הסבלנות-נגמרה-רעמ-שיגרה-לאיזנקוט-סימן",
@@ -210,7 +232,8 @@
    "url": "https://www.srugim.co.il/101019152-הסבלנות-נגמרה-רעמ-שיגרה-לאיזנקוט-סימן",
    "time": "Thu, 17 Dec 2026 08:22:49 GMT",
    "ts": 1797495769.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101019154-בעקבות-האולטימטום-הממשלה-בצעד-לטובת",
@@ -219,7 +242,8 @@
    "url": "https://www.srugim.co.il/101019154-בעקבות-האולטימטום-הממשלה-בצעד-לטובת",
    "time": "Thu, 17 Dec 2026 08:21:01 GMT",
    "ts": 1797495661.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-hyjd5z1111qx",
@@ -228,7 +252,8 @@
    "url": "https://www.ynet.co.il/news/article/hyjd5z1111qx",
    "time": "Thu, 17 Dec 2026 10:20:56 +0200",
    "ts": 1797495656.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383966452",
@@ -237,7 +262,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966452",
    "time": "Thu, 17 Dec 2026 08:19:01 GMT",
    "ts": 1797495541.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "i24-mansour-abbas-attacks-netanyahu-kahane-racism",
@@ -246,7 +272,8 @@
    "url": "https://www.i24news.tv/he/news/news/politics/mansour-abbas-attacks-netanyahu-kahane-racism",
    "time": "Thu, 17 Dec 2026 08:15:56 GMT",
    "ts": 1797495356.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "srugim-101019151-חבר-מפלגת-רעמ-זה-מה-שיקרה-בממשלה-בעוד",
@@ -255,7 +282,8 @@
    "url": "https://www.srugim.co.il/101019151-חבר-מפלגת-רעמ-זה-מה-שיקרה-בממשלה-בעוד",
    "time": "Thu, 17 Dec 2026 08:12:19 GMT",
    "ts": 1797495139.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383966450",
@@ -264,7 +292,8 @@
    "url": "https://www.walla.co.il/sheva/israel/383966450",
    "time": "Thu, 17 Dec 2026 08:10:25 GMT",
    "ts": 1797495025.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "walla-383966449",
@@ -273,7 +302,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966449",
    "time": "Thu, 17 Dec 2026 08:10:01 GMT",
    "ts": 1797495001.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1399606",
@@ -282,7 +312,8 @@
    "url": "https://www.maariv.co.il/news/viral/article-1399606",
    "time": "Thu, 17 Dec 2026 08:09:28 GMT",
    "ts": 1797494968.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-bkveifzbxe",
@@ -292,7 +323,8 @@
    "time": "Thu, 17 Dec 2026 10:08:17 +0200",
    "ts": 1797494897.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "ynet-h1epvgb11ql",
@@ -302,7 +334,8 @@
    "time": "Thu, 17 Dec 2026 10:07:48 +0200",
    "ts": 1797494868.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "walla-383966448",
@@ -311,7 +344,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966448",
    "time": "Thu, 17 Dec 2026 08:06:27 GMT",
    "ts": 1797494787.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101019150-יועצו-לשעבר-של-בנט-שני-האתגרים-שמחכים",
@@ -320,7 +354,8 @@
    "url": "https://www.srugim.co.il/101019150-יועצו-לשעבר-של-בנט-שני-האתגרים-שמחכים",
    "time": "Thu, 17 Dec 2026 08:06:23 GMT",
    "ts": 1797494783.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101019122-יום-הולדת-שמח-עשרה-דברים-שלא-ידעתם-על",
@@ -329,7 +364,8 @@
    "url": "https://www.srugim.co.il/101019122-יום-הולדת-שמח-עשרה-דברים-שלא-ידעתם-על",
    "time": "Thu, 17 Dec 2026 08:05:00 GMT",
    "ts": 1797494700.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101019149-הפרשנית-הבכירה-המערכת-הפוליטית-בהלם",
@@ -338,7 +374,8 @@
    "url": "https://www.srugim.co.il/101019149-הפרשנית-הבכירה-המערכת-הפוליטית-בהלם",
    "time": "Thu, 17 Dec 2026 08:03:21 GMT",
    "ts": 1797494601.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1399608",
@@ -347,7 +384,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1399608",
    "time": "Thu, 17 Dec 2026 08:01:33 GMT",
    "ts": 1797494493.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101019147-ההדחה-הדרמטית-של-גדי-איזנקוט-היה-שם-חוסר",
@@ -356,7 +394,8 @@
    "url": "https://www.srugim.co.il/101019147-ההדחה-הדרמטית-של-גדי-איזנקוט-היה-שם-חוסר",
    "time": "Thu, 17 Dec 2026 08:01:33 GMT",
    "ts": 1797494493.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-s1zqegwbxg",
@@ -365,7 +404,8 @@
    "url": "https://www.ynet.co.il/news/article/s1zqegwbxg",
    "time": "Thu, 17 Dec 2026 10:01:08 +0200",
    "ts": 1797494468.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1399605",
@@ -374,7 +414,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399605",
    "time": "Thu, 17 Dec 2026 07:55:53 GMT",
    "ts": 1797494153.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101019148-גם-בן-כספית-מסתייג-יש-גם-חסרון-במינוי",
@@ -383,7 +424,8 @@
    "url": "https://www.srugim.co.il/101019148-גם-בן-כספית-מסתייג-יש-גם-חסרון-במינוי",
    "time": "Thu, 17 Dec 2026 07:55:47 GMT",
    "ts": 1797494147.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1399602",
@@ -392,7 +434,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399602",
    "time": "Thu, 17 Dec 2026 07:54:15 GMT",
    "ts": 1797494055.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101019146-חבר-מפלגתה-לשעבר-של-איילת-שקד-מכשירה",
@@ -401,7 +444,8 @@
    "url": "https://www.srugim.co.il/101019146-חבר-מפלגתה-לשעבר-של-איילת-שקד-מכשירה",
    "time": "Thu, 17 Dec 2026 07:53:47 GMT",
    "ts": 1797494027.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101019145-כוכבת-ווארט-נגד-ערוץ-הטלוויזיה-מהנדסים",
@@ -410,7 +454,8 @@
    "url": "https://www.srugim.co.il/101019145-כוכבת-ווארט-נגד-ערוץ-הטלוויזיה-מהנדסים",
    "time": "Thu, 17 Dec 2026 07:53:15 GMT",
    "ts": 1797493995.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1399601",
@@ -419,7 +464,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399601",
    "time": "Thu, 17 Dec 2026 07:52:03 GMT",
    "ts": 1797493923.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-bjbsfgw11xl",
@@ -429,7 +475,8 @@
    "time": "Thu, 17 Dec 2026 09:51:08 +0200",
    "ts": 1797493868.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "srugim-101019142-שרי-הליכוד-לשעבר-נגד-תקיפת-אזרחים-ערבים",
@@ -438,7 +485,8 @@
    "url": "https://www.srugim.co.il/101019142-שרי-הליכוד-לשעבר-נגד-תקיפת-אזרחים-ערבים",
    "time": "Thu, 17 Dec 2026 07:49:54 GMT",
    "ts": 1797493794.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383966443",
@@ -447,7 +495,8 @@
    "url": "https://www.walla.co.il/news/israel/383966443",
    "time": "Thu, 17 Dec 2026 07:47:59 GMT",
    "ts": 1797493679.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-rk0ygmww7e",
@@ -456,7 +505,8 @@
    "url": "https://www.ynet.co.il/news/article/rk0ygmww7e",
    "time": "Thu, 17 Dec 2026 09:47:37 +0200",
    "ts": 1797493657.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1399599",
@@ -465,7 +515,8 @@
    "url": "https://www.maariv.co.il/news/law/article-1399599",
    "time": "Thu, 17 Dec 2026 07:47:27 GMT",
    "ts": 1797493647.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383966442",
@@ -475,7 +526,8 @@
    "time": "Thu, 17 Dec 2026 07:43:54 GMT",
    "ts": 1797493434.0,
    "src": "walla",
-   "cat": "תרבות"
+   "cat": "תרבות",
+   "audio": 1
   },
   {
    "id": "ynet-sym2czz11qg",
@@ -484,7 +536,8 @@
    "url": "https://www.ynet.co.il/news/article/sym2czz11qg",
    "time": "Thu, 17 Dec 2026 09:42:46 +0200",
    "ts": 1797493366.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101019141-אלי-אוחנה-אלה-אנשים-שתומכים-בטרור-זו",
@@ -493,7 +546,8 @@
    "url": "https://www.srugim.co.il/101019141-אלי-אוחנה-אלה-אנשים-שתומכים-בטרור-זו",
    "time": "Thu, 17 Dec 2026 07:36:49 GMT",
    "ts": 1797493009.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-bky3tbzzme",
@@ -502,7 +556,8 @@
    "url": "https://www.ynet.co.il/news/article/bky3tbzzme",
    "time": "Thu, 17 Dec 2026 09:35:09 +0200",
    "ts": 1797492909.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1399598",
@@ -511,7 +566,8 @@
    "url": "https://www.maariv.co.il/news/viral/article-1399598",
    "time": "Thu, 17 Dec 2026 07:34:08 GMT",
    "ts": 1797492848.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1399596",
@@ -520,7 +576,8 @@
    "url": "https://www.maariv.co.il/news/military/article-1399596",
    "time": "Thu, 17 Dec 2026 07:33:13 GMT",
    "ts": 1797492793.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101019139-שלג-יורד-בחרמון-כך-תוכלו-להיכנס-לאתר",
@@ -529,7 +586,8 @@
    "url": "https://www.srugim.co.il/101019139-שלג-יורד-בחרמון-כך-תוכלו-להיכנס-לאתר",
    "time": "Thu, 17 Dec 2026 07:32:20 GMT",
    "ts": 1797492740.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383966441",
@@ -538,7 +596,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966441",
    "time": "Thu, 17 Dec 2026 07:31:20 GMT",
    "ts": 1797492680.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-rjrnfdxzml",
@@ -547,7 +606,8 @@
    "url": "https://www.ynet.co.il/news/article/rjrnfdxzml",
    "time": "Thu, 17 Dec 2026 09:29:59 +0200",
    "ts": 1797492599.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383966440",
