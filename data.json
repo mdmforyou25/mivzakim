@@ -1,14 +1,22 @@
 {
  "items": [
   {
+   "id": "ynet-s1g1angbxl",
+   "title": "משה ליאון: \"לא נאפשר המשך פגיעה בערבים. זה לא אנושי, לא ציוני ולא יהודי\"",
+   "text": "ראש העיר של ירושלים משה ליאון הורה לפתוח את יום הלימודים בראשון הקרוב בכלל מוסדות החינוך בעיר, בדיון שיעסוק באלימות, מניעתה ובתוצאותיה. זאת בהמשך לאירועי האלימות הקשים במהלך השבוע האחרון ברחבי הארץ ובפרט בבירה. בהודעה מטעמו מסר כי \"ירושלים לא תכיל אלימות וגזענות, ולא תאפשר לפגיעה בערבים להמשיך, כי הדבר לא אנושי, לא ציוני ולא יהודי\". הוא הוסיף: \"אאבק על כך שדווקא מירושלים, על הפסיפס האנושי הייחודי שלה, תצא הבשורה לחברה הישראלית כולה: מהמקום בו אנו שונים זה מזה, אנו יכולים וחייבים לחיות יחד בשלום, בכבוד ובסובלנות\".",
+   "url": "https://www.ynet.co.il/news/article/s1g1angbxl",
+   "time": "Fri, 18 Dec 2026 16:13:04 +0200",
+   "ts": 1797603184.0,
+   "src": "ynet"
+  },
+  {
    "id": "srugim-101019267-איזנקוט-מגנה-את-תקיפת-לימור-סון-הר-מלך",
    "title": "איזנקוט מגנה את תקיפת לימור סון הר מלך",
    "text": "רגע לפני כניסת שבת, ראש הממשלה גדי איזנקוט התייחס להפגנות הימין וגינה את תקיפתה של לימור סון הר מלך אמש בידי המשטרה: \"עלינו לשמור מכל משמר על זכות ההפגנה והמחאה, לברך על מימושה, ולא לקבל אירועים חריגים, דוגמת הדיפתה של חברת כנסת\"",
    "url": "https://www.srugim.co.il/101019267-איזנקוט-מגנה-את-תקיפת-לימור-סון-הר-מלך",
    "time": "Fri, 18 Dec 2026 13:52:41 GMT",
    "ts": 1797601961.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-draft-enforcement-cabinet-agenda-delayed",
@@ -17,8 +25,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/draft-enforcement-cabinet-agenda-delayed",
    "time": "Fri, 18 Dec 2026 13:52:38 GMT",
    "ts": 1797601958.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1400068",
@@ -27,8 +34,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1400068",
    "time": "Fri, 18 Dec 2026 13:51:40 GMT",
    "ts": 1797601900.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hyicwhgbxg",
@@ -37,8 +43,7 @@
    "url": "https://www.ynet.co.il/news/article/hyicwhgbxg",
    "time": "Fri, 18 Dec 2026 15:49:23 +0200",
    "ts": 1797601763.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966650",
@@ -47,8 +52,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966650",
    "time": "Fri, 18 Dec 2026 13:49:03 GMT",
    "ts": 1797601743.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-live-news-2026-12-18",
@@ -57,8 +61,7 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-18",
    "time": "Fri, 18 Dec 2026 13:44:39 GMT",
    "ts": 1797601479.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-yokra14993181",
@@ -67,8 +70,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14993181",
    "time": "Fri, 18 Dec 2026 15:42:12 +0200",
    "ts": 1797601332.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019266-צעד-דרמטי-כל-הרשויות-ביוש-יושבתו-בשבוע",
@@ -77,8 +79,7 @@
    "url": "https://www.srugim.co.il/101019266-צעד-דרמטי-כל-הרשויות-ביוש-יושבתו-בשבוע",
    "time": "Fri, 18 Dec 2026 13:39:15 GMT",
    "ts": 1797601155.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1400065",
@@ -87,8 +88,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400065",
    "time": "Fri, 18 Dec 2026 13:38:40 GMT",
    "ts": 1797601120.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966648",
@@ -97,8 +97,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966648",
    "time": "Fri, 18 Dec 2026 13:38:06 GMT",
    "ts": 1797601086.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400064",
@@ -107,8 +106,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400064",
    "time": "Fri, 18 Dec 2026 13:36:49 GMT",
    "ts": 1797601009.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-S1tR83M11Qg",
@@ -117,8 +115,7 @@
    "url": "https://www.ynet.co.il/news/article/S1tR83M11Qg",
    "time": "Fri, 18 Dec 2026 15:36:16 +0200",
    "ts": 1797600976.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-b1imucgwxe",
@@ -127,8 +124,7 @@
    "url": "https://www.ynet.co.il/news/article/b1imucgwxe",
    "time": "Fri, 18 Dec 2026 15:30:54 +0200",
    "ts": 1797600654.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-artc-49074a5f",
@@ -137,8 +133,7 @@
    "url": "https://www.i24news.tv/he/news/weekend-magazine/artc-49074a5f",
    "time": "Fri, 18 Dec 2026 13:27:14 GMT",
    "ts": 1797600434.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-shin-bet-probes-explosive-thrown-arab-family",
@@ -147,8 +142,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/shin-bet-probes-explosive-thrown-arab-family",
    "time": "Fri, 18 Dec 2026 13:26:28 GMT",
    "ts": 1797600388.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-ryiagkzwmg",
@@ -157,8 +151,7 @@
    "url": "https://www.ynet.co.il/news/article/ryiagkzwmg",
    "time": "Fri, 18 Dec 2026 15:24:47 +0200",
    "ts": 1797600287.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjfii5wbml",
@@ -168,8 +161,7 @@
    "time": "Fri, 18 Dec 2026 15:22:21 +0200",
    "ts": 1797600141.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-rktp12fwxl",
@@ -178,8 +170,7 @@
    "url": "https://www.ynet.co.il/news/article/rktp12fwxl",
    "time": "Fri, 18 Dec 2026 15:18:06 +0200",
    "ts": 1797599886.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966647",
@@ -188,8 +179,7 @@
    "url": "https://www.walla.co.il/news/israel/383966647",
    "time": "Fri, 18 Dec 2026 13:17:42 GMT",
    "ts": 1797599862.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-s1bemnfwmg",
@@ -198,8 +188,7 @@
    "url": "https://www.ynet.co.il/news/article/s1bemnfwmg",
    "time": "Fri, 18 Dec 2026 15:16:54 +0200",
    "ts": 1797599814.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019265-עופר-וינטר-נגד-ממשלת-איזנקוט-אני-מוטרד",
@@ -208,8 +197,7 @@
    "url": "https://www.srugim.co.il/101019265-עופר-וינטר-נגד-ממשלת-איזנקוט-אני-מוטרד",
    "time": "Fri, 18 Dec 2026 13:13:15 GMT",
    "ts": 1797599595.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101019264-כוחות-הביטחון-החרימו-רכבים-ועדרי-צאן",
@@ -218,8 +206,7 @@
    "url": "https://www.srugim.co.il/101019264-כוחות-הביטחון-החרימו-רכבים-ועדרי-צאן",
    "time": "Fri, 18 Dec 2026 13:08:33 GMT",
    "ts": 1797599313.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-r1dptszzql",
@@ -228,8 +215,7 @@
    "url": "https://www.ynet.co.il/news/article/r1dptszzql",
    "time": "Fri, 18 Dec 2026 15:08:32 +0200",
    "ts": 1797599312.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400058",
@@ -238,8 +224,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400058",
    "time": "Fri, 18 Dec 2026 13:07:10 GMT",
    "ts": 1797599230.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hyr2bofbmx",
@@ -248,8 +233,7 @@
    "url": "https://www.ynet.co.il/news/article/hyr2bofbmx",
    "time": "Fri, 18 Dec 2026 15:04:59 +0200",
    "ts": 1797599099.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-ip65e2fgs",
@@ -258,8 +242,7 @@
    "url": "https://www.ynet.co.il/news/article/ip65e2fgs",
    "time": "Fri, 18 Dec 2026 15:04:18 +0200",
    "ts": 1797599058.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966646",
@@ -268,19 +251,17 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966646",
    "time": "Fri, 18 Dec 2026 13:04:14 GMT",
    "ts": 1797599054.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-one542064",
-   "title": "מחצית: הפועל ראשל\"צ - מכבי קרית גת 2:0",
+   "title": "דקה 50: הפועל ראשל\"צ - מכבי קרית גת 2:0",
    "text": "המחזור ה-17 בליגה הלאומית יוצא בשעה זו לדרך, כשבמוקד, הפועל ראשון לציון פוגשת בביתה את מכבי קריית גת, במשחקו הראשון של מאמן הקבוצה, גיא צרפתי על הקווים. במקביל, הפועל רעננה מארחת את מכבי הרצליה, קרב תחתית לוהט בין הפועל עכו למ.ס כפר קאסם, הפועל עפולה פוגשת את מכבי אחי נצרת ובני ריינה מארחת את מ.ס קריית ים. הפועל ראשל\"צ - מכבי קריית גת 0:0 אחרי התבוסה 3:0 להפועל כפר סבא שהובילה לפיטוריו של אלעד בראון, הקבוצה מעיר היין יוצאת לדרך חדשה תחת גיא צרפתי, בתקווה לחזור למסלול הניצחונות ולהתקרב למאבקי העלייה. המארחת נמצאת במקום השישי עם 28 נקודות, בעוד שהעולה החדשה, שסיימה ב-1:1 מול הפועל עכו במחזור הקודם, מדורגת עשירית עם 18 נקודות. במפגש בין השתיים בסיבוב הראשון ניצחו הכתומים 1:2. הפועל רעננה - מכבי הרצליה 0:0 החבורה של אדם לם מגיעה להתמודדות אחרי שני ניצחונות רצופים, כשהאחרון שבהם היה 0:2 על מכבי אחי נצרת, והיא נמצאת במקום הרביעי עם 31 נקודות, במרחק חמש נקודות מהמקום השני. מנגד, הצהובים מהשרון מגיעים אחרי ניצחון משכנע של 0:3 על עירוני מודיעין, שהעלה את מאזנם ל-16 נקודות במקום ה-12. במפגש הקודם בין השתיים ניצחה רעננה 2:3 בזכות שער דרמטי בתוספת הזמן.  הפועל עכו - מ.ס כפר קאסם 0:0 נועלת הטבלה עדיין מחפשת את ניצחון הבכורה שלה העונה, כשלאחר 16 מחזורים היא מחזיקה בחמש נקודות בלבד ובמאזן של שבעה שערי זכות. הצפוניים סיימו ב-1:1 מול מכבי קריית גת במחזור הקודם ומקווים לצמצם את הפער מיריבתם, שמדורגת במקום ה-13 עם 15 נקודות ומגיעה לאחר 1:1 מול הפועל כפר שלם. במפגש הקודם בין השתיים הביסה כפר קאסם את עכו 0:4. הפועל עפולה - מכבי אחי נצרת 0:0 הקבוצה מבירת העמק מגיעה אחרי שאיבדה יתרון עמוק בתוספת הזמן ונאלצה להסתפק ב-1:1 מול מ.ס אשדוד במחזור הקודם. עפולה נמצאת במקום השביעי עם 26 נקודות ומקווה להמשיך להתבסס בחלק העליון של הטבלה. מנגד, אחי נצרת מדורגת במקום ה-11 עם 18 נקודות ומגיעה לאחר הפסד 2:0 להפועל רעננה. במפגש הקודם בין השתיים ניצחה עפולה 0:1 משער במספרת של אחמד ח'לאילה. מכבי בני ריינה - מ.ס קריית ים 0:0 היורדת מליגת העל רוצה להתאושש מהתבוסה הכואבת 4:0 לבני יהודה במחזור הקודם, כשהיא נמצאת במקום השמיני עם 25 נקודות. מנגד, האורחת מגיעה אחרי שני ניצחונות רצופים, כולל 3:4 משוגע על מכבי יפו, במשחק בו כבר הוליכה בארבעה שערים. קריית ים מדורגת חמישית עם 28 נקודות ומחזיקה בהתקפה הטובה בליגה לצד בני יהודה, עם 40 שערי זכות. בסיבוב הראשון ניצחה ריינה 0:1. המשחק נערך באצטדיון בראל בניהולו של גיא אוחיון.",
    "url": "https://www.ynet.co.il/sport/article/one542064",
    "time": "Fri, 18 Dec 2026 14:58:46 +0200",
    "ts": 1797598726.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1400056",
@@ -289,8 +270,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400056",
    "time": "Fri, 18 Dec 2026 12:57:38 GMT",
    "ts": 1797598658.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-ryX2TszW7g",
@@ -299,8 +279,7 @@
    "url": "https://www.ynet.co.il/news/article/ryX2TszW7g",
    "time": "Fri, 18 Dec 2026 14:57:14 +0200",
    "ts": 1797598634.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966632",
@@ -309,8 +288,7 @@
    "url": "https://www.walla.co.il/news/israel/383966632",
    "time": "Fri, 18 Dec 2026 12:57:13 GMT",
    "ts": 1797598633.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bjh46oz11xx",
@@ -319,8 +297,7 @@
    "url": "https://www.ynet.co.il/news/article/bjh46oz11xx",
    "time": "Fri, 18 Dec 2026 14:56:57 +0200",
    "ts": 1797598617.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019263-בנט-במתקפה-על-ממשלת-איזנקוט-איזה-שקר",
@@ -329,8 +306,7 @@
    "url": "https://www.srugim.co.il/101019263-בנט-במתקפה-על-ממשלת-איזנקוט-איזה-שקר",
    "time": "Fri, 18 Dec 2026 12:56:26 GMT",
    "ts": 1797598586.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383966645",
@@ -339,8 +315,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966645",
    "time": "Fri, 18 Dec 2026 12:54:13 GMT",
    "ts": 1797598453.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400053",
@@ -349,8 +324,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1400053",
    "time": "Fri, 18 Dec 2026 12:52:02 GMT",
    "ts": 1797598322.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-r16gisfbmx",
@@ -359,8 +333,7 @@
    "url": "https://www.ynet.co.il/news/article/r16gisfbmx",
    "time": "Fri, 18 Dec 2026 14:48:04 +0200",
    "ts": 1797598084.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966644",
@@ -369,8 +342,7 @@
    "url": "https://www.walla.co.il/news/israel/383966644",
    "time": "Fri, 18 Dec 2026 12:35:36 GMT",
    "ts": 1797597336.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjzjwif11qx",
@@ -380,8 +352,7 @@
    "time": "Fri, 18 Dec 2026 14:33:51 +0200",
    "ts": 1797597231.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1400050",
@@ -390,8 +361,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400050",
    "time": "Fri, 18 Dec 2026 12:32:54 GMT",
    "ts": 1797597174.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-3879916",
@@ -401,8 +371,7 @@
    "time": "Fri, 18 Dec 2026 12:30:00 GMT",
    "ts": 1797597000.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "i24-artc-90915dfc",
@@ -411,8 +380,7 @@
    "url": "https://www.i24news.tv/he/news/weekend-magazine/artc-90915dfc",
    "time": "Fri, 18 Dec 2026 12:25:53 GMT",
    "ts": 1797596753.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1400048",
@@ -421,8 +389,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1400048",
    "time": "Fri, 18 Dec 2026 12:25:52 GMT",
    "ts": 1797596752.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hyg3wtz11ql",
@@ -431,8 +398,7 @@
    "url": "https://www.ynet.co.il/news/article/hyg3wtz11ql",
    "time": "Fri, 18 Dec 2026 14:22:46 +0200",
    "ts": 1797596566.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h1hnn5fzql",
@@ -441,8 +407,7 @@
    "url": "https://www.ynet.co.il/news/article/h1hnn5fzql",
    "time": "Fri, 18 Dec 2026 14:22:37 +0200",
    "ts": 1797596557.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-right-wing-becomes-minority-without-netanyahu",
@@ -451,8 +416,7 @@
    "url": "https://www.i24news.tv/he/news/opinion-and-analysis/right-wing-becomes-minority-without-netanyahu",
    "time": "Fri, 18 Dec 2026 12:22:07 GMT",
    "ts": 1797596527.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-christine-granville-spy-first-bond-gir",
@@ -461,8 +425,7 @@
    "url": "https://www.i24news.tv/he/news/weekend-magazine/christine-granville-spy-first-bond-gir",
    "time": "Fri, 18 Dec 2026 12:19:16 GMT",
    "ts": 1797596356.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383966642",
@@ -471,8 +434,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966642",
    "time": "Fri, 18 Dec 2026 12:09:37 GMT",
    "ts": 1797595777.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hyuli9fbxg",
@@ -481,8 +443,7 @@
    "url": "https://www.ynet.co.il/news/article/hyuli9fbxg",
    "time": "Fri, 18 Dec 2026 14:07:41 +0200",
    "ts": 1797595661.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019261-לא-איזנקוט-העיתונאית-טוענת-זה-ראש-הממשלה",
@@ -491,8 +452,7 @@
    "url": "https://www.srugim.co.il/101019261-לא-איזנקוט-העיתונאית-טוענת-זה-ראש-הממשלה",
    "time": "Fri, 18 Dec 2026 12:05:58 GMT",
    "ts": 1797595558.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-542082",
@@ -502,8 +462,7 @@
    "time": "Fri, 18 Dec 2026 14:01:02 +0200",
    "ts": 1797595262.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1400046",
@@ -512,8 +471,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400046",
    "time": "Fri, 18 Dec 2026 11:55:46 GMT",
    "ts": 1797594946.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-skhgr9m11ml",
@@ -522,8 +480,7 @@
    "url": "https://www.ynet.co.il/news/article/skhgr9m11ml",
    "time": "Fri, 18 Dec 2026 13:55:36 +0200",
    "ts": 1797594936.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400045",
@@ -532,8 +489,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400045",
    "time": "Fri, 18 Dec 2026 11:51:53 GMT",
    "ts": 1797594713.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966640",
@@ -542,8 +498,7 @@
    "url": "https://www.walla.co.il/news/israel/383966640",
    "time": "Fri, 18 Dec 2026 11:48:26 GMT",
    "ts": 1797594506.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019260-איזנקוט-מתחייב-שוב-תוך-18-חודשים-נפרק-את",
@@ -552,8 +507,7 @@
    "url": "https://www.srugim.co.il/101019260-איזנקוט-מתחייב-שוב-תוך-18-חודשים-נפרק-את",
    "time": "Fri, 18 Dec 2026 11:46:34 GMT",
    "ts": 1797594394.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-byqbn9gzqe",
@@ -562,8 +516,7 @@
    "url": "https://www.ynet.co.il/news/article/byqbn9gzqe",
    "time": "Fri, 18 Dec 2026 13:43:27 +0200",
    "ts": 1797594207.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sjnzicmzme",
@@ -572,8 +525,7 @@
    "url": "https://www.ynet.co.il/news/article/sjnzicmzme",
    "time": "Fri, 18 Dec 2026 13:42:19 +0200",
    "ts": 1797594139.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966639",
@@ -582,8 +534,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966639",
    "time": "Fri, 18 Dec 2026 11:36:59 GMT",
    "ts": 1797593819.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-ryby119gwme",
@@ -592,8 +543,7 @@
    "url": "https://www.ynet.co.il/news/article/ryby119gwme",
    "time": "Fri, 18 Dec 2026 13:36:56 +0200",
    "ts": 1797593816.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019257-הרב-אליהו-למפקדים-במשטרה-זו-פקודה-בלתי",
@@ -602,8 +552,7 @@
    "url": "https://www.srugim.co.il/101019257-הרב-אליהו-למפקדים-במשטרה-זו-פקודה-בלתי",
    "time": "Fri, 18 Dec 2026 11:36:49 GMT",
    "ts": 1797593809.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1400040",
@@ -13721,15 +13670,6 @@
    "ts": 1797405983.0,
    "src": "ynet",
    "cat": "כלכלה"
-  },
-  {
-   "id": "ynet-bjien3kbme",
-   "title": "גולן זימן את המפכ\"ל לדיון דחוף, איזנקוט גינה את הפורעים בירושלים: \"גזענות. קו אדום\"",
-   "text": "ראש הממשלה גדי איזנקוט והשר לביטחון הפנים יאיר גולן גינו הבוקר (רביעי) את הפורעים שתקפו אמש ערבים בירושלים, במהלך מחאה נגד הממשלה. \"האירועים הקשים והגזעניים בירושלים הם חציית קו אדום שאין לו מקום בחברה הישראלית\", כתב איזנקוט ברשת X. הוא האשים: \"זו תוצאה ישירה של רעל ההסתה, השיסוי והפילוג העמוק שהשתרשו בשנים האחרונות - ואנחנו נחושים לעקור את הנגע הזה מן השורש\". התיעודים מההתפרעויות וחסימות הכבישים בבירה:      איזנקוט וגולן שוחחו אמש, אחרי שלפי ראש הממשלה, השר \"הנחה את גורמי האכיפה לפעול ביד קשה, ללא פשרות, לאתר את כלל הפורעים ולמצות עמם את הדין במלוא החומרה\". איזנקוט הבהיר: \"ממשלת ישראל לא תאפשר אנרכיה ברחובות ותגן בנחישות על הביטחון האישי של כלל אזרחיה, יהודים וערבים כאחד\". גולן, מצדו, זימן את המפכ\"ל דני לוי לדיון דחוף הערב. \"הסתה, גזענות ואלימות הן איום ישיר על ביטחון הפנים ועל הדמוקרטיה הישראלית. לא נשלים עם התופעות הללו. נקודה\", כתב ברשת X. גם הוא האשים את האופוזיציה כמי שאחראית לאלימות: \"תוצר ישיר הסתה ושנאה מכוונת של מי שלא מוכן לקבל את תוצאות הבחירות. זו מתקפה ישירה על הדמוקרטיה\". \"כשר לביטחון הפנים, מוטלת עליי האחריות להבטיח את שלום הציבור, לשמור על הסדר הציבורי ולהגן על הדמוקרטיה. אממש את האחריות הזאת בנחישות וללא פשרות. עוד הערב אקיים דיון דחוף עם המפכ\"ל. נפעיל את מלוא הכלים המבצעיים והמשפטיים העומדים לרשותנו למניעת אלימות ולמיצוי הדין עם מבצעיה. לא נאפשר להסתה להפוך לאלימות. נגן על הדמוקרטיה הישראלית ונאכוף את החוק ללא מורא וללא משוא פנים\".",
-   "url": "https://www.ynet.co.il/news/article/bjien3kbme",
-   "time": "Wed, 16 Dec 2026 09:26:19 +0200",
-   "ts": 1797405979.0,
-   "src": "ynet"
   }
  ]
 }
