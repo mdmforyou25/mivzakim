@@ -1,14 +1,22 @@
 {
  "items": [
   {
+   "id": "walla-383966682",
+   "title": "רוסיה: פצוע ו-350 תושבים פונו בעקבות מתקפת כטב\"מים אוקראינית",
+   "text": "אדם אחד נפצע ו-350 תושבים פונו מבתיהם הלילה (שבת) בעקבות מתקפת כטב\"מים אוקראינית בעיר רוסטוב על הדון שבדרום רוסיה. מושל המחוז מסר כי שלושה בנייני מגורים נפגעו במתקפה וכי הפצוע פונה לבית החולים. צוותי חירום פועלים בזירה.",
+   "url": "https://www.walla.co.il/news/breaking-news/383966682",
+   "time": "Fri, 18 Dec 2026 23:48:02 GMT",
+   "ts": 1797637682.0,
+   "src": "walla"
+  },
+  {
    "id": "ynet-hjhlkr7bql",
    "title": "ניו יורק: 35 שנות מאסר ללואיג'י מנג'יוני שרצח את מנכ\"ל חברת הביטוח במנהטן",
    "text": "בית המשפט בניו יורק גזר 35 שנות מאסר על לואיג'י מנג'יוני (28), שהודה ברצח מנכ\"ל ענקית ביטוח הבריאות האמריקנית יונייטד הלת'קר, בריאן תומפסון, לפני כשנתיים במנהטן. הרצח טלטל את ארה\"ב והצית דיון ציבורי נרחב על תעשיית ביטוחי הבריאות במדינה, כשמנג'יוני הפך במקביל לגיבור בעיני חלק מהציבור האמריקני. במהלך הדיון התנצל מנג'יוני בפני משפחתו של תומפסון. התביעה דרשה להטיל עליו מאסר עולם, ואילו סנגוריו ביקשו להסתפק ב-25 שנות מאסר. מנג'יוני עדיין צפוי לעמוד לדין בגין הרצח גם בבית משפט של מדינת ניו יורק.",
    "url": "https://www.ynet.co.il/news/article/hjhlkr7bql",
    "time": "Sat, 19 Dec 2026 01:18:11 +0200",
    "ts": 1797635891.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966681",
@@ -17,8 +25,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966681",
    "time": "Fri, 18 Dec 2026 22:52:29 GMT",
    "ts": 1797634349.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400142",
@@ -27,8 +34,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400142",
    "time": "Fri, 18 Dec 2026 22:41:35 GMT",
    "ts": 1797633695.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1400141",
@@ -37,8 +43,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400141",
    "time": "Fri, 18 Dec 2026 22:37:10 GMT",
    "ts": 1797633430.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1400140",
@@ -47,8 +52,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400140",
    "time": "Fri, 18 Dec 2026 22:30:57 GMT",
    "ts": 1797633057.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1400136",
@@ -57,8 +61,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400136",
    "time": "Fri, 18 Dec 2026 21:51:01 GMT",
    "ts": 1797630661.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1400135",
@@ -67,8 +70,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400135",
    "time": "Fri, 18 Dec 2026 21:49:04 GMT",
    "ts": 1797630544.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1400134",
@@ -77,8 +79,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400134",
    "time": "Fri, 18 Dec 2026 21:46:42 GMT",
    "ts": 1797630402.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-jordan-river-southern-point",
@@ -87,8 +88,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/jordan-river-southern-point",
    "time": "Fri, 18 Dec 2026 21:45:01 GMT",
    "ts": 1797630301.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1400133",
@@ -97,8 +97,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400133",
    "time": "Fri, 18 Dec 2026 21:44:16 GMT",
    "ts": 1797630256.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1400132",
@@ -107,8 +106,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400132",
    "time": "Fri, 18 Dec 2026 21:40:18 GMT",
    "ts": 1797630018.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bju917xwmx",
@@ -128,8 +126,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400130",
    "time": "Fri, 18 Dec 2026 21:37:03 GMT",
    "ts": 1797629823.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-naama-lazimi-protests",
@@ -138,8 +135,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/naama-lazimi-protests",
    "time": "Fri, 18 Dec 2026 21:31:29 GMT",
    "ts": 1797629489.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-nitzan-alon-national-security-council",
@@ -148,8 +144,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/nitzan-alon-national-security-council",
    "time": "Fri, 18 Dec 2026 21:28:09 GMT",
    "ts": 1797629289.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1400128",
@@ -158,8 +153,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400128",
    "time": "Fri, 18 Dec 2026 21:24:43 GMT",
    "ts": 1797629083.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-simon-davidson-yesh-atid-zionist-majority",
@@ -168,8 +162,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/simon-davidson-yesh-atid-zionist-majority",
    "time": "Fri, 18 Dec 2026 21:15:08 GMT",
    "ts": 1797628508.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1400125",
@@ -178,8 +171,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400125",
    "time": "Fri, 18 Dec 2026 21:13:04 GMT",
    "ts": 1797628384.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1olx7x11xe",
@@ -188,8 +180,7 @@
    "url": "https://www.ynet.co.il/news/article/b1olx7x11xe",
    "time": "Fri, 18 Dec 2026 23:11:22 +0200",
    "ts": 1797628282.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966678",
@@ -198,8 +189,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966678",
    "time": "Fri, 18 Dec 2026 21:11:11 GMT",
    "ts": 1797628271.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400124",
@@ -208,8 +198,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400124",
    "time": "Fri, 18 Dec 2026 21:00:49 GMT",
    "ts": 1797627649.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966676",
@@ -218,8 +207,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966676",
    "time": "Fri, 18 Dec 2026 21:00:00 GMT",
    "ts": 1797627600.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-eyal-zamir-idf-draft-criticism",
@@ -228,8 +216,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/eyal-zamir-idf-draft-criticism",
    "time": "Fri, 18 Dec 2026 20:59:24 GMT",
    "ts": 1797627564.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-rkdthkqbxe",
@@ -238,8 +225,7 @@
    "url": "https://www.ynet.co.il/news/article/rkdthkqbxe",
    "time": "Fri, 18 Dec 2026 22:58:11 +0200",
    "ts": 1797627491.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14992909",
@@ -248,8 +234,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14992909",
    "time": "Fri, 18 Dec 2026 22:55:52 +0200",
    "ts": 1797627352.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14993797",
@@ -258,8 +243,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14993797",
    "time": "Fri, 18 Dec 2026 22:54:30 +0200",
    "ts": 1797627270.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-one542124",
@@ -269,8 +253,7 @@
    "time": "Fri, 18 Dec 2026 22:52:14 +0200",
    "ts": 1797627134.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-yokra14993909",
@@ -279,8 +262,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14993909",
    "time": "Fri, 18 Dec 2026 22:50:11 +0200",
    "ts": 1797627011.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14993673",
@@ -289,8 +271,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14993673",
    "time": "Fri, 18 Dec 2026 22:48:02 +0200",
    "ts": 1797626882.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14994425",
@@ -299,8 +280,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14994425",
    "time": "Fri, 18 Dec 2026 22:45:36 +0200",
    "ts": 1797626736.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400122",
@@ -309,8 +289,7 @@
    "url": "https://www.maariv.co.il/news/health/article-1400122",
    "time": "Fri, 18 Dec 2026 20:44:37 GMT",
    "ts": 1797626677.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-kaplan-protest-security-concerns",
@@ -319,8 +298,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/kaplan-protest-security-concerns",
    "time": "Fri, 18 Dec 2026 20:42:29 GMT",
    "ts": 1797626549.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-eisenkot-trump-meeting",
@@ -329,8 +307,7 @@
    "url": "https://www.i24news.tv/he/news/news/diplomacy/eisenkot-trump-meeting",
    "time": "Fri, 18 Dec 2026 20:41:55 GMT",
    "ts": 1797626515.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1400120",
@@ -339,8 +316,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1400120",
    "time": "Fri, 18 Dec 2026 20:20:47 GMT",
    "ts": 1797625247.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1s87zxwmg",
@@ -349,8 +325,7 @@
    "url": "https://www.ynet.co.il/news/article/b1s87zxwmg",
    "time": "Fri, 18 Dec 2026 22:13:41 +0200",
    "ts": 1797624821.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966675",
@@ -359,8 +334,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966675",
    "time": "Fri, 18 Dec 2026 20:12:22 GMT",
    "ts": 1797624742.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400119",
@@ -369,8 +343,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400119",
    "time": "Fri, 18 Dec 2026 20:11:26 GMT",
    "ts": 1797624686.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1400116",
@@ -379,8 +352,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1400116",
    "time": "Fri, 18 Dec 2026 19:52:32 GMT",
    "ts": 1797623552.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966674",
@@ -389,8 +361,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966674",
    "time": "Fri, 18 Dec 2026 19:34:00 GMT",
    "ts": 1797622440.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400113",
@@ -399,8 +370,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1400113",
    "time": "Fri, 18 Dec 2026 19:13:34 GMT",
    "ts": 1797621214.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1mye11qbqx",
@@ -409,8 +379,7 @@
    "url": "https://www.ynet.co.il/news/article/b1mye11qbqx",
    "time": "Fri, 18 Dec 2026 21:12:19 +0200",
    "ts": 1797621139.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-skaaulqwqx",
@@ -419,8 +388,7 @@
    "url": "https://www.ynet.co.il/news/article/skaaulqwqx",
    "time": "Fri, 18 Dec 2026 21:04:18 +0200",
    "ts": 1797620658.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966673",
@@ -429,8 +397,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966673",
    "time": "Fri, 18 Dec 2026 19:00:27 GMT",
    "ts": 1797620427.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400110",
@@ -439,8 +406,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1400110",
    "time": "Fri, 18 Dec 2026 18:59:07 GMT",
    "ts": 1797620347.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-eisenkot-military-secretary-trump-visit",
@@ -449,8 +415,7 @@
    "url": "https://www.i24news.tv/he/news/news/diplomacy/eisenkot-military-secretary-trump-visit",
    "time": "Fri, 18 Dec 2026 18:45:07 GMT",
    "ts": 1797619507.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383966671",
@@ -459,8 +424,7 @@
    "url": "https://www.walla.co.il/news/israel/383966671",
    "time": "Fri, 18 Dec 2026 18:38:44 GMT",
    "ts": 1797619124.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383966670",
@@ -469,8 +433,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966670",
    "time": "Fri, 18 Dec 2026 18:34:51 GMT",
    "ts": 1797618891.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400107",
@@ -479,8 +442,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1400107",
    "time": "Fri, 18 Dec 2026 18:33:17 GMT",
    "ts": 1797618797.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sjs8k11g11xe",
@@ -489,8 +451,7 @@
    "url": "https://www.ynet.co.il/news/article/sjs8k11g11xe",
    "time": "Fri, 18 Dec 2026 20:32:12 +0200",
    "ts": 1797618732.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966668",
@@ -499,8 +460,7 @@
    "url": "https://www.walla.co.il/news/israel/383966668",
    "time": "Fri, 18 Dec 2026 18:28:02 GMT",
    "ts": 1797618482.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-skghugxzxl",
@@ -509,8 +469,7 @@
    "url": "https://www.ynet.co.il/news/article/skghugxzxl",
    "time": "Fri, 18 Dec 2026 20:11:43 +0200",
    "ts": 1797617503.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hkvx11gxbml",
@@ -519,8 +478,7 @@
    "url": "https://www.ynet.co.il/news/article/hkvx11gxbml",
    "time": "Fri, 18 Dec 2026 20:06:00 +0200",
    "ts": 1797617160.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hksdblqzqg",
@@ -529,8 +487,7 @@
    "url": "https://www.ynet.co.il/news/article/hksdblqzqg",
    "time": "Fri, 18 Dec 2026 20:01:51 +0200",
    "ts": 1797616911.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966669",
@@ -539,8 +496,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966669",
    "time": "Fri, 18 Dec 2026 18:00:00 GMT",
    "ts": 1797616800.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-r1c6qlmw7e",
@@ -549,8 +505,7 @@
    "url": "https://www.ynet.co.il/news/article/r1c6qlmw7e",
    "time": "Fri, 18 Dec 2026 19:57:47 +0200",
    "ts": 1797616667.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bypregqb7x",
@@ -560,8 +515,7 @@
    "time": "Fri, 18 Dec 2026 19:57:05 +0200",
    "ts": 1797616625.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-skynle7117x",
@@ -570,8 +524,7 @@
    "url": "https://www.ynet.co.il/news/article/skynle7117x",
    "time": "Fri, 18 Dec 2026 19:55:33 +0200",
    "ts": 1797616533.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400105",
@@ -580,8 +533,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400105",
    "time": "Fri, 18 Dec 2026 17:51:25 GMT",
    "ts": 1797616285.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1400104",
@@ -590,8 +542,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400104",
    "time": "Fri, 18 Dec 2026 17:46:59 GMT",
    "ts": 1797616019.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1400103",
@@ -600,8 +551,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400103",
    "time": "Fri, 18 Dec 2026 17:44:26 GMT",
    "ts": 1797615866.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-unifil-mandate-end-lebanon",
@@ -13715,15 +13665,6 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399276",
    "time": "Wed, 16 Dec 2026 09:58:03 GMT",
    "ts": 1797415083.0,
-   "src": "maariv"
-  },
-  {
-   "id": "maariv-article-1399274",
-   "title": "בלי גלי פיטורים: המהלך השקט שמשנה את שוק העבודה",
-   "text": "הבינה המלאכותית גורמת להיעלמותן של עשרות אלפי משרות, אך לא בדרך שרוב העובדים חששו ממנה. לפי דיווח שפורסם בוול סטריט ג'ורנל, במקום גלי פיטורים מתוקשרים, מעסיקים גדולים בארצות הברית ובעולם נוקטים במדיניות של \"הקפאת גיוסים שקטה\", הכוללת ביטול משרות פתוחות, אי־איוש תקנים שהתפנו ודרישה מהעובדים הקיימים להגדיל את התפוקה באמצעות כלי בינה מלאכותית.  הבינה המלאכותית מובילה לצמצום גיוסים הצמצום בגיוסים מסייע להסביר מדוע מספר האמריקאים המובטלים במשך יותר מחצי שנה כמעט הוכפל בשלוש השנים האחרונות, והגיע לכמעט שני מיליון, כך לפי הנתונים הפדרליים העדכניים. מנכ\"ל חברת התוכנה ServiceNow, ביל מקדרמוט, סיפר בחודש שעבר כי החברה שיפרה את הפריון בזכות בינה מלאכותית ושמרה על מצבת כוח אדם יציבה של כ־29 אלף עובדים, מבלי לפטר עובדים בשל הטכנולוגיה. \"הייתי צריך להגדיל את מצבת כוח האדם ב־9,500 עובדים השנה אילו הייתי ממשיך בעסקים כרגיל\", אמר מקדרמוט. נתונים חדשים ממחישים את ממדי התופעה. במחקר של חברת אנתרופיק, שהתבסס על ראיונות עם 58 לקוחות עסקיים שלה, דיווחו שני שלישים כי הבינה המלאכותית הובילה אותם לצמצם גיוסים, להקטין צוותים באמצעות תחלופה טבעית או להגדיל תפוקה עם הצוות הקיים. רק שניים מהנשאלים ציינו כי הטכנולוגיה החליפה משרה מלאה והובילה לפיטורים.  ירידה של 159 אלף משרות מאז השקת ChatGPT חברות אחרות משלבות בין פיטורים לביטול משרות עתידיות. כשענקית הטכנולוגיה מטא החלה לפטר 8,000 עובדים באביב האחרון, היא ביטלה במקביל תוכניות לגיוס עובדים ל־6,000 משרות פתוחות. גם מנכ\"ל סנאפ, אוון שפיגל, הודיע באפריל על סגירת יותר מ־300 משרות פתוחות לצד קיצוץ של כ־1,000 משרות. במקביל, בחברת ניהול הפסולת Waste Management דיווחו כי אוטומציה במפעלי מחזור חסכה את הצורך לגייס עובדים ליותר מ־1,200 משרות קשות לאיוש. בסקר של הפורום הכלכלי העולמי בקרב יותר מ־1,500 מעסיקים גלובליים, ציינו 22% כי הם מתכננים להאט או להקפיא גיוסים בחמש השנים הקרובות, ו־18% מסרו כי יצמצמו כוח אדם באמצעות תחלופה טבעית. שיעור מעט נמוך יותר, 17%, צפה פיטורים, בעוד רבע מהמעסיקים צפו גידול במצבת העובדים. הנפגעים העיקריים מהמגמה הם בוגרי מכללות ומחפשי עבודה בתחילת דרכם. מחקר של המרכז למחקרים כלכליים מצא ירידה של 159 אלף משרות המיועדות לעובדים בתחילת דרכם בשנתיים וחצי שלאחר השקת ChatGPT בסוף 2022, בעיקר בענפים החשופים לבינה מלאכותית. לדברי קריסטל קאנו, מגייסת טכנולוגית ומאמנת קריירה שצוטטה בוול סטריט ג'ורנל, חברות רבות מציעות כיום בעיקר חוזים זמניים במקום משרות מלאות. \"אנשים ממש מתייאשים\", אמרה.",
-   "url": "https://www.maariv.co.il/news/world/article-1399274",
-   "time": "Wed, 16 Dec 2026 09:57:12 GMT",
-   "ts": 1797415032.0,
    "src": "maariv"
   }
  ]
