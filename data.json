@@ -1,14 +1,22 @@
 {
  "items": [
   {
+   "id": "walla-383966619",
+   "title": "שוחררו שבעת העצורים מההפגנות בצומת ברניצקי הלילה",
+   "text": "המשטרה שיחררה בתנאים במהלך הלילה את כל 7 העצורים (בהם אחד קטין) מהפרות הסדר בהפגנות הימין אמש בצומת כרכור וצומת ברניצקי",
+   "url": "https://www.walla.co.il/news/breaking-news/383966619",
+   "time": "Fri, 18 Dec 2026 08:46:30 GMT",
+   "ts": 1797583590.0,
+   "src": "walla"
+  },
+  {
    "id": "ynet-b1f9zdmbql",
    "title": "חברי הקואליציה מגנים את דחיפת ח\"כ סון הר-מלך: \"לשמור על חסינות ח\"כים\"",
    "text": "ח\"כ משה רדמן מהדמוקרטים אמר כי \"לאף שוטר אין זכות לדחוף ח\"כ באופן שבו דחפו את לימור סון הר מלך\". חבר מפלגתו גלעד קריב אמר כי \"חסינות חברי הכנסת - בדגש על חברי האופוזיציה - היא עקרון יסודי שאסור לאפשר כל פגיעה בו ויש להגן עליו מכל משמר\" וכי כל מקרה של פגיעה בחסינות צריך להיות מתוחקר ומטופל ברמה הגבוהה ביותר. ח\"כ יוליה מלינובסקי מישראל ביתנו אמרה: \"הזדעזתי לראות את האלימות המשטרתית שהופעלה נגד חברתי, ח\"כ לימור סון הר מלך, ואני מאחלת לה חוזק והחלמה מהירה\".",
    "url": "https://www.ynet.co.il/news/article/b1f9zdmbql",
    "time": "Fri, 18 Dec 2026 10:44:21 +0200",
    "ts": 1797583461.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-tourism-north-macedonia",
@@ -17,8 +25,7 @@
    "url": "https://www.i24news.tv/he/news/weekend-magazine/tourism-north-macedonia",
    "time": "Fri, 18 Dec 2026 08:41:00 GMT",
    "ts": 1797583260.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1399910",
@@ -47,8 +54,7 @@
    "url": "https://www.srugim.co.il/101019248-עיתונאי-חדשות-13-נגד-רונן-מנליס-הביא-את",
    "time": "Fri, 18 Dec 2026 08:36:07 GMT",
    "ts": 1797582967.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-live-news-2026-12-18",
@@ -57,8 +63,7 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-18",
    "time": "Fri, 18 Dec 2026 08:35:08 GMT",
    "ts": 1797582908.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-rkhhadm11xl",
@@ -67,8 +72,7 @@
    "url": "https://www.ynet.co.il/news/article/rkhhadm11xl",
    "time": "Fri, 18 Dec 2026 10:32:28 +0200",
    "ts": 1797582748.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1399995",
@@ -87,8 +91,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/golan-accuses-netanyahu-protest-violence",
    "time": "Fri, 18 Dec 2026 08:30:30 GMT",
    "ts": 1797582630.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101019247-שבוע-אחרי-הקמתה-מכה-קשה-לממשלת-איזנקוט",
@@ -97,8 +100,7 @@
    "url": "https://www.srugim.co.il/101019247-שבוע-אחרי-הקמתה-מכה-קשה-לממשלת-איזנקוט",
    "time": "Fri, 18 Dec 2026 08:29:58 GMT",
    "ts": 1797582598.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rjrojwgz7e",
@@ -107,8 +109,7 @@
    "url": "https://www.ynet.co.il/news/article/rjrojwgz7e",
    "time": "Fri, 18 Dec 2026 10:27:18 +0200",
    "ts": 1797582438.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-shin-bet-probes-explosive-thrown-arab-family",
@@ -117,8 +118,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/shin-bet-probes-explosive-thrown-arab-family",
    "time": "Fri, 18 Dec 2026 08:27:18 GMT",
    "ts": 1797582438.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-skwctdfz7l",
@@ -127,8 +127,7 @@
    "url": "https://www.ynet.co.il/news/article/skwctdfz7l",
    "time": "Fri, 18 Dec 2026 10:27:16 +0200",
    "ts": 1797582436.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1399994",
@@ -147,18 +146,16 @@
    "url": "https://www.ynet.co.il/news/article/bjymuwmwme",
    "time": "Fri, 18 Dec 2026 10:21:39 +0200",
    "ts": 1797582099.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966618",
    "title": "ידה של ח\"כ סון הר מלך נשברה בהפגנה: בן גביר זעם, גולן גיבה את השוטרים",
-   "text": "חברת הכנסת לימור סון הר מלך מעוצמה יהודית שברה את ידה השמאלית לאחר שנהדפה אמש (חמישי) בידי לוחם מג\"ב במהלך הפגנה נגד הממשלה סמוך לגשר המיתרים בירושלים. בבדיקה בבית החולים אובחן שבר בשורש כף ידה - אותה יד שנפגעה בפיגוע הטרור שבו נרצח בעלה, שולי הר מלך ז\"ל. ידה גובסה למשך ארבעה עד שישה שבועות, ולאחר מכן היא צפויה לעבור הליך שיקום ממושך.",
+   "text": "לימור סון הר מלך, חברת הכנסת מעוצמה יהודית, שברה את ידה השמאלית לאחר שנהדפה אמש (חמישי) בידי לוחם מג\"ב במהלך הפגנה נגד הממשלה, סמוך לגשר המיתרים בירושלים. בבדיקה בבית החולים אובחן שבר בשורש כף ידה - אותה יד שנפגעה בפיגוע הטרור שבו נרצח בעלה, שולי הר מלך ז\"ל. ידה גובסה למשך ארבעה עד שישה שבועות, ולאחר מכן היא צפויה לעבור הליך שיקום ממושך.",
    "url": "https://www.walla.co.il/news/israel/383966618",
    "time": "Fri, 18 Dec 2026 08:18:38 GMT",
    "ts": 1797581918.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1399992",
@@ -177,8 +174,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966617",
    "time": "Fri, 18 Dec 2026 08:14:27 GMT",
    "ts": 1797581667.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-skzupwfb7l",
@@ -187,8 +183,7 @@
    "url": "https://www.ynet.co.il/news/article/skzupwfb7l",
    "time": "Fri, 18 Dec 2026 10:11:04 +0200",
    "ts": 1797581464.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019246-אילה-חסון-זועקת-מי-אתם-בכלל-תתביישו-לכם",
@@ -197,8 +192,7 @@
    "url": "https://www.srugim.co.il/101019246-אילה-חסון-זועקת-מי-אתם-בכלל-תתביישו-לכם",
    "time": "Fri, 18 Dec 2026 08:10:48 GMT",
    "ts": 1797581448.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bkdjcpmwxl",
@@ -207,8 +201,7 @@
    "url": "https://www.ynet.co.il/news/article/bkdjcpmwxl",
    "time": "Fri, 18 Dec 2026 10:10:28 +0200",
    "ts": 1797581428.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1399990",
@@ -247,8 +240,7 @@
    "url": "https://www.i24news.tv/he/news/opinion-and-analysis/right-wing-becomes-minority-without-netanyahu",
    "time": "Fri, 18 Dec 2026 08:02:40 GMT",
    "ts": 1797580960.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-bkhcvmgbqg",
@@ -258,8 +250,7 @@
    "time": "Fri, 18 Dec 2026 10:01:40 +0200",
    "ts": 1797580900.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-b1vwqdzwqg",
@@ -269,8 +260,7 @@
    "time": "Fri, 18 Dec 2026 10:01:01 +0200",
    "ts": 1797580861.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383966615",
@@ -279,8 +269,7 @@
    "url": "https://www.walla.co.il/news/israel/383966615",
    "time": "Fri, 18 Dec 2026 07:57:24 GMT",
    "ts": 1797580644.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1399986",
@@ -309,8 +298,7 @@
    "url": "https://www.ynet.co.il/news/article/rjnnhdfw7x",
    "time": "Fri, 18 Dec 2026 09:49:37 +0200",
    "ts": 1797580177.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019245-יאיר-גולן-גינה-את-האלימות-אך-שכח-דבר-אחד",
@@ -319,8 +307,7 @@
    "url": "https://www.srugim.co.il/101019245-יאיר-גולן-גינה-את-האלימות-אך-שכח-דבר-אחד",
    "time": "Fri, 18 Dec 2026 07:49:21 GMT",
    "ts": 1797580161.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383966614",
@@ -329,8 +316,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966614",
    "time": "Fri, 18 Dec 2026 07:48:27 GMT",
    "ts": 1797580107.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383966613",
@@ -339,8 +325,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966613",
    "time": "Fri, 18 Dec 2026 07:47:00 GMT",
    "ts": 1797580020.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-by2zvvzzme",
@@ -349,8 +334,7 @@
    "url": "https://www.ynet.co.il/news/article/by2zvvzzme",
    "time": "Fri, 18 Dec 2026 09:46:22 +0200",
    "ts": 1797579982.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rjc5lwgb7x",
@@ -359,8 +343,7 @@
    "url": "https://www.ynet.co.il/news/article/rjc5lwgb7x",
    "time": "Fri, 18 Dec 2026 09:45:40 +0200",
    "ts": 1797579940.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1399983",
@@ -379,8 +362,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966612",
    "time": "Fri, 18 Dec 2026 07:45:17 GMT",
    "ts": 1797579917.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383966611",
@@ -389,8 +371,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966611",
    "time": "Fri, 18 Dec 2026 07:43:54 GMT",
    "ts": 1797579834.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-skugw8zwxe",
@@ -399,8 +380,7 @@
    "url": "https://www.ynet.co.il/news/article/skugw8zwxe",
    "time": "Fri, 18 Dec 2026 09:42:31 +0200",
    "ts": 1797579751.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1399981",
@@ -429,8 +409,7 @@
    "url": "https://www.ynet.co.il/news/article/by3n2hmzqe",
    "time": "Fri, 18 Dec 2026 09:38:46 +0200",
    "ts": 1797579526.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019244-נתניהו-קיבל-אור-ירוק-מהשבכ-זה-הצעד-הבא",
@@ -439,8 +418,7 @@
    "url": "https://www.srugim.co.il/101019244-נתניהו-קיבל-אור-ירוק-מהשבכ-זה-הצעד-הבא",
    "time": "Fri, 18 Dec 2026 07:36:59 GMT",
    "ts": 1797579419.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-sj179lz117g",
@@ -449,8 +427,7 @@
    "url": "https://www.ynet.co.il/news/article/sj179lz117g",
    "time": "Fri, 18 Dec 2026 09:36:45 +0200",
    "ts": 1797579405.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-christine-granville-spy-first-bond-gir",
@@ -459,8 +436,7 @@
    "url": "https://www.i24news.tv/he/news/weekend-magazine/christine-granville-spy-first-bond-gir",
    "time": "Fri, 18 Dec 2026 07:36:00 GMT",
    "ts": 1797579360.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hjy1h8fwxg",
@@ -469,8 +445,7 @@
    "url": "https://www.ynet.co.il/news/article/hjy1h8fwxg",
    "time": "Fri, 18 Dec 2026 09:33:53 +0200",
    "ts": 1797579233.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1399915",
@@ -489,8 +464,7 @@
    "url": "https://www.ynet.co.il/news/article/sjrs1pmzqx",
    "time": "Fri, 18 Dec 2026 09:31:37 +0200",
    "ts": 1797579097.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-b1bnclzbqx",
@@ -499,8 +473,7 @@
    "url": "https://www.ynet.co.il/news/article/b1bnclzbqx",
    "time": "Fri, 18 Dec 2026 09:28:18 +0200",
    "ts": 1797578898.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1399977",
@@ -530,8 +503,7 @@
    "time": "Fri, 18 Dec 2026 09:21:39 +0200",
    "ts": 1797578499.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101019243-גיבוי-מפתיע-החכ-מהדמוקרטים-יוצא-להגנת-חכ",
@@ -540,8 +512,7 @@
    "url": "https://www.srugim.co.il/101019243-גיבוי-מפתיע-החכ-מהדמוקרטים-יוצא-להגנת-חכ",
    "time": "Fri, 18 Dec 2026 07:20:27 GMT",
    "ts": 1797578427.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-artc-2a165cc9",
@@ -550,8 +521,7 @@
    "url": "https://www.i24news.tv/he/news/weekend-magazine/artc-2a165cc9",
    "time": "Fri, 18 Dec 2026 07:17:00 GMT",
    "ts": 1797578220.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-sku1lifzxe",
@@ -560,8 +530,7 @@
    "url": "https://www.ynet.co.il/news/article/sku1lifzxe",
    "time": "Fri, 18 Dec 2026 09:11:58 +0200",
    "ts": 1797577918.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966609",
@@ -570,8 +539,7 @@
    "url": "https://www.walla.co.il/news/israel/383966609",
    "time": "Fri, 18 Dec 2026 07:08:41 GMT",
    "ts": 1797577721.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019242-נחצה-קו-אדום-שוטר-שבר-את-ידה-של-חברת",
@@ -580,8 +548,7 @@
    "url": "https://www.srugim.co.il/101019242-נחצה-קו-אדום-שוטר-שבר-את-ידה-של-חברת",
    "time": "Fri, 18 Dec 2026 07:04:38 GMT",
    "ts": 1797577478.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383966608",
@@ -590,8 +557,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966608",
    "time": "Fri, 18 Dec 2026 07:04:01 GMT",
    "ts": 1797577441.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-yokra14994442",
@@ -600,8 +566,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14994442",
    "time": "Fri, 18 Dec 2026 09:03:17 +0200",
    "ts": 1797577397.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-b11qo4ww7l",
@@ -13725,15 +13690,6 @@
    "url": "https://www.ynet.co.il/news/article/syjs9fk117g",
    "time": "Wed, 16 Dec 2026 01:09:02 +0200",
    "ts": 1797376142.0,
-   "src": "ynet"
-  },
-  {
-   "id": "ynet-hybjubkzxg",
-   "title": "טראמפ: \"איראן מרוסקת לגמרי ורוצה להגיע להסכם. אם נצטרך, נתקוף את הר המכוש\"",
-   "text": "נשיא ארה\"ב דונלד טראמפ התייחס לאיראן ולאפשרות של הגעה להסכם עימה במסיבת עיתונאים בתום פסגת ה-G20 בפלורידה, ואמר: \"לעולם לא יהיה להם נשק גרעיני. הם עכשיו על התחת, מרוסקים לגמרי. הם כל כך רוצים להגיע להסכם. אני לא יודע אם אעשה את זה, כי אני לא מאמין שהם מתכוונים לזה ברצינות\". טראמפ הוסיף: \"השמדנו את היכולת הגרעינית שלהם, ונעשה זאת שוב. אם נצטרך לתקוף, אתקוף את הר המכוש\". לדבריו, ארה\"ב עוקבת אחר הפעילות במתחם התת-קרקעי הסמוך למתקן הגרעין בנתנז, באמצעות מצלמות המוצבות מול פתחיו. \"אם אי פעם יתחילו לפעול בהר המכוש, נשמיד גם אותו\", איים.",
-   "url": "https://www.ynet.co.il/news/article/hybjubkzxg",
-   "time": "Wed, 16 Dec 2026 01:02:03 +0200",
-   "ts": 1797375723.0,
    "src": "ynet"
   }
  ]
