@@ -1,14 +1,31 @@
 {
  "items": [
   {
+   "id": "maariv-article-1400056",
+   "title": "צוות כאן חדשות הותקף בשידור חי - רק חשוד אחד נותר במעצר",
+   "text": "בית משפט השלום בירושלים האריך היום (שישי) עד ליום ראשון, 20 בדצמבר, את מעצרו של חשוד בתקיפת עיתונאי במהלך הפרות הסדר שהתחוללו אמש בסמוך לגשר המיתרים בכניסה לבירה. עשרה חשודים נוספים, בהם שבעה קטינים, שוחררו בתנאים מגבילים. בסך הכול הובאו היום 11 חשודים בפני בית המשפט, בחשד למעורבות באירועי אלימות שונים במהלך המחאה, בהם תקיפות, השלכת אבנים וחפצים והצתה. במהלך המחאה הותקף צוות כאן חדשות, שכלל את הכתב חן ביאר והצלם אילן הירשפלד. על פי הודעת תאגיד השידור הציבורי, השניים ספגו דחיפות ובעיטות במהלך השידור החי ולאחריו, ומפגינים ניסו לפגוע בציוד הצילום שלהם. השניים חולצו בסיוע כוחות המשטרה שפעלו במקום. המשטרה לא ציינה בהודעתה את מי מאנשי הצוות חשוד העצור שתקף. במשטרה מדגישים כי החקירה בעניינם של כלל החשודים נמשכת במטרה להגיע לחקר האמת ולמצות את הדין עם המעורבים",
+   "url": "https://www.maariv.co.il/breaking-news/article-1400056",
+   "time": "Fri, 18 Dec 2026 12:57:38 GMT",
+   "ts": 1797598658.0,
+   "src": "maariv"
+  },
+  {
+   "id": "walla-383966632",
+   "title": "לא אידיאולוגיה או נאמנות: מה באמת הכריע את יעקב אשר?",
+   "text": "ביום שני השבוע, מאחורי מליאת הכנסת, בפרסה המפורסמת, התרחש אירוע קטן שמספר סיפור פוליטי גדול. בפעם הראשונה זה זמן רב ישב שם בנימין נתניהו. לא ראש הממשלה נתניהו, אלא ראש הממשלה לשעבר, חבר הכנסת בנימין נתניהו. כשהיה ראש ממשלה נהג נתניהו לצאת מהמליאה ולמהר בחזרה ללשכתו. הפעם הוא נשאר לשבת עם כולם.",
+   "url": "https://www.walla.co.il/news/israel/383966632",
+   "time": "Fri, 18 Dec 2026 12:57:13 GMT",
+   "ts": 1797598633.0,
+   "src": "walla"
+  },
+  {
    "id": "walla-383966645",
    "title": "רה\"מ איזנקוט שוחח עם ראש ממשלת הודו",
    "text": "ראש הממשלה, גדי איזנקוט, שוחח היום (שישי) עם ראש ממשלת הודו נרנדרה מודי, שבירך אותו על כניסתו לתפקיד. איזנקוט הדגיש כי מניעת התגרענותה של איראן עומדת בראש סדר העדיפויות של ישראל, והביע את רצונו להרחיב את הסכמי אברהם. כמו כן, הבהיר כי יפעל להעמקת השותפות האסטרטגית עם הודו ולקידום הסכם הסחר החופשי בין המדינות. השניים סיכמו לשמור על קשר שוטף.",
    "url": "https://www.walla.co.il/news/breaking-news/383966645",
    "time": "Fri, 18 Dec 2026 12:54:13 GMT",
    "ts": 1797598453.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400053",
@@ -17,8 +34,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1400053",
    "time": "Fri, 18 Dec 2026 12:52:02 GMT",
    "ts": 1797598322.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-r16gisfbmx",
@@ -27,8 +43,7 @@
    "url": "https://www.ynet.co.il/news/article/r16gisfbmx",
    "time": "Fri, 18 Dec 2026 14:48:04 +0200",
    "ts": 1797598084.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966644",
@@ -37,8 +52,7 @@
    "url": "https://www.walla.co.il/news/israel/383966644",
    "time": "Fri, 18 Dec 2026 12:35:36 GMT",
    "ts": 1797597336.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjzjwif11qx",
@@ -48,8 +62,7 @@
    "time": "Fri, 18 Dec 2026 14:33:51 +0200",
    "ts": 1797597231.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1400050",
@@ -58,8 +71,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400050",
    "time": "Fri, 18 Dec 2026 12:32:54 GMT",
    "ts": 1797597174.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-3879916",
@@ -69,8 +81,7 @@
    "time": "Fri, 18 Dec 2026 12:30:00 GMT",
    "ts": 1797597000.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "i24-artc-90915dfc",
@@ -79,8 +90,7 @@
    "url": "https://www.i24news.tv/he/news/weekend-magazine/artc-90915dfc",
    "time": "Fri, 18 Dec 2026 12:25:53 GMT",
    "ts": 1797596753.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1400048",
@@ -89,8 +99,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1400048",
    "time": "Fri, 18 Dec 2026 12:25:52 GMT",
    "ts": 1797596752.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hyg3wtz11ql",
@@ -99,8 +108,7 @@
    "url": "https://www.ynet.co.il/news/article/hyg3wtz11ql",
    "time": "Fri, 18 Dec 2026 14:22:46 +0200",
    "ts": 1797596566.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h1hnn5fzql",
@@ -109,8 +117,7 @@
    "url": "https://www.ynet.co.il/news/article/h1hnn5fzql",
    "time": "Fri, 18 Dec 2026 14:22:37 +0200",
    "ts": 1797596557.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-right-wing-becomes-minority-without-netanyahu",
@@ -119,8 +126,7 @@
    "url": "https://www.i24news.tv/he/news/opinion-and-analysis/right-wing-becomes-minority-without-netanyahu",
    "time": "Fri, 18 Dec 2026 12:22:07 GMT",
    "ts": 1797596527.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-christine-granville-spy-first-bond-gir",
@@ -129,8 +135,7 @@
    "url": "https://www.i24news.tv/he/news/weekend-magazine/christine-granville-spy-first-bond-gir",
    "time": "Fri, 18 Dec 2026 12:19:16 GMT",
    "ts": 1797596356.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383966642",
@@ -139,8 +144,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966642",
    "time": "Fri, 18 Dec 2026 12:09:37 GMT",
    "ts": 1797595777.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hyuli9fbxg",
@@ -149,8 +153,7 @@
    "url": "https://www.ynet.co.il/news/article/hyuli9fbxg",
    "time": "Fri, 18 Dec 2026 14:07:41 +0200",
    "ts": 1797595661.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019261-לא-איזנקוט-העיתונאית-טוענת-זה-ראש-הממשלה",
@@ -159,8 +162,7 @@
    "url": "https://www.srugim.co.il/101019261-לא-איזנקוט-העיתונאית-טוענת-זה-ראש-הממשלה",
    "time": "Fri, 18 Dec 2026 12:05:58 GMT",
    "ts": 1797595558.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-542082",
@@ -170,8 +172,7 @@
    "time": "Fri, 18 Dec 2026 14:01:02 +0200",
    "ts": 1797595262.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1400046",
@@ -180,8 +181,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400046",
    "time": "Fri, 18 Dec 2026 11:55:46 GMT",
    "ts": 1797594946.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-skhgr9m11ml",
@@ -190,8 +190,7 @@
    "url": "https://www.ynet.co.il/news/article/skhgr9m11ml",
    "time": "Fri, 18 Dec 2026 13:55:36 +0200",
    "ts": 1797594936.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400045",
@@ -200,8 +199,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400045",
    "time": "Fri, 18 Dec 2026 11:51:53 GMT",
    "ts": 1797594713.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-live-news-2026-12-18",
@@ -210,8 +208,7 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-18",
    "time": "Fri, 18 Dec 2026 11:50:02 GMT",
    "ts": 1797594602.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383966640",
@@ -220,8 +217,7 @@
    "url": "https://www.walla.co.il/news/israel/383966640",
    "time": "Fri, 18 Dec 2026 11:48:26 GMT",
    "ts": 1797594506.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019260-איזנקוט-מתחייב-שוב-תוך-18-חודשים-נפרק-את",
@@ -230,8 +226,7 @@
    "url": "https://www.srugim.co.il/101019260-איזנקוט-מתחייב-שוב-תוך-18-חודשים-נפרק-את",
    "time": "Fri, 18 Dec 2026 11:46:34 GMT",
    "ts": 1797594394.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-byqbn9gzqe",
@@ -240,8 +235,7 @@
    "url": "https://www.ynet.co.il/news/article/byqbn9gzqe",
    "time": "Fri, 18 Dec 2026 13:43:27 +0200",
    "ts": 1797594207.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sjnzicmzme",
@@ -250,8 +244,7 @@
    "url": "https://www.ynet.co.il/news/article/sjnzicmzme",
    "time": "Fri, 18 Dec 2026 13:42:19 +0200",
    "ts": 1797594139.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966639",
@@ -260,8 +253,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966639",
    "time": "Fri, 18 Dec 2026 11:36:59 GMT",
    "ts": 1797593819.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-ryby119gwme",
@@ -270,8 +262,7 @@
    "url": "https://www.ynet.co.il/news/article/ryby119gwme",
    "time": "Fri, 18 Dec 2026 13:36:56 +0200",
    "ts": 1797593816.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019257-הרב-אליהו-למפקדים-במשטרה-זו-פקודה-בלתי",
@@ -280,8 +271,7 @@
    "url": "https://www.srugim.co.il/101019257-הרב-אליהו-למפקדים-במשטרה-זו-פקודה-בלתי",
    "time": "Fri, 18 Dec 2026 11:36:49 GMT",
    "ts": 1797593809.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1400040",
@@ -290,8 +280,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1400040",
    "time": "Fri, 18 Dec 2026 11:36:00 GMT",
    "ts": 1797593760.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1400039",
@@ -300,8 +289,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400039",
    "time": "Fri, 18 Dec 2026 11:31:20 GMT",
    "ts": 1797593480.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019259-סער-מפרגן-לבנט-הוא-בהחלט-קנה-נקודות-זכות",
@@ -310,8 +298,7 @@
    "url": "https://www.srugim.co.il/101019259-סער-מפרגן-לבנט-הוא-בהחלט-קנה-נקודות-זכות",
    "time": "Fri, 18 Dec 2026 11:25:19 GMT",
    "ts": 1797593119.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1400038",
@@ -320,8 +307,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1400038",
    "time": "Fri, 18 Dec 2026 11:21:54 GMT",
    "ts": 1797592914.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-h16xu5fbxg",
@@ -330,8 +316,7 @@
    "url": "https://www.ynet.co.il/news/article/h16xu5fbxg",
    "time": "Fri, 18 Dec 2026 13:18:29 +0200",
    "ts": 1797592709.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966638",
@@ -340,8 +325,7 @@
    "url": "https://www.walla.co.il/news/israel/383966638",
    "time": "Fri, 18 Dec 2026 11:17:01 GMT",
    "ts": 1797592621.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383966637",
@@ -350,8 +334,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966637",
    "time": "Fri, 18 Dec 2026 11:16:32 GMT",
    "ts": 1797592592.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019258-ניסיון-הדחת-ניר-ברקת-מהליכוד-מקורביו",
@@ -360,8 +343,7 @@
    "url": "https://www.srugim.co.il/101019258-ניסיון-הדחת-ניר-ברקת-מהליכוד-מקורביו",
    "time": "Fri, 18 Dec 2026 11:06:46 GMT",
    "ts": 1797592006.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1400035",
@@ -370,8 +352,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1400035",
    "time": "Fri, 18 Dec 2026 11:06:03 GMT",
    "ts": 1797591963.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1400034",
@@ -380,8 +361,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1400034",
    "time": "Fri, 18 Dec 2026 11:03:05 GMT",
    "ts": 1797591785.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-home-tanning-trend-rainy-days",
@@ -390,8 +370,7 @@
    "url": "https://www.i24news.tv/he/news/lifestyle/home-tanning-trend-rainy-days",
    "time": "Fri, 18 Dec 2026 11:01:59 GMT",
    "ts": 1797591719.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-one542060",
@@ -401,8 +380,7 @@
    "time": "Fri, 18 Dec 2026 13:01:02 +0200",
    "ts": 1797591662.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-s162xob11qg",
@@ -412,8 +390,7 @@
    "time": "Fri, 18 Dec 2026 13:00:52 +0200",
    "ts": 1797591652.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-bkh00pmjw7x",
@@ -423,8 +400,7 @@
    "time": "Fri, 18 Dec 2026 13:00:00 +0200",
    "ts": 1797591600.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "i24-golan-accuses-netanyahu-protest-violence",
@@ -433,8 +409,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/golan-accuses-netanyahu-protest-violence",
    "time": "Fri, 18 Dec 2026 10:59:21 GMT",
    "ts": 1797591561.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-bjn1pymwxg",
@@ -443,8 +418,7 @@
    "url": "https://www.ynet.co.il/news/article/bjn1pymwxg",
    "time": "Fri, 18 Dec 2026 12:56:28 +0200",
    "ts": 1797591388.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400031",
@@ -453,8 +427,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400031",
    "time": "Fri, 18 Dec 2026 10:52:56 GMT",
    "ts": 1797591176.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-indictments-filed-serial-child-rape-case",
@@ -463,8 +436,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/indictments-filed-serial-child-rape-case",
    "time": "Fri, 18 Dec 2026 10:51:25 GMT",
    "ts": 1797591085.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101019256-אלירז-שדה-לימין-לסחוט-את-איזנקוט-כמו",
@@ -473,8 +445,7 @@
    "url": "https://www.srugim.co.il/101019256-אלירז-שדה-לימין-לסחוט-את-איזנקוט-כמו",
    "time": "Fri, 18 Dec 2026 10:51:16 GMT",
    "ts": 1797591076.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-skuck9fb7x",
@@ -483,8 +454,7 @@
    "url": "https://www.ynet.co.il/news/article/skuck9fb7x",
    "time": "Fri, 18 Dec 2026 12:51:07 +0200",
    "ts": 1797591067.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hyldy9fzmg",
@@ -493,8 +463,7 @@
    "url": "https://www.ynet.co.il/news/article/hyldy9fzmg",
    "time": "Fri, 18 Dec 2026 12:49:38 +0200",
    "ts": 1797590978.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400029",
@@ -503,8 +472,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1400029",
    "time": "Fri, 18 Dec 2026 10:46:50 GMT",
    "ts": 1797590810.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-r100q6kgb7l",
@@ -513,8 +481,7 @@
    "url": "https://www.ynet.co.il/news/article/r100q6kgb7l",
    "time": "Fri, 18 Dec 2026 12:45:51 +0200",
    "ts": 1797590751.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966635",
@@ -523,8 +490,7 @@
    "url": "https://www.walla.co.il/news/israel/383966635",
    "time": "Fri, 18 Dec 2026 10:44:49 GMT",
    "ts": 1797590689.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383966634",
@@ -533,8 +499,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966634",
    "time": "Fri, 18 Dec 2026 10:42:09 GMT",
    "ts": 1797590529.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400027",
@@ -543,8 +508,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1400027",
    "time": "Fri, 18 Dec 2026 10:40:06 GMT",
    "ts": 1797590406.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1y8cfmz7l",
@@ -553,8 +517,7 @@
    "url": "https://www.ynet.co.il/news/article/b1y8cfmz7l",
    "time": "Fri, 18 Dec 2026 12:37:05 +0200",
    "ts": 1797590225.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966633",
@@ -563,8 +526,7 @@
    "url": "https://www.walla.co.il/news/israel/383966633",
    "time": "Fri, 18 Dec 2026 10:35:04 GMT",
    "ts": 1797590104.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-h1umotmbme",
@@ -573,8 +535,7 @@
    "url": "https://www.ynet.co.il/news/article/h1umotmbme",
    "time": "Fri, 18 Dec 2026 12:31:04 +0200",
    "ts": 1797589864.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h1m115fgwql",
@@ -583,8 +544,7 @@
    "url": "https://www.ynet.co.il/news/article/h1m115fgwql",
    "time": "Fri, 18 Dec 2026 12:29:01 +0200",
    "ts": 1797589741.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400024",
@@ -593,8 +553,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1400024",
    "time": "Fri, 18 Dec 2026 10:26:38 GMT",
    "ts": 1797589598.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1400022",
@@ -603,8 +562,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1400022",
    "time": "Fri, 18 Dec 2026 10:19:03 GMT",
    "ts": 1797589143.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sjajwkgzmx",
@@ -13711,24 +13669,6 @@
    "time": "Wed, 16 Dec 2026 06:28:41 GMT",
    "ts": 1797402521.0,
    "src": "srugim"
-  },
-  {
-   "id": "walla-383966246",
-   "title": "כוחות הביטחון השמידו אנדרטה לזכר מחבל בכפר אלעיזריה",
-   "text": "שוטרי מחוז ש\"י ולוחמי מג\"ב השמידו אמש (שלישי) בכפר אלעיזריה אנדרטה לזכר מחבל שחוסל בשנת 2022 לאחר שהשליך בקבוק תבערה לעבר כוחות הביטחון. במהלך יציאת הכוחות מהכפר, עשרות מתפרעים יידו לעברם אבנים. הכוחות השתמשו באמצעים לפיזור הפרות סדר וביצעו ירי באוויר לאחר שחשו סכנה לחייהם. המשטרה פועלת לאיתור החשודים במעורבות בהפרות הסדר.",
-   "url": "https://www.walla.co.il/news/breaking-news/383966246",
-   "time": "Wed, 16 Dec 2026 06:27:59 GMT",
-   "ts": 1797402479.0,
-   "src": "walla"
-  },
-  {
-   "id": "walla-383966245",
-   "title": "\"גזענות - קו אדום\": רה\"מ איזנקוט גינה את האלימות בהפגנה בירושלים, נעצרו 4 מפגינים",
-   "text": "ראש הממשלה, גדי איזנקוט, גינה הבוקר (רביעי) את אירועי האלימות כלפי אזרחים ערבים במהלך הפגנת הימין נגד הממשלה אמש בירושלים. \"האירועים הקשים והגזעניים אמש בירושלים, הם חציית קו אדום שאין לו מקום בחברה הישראלית\", מסר ראש הממשלה.\n\n איזנקוט הוסיף, כי \"זוהי תוצאה ישירה של רעל ההסתה, השיסוי והפילוג העמוק שהשתרשו בשנים האחרונות - ואנחנו נחושים לעקור את הנגע הזה מן השורש\".",
-   "url": "https://www.walla.co.il/news/israel/383966245",
-   "time": "Wed, 16 Dec 2026 06:26:14 GMT",
-   "ts": 1797402374.0,
-   "src": "walla"
   }
  ]
 }
