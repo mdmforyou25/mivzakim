@@ -1,14 +1,22 @@
 {
  "items": [
   {
+   "id": "maariv-article-1399944",
+   "title": "הפגנה אלימה בבר אילן בירושלים: הצתת תחנות ופחי אשפה, ויידוי אבנים",
+   "text": "מדוברות המשטרה כי שוטרי מחוז ירושלים ולוחמי מג\"ב פועלים לפיזור הפרת סדר אלימה ברחוב בר-אילן בירושלים, בה מציתים תחנות ופחי אשפה, מיידים אבנים וחפצים לעבר המשטרה. עוד ציינו כי נגרם נזק לשלושה רכבים במקום. \"בעקבות הפרת סדר אלימה במקום, שבמהלכה פורעים משחיתים תשתיות, מציתים תחנות ופחי אשפה, מיידים אבנים וחפצים לעבר כוחות המשטרה ואף גרמו נזק לשלושה רכבים במקום, פועלים כעת שוטרי מחוז ירושלים ולוחמי מג\"ב לפיזור המתפרעים ולהשבת הסדר הציבורי. משטרת ישראל רואה בחומרה את מעשי האלימות וההתפרעות, ותפעל בנחישות נגד כל מי שיסכן חיי אדם, יתקוף שוטרים או יפגע ברכוש, תוך שימוש בכלל האמצעים העומדים לרשותה למיצוי הדין עם המעורבים\".",
+   "url": "https://www.maariv.co.il/breaking-news/article-1399944",
+   "time": "Fri, 18 Dec 2026 00:28:51 GMT",
+   "ts": 1797553731.0,
+   "src": "maariv"
+  },
+  {
    "id": "ynet-rkmmdxg11mg",
    "title": "התפרעויות אלימות בירושלים: חרדים הציתו תחנות רכבת קלה והפכו מכונית",
    "text": "עשרות מפגינים חרדים התפרעו ברחוב בר אילן בירושלים, גרמו נזק לתשתית הרכבת הקלה והציתו תחנות, שרפו פחים והפכו רכב על גגו. לפי המשטרה, הפורעים יידו אבנים וחפצים לעבר הכוחות ואף גרמו נזק לשלושה רכבים במקום. שוטרי מחוז ירושלים ולוחמי מג\"ב פועלים בזירה לפיזור המתפרעים ולהשבת הסדר הציבורי.",
    "url": "https://www.ynet.co.il/news/article/rkmmdxg11mg",
    "time": "Fri, 18 Dec 2026 02:04:03 +0200",
    "ts": 1797552243.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rj4e4xzzxl",
@@ -17,8 +25,7 @@
    "url": "https://www.ynet.co.il/news/article/rj4e4xzzxl",
    "time": "Fri, 18 Dec 2026 01:59:27 +0200",
    "ts": 1797551967.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966595",
@@ -27,8 +34,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966595",
    "time": "Thu, 17 Dec 2026 23:50:28 GMT",
    "ts": 1797551428.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383966594",
@@ -37,8 +43,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966594",
    "time": "Thu, 17 Dec 2026 23:35:04 GMT",
    "ts": 1797550504.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-s162xob11qg",
@@ -48,8 +53,7 @@
    "time": "Fri, 18 Dec 2026 01:30:00 +0200",
    "ts": 1797550200.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-sjjkbowz7e",
@@ -59,8 +63,7 @@
    "time": "Fri, 18 Dec 2026 01:30:00 +0200",
    "ts": 1797550200.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-hjrj11jgzqg",
@@ -69,8 +72,7 @@
    "url": "https://www.ynet.co.il/news/article/hjrj11jgzqg",
    "time": "Fri, 18 Dec 2026 01:16:09 +0200",
    "ts": 1797549369.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-s1cilhbz7l",
@@ -79,8 +81,7 @@
    "url": "https://www.ynet.co.il/news/article/s1cilhbz7l",
    "time": "Fri, 18 Dec 2026 01:04:19 +0200",
    "ts": 1797548659.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bktitazwqx",
@@ -89,8 +90,7 @@
    "url": "https://www.ynet.co.il/news/article/bktitazwqx",
    "time": "Fri, 18 Dec 2026 00:59:33 +0200",
    "ts": 1797548373.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966593",
@@ -99,8 +99,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966593",
    "time": "Thu, 17 Dec 2026 22:29:11 GMT",
    "ts": 1797546551.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-skdkeygbxx",
@@ -109,8 +108,7 @@
    "url": "https://www.ynet.co.il/news/article/skdkeygbxx",
    "time": "Fri, 18 Dec 2026 00:23:31 +0200",
    "ts": 1797546211.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1399931",
@@ -119,8 +117,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399931",
    "time": "Thu, 17 Dec 2026 22:09:43 GMT",
    "ts": 1797545383.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1399930",
@@ -129,8 +126,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399930",
    "time": "Thu, 17 Dec 2026 22:03:47 GMT",
    "ts": 1797545027.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sk0qdbxbxx",
@@ -139,8 +135,7 @@
    "url": "https://www.ynet.co.il/news/article/sk0qdbxbxx",
    "time": "Fri, 18 Dec 2026 00:01:00 +0200",
    "ts": 1797544860.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14991180",
@@ -149,8 +144,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14991180",
    "time": "Fri, 18 Dec 2026 00:00:00 +0200",
    "ts": 1797544800.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14989700",
@@ -159,8 +153,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14989700",
    "time": "Fri, 18 Dec 2026 00:00:00 +0200",
    "ts": 1797544800.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14989657",
@@ -169,8 +162,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14989657",
    "time": "Fri, 18 Dec 2026 00:00:00 +0200",
    "ts": 1797544800.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14989909",
@@ -179,8 +171,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14989909",
    "time": "Fri, 18 Dec 2026 00:00:00 +0200",
    "ts": 1797544800.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14992818",
@@ -189,8 +180,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14992818",
    "time": "Fri, 18 Dec 2026 00:00:00 +0200",
    "ts": 1797544800.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-88n39f01g",
@@ -199,8 +189,7 @@
    "url": "https://www.ynet.co.il/news/article/88n39f01g",
    "time": "Fri, 18 Dec 2026 00:00:00 +0200",
    "ts": 1797544800.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14993440",
@@ -209,8 +198,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14993440",
    "time": "Fri, 18 Dec 2026 00:00:00 +0200",
    "ts": 1797544800.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14993181",
@@ -219,8 +207,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14993181",
    "time": "Fri, 18 Dec 2026 00:00:00 +0200",
    "ts": 1797544800.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14993305",
@@ -229,8 +216,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14993305",
    "time": "Fri, 18 Dec 2026 00:00:00 +0200",
    "ts": 1797544800.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14991677",
@@ -239,8 +225,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14991677",
    "time": "Fri, 18 Dec 2026 00:00:00 +0200",
    "ts": 1797544800.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14993319",
@@ -250,8 +235,7 @@
    "time": "Fri, 18 Dec 2026 00:00:00 +0200",
    "ts": 1797544800.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-yokra14991723",
@@ -261,8 +245,7 @@
    "time": "Fri, 18 Dec 2026 00:00:00 +0200",
    "ts": 1797544800.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-h1e2kc11wmg",
@@ -271,8 +254,7 @@
    "url": "https://www.ynet.co.il/news/article/h1e2kc11wmg",
    "time": "Thu, 17 Dec 2026 23:58:38 +0200",
    "ts": 1797544718.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-one541952",
@@ -282,8 +264,7 @@
    "time": "Thu, 17 Dec 2026 23:56:34 +0200",
    "ts": 1797544594.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "i24-police-officer-pushes-mk-limor-son-har-melech",
@@ -292,8 +273,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/police-officer-pushes-mk-limor-son-har-melech",
    "time": "Thu, 17 Dec 2026 21:55:48 GMT",
    "ts": 1797544548.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-rkhhgr1111qe",
@@ -302,8 +282,7 @@
    "url": "https://www.ynet.co.il/news/article/rkhhgr1111qe",
    "time": "Thu, 17 Dec 2026 23:50:00 +0200",
    "ts": 1797544200.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019236-משטרת-יאיר-גולן-שוטר-דחף-והפיל-את-חכ-סון",
@@ -312,8 +291,7 @@
    "url": "https://www.srugim.co.il/101019236-משטרת-יאיר-גולן-שוטר-דחף-והפיל-את-חכ-סון",
    "time": "Thu, 17 Dec 2026 21:47:12 GMT",
    "ts": 1797544032.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-s1o9vczbqg",
@@ -322,8 +300,7 @@
    "url": "https://www.ynet.co.il/news/article/s1o9vczbqg",
    "time": "Thu, 17 Dec 2026 23:45:12 +0200",
    "ts": 1797543912.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1399926",
@@ -332,8 +309,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399926",
    "time": "Thu, 17 Dec 2026 21:43:15 GMT",
    "ts": 1797543795.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hjm3n611wqg",
@@ -342,8 +318,7 @@
    "url": "https://www.ynet.co.il/news/article/hjm3n611wqg",
    "time": "Thu, 17 Dec 2026 23:39:20 +0200",
    "ts": 1797543560.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966592",
@@ -352,8 +327,7 @@
    "url": "https://www.walla.co.il/sheva/israel/383966592",
    "time": "Thu, 17 Dec 2026 21:35:10 GMT",
    "ts": 1797543310.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1399922",
@@ -362,8 +336,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1399922",
    "time": "Thu, 17 Dec 2026 21:28:11 GMT",
    "ts": 1797542891.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-iranians-convicted-spying-regime-critics-chatgpt",
@@ -372,8 +345,7 @@
    "url": "https://www.i24news.tv/he/news/international/europe/iranians-convicted-spying-regime-critics-chatgpt",
    "time": "Thu, 17 Dec 2026 21:27:02 GMT",
    "ts": 1797542822.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-sjtuwrzb7x",
@@ -382,8 +354,7 @@
    "url": "https://www.ynet.co.il/news/article/sjtuwrzb7x",
    "time": "Thu, 17 Dec 2026 23:18:49 +0200",
    "ts": 1797542329.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1399923",
@@ -392,8 +363,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399923",
    "time": "Thu, 17 Dec 2026 21:18:46 GMT",
    "ts": 1797542326.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hyd4ttzb7x",
@@ -402,8 +372,7 @@
    "url": "https://www.ynet.co.il/news/article/hyd4ttzb7x",
    "time": "Thu, 17 Dec 2026 23:06:59 +0200",
    "ts": 1797541619.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-mysterious-israeli-beauty-alarms-us-intelligence",
@@ -412,8 +381,7 @@
    "url": "https://www.i24news.tv/he/news/international/usa-canada/mysterious-israeli-beauty-alarms-us-intelligence",
    "time": "Thu, 17 Dec 2026 21:04:08 GMT",
    "ts": 1797541448.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-rjs2q31111mx",
@@ -422,8 +390,7 @@
    "url": "https://www.ynet.co.il/news/article/rjs2q31111mx",
    "time": "Thu, 17 Dec 2026 23:03:30 +0200",
    "ts": 1797541410.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-byjk2awbmx",
@@ -432,8 +399,7 @@
    "url": "https://www.ynet.co.il/news/article/byjk2awbmx",
    "time": "Thu, 17 Dec 2026 22:58:50 +0200",
    "ts": 1797541130.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-byze36wb7g",
@@ -442,8 +408,7 @@
    "url": "https://www.ynet.co.il/news/article/byze36wb7g",
    "time": "Thu, 17 Dec 2026 22:57:11 +0200",
    "ts": 1797541031.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1yqca11wme",
@@ -453,8 +418,7 @@
    "time": "Thu, 17 Dec 2026 22:51:04 +0200",
    "ts": 1797540664.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383966589",
@@ -463,8 +427,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966589",
    "time": "Thu, 17 Dec 2026 20:38:24 GMT",
    "ts": 1797539904.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1399914",
@@ -473,8 +436,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399914",
    "time": "Thu, 17 Dec 2026 20:35:39 GMT",
    "ts": 1797539739.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hjwem211zmx",
@@ -483,8 +445,7 @@
    "url": "https://www.ynet.co.il/news/article/hjwem211zmx",
    "time": "Thu, 17 Dec 2026 22:32:33 +0200",
    "ts": 1797539553.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-live-news-2026-12-17",
@@ -493,8 +454,7 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-17",
    "time": "Thu, 17 Dec 2026 20:30:10 GMT",
    "ts": 1797539410.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-trump-vance-rubio-should-run-together",
@@ -503,8 +463,7 @@
    "url": "https://www.i24news.tv/he/news/international/usa-canada/trump-vance-rubio-should-run-together",
    "time": "Thu, 17 Dec 2026 20:23:07 GMT",
    "ts": 1797538987.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1399908",
@@ -513,8 +472,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399908",
    "time": "Thu, 17 Dec 2026 20:17:39 GMT",
    "ts": 1797538659.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1rvgt11bme",
@@ -523,8 +481,7 @@
    "url": "https://www.ynet.co.il/news/article/b1rvgt11bme",
    "time": "Thu, 17 Dec 2026 22:17:00 +0200",
    "ts": 1797538620.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-skkiztww7l",
@@ -533,8 +490,7 @@
    "url": "https://www.ynet.co.il/news/article/skkiztww7l",
    "time": "Thu, 17 Dec 2026 22:12:35 +0200",
    "ts": 1797538355.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019235-פיקוד-העורף-בעדכון-חשוב",
@@ -543,8 +499,7 @@
    "url": "https://www.srugim.co.il/101019235-פיקוד-העורף-בעדכון-חשוב",
    "time": "Thu, 17 Dec 2026 20:12:34 GMT",
    "ts": 1797538354.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bkfrcyzbmx",
@@ -553,8 +508,7 @@
    "url": "https://www.ynet.co.il/news/article/bkfrcyzbmx",
    "time": "Thu, 17 Dec 2026 22:11:11 +0200",
    "ts": 1797538271.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-one541951",
@@ -564,8 +518,7 @@
    "time": "Thu, 17 Dec 2026 22:09:55 +0200",
    "ts": 1797538195.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383966587",
@@ -574,8 +527,7 @@
    "url": "https://www.walla.co.il/news/israel/383966587",
    "time": "Thu, 17 Dec 2026 20:08:59 GMT",
    "ts": 1797538139.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1399906",
@@ -584,8 +536,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1399906",
    "time": "Thu, 17 Dec 2026 20:08:07 GMT",
    "ts": 1797538087.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1399904",
@@ -594,8 +545,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399904",
    "time": "Thu, 17 Dec 2026 20:05:38 GMT",
    "ts": 1797537938.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1399903",
@@ -604,8 +554,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1399903",
    "time": "Thu, 17 Dec 2026 20:05:10 GMT",
    "ts": 1797537910.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-syua1pzz7x",
@@ -13708,16 +13657,6 @@
    "ts": 1797350280.0,
    "src": "walla",
    "cat": "ספורט"
-  },
-  {
-   "id": "ynet-b16smk1z7x",
-   "title": "בת 10 לשופטת: \"שהוריי יחליטו איפה אגור. אני רק ילדה\"",
-   "text": "ילדה כבת 10 תישאר בישראל עם אביה, אף שלקח אותה מגרושתו בפורטוגל ללא הסכמתה: האם טענה לחטיפה, אבל בית המשפט לענייני משפחה בקריות דחה לאחרונה את תביעתה להשבת הבת לפי חוק אמנת האג. השופטת מאיה לוי קבעה כי למרות שהותה בחו\"ל במשך פחות משלוש שנים, מקום מגוריה הרגיל נותר בארץ. במפגש ביניהן אמרה לה הבת: \"אני רוצה שיחליטו בשבילי, אני רק ילדה\". בני הזוג התגרשו כשבתם הייתה פעוטה, ובמשך כארבע שנים גידלו אותה במשמורת משותפת, עם חלוקת זמן כמעט שוויונית: הבת לנה אצל אביה פעמיים באמצע השבוע ובכל סוף שבוע שני. שניהם היו מעורבים בחייה וקיימו עמה קשר שוטף. לאחר טבח 7 באוקטובר הם הסכימו על יציאה זמנית של הילדה לחו\"ל, עד להתייצבות המצב הביטחוני. אלא שהאם נשארה בפורטוגל עמה ועם בן זוגה, ובניגוד לסיכום לא החזירה אותה לישראל.    האב פנה לערכאות בפורטוגל, ובנובמבר 2024 נקבע שם שאי-החזרת הילדה הייתה חטיפה, אך הוחלט שלא להורות על השבתה בשל המצב הביטחוני והסיכון שנשקף לה. בספטמבר האחרון, בנסיבות לא ברורות, הביא אותה האב ארצה ללא ידיעת גרושתו. האם פנתה לבית המשפט בארץ וביקשה להחזירה לפורטוגל. לטענתה, בתה השתקעה והתבססה שם, והיא עצמה מעוניינת לשוב. ההחלטה של בית המשפט בפורטוגל, הוסיפה, הורתה על הישארותה. היא הסתמכה גם על הסכם מאפריל 2025 שהסדיר את מפגשי האב עם הילדה בפורטוגל, וטענה שחטיפה קודמת אינה מכשירה חטיפה נגדית. עוד טענה שהבת רוצה לשוב אליה. השופטת לוי בחנה כיצד נראו חיי הילדה בפועל. מדוחות בית הספר עלה שהיא נזקקה לתמיכה פרטנית והתקשתה עם השפה, אף שבמהלך שהותה רכשה שליטה בפורטוגזית, כולל קריאה וכתיבה. קשריה החברתיים היו מצומצמים, בעיקר עם שני ילדים ישראלים. היא תיארה בדידות ונהגה לבלות בהפסקות בספרייה, בשיחות עם הספרנית. בתסקיר תואר גם שבמהלך שהותה שם עברה ארבעה בתים. בבית האחרון היה לה חדר משלה, אך לדבריה נאלצה בהמשך לחלוק אותו עם האם ובן זוגה, לאחר שהשכירו את חדרם לתיירים כדי לממן טיולים.   מנגד, הדיווחים לאחר חזרתה לישראל הצביעו על השתלבות מהירה: היא יצרה חברויות, השתתפה בפעילויות והוזמנה לביתה של חברה כבר בימים הראשונים. לצד זאת נותרו פערים בקריאה ובכתיבה בעברית, שבית הספר פעל לצמצם. השופטת מצאה שזיקתה המשפחתית, הרגשית, השפתית והתרבותית לישראל לא נותקה. גם ההחלטה בפורטוגל לא שכנעה אחרת: בפסק הדין הוסבר כי ההימנעות מהחזרת הילדה מטעמי ביטחון לא הפכה את פורטוגל למקום מגוריה הרגיל. לכן, הבאתה ארצה לא הייתה \"הרחקה שלא כדין\" לפי האמנה. מעבר לנדרש נקבע כי גם אילו חלה האמנה, היה מקום להימנע מהחזרה מחשש לנזק נפשי חמור.   בין היתר הצביעה השופטת על סיכול הקשר עם האב: באחת הפעמים הגיע לליסבון למפגש מוסכם, אך האם נסעה עם הבת לארה\"ב לכחודש בלי לעדכן אותו. כמו כן התקבלו דיווחים על לחץ רגשי שהפעילה האם על הבת להביע רצון לחזור. לפיכך התביעה נדחתה, והשופטת חייבה את האם לשלם לאב הוצאות משפט בסך 15 אלף שקל. שאלות המשמורת וחלוקת האחריות ההורית יידונו בהליכים נפרדים. • לקריאת פסק הדין המלא – לחצו כאן • הכתבה בשיתוף אתר המשפט הישראלי פסקדין • ב\"כ האב: עו\"ד שמואל מורן • עו\"ד טלי בן יקיר עוסקת בדיני משפחה • הכותבת לא ייצגה בתיק • בהכנת הכתבה לקח חלק צוות העורכים של אתר פסקדין • ynet הוא שותף באתר פסקדין",
-   "url": "https://www.ynet.co.il/economy/article/b16smk1z7x",
-   "time": "Tue, 15 Dec 2026 17:57:40 +0200",
-   "ts": 1797350260.0,
-   "src": "ynet",
-   "cat": "כלכלה"
   }
  ]
 }
