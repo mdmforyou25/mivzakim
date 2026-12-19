@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "i24-right-wing-protest-tel-aviv-road-closures",
+   "title": "מחאת הימין: מאות מפגינים הדליקו אש באיילון וחסמו את תנועת הרכבות; המשטרה: למעלה מעשרה שוטרים נפצעו",
+   "text": "המונים הגיעו להפגין נגד הממשלה במרכז תל אביב • מאות בני אדם ירדו לנתיבי איילון, המשטרה שלחה מכת\"זית • רכבת ישראל: אנשים נכנסו לשטח המסילה סמוך לתחנת השלום",
+   "url": "https://www.i24news.tv/he/news/news/local/right-wing-protest-tel-aviv-road-closures",
+   "time": "Sat, 19 Dec 2026 21:40:14 GMT",
+   "ts": 1797716414.0,
+   "src": "i24"
+  },
+  {
+   "id": "ynet-bjqeo00ebxx",
+   "title": "יותר מ-10 שוטרים נפצעו באיילון, המשטרה: \"פורעי חוק, לחדול מהאלימות והוונדליזם\"",
+   "text": "המשטרה עדכנה כי יותר מ-10 שוטרים נפצעו בהפרות הסדר באיילון, ארבעה מהם פונו לבית החולים. \"אנו קוראים לפורעי החוק לחדול ממעשי האלימות והוונדליזם הפוגעים בשוטרים, וגורמים לנזקים חמורים בתשתיות\", נמסר מהמשטרה.",
+   "url": "https://www.ynet.co.il/news/article/bjqeo00ebxx",
+   "time": "Sat, 19 Dec 2026 23:38:30 +0200",
+   "ts": 1797716310.0,
+   "src": "ynet"
+  },
+  {
+   "id": "maariv-article-1400379",
+   "title": "ואנס עלה לבמה באמריקה־פסט וספג בוז מהקהל השמרני: \"עצרו את המלחמה\"",
+   "text": "סגן נשיא ארצות הברית, ג׳יי די ואנס, ספג הערב קריאות בוז והפרעות בתחילת נאומו בכנס אמריקה־פסט של Turning Point USA בפיניקס, אריזונה. הנאום החל באיחור, ומהקהל נשמעו קריאות \"עצרו את המלחמה\". ואנס לא התעלם מהמפריעים ואמר: \"אני שומע את מעט נושכי הקרסוליים שם בחוץ\". אחר כך הזמין אחד מהם לעלות לבמה: \"למה שלא תעלה לכאן ותדבר בעצמך? קדימה\", והוסיף כי לפתע המפריע איבד את האומץ. בהמשך אמר ואנס כי ״אני לא יכול לחשוב על דבר מעליב יותר לזכרו של צ׳רלי קירק מאדם שצועק אבל מפחד להתווכח״, וקרא: ״בואו נקיים את הוויכוח, בואו נקיים את השיחה״. הנאום הסתיים בלי שואנס התייחס לישראל או לאיראן, אף שהתמיכה בישראל ומלחמת איראן עמדו במרכז הוויכוח בכנס השנה. אמריקה־פסט הוא הכנס השנתי הגדול של Turning Point USA, ארגון הצעירים השמרני שייסד צ׳רלי קירק. השנה נערך הכנס בצל הירצחו של קירק ועל רקע אכזבת צעירים שמרנים רבים מהרפובליקנים, מיוקר המחיה, ממלחמת איראן ומפרשת אפשטיין.",
+   "url": "https://www.maariv.co.il/breaking-news/article-1400379",
+   "time": "Sat, 19 Dec 2026 21:38:21 GMT",
+   "ts": 1797716301.0,
+   "src": "maariv"
+  },
+  {
    "id": "walla-3880025",
    "title": "אגף תקציבים נגד מתווה הגיוס: נזק כלכלי השקול למחיקת חצי מההייטק, ביטול דה פקטו של חובת הגיוס",
    "text": "באגף התקציבים מזהירים כי מתווה הסדרת השירות \"מבטל את מערך התמריצים שהביא לעלייה בהיקפי הגיוס בשנתיים האחרונות\", ומתריעים מפני פגיעה בתוצר לנפש והמשך נטל מילואים כבד. ההשלכות הכלכליות נאמדות בעשרות מיליארדי שקלים בשנה",
@@ -8,8 +35,7 @@
    "time": "Sat, 19 Dec 2026 21:37:00 GMT",
    "ts": 1797716220.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383966756",
@@ -18,8 +44,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966756",
    "time": "Sat, 19 Dec 2026 21:32:47 GMT",
    "ts": 1797715967.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400378",
@@ -28,8 +53,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400378",
    "time": "Sat, 19 Dec 2026 21:29:15 GMT",
    "ts": 1797715755.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bj5aloebqx",
@@ -38,8 +62,7 @@
    "url": "https://www.ynet.co.il/news/article/bj5aloebqx",
    "time": "Sat, 19 Dec 2026 23:29:13 +0200",
    "ts": 1797715753.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400377",
@@ -48,8 +71,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400377",
    "time": "Sat, 19 Dec 2026 21:28:05 GMT",
    "ts": 1797715685.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rkjuhd4b7g",
@@ -58,8 +80,7 @@
    "url": "https://www.ynet.co.il/news/article/rkjuhd4b7g",
    "time": "Sat, 19 Dec 2026 23:27:24 +0200",
    "ts": 1797715644.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019295-בן-גביר-חטף-מהמכתזית-למה-לימין-אסור",
@@ -68,8 +89,7 @@
    "url": "https://www.srugim.co.il/101019295-בן-גביר-חטף-מהמכתזית-למה-לימין-אסור",
    "time": "Sat, 19 Dec 2026 21:23:54 GMT",
    "ts": 1797715434.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-sjqvnue117e",
@@ -78,8 +98,7 @@
    "url": "https://www.ynet.co.il/news/article/sjqvnue117e",
    "time": "Sat, 19 Dec 2026 23:20:59 +0200",
    "ts": 1797715259.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400373",
@@ -88,8 +107,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400373",
    "time": "Sat, 19 Dec 2026 21:20:49 GMT",
    "ts": 1797715249.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bk2vnu4bql",
@@ -98,8 +116,7 @@
    "url": "https://www.ynet.co.il/news/article/bk2vnu4bql",
    "time": "Sat, 19 Dec 2026 23:20:27 +0200",
    "ts": 1797715227.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966755",
@@ -108,8 +125,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966755",
    "time": "Sat, 19 Dec 2026 21:16:20 GMT",
    "ts": 1797714980.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-byo3q00v117e",
@@ -118,8 +134,7 @@
    "url": "https://www.ynet.co.il/news/article/byo3q00v117e",
    "time": "Sat, 19 Dec 2026 23:16:07 +0200",
    "ts": 1797714967.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400371",
@@ -128,18 +143,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400371",
    "time": "Sat, 19 Dec 2026 21:14:59 GMT",
    "ts": 1797714899.0,
-   "src": "maariv",
-   "audio": 1
-  },
-  {
-   "id": "i24-right-wing-protest-tel-aviv-road-closures",
-   "title": "מחאת הימין: מאות מפגינים הדליקו אש באיילון וחסמו את תנועת הרכבות; המשטרה: שישה שוטרים נפצעו",
-   "text": "המונים הגיעו להפגין נגד הממשלה במרכז תל אביב • מאות בני אדם ירדו לנתיבי איילון, המשטרה שלחה מכת\"זית • רכבת ישראל: אנשים נכנסו לשטח המסילה סמוך לתחנת השלום",
-   "url": "https://www.i24news.tv/he/news/news/local/right-wing-protest-tel-aviv-road-closures",
-   "time": "Sat, 19 Dec 2026 21:14:29 GMT",
-   "ts": 1797714869.0,
-   "src": "i24",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bkckxo411qg",
@@ -148,8 +152,7 @@
    "url": "https://www.ynet.co.il/news/article/bkckxo411qg",
    "time": "Sat, 19 Dec 2026 23:12:24 +0200",
    "ts": 1797714744.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-3880023",
@@ -159,8 +162,7 @@
    "time": "Sat, 19 Dec 2026 21:12:00 GMT",
    "ts": 1797714720.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383966754",
@@ -169,8 +171,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966754",
    "time": "Sat, 19 Dec 2026 21:11:56 GMT",
    "ts": 1797714716.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjanzdez7e",
@@ -179,8 +180,7 @@
    "url": "https://www.ynet.co.il/news/article/rjanzdez7e",
    "time": "Sat, 19 Dec 2026 23:10:55 +0200",
    "ts": 1797714655.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-bullet-found-outside-yair-golan-home",
@@ -189,8 +189,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/bullet-found-outside-yair-golan-home",
    "time": "Sat, 19 Dec 2026 21:09:59 GMT",
    "ts": 1797714599.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1400370",
@@ -199,8 +198,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400370",
    "time": "Sat, 19 Dec 2026 21:09:48 GMT",
    "ts": 1797714588.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-h1r11e00v117e",
@@ -209,8 +207,7 @@
    "url": "https://www.ynet.co.il/news/article/h1r11e00v117e",
    "time": "Sat, 19 Dec 2026 23:08:01 +0200",
    "ts": 1797714481.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400368",
@@ -219,8 +216,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400368",
    "time": "Sat, 19 Dec 2026 21:06:49 GMT",
    "ts": 1797714409.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966753",
@@ -229,8 +225,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966753",
    "time": "Sat, 19 Dec 2026 21:01:22 GMT",
    "ts": 1797714082.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400365",
@@ -239,8 +234,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1400365",
    "time": "Sat, 19 Dec 2026 20:58:51 GMT",
    "ts": 1797713931.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019294-סון-הר-מלך-כשאני-פה-אני-לא-מרגישה-שום",
@@ -249,8 +243,7 @@
    "url": "https://www.srugim.co.il/101019294-סון-הר-מלך-כשאני-פה-אני-לא-מרגישה-שום",
    "time": "Sat, 19 Dec 2026 20:58:49 GMT",
    "ts": 1797713929.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383966752",
@@ -259,8 +252,7 @@
    "url": "https://www.walla.co.il/news/israel/383966752",
    "time": "Sat, 19 Dec 2026 20:56:52 GMT",
    "ts": 1797713812.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400364",
@@ -269,8 +261,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400364",
    "time": "Sat, 19 Dec 2026 20:56:24 GMT",
    "ts": 1797713784.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-ry095dvwql",
@@ -279,8 +270,7 @@
    "url": "https://www.ynet.co.il/news/article/ry095dvwql",
    "time": "Sat, 19 Dec 2026 22:55:09 +0200",
    "ts": 1797713709.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400363",
@@ -289,8 +279,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400363",
    "time": "Sat, 19 Dec 2026 20:53:19 GMT",
    "ts": 1797713599.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-infant-critical-man-serious-route-899-crash",
@@ -299,8 +288,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/infant-critical-man-serious-route-899-crash",
    "time": "Sat, 19 Dec 2026 20:49:57 GMT",
    "ts": 1797713397.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383966751",
@@ -309,8 +297,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966751",
    "time": "Sat, 19 Dec 2026 20:48:29 GMT",
    "ts": 1797713309.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019293-תם-עידן-במועצת-ישע-ישראל-גנץ-מסיים-שי",
@@ -319,8 +306,7 @@
    "url": "https://www.srugim.co.il/101019293-תם-עידן-במועצת-ישע-ישראל-גנץ-מסיים-שי",
    "time": "Sat, 19 Dec 2026 20:48:25 GMT",
    "ts": 1797713305.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hjbp2de11xl",
@@ -329,8 +315,7 @@
    "url": "https://www.ynet.co.il/news/article/hjbp2de11xl",
    "time": "Sat, 19 Dec 2026 22:47:24 +0200",
    "ts": 1797713244.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966750",
@@ -339,8 +324,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966750",
    "time": "Sat, 19 Dec 2026 20:47:14 GMT",
    "ts": 1797713234.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400362",
@@ -349,8 +333,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400362",
    "time": "Sat, 19 Dec 2026 20:46:09 GMT",
    "ts": 1797713169.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-HyG9nvVZ7g",
@@ -359,8 +342,7 @@
    "url": "https://www.ynet.co.il/news/article/HyG9nvVZ7g",
    "time": "Sat, 19 Dec 2026 22:43:53 +0200",
    "ts": 1797713033.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966749",
@@ -369,8 +351,7 @@
    "url": "https://www.walla.co.il/news/israel/383966749",
    "time": "Sat, 19 Dec 2026 20:38:44 GMT",
    "ts": 1797712724.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400360",
@@ -379,8 +360,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400360",
    "time": "Sat, 19 Dec 2026 20:38:03 GMT",
    "ts": 1797712683.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966748",
@@ -389,8 +369,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966748",
    "time": "Sat, 19 Dec 2026 20:35:36 GMT",
    "ts": 1797712536.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-r1mctwew7l",
@@ -399,8 +378,7 @@
    "url": "https://www.ynet.co.il/news/article/r1mctwew7l",
    "time": "Sat, 19 Dec 2026 22:35:28 +0200",
    "ts": 1797712528.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019292-מאות-חוסמים-את-איילון-המשטרה-חסרת-אונים",
@@ -409,8 +387,7 @@
    "url": "https://www.srugim.co.il/101019292-מאות-חוסמים-את-איילון-המשטרה-חסרת-אונים",
    "time": "Sat, 19 Dec 2026 20:32:22 GMT",
    "ts": 1797712342.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rjwq00vv11ql",
@@ -420,8 +397,7 @@
    "time": "Sat, 19 Dec 2026 22:31:53 +0200",
    "ts": 1797712313.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-b1dnudn11xl",
@@ -430,8 +406,7 @@
    "url": "https://www.ynet.co.il/news/article/b1dnudn11xl",
    "time": "Sat, 19 Dec 2026 22:31:03 +0200",
    "ts": 1797712263.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hkvidwn11qx",
@@ -440,8 +415,7 @@
    "url": "https://www.ynet.co.il/news/article/hkvidwn11qx",
    "time": "Sat, 19 Dec 2026 22:29:32 +0200",
    "ts": 1797712172.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400357",
@@ -450,8 +424,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400357",
    "time": "Sat, 19 Dec 2026 20:28:09 GMT",
    "ts": 1797712089.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bjma4wewqe",
@@ -460,8 +433,7 @@
    "url": "https://www.ynet.co.il/news/article/bjma4wewqe",
    "time": "Sat, 19 Dec 2026 22:26:46 +0200",
    "ts": 1797712006.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjsvude11me",
@@ -470,8 +442,7 @@
    "url": "https://www.ynet.co.il/news/article/bjsvude11me",
    "time": "Sat, 19 Dec 2026 22:24:44 +0200",
    "ts": 1797711884.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966747",
@@ -480,8 +451,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966747",
    "time": "Sat, 19 Dec 2026 20:23:15 GMT",
    "ts": 1797711795.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019291-אחרי-3-ימים-שוחררה-בת-16-שנעצרה-ביום",
@@ -490,8 +460,7 @@
    "url": "https://www.srugim.co.il/101019291-אחרי-3-ימים-שוחררה-בת-16-שנעצרה-ביום",
    "time": "Sat, 19 Dec 2026 20:22:47 GMT",
    "ts": 1797711767.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383966746",
@@ -500,8 +469,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966746",
    "time": "Sat, 19 Dec 2026 20:22:25 GMT",
    "ts": 1797711745.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019290-ברוך-דיין-האמת-הרב-שמואל-ארציאל-זל-הלך",
@@ -520,8 +488,7 @@
    "url": "https://www.srugim.co.il/101019290-ברוך-דיין-האמת-שמואל-ארציאל-זל-הלך",
    "time": "Sat, 19 Dec 2026 20:22:16 GMT",
    "ts": 1797711736.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-live-news-2026-12-19",
@@ -530,8 +497,7 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-19",
    "time": "Sat, 19 Dec 2026 20:22:08 GMT",
    "ts": 1797711728.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-ry4pld4z7l",
@@ -540,8 +506,7 @@
    "url": "https://www.ynet.co.il/news/article/ry4pld4z7l",
    "time": "Sat, 19 Dec 2026 22:20:53 +0200",
    "ts": 1797711653.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sjbpbwebxl",
@@ -550,8 +515,7 @@
    "url": "https://www.ynet.co.il/news/article/sjbpbwebxl",
    "time": "Sat, 19 Dec 2026 22:17:17 +0200",
    "ts": 1797711437.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400352",
@@ -560,8 +524,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1400352",
    "time": "Sat, 19 Dec 2026 20:16:30 GMT",
    "ts": 1797711390.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hktaqdeb7l",
@@ -570,8 +533,7 @@
    "url": "https://www.ynet.co.il/news/article/hktaqdeb7l",
    "time": "Sat, 19 Dec 2026 22:14:34 +0200",
    "ts": 1797711274.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019289-רבני-חבד-נגד-החרדים-בממשלת-איזנקוט-סכנה",
@@ -580,8 +542,7 @@
    "url": "https://www.srugim.co.il/101019289-רבני-חבד-נגד-החרדים-בממשלת-איזנקוט-סכנה",
    "time": "Sat, 19 Dec 2026 20:06:39 GMT",
    "ts": 1797710799.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-two-minors-arrested-bus-driver-attack",
@@ -590,8 +551,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/two-minors-arrested-bus-driver-attack",
    "time": "Sat, 19 Dec 2026 20:05:15 GMT",
    "ts": 1797710715.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-bjxrwdv11mx",
@@ -600,12 +560,11 @@
    "url": "https://www.ynet.co.il/news/article/bjxrwdv11mx",
    "time": "Sat, 19 Dec 2026 22:05:00 +0200",
    "ts": 1797710700.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-542151",
-   "title": "דקה 65: ברצלונה - סוסיאדד 0:3",
+   "title": "דקה 75: ברצלונה - סוסיאדד 0:3",
    "text": "",
    "url": "https://livegame.ynet.co.il/games/542151",
    "time": "Sat, 19 Dec 2026 22:01:19 +0200",
@@ -13692,24 +13651,6 @@
    "time": "Wed, 16 Dec 2026 18:49:35 GMT",
    "ts": 1797446975.0,
    "src": "srugim"
-  },
-  {
-   "id": "ynet-s1casiezmg",
-   "title": "הפצוע בתאונה ביצהר - קצין צה\"ל. הנהג שפגע בו ניסה להימלט מפורעים יהודים",
-   "text": "הפצוע קשה בתאונה בשומרון הוא קצין צה\"ל, שנדרס בידי נהג משאית פלסטיני שניסה לחמוק מפורעים יהודים שירדו לצומת יצהר. הנהג מסר למשטרה שפגע בקצין בשוגג תוך כדי שניסה להימלט. הוא המשיך בנסיעה וזמן קצר לאחר מכן התקשר למשטרה.",
-   "url": "https://www.ynet.co.il/news/article/s1casiezmg",
-   "time": "Wed, 16 Dec 2026 20:48:25 +0200",
-   "ts": 1797446905.0,
-   "src": "ynet"
-  },
-  {
-   "id": "maariv-article-1399472",
-   "title": "ב\"אור ירוק\" מתריעים: למעלה מ-74 אלף תיקים הצטברו בבתי הדין לתעבורה עם פילוח לפי מחוזות",
-   "text": "74,146 תיקים הצטברו במלאי בתי המשפט לתעבורה (ממתינים לטיפול משפטי או נמצאים במהלך הטיפול המשפטי) בסיכום שנת 2025, כך עולה מנתוני עמותת \"אור ירוק\". ב\"אור ירוק\" מסרו עוד כי מנתוני בתי המשפט עולה כי 163,763 תיקים נפתחו בבתי המשפט לתעבורה בשנת 2025, כאשר רק 159,101 תיקי תעבורה נסגרו באותה שנה &ndash; תוספת של 4,662 תיקים. בסוף שנת 2024 נמצאו כ-70 אלף תיקים במלאי בבתי המשפט לתעבורה (המתינו לטיפול או שהיו המהלכו) ובסוף שנת 2025 נמצאים כאמור 74,146 תיקים - עלייה של 6.7%. מלאי התיקים הגדול ביותר - בחיפה מפילוח הנתונים עולה כי המלאי הגדול ביותר נמצא בבית המשפט במחוז חיפה. 47,786 תיקי תעבורה נפתחו במחוז חיפה בשנת 2025 ונסגרו 53,796. מלאי התיקים הממתינים לטיפול משפטי או נמצאים במהלכו נאמד ב-20,462 (27.5% מכלל התיקים במלאי).  19,838 תיקי תעבורה נפתחו במחוז צפון בשנת 2025 ונסגרו 18,851. מלאי התיקים הממתינים לטיפול משפטי או נמצאים במהלכו נאמד ב-14,698 (19.8% מכלל התיקים במלאי). 30,359 תיקי תעבורה נפתחו במחוז מרכז ונסגרו 26,340. מלאי התיקים הממתינים לטיפול משפטי או נמצאים במהלכו נאמד ב-12,340 (16.6% מכלל התיקים במלאי). 29,009 תיקי תעבורה נפתחו במחוז דרום ונסגרו 28,525. מלאי התיקים הממתינים לטיפול משפטי או נמצאים במהלכו נאמד ב-10,888 (14.6% מכלל התיקים במלאי). 22,749 תיקי תעבורה נפתחו במחוז תל אביב, כאשר נסגרו 17,568 בלבד. מלאי התיקים הממתינים לטיפול משפטי או נמצאים במהלכו נאמד ב-9,982 (13.4% מכלל התיקים במלאי). 14,022 תיקי תעבורה נפתחו במחוז ירושלים, כאשר נסגרו 14,021 בלבד. מלאי התיקים הממתינים לטיפול משפטי או נמצאים במהלכו נאמד ב-5,776 (7.8% מכלל התיקים במלאי). למרות העומס, מספר שופטי התעבורה לא השתנה ב\"אור ירוק\" התריעו עוד כי מספר שופטי התעבורה כמעט ולא השתנה ב-5 השנים האחרונות. 42 שופטי תעבורה מכהנים נכון לסוף שנת 2025, שניים פחות בהשוואה למספר שופטי התעבורה שכיהנו בשנת 2024. חוק הפרות תעבורה מנהליות נכנס לתוקף ב-8 בפברואר 2026 במטרה להוריד עומס מבתי המשפט לתעבורה, לייעל טיפול בעבירות קלות וליצור מסלול מהיר ופשוט, שיבדיל בין עבירות קלות שכולנו עוברים בטעות ולא בכוונת מכוון ובין עבירות מסכנות חיים.    המודל שיקל על עבודת בית המשפט לתעבורה אחרי שנים שבהן גם עבירות תעבורה קלות התבררו במסלול פלילי, באמצעות בתי המשפט לתעבורה, ישראל אימצה מודל של אכיפה מנהלית. החוק נועד להעביר שורה ארוכה של עבירות תעבורה מסוג \"ברירת משפט\" למסלול מהיר, דיגיטלי ומנהלי. המהלך מבוסס על הקמת בית דין מנהלי לתעבורה, שידון בעררים על קנסות שהוטלו בגין הפרות תעבורה. הדיונים אמורים להתנהל בעיקר בכתב ובאמצעים מקוונים ובכך לאפשר טיפול מהיר ונגיש יותר לנהגים, להפחית את העומס מבתי המשפט לתעבורה ולהותיר את המערכת השיפוטית להתמקד בעבירות החמורות ובמקרים שבהם נשקפת סכנה ממשית לחיי אדם.  החוק גם מבקש לייצר אכיפה יעילה ואחידה יותר, לצמצם את הפער בין היקף הדוחות לבין יכולת הטיפול בהם ולרכז מידע על הפרות תעבורה במרשם מנהלי ייעודי. בחוק נקבעו מדרגות קנס שונות ובמקרים מסוימים הקנס עשוי להיות גבוה יותר: פי 4 כאשר ההפרה בוצעה ברכב הרשום על שם תאגיד, או פי 2 כאשר קדמו לה שלוש הפרות או עבירות תעבורה רלוונטיות בתוך 3 שנים.  מנכ\"ל \"אור ירוק\": \"העומס בבתי המשפט עולה בחיי אדם\" מנכ\"ל \"אור ירוק\" עו\"ד יניב יעקב התריע: \"העומס בבתי המשפט גורם לכך שעברייני תנועה - פצצות מתקתקות, חוזרים לכביש וממשיכים לסכן את החיים של כולנו. העומס הזה עולה בחיי אדם והדרך לצמצמם את מלאי התיקים הגדול הוא תוספת של שופטי תעבורה\". יעקב הוסיף: \"במקביל, חייבים לוודא כי בתי הדין המנהליים מתפקדים באופן מלא ויעיל ומובילים לכך שהעומס ירד ועברייני התנועה הכבדים יישפטו ויורדו מהכביש לפני קרות התאונה הבאה. אם נהג עובר עבירה ונשפט לאחר חודשים רבים איבדנו את אפקט ההרתעה. למערכת המשפט ישנה חשיבות רבה במאבק בקטל בדרכים והגיע הזמן שהמערכת תפעל באופן כזה שמהווה גורם מרתיע המונע עבירות תנועה מסכנות חיים\".",
-   "url": "https://www.maariv.co.il/news/israel/article-1399472",
-   "time": "Wed, 16 Dec 2026 18:48:11 GMT",
-   "ts": 1797446891.0,
-   "src": "maariv"
   }
  ]
 }
