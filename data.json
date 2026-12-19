@@ -1,14 +1,22 @@
 {
  "items": [
   {
+   "id": "maariv-article-1400225",
+   "title": "גבר כבן 60 ואישה כבת 25 נפצעו באורח בינוני בבסמת טבעון",
+   "text": "גבר כבן 60 ואישה כבת 25 נפצעו באורח בינוני בבסמת טבעון. חובשים ופרמדיקים של מד\"א העניקו טיפול רפואי ופינו אותם לביה\"ח רמב\"ם עם פציעות חודרות.",
+   "url": "https://www.maariv.co.il/breaking-news/article-1400225",
+   "time": "Sat, 19 Dec 2026 12:43:55 GMT",
+   "ts": 1797684235.0,
+   "src": "maariv"
+  },
+  {
    "id": "ynet-hj1ite411xx",
    "title": "גורם צבאי בכיר על הפעילות ביו\"ש: הייתה אינדיקציה לפיגוע מורכב",
    "text": "גורם צבאי בכיר התייחס לפעילות ביו\"ש והסביר כי התקבלה אינדיקציה שפיגוע מורכב עלול להתרחש באופן מיידי, ובצה\"ל החליטו לא להתעלם מההתרעה והקפיצו במהירות כוחות סדיר בלבד, בלי לגייס מילואים. חיל האוויר השתתף באיסוף ובתקיפה, ובנוסף הוצבו באזור מחסומים משטרתיים ונקודות קצה ביישובים תוגברו. ההערכה היא שאם אכן הייתה כוונה לבצע פיגוע במהלך הלילה, ככל הנראה הצליחו לשבש אותה. לדבריו, המטרה הייתה לשמור על שגרה ביישובים, ולא בוטל אף אירוע.",
    "url": "https://www.ynet.co.il/news/article/hj1ite411xx",
    "time": "Sat, 19 Dec 2026 14:37:53 +0200",
    "ts": 1797683873.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966522",
@@ -17,8 +25,7 @@
    "url": "https://www.walla.co.il/news/israel/383966522",
    "time": "Sat, 19 Dec 2026 12:33:12 GMT",
    "ts": 1797683592.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hknaoe4b7e",
@@ -27,8 +34,7 @@
    "url": "https://www.ynet.co.il/news/article/hknaoe4b7e",
    "time": "Sat, 19 Dec 2026 14:32:04 +0200",
    "ts": 1797683524.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966709",
@@ -37,8 +43,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966709",
    "time": "Sat, 19 Dec 2026 12:28:55 GMT",
    "ts": 1797683335.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383966708",
@@ -47,8 +52,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966708",
    "time": "Sat, 19 Dec 2026 12:21:52 GMT",
    "ts": 1797682912.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-bitcoin-2027-outlook-analysts-temper-expectations",
@@ -57,8 +61,7 @@
    "url": "https://www.i24news.tv/he/news/economic/bitcoin-2027-outlook-analysts-temper-expectations",
    "time": "Sat, 19 Dec 2026 12:20:41 GMT",
    "ts": 1797682841.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1400222",
@@ -67,8 +70,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1400222",
    "time": "Sat, 19 Dec 2026 12:19:48 GMT",
    "ts": 1797682788.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bji3ylnwxx",
@@ -77,8 +79,7 @@
    "url": "https://www.ynet.co.il/news/article/bji3ylnwxx",
    "time": "Sat, 19 Dec 2026 14:10:02 +0200",
    "ts": 1797682202.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-b1opge4bqe",
@@ -87,8 +88,7 @@
    "url": "https://www.ynet.co.il/news/article/b1opge4bqe",
    "time": "Sat, 19 Dec 2026 14:08:24 +0200",
    "ts": 1797682104.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400221",
@@ -97,8 +97,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400221",
    "time": "Sat, 19 Dec 2026 12:04:29 GMT",
    "ts": 1797681869.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-us-insurance-ceo-shooter-35-years",
@@ -107,8 +106,7 @@
    "url": "https://www.i24news.tv/he/news/international/usa-canada/us-insurance-ceo-shooter-35-years",
    "time": "Sat, 19 Dec 2026 11:45:37 GMT",
    "ts": 1797680737.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-syzusynw7x",
@@ -117,8 +115,7 @@
    "url": "https://www.ynet.co.il/news/article/syzusynw7x",
    "time": "Sat, 19 Dec 2026 13:36:50 +0200",
    "ts": 1797680210.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400214",
@@ -127,8 +124,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400214",
    "time": "Sat, 19 Dec 2026 11:35:53 GMT",
    "ts": 1797680153.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966705",
@@ -137,8 +133,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966705",
    "time": "Sat, 19 Dec 2026 11:33:25 GMT",
    "ts": 1797680005.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383966704",
@@ -147,8 +142,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966704",
    "time": "Sat, 19 Dec 2026 11:22:38 GMT",
    "ts": 1797679358.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-sjr0skn11ql",
@@ -158,8 +152,7 @@
    "time": "Sat, 19 Dec 2026 13:12:57 +0200",
    "ts": 1797678777.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1400210",
@@ -168,8 +161,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1400210",
    "time": "Sat, 19 Dec 2026 11:09:45 GMT",
    "ts": 1797678585.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-israelis-win-youth-sailing-world-championship",
@@ -178,8 +170,7 @@
    "url": "https://www.i24news.tv/he/news/sport/israelis-win-youth-sailing-world-championship",
    "time": "Sat, 19 Dec 2026 11:08:25 GMT",
    "ts": 1797678505.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1400131",
@@ -188,8 +179,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1400131",
    "time": "Sat, 19 Dec 2026 11:06:32 GMT",
    "ts": 1797678392.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-3879931",
@@ -199,8 +189,7 @@
    "time": "Sat, 19 Dec 2026 11:03:00 GMT",
    "ts": 1797678180.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1400209",
@@ -209,8 +198,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400209",
    "time": "Sat, 19 Dec 2026 10:58:41 GMT",
    "ts": 1797677921.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-3879974",
@@ -220,8 +208,7 @@
    "time": "Sat, 19 Dec 2026 10:52:00 GMT",
    "ts": 1797677520.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-hjsvoqmwme",
@@ -230,8 +217,7 @@
    "url": "https://www.ynet.co.il/news/article/hjsvoqmwme",
    "time": "Sat, 19 Dec 2026 12:50:20 +0200",
    "ts": 1797677420.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rymbfaxb7l",
@@ -240,8 +226,7 @@
    "url": "https://www.ynet.co.il/news/article/rymbfaxb7l",
    "time": "Sat, 19 Dec 2026 12:48:26 +0200",
    "ts": 1797677306.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400205",
@@ -250,8 +235,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1400205",
    "time": "Sat, 19 Dec 2026 10:38:21 GMT",
    "ts": 1797676701.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1400203",
@@ -260,8 +244,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400203",
    "time": "Sat, 19 Dec 2026 10:34:12 GMT",
    "ts": 1797676452.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1400201",
@@ -270,8 +253,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400201",
    "time": "Sat, 19 Dec 2026 10:18:00 GMT",
    "ts": 1797675480.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1400137",
@@ -280,8 +262,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1400137",
    "time": "Sat, 19 Dec 2026 09:54:30 GMT",
    "ts": 1797674070.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bkofmr7zmg",
@@ -291,8 +272,7 @@
    "time": "Sat, 19 Dec 2026 11:53:50 +0200",
    "ts": 1797674030.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-b17ttwmwxl",
@@ -302,8 +282,7 @@
    "time": "Sat, 19 Dec 2026 11:40:55 +0200",
    "ts": 1797673255.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-b1hq00i7wml",
@@ -313,8 +292,7 @@
    "time": "Sat, 19 Dec 2026 11:40:44 +0200",
    "ts": 1797673244.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383966702",
@@ -324,8 +302,7 @@
    "time": "Sat, 19 Dec 2026 09:37:51 GMT",
    "ts": 1797673071.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "maariv-article-1400193",
@@ -334,8 +311,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1400193",
    "time": "Sat, 19 Dec 2026 09:36:49 GMT",
    "ts": 1797673009.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966701",
@@ -344,8 +320,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966701",
    "time": "Sat, 19 Dec 2026 09:35:47 GMT",
    "ts": 1797672947.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400194",
@@ -354,8 +329,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400194",
    "time": "Sat, 19 Dec 2026 09:34:50 GMT",
    "ts": 1797672890.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rkj03txbmg",
@@ -364,8 +338,7 @@
    "url": "https://www.ynet.co.il/news/article/rkj03txbmg",
    "time": "Sat, 19 Dec 2026 11:23:15 +0200",
    "ts": 1797672195.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hywy56711qx",
@@ -374,8 +347,7 @@
    "url": "https://www.ynet.co.il/news/article/hywy56711qx",
    "time": "Sat, 19 Dec 2026 11:19:45 +0200",
    "ts": 1797671985.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjalktmb7e",
@@ -384,8 +356,7 @@
    "url": "https://www.ynet.co.il/news/article/bjalktmb7e",
    "time": "Sat, 19 Dec 2026 11:18:45 +0200",
    "ts": 1797671925.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400191",
@@ -394,8 +365,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1400191",
    "time": "Sat, 19 Dec 2026 09:15:06 GMT",
    "ts": 1797671706.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1400190",
@@ -404,8 +374,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400190",
    "time": "Sat, 19 Dec 2026 09:11:52 GMT",
    "ts": 1797671512.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966700",
@@ -414,8 +383,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966700",
    "time": "Sat, 19 Dec 2026 09:04:19 GMT",
    "ts": 1797671059.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400188",
@@ -424,8 +392,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1400188",
    "time": "Sat, 19 Dec 2026 09:03:18 GMT",
    "ts": 1797670998.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1400127",
@@ -434,8 +401,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1400127",
    "time": "Sat, 19 Dec 2026 08:55:40 GMT",
    "ts": 1797670540.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bj11zokxzqe",
@@ -444,8 +410,7 @@
    "url": "https://www.ynet.co.il/news/article/bj11zokxzqe",
    "time": "Sat, 19 Dec 2026 10:54:17 +0200",
    "ts": 1797670457.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400186",
@@ -454,8 +419,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1400186",
    "time": "Sat, 19 Dec 2026 08:52:55 GMT",
    "ts": 1797670375.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1400180",
@@ -464,8 +428,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1400180",
    "time": "Sat, 19 Dec 2026 08:21:54 GMT",
    "ts": 1797668514.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1400178",
@@ -474,8 +437,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1400178",
    "time": "Sat, 19 Dec 2026 08:15:28 GMT",
    "ts": 1797668128.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1400177",
@@ -484,8 +446,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400177",
    "time": "Sat, 19 Dec 2026 08:11:00 GMT",
    "ts": 1797667860.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rkowt2xbxg",
@@ -494,8 +455,7 @@
    "url": "https://www.ynet.co.il/news/article/rkowt2xbxg",
    "time": "Sat, 19 Dec 2026 10:06:33 +0200",
    "ts": 1797667593.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400174",
@@ -504,8 +464,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400174",
    "time": "Sat, 19 Dec 2026 08:05:41 GMT",
    "ts": 1797667541.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-syif837wqx",
@@ -514,8 +473,7 @@
    "url": "https://www.ynet.co.il/news/article/syif837wqx",
    "time": "Sat, 19 Dec 2026 10:02:34 +0200",
    "ts": 1797667354.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966695",
@@ -524,8 +482,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966695",
    "time": "Sat, 19 Dec 2026 07:49:29 GMT",
    "ts": 1797666569.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400171",
@@ -534,8 +491,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400171",
    "time": "Sat, 19 Dec 2026 07:37:32 GMT",
    "ts": 1797665852.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hjofq27bxx",
@@ -544,8 +500,7 @@
    "url": "https://www.ynet.co.il/news/article/hjofq27bxx",
    "time": "Sat, 19 Dec 2026 09:37:27 +0200",
    "ts": 1797665847.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400170",
@@ -554,8 +509,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400170",
    "time": "Sat, 19 Dec 2026 07:37:04 GMT",
    "ts": 1797665824.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966693",
@@ -564,8 +518,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966693",
    "time": "Sat, 19 Dec 2026 07:23:06 GMT",
    "ts": 1797664986.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400167",
@@ -574,8 +527,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1400167",
    "time": "Sat, 19 Dec 2026 07:13:26 GMT",
    "ts": 1797664406.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bk00fafaexe",
@@ -584,8 +536,7 @@
    "url": "https://www.ynet.co.il/news/article/bk00fafaexe",
    "time": "Sat, 19 Dec 2026 09:09:45 +0200",
    "ts": 1797664185.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966654",
@@ -594,8 +545,7 @@
    "url": "https://www.walla.co.il/news/israel/383966654",
    "time": "Sat, 19 Dec 2026 06:54:06 GMT",
    "ts": 1797663246.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjp5do7117x",
@@ -604,8 +554,7 @@
    "url": "https://www.ynet.co.il/news/article/rjp5do7117x",
    "time": "Sat, 19 Dec 2026 08:49:29 +0200",
    "ts": 1797662969.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966691",
@@ -13717,16 +13666,6 @@
    "time": "Wed, 16 Dec 2026 13:02:47 GMT",
    "ts": 1797426167.0,
    "src": "srugim"
-  },
-  {
-   "id": "ynet-skc7sgkzxe",
-   "title": "\"זה נראה כמו ת\"א\": כשהדרבי בין לאציו לרומא הפך למפגן שנאה ליהודים",
-   "text": "נתחיל מהסוף: לאציו רומא, או SS רומא בפיהם של אוהדי הקבוצה העירונית היריבה, ניצחה 1:2 את AS רומא ב\"דרבי דלה קפיטלה\". הניצחון הושג אחרי פנדל במחצית השנייה ושער שנפסל לרומא, החלטה שגרמה למאמן רומא ג'אן פיירו גספריני לטעון שמדובר ב\"פשע נגד כדורגל\". הניצחון ביסס את לאציו במקום הראשון בטבלת הסרייה א' ופתח עבורה פער של שש נקודות מרומא, וחמש משתי המילאנזיות שרודפות אחריה. אפילו האוהדים השרופים, שהחרימו את המשחקים הביתיים עד כה בגלל סכסוך עם ההנהלה והבעלים, מילאו את היציע הצפוני. ככה זה כשיש ריח של \"סנסציית לסטר\" באוויר. אחרי 15 מחזורים, נראה שישנו סיכוי ריאלי שלאציו תהיה אלופת איטליה.   המאמן ג'נארו גאטוזו, שנכשל במשימת ההעפלה של נבחרת איטליה למונדיאל האחרון, צינן את ההתלהבות: \"אנחנו רחוקים נקודה מהישארות בליגה, אחר כך נסתכל הלאה\", אמר. הרף באירופה הוא ש־40 נקודות מספיקות להישארות בליגה, וללאציו יש כעת 39 נקודות. עם 12 ניצחונות ושלוש תוצאות תיקו, לאציו היא הקבוצה היחידה בחמש הליגות הגדולות שנותרה בלתי מנוצחת. והוא מדבר על מאבק הישרדות. מי יותר יהודי הדרבי של רומא הוא תמיד אירוע. לכל מחנה יש את ההיסטוריה שלו, שייכות פוליטית, חברתית, כלכלית. הכדורגל, לעתים תכופות, מוציא לאור את חילוקי הדעות בהשקפות העולם הללו ושוטף אותם באלימות. שתי קבוצות האוהדים צמאות לתואר: הפעם האחרונה שרומא זכתה באליפות הייתה לפני 25 שנה, לאציו זכתה שנה לפני כן. הפעם, כששתי הקבוצות התייצבו למשחק במקומות 1־2 בטבלה כשרק שלוש נקודות מפרידות ביניהן, הייתה דרושה התערבות אלוהית כדי שהמשחק הזה לא ייגרר לאלימות בין המחנות.   אוהדי לאציו חוגגים עם הצדעה במועל יד   וזה בדיוק מה שקרה. ביום חמישי הוזמנו השחקנים, המאמנים והנהלות שתי הקבוצות לארמון בוותיקן, למפגש עם האפיפיור ליאו ה־14. האפיפיור האמריקאי, חובב ספורט מושבע, ביקש מנציגי שני המחנות לרתום את הזהות שלהם לטובת הכלל, לשמור על כבוד הדדי וחברות מעבר לתחרות ולא להפוך את היריבות הספורטיבית לעוינות. \"תהיו שגרירים שמראים שכדורגל הוא ספורט מאחד ולא מפלג\". המשחק עצמו התנהל בהגינות, למרות השער שנפסל והרחקתו של גספריני, ועדיין, הדרבי ה־165 הפך למפגן של שנאה ביציעים ומחוץ לאצטדיון.   זה התחיל כבר בשעות המוקדמות לפני המשחק, כשאוהדי לאציו תלו שלט ענק מחוץ לאצטדיון לפיו \"תל־אביב מריעה לרומא\", ניסוח מעודן לגוף אוהדים שבעבר שתל באצטדיון אלפי תמונות של אנה פרנק לבושה במדי רומא. האוהדים של רומא עצמם הניפו במהלך המשחק שלטים שעליהם נכתב \"זה מוזר שאתם מתחילים את חודש האהדה שלכם לקבוצה עם חגיגות חנוכה\", המשיכו עם שירת \"זה נראה כמו תל־אביב\", רפרנס לתלבושת התכלת־לבנה של לאציו, וסיימו בהדרן של שירי אהדה לקבוצה לפי לחן של שירים פשיסטיים. וכך נוצרה המשוואה: תל־אביב היא ישראל, ישראל היא יהודים, ויהודים זה הכי גרוע. וזה אחרי ברכת האפיפיור הקדוש.   \"חודש האהדה של לאציו מתחיל בחנוכה\" ועדיין, הציבור והתקשורת האיטלקית בקושי התייחסו למחוות האנטישמיות בין המחנות, והמשחק קיבל את הכינוי \"דרבי של בושה\", אחרי שהתברר שאוהד של לאציו הוכה וצעיפו נלקח ממנו, שהעיתונאי קלאוס דאווי הותקף מחוץ לאצטדיון ומצלמת וידאו נגנבה מצוות טלוויזיה של ערוץ \"ראי\". הצדעה חוקית במועל יד אוהדי לאציו ידועים בכך שהם אוהבים לבשם את עצמם בניחוח פשיסטי. היו הסטיקרים של אנה פרנק, הייתה ההצדעה הרומית של פאולו די קאניו והיה השלט מ־1998 שקרא לאוהדי רומא: \"אושוויץ הוא המולדת שלכם, והתנורים הם הבתים שלכם\". עכשיו יש להם גם מוסוליני בהרכב.   מדובר במגן הימני רומאנו פלוריאני מוסוליני, בן 23, הנין של \"אל דוצ'ה\" והבן של הפוליטיקאית אלסנדרה מוסוליני. שבוע לפני כן, נגד אטאלנטה, הוא כבש שער ואלפי אוהדי לאציו חגגו אותו עם קריאות קצובות של \"מוסו־לי־ני, מוסו־לי־ני\" תוך שהם מבצעים את ההצדעה הרומית, הגרסה האיטלקית (המותרת בחוק) להצדעה במועל יד. בדרבי זה קרה כבר בטקס הצגת השחקנים לפני שריקת הפתיחה. מוסוליני, שהשם הפרטי השני שלו הוא בניטו, לובש את החולצה מספר 15 של המועדון עם הכיתוב: \"רומאנו\". \"שם המשפחה שלי מפריע לאחרים יותר משהוא מפריע לי\", אמר בעבר, \"מנקודת המבט שלי, כמה שפחות נדבר על זה, יותר טוב\". \"האוהדים צריכים לכבד אותו\", אמר המאמן גאטוזו, \"הוא לא אחראי לשם המשפחה שלו\".   עידן הקיצוניים איטליה נכנסת לשנת בחירות. הסקרים מראים על מרוץ צמוד מאוד בין הקואליציה של השמאל לבין זו של הימין. מדובר בעוד ארץ מפולגת, שבה הקיצוניים מושכים יותר ויותר לקצוות. ככל שהמירוץ יתקדם, ככה יתלהטו הרוחות. מישהו יצטרך לשלם. מדובר בקונטקסט מופרע. בירה אירופית, שתי קבוצות שנמצאות על הפנטהאוז של טבלת הליגה, משחק קריטי ודרמטי, פסטיבל ספורטיבי על הרקע המתקתק של חגיגות חג המולד, וכל מה שיש לעשרות אלפי אוהדים להציע הוא האלהת מנהיג פשיסטי מהעבר האפל של המדינה, הצדעות במועל יד ועידוד אנטישמי. אולימפיאדת \"מי יותר גרוע כי הוא יותר יהודי\". מתברר שאפילו ביקור בוותיקן ובקשה מנציגו בעולם לא יכולים לעזור לאנשים שאין להם אלוהים.",
-   "url": "https://www.ynet.co.il/sport/article/skc7sgkzxe",
-   "time": "Wed, 16 Dec 2026 15:02:44 +0200",
-   "ts": 1797426164.0,
-   "src": "ynet",
-   "cat": "ספורט"
   }
  ]
 }
