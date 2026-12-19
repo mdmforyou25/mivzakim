@@ -2,14 +2,58 @@
  "items": [
   {
    "id": "walla-3880023",
-   "title": "בכירים במגזר העסקי למגזר הערבי: \"אתם חלק בלתי נפרד מאיתנו, פוליטיקאים רעים מחרחרים ריב ומדון\"",
+   "title": "בכירים במגזר העסקי: \"הערבים הם חלק בלתי נפרד מאיתנו, פוליטיקאים רעים מחרחרים ריב ומדון\"",
    "text": "על רקע גל האלימות כלפי אזרחים ערבים, פורום העסקים יוצא בקמפיין תחת הכותרת \"ההסתה הורגת אותנו\". במקביל, מנכ\"לי ביג ודלק ישראל הפיצו מכתבי תמיכה לעובדים הערבים והתחייבו לסביבת עבודה בטוחה: \"פוליטיקאים רעים מחרחרים ריב ומדון\"",
    "url": "https://finance.walla.co.il/item/3880023",
    "time": "Sat, 19 Dec 2026 21:12:00 GMT",
-   "ts": 1797704895.9602513,
+   "ts": 1797705220.2774014,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
+  },
+  {
+   "id": "ynet-bj00upsv11ql",
+   "title": "לקראת ההפגנות: עומסים ברכבות לתל אביב",
+   "text": "עומסים כבדים נרשמו בתחנות הרכבת בדרך לתל אביב, ברקע המחאה נגד הממשלה בצומת קפלן. בין היתר נרשמו תורים ארוכים בתחנות ירושלים וקריית גת. בתיעוד מאחד הקרונות נשמעים המפגינים קוראים קריאות הסתה: \"אחמד טיבי מת\".",
+   "url": "https://www.ynet.co.il/news/article/bj00upsv11ql",
+   "time": "Sat, 19 Dec 2026 20:32:32 +0200",
+   "ts": 1797705152.0,
+   "src": "ynet"
+  },
+  {
+   "id": "maariv-article-1400316",
+   "title": "הפיצוץ במפעל הסרבי: בארה\"ב הגיעו למסקנה - רוסיה אחראית",
+   "text": "על פי דיווח של \"ניו יורק טיימס\", גורמי מודיעין בארה\"ב הגיעו למסקנה כי סוכנות הביון הצבאית של רוסיה (GRU) עמדה מאחורי הפיצוצים הקטלניים במפעל חומרי הנפץ הסרבי \"פרווה איסקרה\" (Prva Iskra). הפיצוצים גרמו למותם של לפחות 14 בני אדם ולפציעתם של למעלה מ-1,700 איש. הרשויות בסרביה טרם הודיעו מה הייתה הסיבה לפיצוצים.",
+   "url": "https://www.maariv.co.il/breaking-news/article-1400316",
+   "time": "Sat, 19 Dec 2026 18:31:25 GMT",
+   "ts": 1797705085.0,
+   "src": "maariv"
+  },
+  {
+   "id": "ynet-hkwy3hv11xe",
+   "title": "נפתחה החסימה באיילון דרום",
+   "text": "המשטרה פתחה את החסימה בנתיבי איילון לכיוון דרום, באזור שדרות רוקח.",
+   "url": "https://www.ynet.co.il/news/article/hkwy3hv11xe",
+   "time": "Sat, 19 Dec 2026 20:30:05 +0200",
+   "ts": 1797705005.0,
+   "src": "ynet"
+  },
+  {
+   "id": "maariv-article-1400315",
+   "title": "בן 25 במצב בינוני ופצוע במצב קל בעקבות תאונה בכביש 471 בסמוך למחלף נחשונים",
+   "text": "דיווח התקבל במוקד 101 של מד\"א על תאונת דרכים בכביש 471 בסמוך למחלף נחשונים. צוותי מד\"א העניקו טיפול רפואי ופינו לבי\"ח בילינסון שני פצועים, בהם: גבר כבן 25 במצב בינוני עם חבלה בגב ופצוע נוסף במצב קל.",
+   "url": "https://www.maariv.co.il/breaking-news/article-1400315",
+   "time": "Sat, 19 Dec 2026 18:29:29 GMT",
+   "ts": 1797704969.0,
+   "src": "maariv"
+  },
+  {
+   "id": "i24-protesters-gather-outside-kahana-home",
+   "title": "השוטרים מנסים לחלץ את יו\"ר הכנסת כהנא - המפגינים חוסמים אותם בגופם",
+   "text": "מפגינים התקהלו מול בית חמותו של מתן כהנא, ביישוב בני דקלים, שם התארח במהלך סוף השבוע • בנוסף, כאשר הגיע כהנא להתפלל בבית הכנסת ביישוב, עזבו המתפללים את המקום • הוא חולץ מהמקום ע\"י לוחמי יס\"מ",
+   "url": "https://www.i24news.tv/he/news/news/local/protesters-gather-outside-kahana-home",
+   "time": "Sat, 19 Dec 2026 18:26:14 GMT",
+   "ts": 1797704774.0,
+   "src": "i24"
   },
   {
    "id": "maariv-article-1400314",
@@ -18,8 +62,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400314",
    "time": "Sat, 19 Dec 2026 18:23:49 GMT",
    "ts": 1797704629.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bjtryhvzmg",
@@ -28,8 +71,7 @@
    "url": "https://www.ynet.co.il/news/article/bjtryhvzmg",
    "time": "Sat, 19 Dec 2026 20:23:42 +0200",
    "ts": 1797704622.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400313",
@@ -38,8 +80,25 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400313",
    "time": "Sat, 19 Dec 2026 18:22:07 GMT",
    "ts": 1797704527.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
+  },
+  {
+   "id": "ynet-sj11hyh4117g",
+   "title": "בארה\"ב מעריכים: רוסיה עומדת מאחורי הפיצוץ הקטלני בבירת סרביה",
+   "text": "לפי דיווח ב\"ניו יורק טיימס\", קהיליית המודיעין האמריקנית מעריכה כי מי שעומד מאחורי פיצוץ הענק בבלגרד, בירת סרביה, שהביא למותם של 14 בני אדם ולפציעתם של יותר מ-1,700, הוא שירות המודיעין של צבא רוסיה (GRU). הדיווח התבסס על דבריהם של גורמים אמריקניים רשמיים ושל גורם מודיעין שמעורה בפרטי החקירה ממדינה בעלת ברית של ארצות הברית.       הפיצוץ התרחש בשבת האחרונה במפעל \"פרבה איסקרה\" בעיירה באריץ', מדרום-מערב לבירה הסרבית, בשעה 03:30 (שעון מקומי). בעיירה מתגוררים כ-6,000 בני אדם, וכמעט שאין בית שלא נפגע מעוצמת הפיצוץ. בתמונות שהגיעו לאחר מכן מסרביה נראה כי המפעל נחרב לחלוטין, ובתיעוד מהרחפן - נראה עד כמה גדול הנזק גם בעיירה עצמה. הרשויות הורו הבוקר על פינוי העיירה כולה מחשש לפיצוצי משנה במפעל עצמו או בחלקים אחרים שלו, שם מאוחסנים כאמור חומרי נפץ.  עוצמת הפיצוץ, כך דווח בסרביה, הייתה כל כך חזקה - שהיא גרמה לשלוש רעידות אדמה. החזקה שבהן הייתה בעוצמה 2.8, והאחרות היו בעוצמה 2.5 ו-2.3. שעות לאחר הפיצוץ העז במפעל התחמושת בבאריץ', פרצה שריפה גם במפעל של תעשייה ביטחונית במרכז סרביה. ב\"ניו יורק טיימס\" צוין כי הרשויות בסרביה לא פרסמו בפומבי את הסיבה לפיצוץ הקטלני, אף שמיד לאחר האירוע לא שללו גורמים רשמיים את האפשרות של חבלה מכוונת. \"אם יוכח כי הפיצוצים הם חבלה רוסית, הדבר יהווה תקיפה נגד בעלת ברית לכאורה של הקרמלין, שלא תפסה צד חד משמעי במלחמה בין רוסיה לאוקראינה\", נכתב בדיווח. לפי ה\"טיימס\", סרביה העבירה ממפעליה בחשאי אמצעי לחימה למתווכים באירופה, שהעבירו את הנשק לידי אוקראינה. לפי הדיווח, סוכנים מטעם רוסיה ביצעו התנקשויות ופעולות חבלה רבות - לרבות הצתות - אך השלכותיהן היו לרוב מוגבלות. גורמים מערביים מזהירים כעת כי ככל שמידרדר מצבה של רוסיה בשדה הקרב האוקראיני, כך עולה הסיכוי שהקרמלין יוציא לפועל פעולות חבלה נגד יריבותיה. \"ואולם, היקף ההרס בסרביה עולה על כל ההערכות כמעט, מלבד ההערכות הקודרות ביותר, בנוגע האיום הרוסי הפוטנציאלי\", כלשון הדיווח. פרטים נוספים מיד",
+   "url": "https://www.ynet.co.il/news/article/sj11hyh4117g",
+   "time": "Sat, 19 Dec 2026 20:20:52 +0200",
+   "ts": 1797704452.0,
+   "src": "ynet"
+  },
+  {
+   "id": "i24-special-forces-deployed-west-bank-unusual-alert",
+   "title": "כוחות מיוחדים ממרבית היחידות הוקפצו למקום: פרטים חדשים על ההתרעה החריגה ביהודה ושומרון",
+   "text": "ההתרעה החריגה התקבלה אתמול בלילה, לקראת חצות, באגף המודיעין ובשירות הביטחון הכללי, ומקפיצה את הגזרה כולה • התפתחה ההבנה לפיה יש רצון להוציא לפועל פיגוע מורכב יותר ממה שאנחנו מכירים • פיקוד המרכז דרך את הכוחות - כאשר אין חוליה ספציפית בצד השני",
+   "url": "https://www.i24news.tv/he/news/news/defense-news/special-forces-deployed-west-bank-unusual-alert",
+   "time": "Sat, 19 Dec 2026 18:19:37 GMT",
+   "ts": 1797704377.0,
+   "src": "i24"
   },
   {
    "id": "walla-383966737",
@@ -48,8 +107,7 @@
    "url": "https://www.walla.co.il/news/israel/383966737",
    "time": "Sat, 19 Dec 2026 18:17:32 GMT",
    "ts": 1797704252.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383966736",
@@ -58,8 +116,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966736",
    "time": "Sat, 19 Dec 2026 18:14:47 GMT",
    "ts": 1797704087.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hkteornbxg",
@@ -68,8 +125,7 @@
    "url": "https://www.ynet.co.il/news/article/hkteornbxg",
    "time": "Sat, 19 Dec 2026 20:10:48 +0200",
    "ts": 1797703848.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-right-wing-protest-tel-aviv-road-closures",
@@ -78,8 +134,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/right-wing-protest-tel-aviv-road-closures",
    "time": "Sat, 19 Dec 2026 18:09:07 GMT",
    "ts": 1797703747.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-h1eldsnwmg",
@@ -88,8 +143,7 @@
    "url": "https://www.ynet.co.il/news/article/h1eldsnwmg",
    "time": "Sat, 19 Dec 2026 20:06:22 +0200",
    "ts": 1797703582.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rjvu1hnb7g",
@@ -98,8 +152,7 @@
    "url": "https://www.ynet.co.il/news/article/rjvu1hnb7g",
    "time": "Sat, 19 Dec 2026 20:06:22 +0200",
    "ts": 1797703582.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966735",
@@ -108,18 +161,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966735",
    "time": "Sat, 19 Dec 2026 18:04:52 GMT",
    "ts": 1797703492.0,
-   "src": "walla",
-   "audio": 1
-  },
-  {
-   "id": "i24-protesters-gather-outside-kahana-home",
-   "title": "מחאה נגד יו\"ר הכנסת: מתפללים יצאו מבית הכנסת כשנכנס; עשרות מפגינים מחוץ לבית בו הוא מתארח",
-   "text": "מפגינים התקהלו מול בית חמותו של מתן כהנא, ביישוב בני דקלים, שם התארח במהלך סוף השבוע • בנוסף, כאשר הגיע כהנא להתפלל בבית הכנסת ביישוב, עזבו המתפללים את המקום • הוא חולץ מהמקום ע\"י לוחמי יס\"מ",
-   "url": "https://www.i24news.tv/he/news/news/local/protesters-gather-outside-kahana-home",
-   "time": "Sat, 19 Dec 2026 18:03:52 GMT",
-   "ts": 1797703432.0,
-   "src": "i24",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-s1jqhhnz7e",
@@ -128,8 +170,7 @@
    "url": "https://www.ynet.co.il/news/article/s1jqhhnz7e",
    "time": "Sat, 19 Dec 2026 20:02:53 +0200",
    "ts": 1797703373.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rj2lns4b7l",
@@ -138,8 +179,7 @@
    "url": "https://www.ynet.co.il/news/article/rj2lns4b7l",
    "time": "Sat, 19 Dec 2026 20:00:03 +0200",
    "ts": 1797703203.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-russia-blamed-serbia-explosives-factory-blasts",
@@ -148,8 +188,7 @@
    "url": "https://www.i24news.tv/he/news/international/europe/russia-blamed-serbia-explosives-factory-blasts",
    "time": "Sat, 19 Dec 2026 17:57:52 GMT",
    "ts": 1797703072.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1400310",
@@ -158,8 +197,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400310",
    "time": "Sat, 19 Dec 2026 17:57:24 GMT",
    "ts": 1797703044.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-ryzvdhvewmx",
@@ -168,8 +206,7 @@
    "url": "https://www.ynet.co.il/news/article/ryzvdhvewmx",
    "time": "Sat, 19 Dec 2026 19:57:16 +0200",
    "ts": 1797703036.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966734",
@@ -178,8 +215,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966734",
    "time": "Sat, 19 Dec 2026 17:56:52 GMT",
    "ts": 1797703012.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400302",
@@ -188,8 +224,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1400302",
    "time": "Sat, 19 Dec 2026 17:53:51 GMT",
    "ts": 1797702831.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-h1zh1b4117x",
@@ -198,8 +233,7 @@
    "url": "https://www.ynet.co.il/news/article/h1zh1b4117x",
    "time": "Sat, 19 Dec 2026 19:52:16 +0200",
    "ts": 1797702736.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400307",
@@ -208,8 +242,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400307",
    "time": "Sat, 19 Dec 2026 17:49:14 GMT",
    "ts": 1797702554.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1400306",
@@ -218,8 +251,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400306",
    "time": "Sat, 19 Dec 2026 17:47:29 GMT",
    "ts": 1797702449.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1400304",
@@ -228,8 +260,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400304",
    "time": "Sat, 19 Dec 2026 17:44:27 GMT",
    "ts": 1797702267.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1400296",
@@ -238,8 +269,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1400296",
    "time": "Sat, 19 Dec 2026 17:31:21 GMT",
    "ts": 1797701481.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1400299",
@@ -248,8 +278,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1400299",
    "time": "Sat, 19 Dec 2026 17:28:38 GMT",
    "ts": 1797701318.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966732",
@@ -258,8 +287,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966732",
    "time": "Sat, 19 Dec 2026 17:28:16 GMT",
    "ts": 1797701296.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019281-עשרות-מפגינים-בבני-דקלים-שם-התארח-מתן",
@@ -268,8 +296,7 @@
    "url": "https://www.srugim.co.il/101019281-עשרות-מפגינים-בבני-דקלים-שם-התארח-מתן",
    "time": "Sat, 19 Dec 2026 17:28:09 GMT",
    "ts": 1797701289.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-s1pdpvnwqx",
@@ -278,8 +305,7 @@
    "url": "https://www.ynet.co.il/news/article/s1pdpvnwqx",
    "time": "Sat, 19 Dec 2026 19:24:58 +0200",
    "ts": 1797701098.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bydciv4117l",
@@ -288,8 +314,7 @@
    "url": "https://www.ynet.co.il/news/article/bydciv4117l",
    "time": "Sat, 19 Dec 2026 19:22:41 +0200",
    "ts": 1797700961.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400297",
@@ -298,8 +323,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400297",
    "time": "Sat, 19 Dec 2026 17:21:26 GMT",
    "ts": 1797700886.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1400295",
@@ -308,8 +332,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400295",
    "time": "Sat, 19 Dec 2026 17:20:25 GMT",
    "ts": 1797700825.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1400293",
@@ -318,8 +341,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1400293",
    "time": "Sat, 19 Dec 2026 17:20:07 GMT",
    "ts": 1797700807.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-one542148",
@@ -329,8 +351,7 @@
    "time": "Sat, 19 Dec 2026 19:16:01 +0200",
    "ts": 1797700561.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "i24-live-news-2026-12-19",
@@ -339,8 +360,7 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-19",
    "time": "Sat, 19 Dec 2026 17:10:59 GMT",
    "ts": 1797700259.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383966730",
@@ -349,8 +369,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966730",
    "time": "Sat, 19 Dec 2026 17:08:27 GMT",
    "ts": 1797700107.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-syolv44zxx",
@@ -359,8 +378,7 @@
    "url": "https://www.ynet.co.il/news/article/syolv44zxx",
    "time": "Sat, 19 Dec 2026 19:05:53 +0200",
    "ts": 1797699953.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hjrxuvn11qx",
@@ -369,8 +387,7 @@
    "url": "https://www.ynet.co.il/news/article/hjrxuvn11qx",
    "time": "Sat, 19 Dec 2026 19:05:25 +0200",
    "ts": 1797699925.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400289",
@@ -379,8 +396,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400289",
    "time": "Sat, 19 Dec 2026 17:02:46 GMT",
    "ts": 1797699766.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1400287",
@@ -389,8 +405,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400287",
    "time": "Sat, 19 Dec 2026 16:59:29 GMT",
    "ts": 1797699569.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hje9wnnbmx",
@@ -399,8 +414,7 @@
    "url": "https://www.ynet.co.il/news/article/hje9wnnbmx",
    "time": "Sat, 19 Dec 2026 18:59:26 +0200",
    "ts": 1797699566.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rka00renzxx",
@@ -409,8 +423,7 @@
    "url": "https://www.ynet.co.il/news/article/rka00renzxx",
    "time": "Sat, 19 Dec 2026 18:56:06 +0200",
    "ts": 1797699366.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019280-יוסי-דגן-נחושים-לתת-כוח-לצהל-לתקוף-ולחזק",
@@ -419,8 +432,7 @@
    "url": "https://www.srugim.co.il/101019280-יוסי-דגן-נחושים-לתת-כוח-לצהל-לתקוף-ולחזק",
    "time": "Sat, 19 Dec 2026 16:55:57 GMT",
    "ts": 1797699357.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1400285",
@@ -429,8 +441,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400285",
    "time": "Sat, 19 Dec 2026 16:46:29 GMT",
    "ts": 1797698789.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966729",
@@ -439,8 +450,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966729",
    "time": "Sat, 19 Dec 2026 16:43:48 GMT",
    "ts": 1797698628.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-trump-bypasses-congress-israel-arms-deal",
@@ -449,8 +459,7 @@
    "url": "https://www.i24news.tv/he/news/international/usa-canada/trump-bypasses-congress-israel-arms-deal",
    "time": "Sat, 19 Dec 2026 16:43:41 GMT",
    "ts": 1797698621.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101019279-מזל-טוב-כתב-הארץ-בבשורה-מרגשת",
@@ -459,8 +468,7 @@
    "url": "https://www.srugim.co.il/101019279-מזל-טוב-כתב-הארץ-בבשורה-מרגשת",
    "time": "Sat, 19 Dec 2026 16:41:49 GMT",
    "ts": 1797698509.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101019278-אחרי-המרד-בליכוד-ניר-ברקת-חוטף-מכה-קשה",
@@ -469,8 +477,7 @@
    "url": "https://www.srugim.co.il/101019278-אחרי-המרד-בליכוד-ניר-ברקת-חוטף-מכה-קשה",
    "time": "Sat, 19 Dec 2026 16:39:35 GMT",
    "ts": 1797698375.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-sya6114nzxl",
@@ -479,8 +486,7 @@
    "url": "https://www.ynet.co.il/news/article/sya6114nzxl",
    "time": "Sat, 19 Dec 2026 18:37:24 +0200",
    "ts": 1797698244.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-b1opge4bqe",
@@ -489,8 +495,7 @@
    "url": "https://www.ynet.co.il/news/article/b1opge4bqe",
    "time": "Sat, 19 Dec 2026 18:37:13 +0200",
    "ts": 1797698233.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rjwlx4e117e",
@@ -499,8 +504,7 @@
    "url": "https://www.ynet.co.il/news/article/rjwlx4e117e",
    "time": "Sat, 19 Dec 2026 18:32:49 +0200",
    "ts": 1797697969.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019277-היועץ-הבכיר-מעריך-זו-השנה-בה-ייערכו",
@@ -509,8 +513,7 @@
    "url": "https://www.srugim.co.il/101019277-היועץ-הבכיר-מעריך-זו-השנה-בה-ייערכו",
    "time": "Sat, 19 Dec 2026 16:31:15 GMT",
    "ts": 1797697875.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383966728",
@@ -519,8 +522,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966728",
    "time": "Sat, 19 Dec 2026 16:30:22 GMT",
    "ts": 1797697822.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019276-הכוננות-ביוש-כל-השבכ-היה-על-הרגליים",
@@ -529,8 +531,7 @@
    "url": "https://www.srugim.co.il/101019276-הכוננות-ביוש-כל-השבכ-היה-על-הרגליים",
    "time": "Sat, 19 Dec 2026 16:23:51 GMT",
    "ts": 1797697431.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1400282",
@@ -539,8 +540,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400282",
    "time": "Sat, 19 Dec 2026 16:23:48 GMT",
    "ts": 1797697428.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1400281",
@@ -549,8 +549,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1400281",
    "time": "Sat, 19 Dec 2026 16:19:52 GMT",
    "ts": 1797697192.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019275-השירות-המטאורולוגי-בעדכון-חשוב-לימים",
@@ -559,8 +558,7 @@
    "url": "https://www.srugim.co.il/101019275-השירות-המטאורולוגי-בעדכון-חשוב-לימים",
    "time": "Sat, 19 Dec 2026 16:18:15 GMT",
    "ts": 1797697095.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383966727",
@@ -569,8 +567,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966727",
    "time": "Sat, 19 Dec 2026 16:12:38 GMT",
    "ts": 1797696758.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400280",
@@ -579,8 +576,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400280",
    "time": "Sat, 19 Dec 2026 16:11:38 GMT",
    "ts": 1797696698.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-h1nho74wxg",
@@ -589,8 +585,7 @@
    "url": "https://www.ynet.co.il/news/article/h1nho74wxg",
    "time": "Sat, 19 Dec 2026 18:11:35 +0200",
    "ts": 1797696695.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019274-לקראת-מחאת-הימין-בקפלן-יאיר-גולן-במסר",
@@ -599,8 +594,7 @@
    "url": "https://www.srugim.co.il/101019274-לקראת-מחאת-הימין-בקפלן-יאיר-גולן-במסר",
    "time": "Sat, 19 Dec 2026 16:07:27 GMT",
    "ts": 1797696447.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101019273-עלייה-בטמפ-הפוגה-ארוכה-מהגשם-תחזית-מזג",
@@ -13664,60 +13658,6 @@
    "time": "Wed, 16 Dec 2026 15:56:34 GMT",
    "ts": 1797436594.0,
    "src": "maariv"
-  },
-  {
-   "id": "maariv-article-1399419",
-   "title": "אפרת פרנס-כהן נבחרה לתפקיד מנהלת אגף בכיר דוברות, תקשורת והסברה בלשכת נציב שירות המדינה",
-   "text": "נציבות שירות המדינה מחזקת את מערך ההסברה ומיתוג המעסיק: אפרת פרנס-כהן נבחרה לתפקיד מנהלת אגף בכיר דוברות, תקשורת והסברה בלשכת נציב שירות המדינה. פרנס-כהן מביאה עימה ניסיון של למעלה מעשור בניהול מערכי תקשורת, שיווק ודיגיטל בגופים ציבוריים וממשלתיים בעלי פרופיל תקשורתי גבוה. מאז 2022 כיהנה כדוברת, מנהלת אגף תקשורת והסברה וחברת הנהלה ברשות החשמל, וקודם לכן שימשה כמנהלת תקשורת והסברה ברכבת ישראל וכדוברת הרשות להתחדשות עירונית. היא בעלת תואר ראשון בתקשורת אסטרטגית וניהול מאוניברסיטת אריאל וסטודנטית לתואר שני בתקשורת פוליטית באוניברסיטת בר-אילן. בתפקידה החדש תעמוד פרנס-כהן בראש מערך הדוברות של הנציבות ותוביל את הקשר עם כלי התקשורת, את ערוצי ההסברה והדיגיטל, וכן את מיתוג המעסיק והתקשורת הפנים-ארגונית לחיזוק שירות המדינה.  פרנס-כהן תחליף בתפקיד את אריה גרינבלט, הפורש לגמלאות בתום ארבעה עשורים של עשייה ציבורית משמעותית בשירות המדינה. לאורך שנות כהונתו הארוכות כדובר הנציבות, הוביל גרינבלט את מערך הדוברות וההסברה במקצועיות, באחריות ובממלכתיות, וניווט את התקשורת של הארגון בתקופות מורכבות ועתירות אתגרים. נציבות שירות המדינה מודה לו על תרומתו המקצועית רבת-השנים ומאחלת לו הצלחה רבה בדרכו החדשה. נציב שירות המדינה, דורון חיים כהן: \"אנו נמצאים בעיצומו של מהלך רחב לחיזוק מערך הגיוס, לצמצום הבירוקרטיה ולהאצלת סמכויות למשרדי הממשלה, במטרה למשוך לשירות הציבורי את המועמדים המצוינים ביותר. הצטרפותה של אפרת תאפשר לנו להתמודד בהצלחה עם התחרות בשוק התעסוקה באמצעות כלים מתקדמים של דיגיטל, רשתות חברתיות, מיתוג מעסיק ובינה מלאכותית. אפרת מביאה איתה ניסיון מוכח, ראייה אסטרטגית ויצירתיות, ואני משוכנע שתוביל את הנושא להישגים משמעותיים. בהזדמנות זו אני מבקש להודות לאריה גרינבלט על ארבעים שנות שירות מסור ועל תרומתו המשמעותית לארגון ולשירות הציבורי כולו\".",
-   "url": "https://www.maariv.co.il/breaking-news/article-1399419",
-   "time": "Wed, 16 Dec 2026 15:56:18 GMT",
-   "ts": 1797436578.0,
-   "src": "maariv"
-  },
-  {
-   "id": "srugim-101019088-סוריה-בגינוי-לישראל-הפרה-בוטה-של-המשפט",
-   "title": "סוריה בגינוי לישראל: \"הפרה בוטה של המשפט הבינלאומי\"",
-   "text": "משרד החוץ הסורי מגיב בחריפות לירי השוגג למוצב האו\"ם בחרמון: \"מדובר בחלק מ\"הסלמה ישראלית מתמשכת\" נגד שטחי סוריה, שבאה לידי ביטוי בפלישות צבאיות, בתקיפות חוזרות ונשנות ובפגיעה בריבונות\"",
-   "url": "https://www.srugim.co.il/101019088-סוריה-בגינוי-לישראל-הפרה-בוטה-של-המשפט",
-   "time": "Wed, 16 Dec 2026 15:53:14 GMT",
-   "ts": 1797436394.0,
-   "src": "srugim"
-  },
-  {
-   "id": "ynet-b1uafegbqg",
-   "title": "רה\"מ קיים הערכת מצב אחרי התקרית בסוריה: \"מחוייבים לשלום כוחות האו\"ם\"",
-   "text": "ראש הממשלה גדי איזנקוט קיים לפני זמן קצר הערכת מצב, ועודכן על פרטי התקרית בדרום סוריה. עוד נמסר ממשרד רה\"מ כי איזנקוט הנחה על קיומו של תחקיר יסודי ומעמיק של נסיבות התקרית, כמו גם על העמדת כל הסיוע הרפואי והפינוי הנדרשים. ראש הממשלה מביע את צערו העמוק על התקרית ושב ומדגיש את מחויבותה של ישראל לשלומם ולביטחונם של אנשי האו\"ם.",
-   "url": "https://www.ynet.co.il/news/article/b1uafegbqg",
-   "time": "Wed, 16 Dec 2026 17:53:04 +0200",
-   "ts": 1797436384.0,
-   "src": "ynet"
-  },
-  {
-   "id": "walla-383966363",
-   "title": "בן 20 מרמת גן עוכב בחשד לאיומים על ח\"כ מיכל נגרי ברשת",
-   "text": "תושב רמת גן בן 20 עוכב היום (רביעי) לחקירה באזהרה בחשד שפרסם איומים נגד ח\"כ מיכל נגרי ברשתות החברתיות. בתום חקירתו שוחרר החשוד בתנאים מגבילים. במשטרה מסרו כי החקירה נמשכת.",
-   "url": "https://www.walla.co.il/news/breaking-news/383966363",
-   "time": "Wed, 16 Dec 2026 15:52:56 GMT",
-   "ts": 1797436376.0,
-   "src": "walla"
-  },
-  {
-   "id": "walla-383966362",
-   "title": "סוריה: מגנים את הפגיעה במתקן האו\"ם בדרום המדינה",
-   "text": "משרד החוץ הסורי גינה היום (רביעי) את הפגיעה במתקן האו\"ם בדרום סוריה, שבה נהרגו שני חיילים מכוח האו\"ם ו-15 נוספים נפצעו מירי בשוגג של צה\"ל.",
-   "url": "https://www.walla.co.il/news/breaking-news/383966362",
-   "time": "Wed, 16 Dec 2026 15:50:58 GMT",
-   "ts": 1797436258.0,
-   "src": "walla"
-  },
-  {
-   "id": "srugim-101019087-ליטל-שוורץ-חושפת-זה-מה-שיקרה-לדמותה-של",
-   "title": "ליטל שוורץ חושפת: זה מה שיקרה לדמותה של לירית ב\"חברות\"",
-   "text": "מאות שאלות הציפו את הרשת סביב עתיד הדמות של לירית בלבן בסדרה \"חברות\", והיום ליטל שוורץ שובר שתיקה בסטורי מרגש ומספקת תשובות",
-   "url": "https://www.srugim.co.il/101019087-ליטל-שוורץ-חושפת-זה-מה-שיקרה-לדמותה-של",
-   "time": "Wed, 16 Dec 2026 15:50:41 GMT",
-   "ts": 1797436241.0,
-   "src": "srugim"
   }
  ]
 }
