@@ -1,14 +1,40 @@
 {
  "items": [
   {
+   "id": "maariv-article-1400381",
+   "title": "צוות i24NEWS נפגע מגז פלפל שרוסס על ידי מפגינים: \"קוראים ללכוד את העבריינים\"",
+   "text": "כתבת i24NEWS שני ויצמן והצלם דין ברנבויים נפגעו מגז שרוסס על ידי מפגינים לפני זמן קצר באיילון. השניים פונו באמבולנס לבית החולים איכילוב ומקבלים כעת טיפול. \"מערכת i24NEWS קוראת לפעול ללכידת העבריינים במהירות ולמצות איתם את הדין. לא ייתכן שעיתונאים יותקפו באלימות בעת מילוי תפקידם\", נמסר.",
+   "url": "https://www.maariv.co.il/breaking-news/article-1400381",
+   "time": "Sat, 19 Dec 2026 21:47:21 GMT",
+   "ts": 1797716841.0,
+   "src": "maariv"
+  },
+  {
+   "id": "walla-383966757",
+   "title": "המשטרה: יותר מעשרה שוטרים נפצעו במחאה באיילון, 11 מפגינים נעצרו",
+   "text": "יותר מעשרה שוטרים נפצעו הערב (שבת) במהלך מחאת הימין בנתיבי איילון בתל אביב, בהם ארבעה שפונו לבית החולים. לפי המשטרה, 11 מפגינים נעצרו. במשטרה דיווחו על יידוי אבנים לעבר שוטרים, הבערת מדורות, מעשי ונדליזם וגרימת נזק לתשתיות. כוחות המשטרה ממשיכים לפעול לפיזור המפגינים תוך שימוש בפרשים, במכת\"זית וברימוני הלם.",
+   "url": "https://www.walla.co.il/news/breaking-news/383966757",
+   "time": "Sat, 19 Dec 2026 21:44:21 GMT",
+   "ts": 1797716661.0,
+   "src": "walla"
+  },
+  {
+   "id": "i24-i24news-reporter-hurt-by-gas-ayalon-protesters",
+   "title": "צוות i24NEWS שסיקר את הפגנת הימין נפגע מגז שרוסס ע\"י מפגינים באיילון ופונה לבית החולים",
+   "text": "כתבת i24NEWS שני ויצמן והצלם דין ברנבויים נפגעו הערב מגז שרוסס על ידי מפגינים במהלך מחאת הימין באיילון • השניים פונו באמבולנס לבית החולים איכילוב ומקבלים כעת טיפול • מערכת i24NEWS קוראת לפעול ללכידת העבריינים במהירות ולמצות איתם את הדין",
+   "url": "https://www.i24news.tv/he/news/news/local/i24news-reporter-hurt-by-gas-ayalon-protesters",
+   "time": "Sat, 19 Dec 2026 21:43:09 GMT",
+   "ts": 1797716589.0,
+   "src": "i24"
+  },
+  {
    "id": "i24-right-wing-protest-tel-aviv-road-closures",
    "title": "מחאת הימין: מאות מפגינים הדליקו אש באיילון וחסמו את תנועת הרכבות; המשטרה: למעלה מעשרה שוטרים נפצעו",
    "text": "המונים הגיעו להפגין נגד הממשלה במרכז תל אביב • מאות בני אדם ירדו לנתיבי איילון, המשטרה שלחה מכת\"זית • רכבת ישראל: אנשים נכנסו לשטח המסילה סמוך לתחנת השלום",
    "url": "https://www.i24news.tv/he/news/news/local/right-wing-protest-tel-aviv-road-closures",
    "time": "Sat, 19 Dec 2026 21:40:14 GMT",
    "ts": 1797716414.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-bjqeo00ebxx",
@@ -17,8 +43,7 @@
    "url": "https://www.ynet.co.il/news/article/bjqeo00ebxx",
    "time": "Sat, 19 Dec 2026 23:38:30 +0200",
    "ts": 1797716310.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400379",
@@ -27,8 +52,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400379",
    "time": "Sat, 19 Dec 2026 21:38:21 GMT",
    "ts": 1797716301.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-3880025",
@@ -38,8 +62,7 @@
    "time": "Sat, 19 Dec 2026 21:37:00 GMT",
    "ts": 1797716220.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383966756",
@@ -48,8 +71,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966756",
    "time": "Sat, 19 Dec 2026 21:32:47 GMT",
    "ts": 1797715967.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400378",
@@ -58,8 +80,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400378",
    "time": "Sat, 19 Dec 2026 21:29:15 GMT",
    "ts": 1797715755.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bj5aloebqx",
@@ -68,8 +89,7 @@
    "url": "https://www.ynet.co.il/news/article/bj5aloebqx",
    "time": "Sat, 19 Dec 2026 23:29:13 +0200",
    "ts": 1797715753.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400377",
@@ -78,8 +98,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400377",
    "time": "Sat, 19 Dec 2026 21:28:05 GMT",
    "ts": 1797715685.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rkjuhd4b7g",
@@ -88,8 +107,7 @@
    "url": "https://www.ynet.co.il/news/article/rkjuhd4b7g",
    "time": "Sat, 19 Dec 2026 23:27:24 +0200",
    "ts": 1797715644.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019295-בן-גביר-חטף-מהמכתזית-למה-לימין-אסור",
@@ -98,8 +116,7 @@
    "url": "https://www.srugim.co.il/101019295-בן-גביר-חטף-מהמכתזית-למה-לימין-אסור",
    "time": "Sat, 19 Dec 2026 21:23:54 GMT",
    "ts": 1797715434.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-sjqvnue117e",
@@ -108,8 +125,7 @@
    "url": "https://www.ynet.co.il/news/article/sjqvnue117e",
    "time": "Sat, 19 Dec 2026 23:20:59 +0200",
    "ts": 1797715259.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400373",
@@ -118,8 +134,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400373",
    "time": "Sat, 19 Dec 2026 21:20:49 GMT",
    "ts": 1797715249.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bk2vnu4bql",
@@ -128,8 +143,7 @@
    "url": "https://www.ynet.co.il/news/article/bk2vnu4bql",
    "time": "Sat, 19 Dec 2026 23:20:27 +0200",
    "ts": 1797715227.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966755",
@@ -138,8 +152,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966755",
    "time": "Sat, 19 Dec 2026 21:16:20 GMT",
    "ts": 1797714980.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-byo3q00v117e",
@@ -148,8 +161,7 @@
    "url": "https://www.ynet.co.il/news/article/byo3q00v117e",
    "time": "Sat, 19 Dec 2026 23:16:07 +0200",
    "ts": 1797714967.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400371",
@@ -158,8 +170,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400371",
    "time": "Sat, 19 Dec 2026 21:14:59 GMT",
    "ts": 1797714899.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bkckxo411qg",
@@ -168,8 +179,7 @@
    "url": "https://www.ynet.co.il/news/article/bkckxo411qg",
    "time": "Sat, 19 Dec 2026 23:12:24 +0200",
    "ts": 1797714744.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-3880023",
@@ -179,8 +189,7 @@
    "time": "Sat, 19 Dec 2026 21:12:00 GMT",
    "ts": 1797714720.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383966754",
@@ -189,8 +198,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966754",
    "time": "Sat, 19 Dec 2026 21:11:56 GMT",
    "ts": 1797714716.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjanzdez7e",
@@ -199,8 +207,7 @@
    "url": "https://www.ynet.co.il/news/article/rjanzdez7e",
    "time": "Sat, 19 Dec 2026 23:10:55 +0200",
    "ts": 1797714655.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-bullet-found-outside-yair-golan-home",
@@ -209,8 +216,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/bullet-found-outside-yair-golan-home",
    "time": "Sat, 19 Dec 2026 21:09:59 GMT",
    "ts": 1797714599.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1400370",
@@ -219,8 +225,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400370",
    "time": "Sat, 19 Dec 2026 21:09:48 GMT",
    "ts": 1797714588.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-h1r11e00v117e",
@@ -229,8 +234,7 @@
    "url": "https://www.ynet.co.il/news/article/h1r11e00v117e",
    "time": "Sat, 19 Dec 2026 23:08:01 +0200",
    "ts": 1797714481.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400368",
@@ -239,8 +243,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400368",
    "time": "Sat, 19 Dec 2026 21:06:49 GMT",
    "ts": 1797714409.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966753",
@@ -249,8 +252,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966753",
    "time": "Sat, 19 Dec 2026 21:01:22 GMT",
    "ts": 1797714082.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400365",
@@ -259,8 +261,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1400365",
    "time": "Sat, 19 Dec 2026 20:58:51 GMT",
    "ts": 1797713931.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019294-סון-הר-מלך-כשאני-פה-אני-לא-מרגישה-שום",
@@ -269,8 +270,7 @@
    "url": "https://www.srugim.co.il/101019294-סון-הר-מלך-כשאני-פה-אני-לא-מרגישה-שום",
    "time": "Sat, 19 Dec 2026 20:58:49 GMT",
    "ts": 1797713929.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383966752",
@@ -279,8 +279,7 @@
    "url": "https://www.walla.co.il/news/israel/383966752",
    "time": "Sat, 19 Dec 2026 20:56:52 GMT",
    "ts": 1797713812.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400364",
@@ -289,8 +288,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400364",
    "time": "Sat, 19 Dec 2026 20:56:24 GMT",
    "ts": 1797713784.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-ry095dvwql",
@@ -299,8 +297,7 @@
    "url": "https://www.ynet.co.il/news/article/ry095dvwql",
    "time": "Sat, 19 Dec 2026 22:55:09 +0200",
    "ts": 1797713709.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400363",
@@ -309,8 +306,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400363",
    "time": "Sat, 19 Dec 2026 20:53:19 GMT",
    "ts": 1797713599.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-infant-critical-man-serious-route-899-crash",
@@ -319,8 +315,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/infant-critical-man-serious-route-899-crash",
    "time": "Sat, 19 Dec 2026 20:49:57 GMT",
    "ts": 1797713397.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383966751",
@@ -329,8 +324,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966751",
    "time": "Sat, 19 Dec 2026 20:48:29 GMT",
    "ts": 1797713309.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019293-תם-עידן-במועצת-ישע-ישראל-גנץ-מסיים-שי",
@@ -339,8 +333,7 @@
    "url": "https://www.srugim.co.il/101019293-תם-עידן-במועצת-ישע-ישראל-גנץ-מסיים-שי",
    "time": "Sat, 19 Dec 2026 20:48:25 GMT",
    "ts": 1797713305.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hjbp2de11xl",
@@ -349,8 +342,7 @@
    "url": "https://www.ynet.co.il/news/article/hjbp2de11xl",
    "time": "Sat, 19 Dec 2026 22:47:24 +0200",
    "ts": 1797713244.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966750",
@@ -359,8 +351,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966750",
    "time": "Sat, 19 Dec 2026 20:47:14 GMT",
    "ts": 1797713234.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400362",
@@ -369,8 +360,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400362",
    "time": "Sat, 19 Dec 2026 20:46:09 GMT",
    "ts": 1797713169.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-HyG9nvVZ7g",
@@ -379,8 +369,7 @@
    "url": "https://www.ynet.co.il/news/article/HyG9nvVZ7g",
    "time": "Sat, 19 Dec 2026 22:43:53 +0200",
    "ts": 1797713033.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966749",
@@ -389,8 +378,7 @@
    "url": "https://www.walla.co.il/news/israel/383966749",
    "time": "Sat, 19 Dec 2026 20:38:44 GMT",
    "ts": 1797712724.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400360",
@@ -399,8 +387,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400360",
    "time": "Sat, 19 Dec 2026 20:38:03 GMT",
    "ts": 1797712683.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966748",
@@ -409,8 +396,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966748",
    "time": "Sat, 19 Dec 2026 20:35:36 GMT",
    "ts": 1797712536.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-r1mctwew7l",
@@ -419,8 +405,7 @@
    "url": "https://www.ynet.co.il/news/article/r1mctwew7l",
    "time": "Sat, 19 Dec 2026 22:35:28 +0200",
    "ts": 1797712528.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019292-מאות-חוסמים-את-איילון-המשטרה-חסרת-אונים",
@@ -429,8 +414,7 @@
    "url": "https://www.srugim.co.il/101019292-מאות-חוסמים-את-איילון-המשטרה-חסרת-אונים",
    "time": "Sat, 19 Dec 2026 20:32:22 GMT",
    "ts": 1797712342.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rjwq00vv11ql",
@@ -440,8 +424,7 @@
    "time": "Sat, 19 Dec 2026 22:31:53 +0200",
    "ts": 1797712313.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-b1dnudn11xl",
@@ -450,8 +433,7 @@
    "url": "https://www.ynet.co.il/news/article/b1dnudn11xl",
    "time": "Sat, 19 Dec 2026 22:31:03 +0200",
    "ts": 1797712263.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hkvidwn11qx",
@@ -460,8 +442,7 @@
    "url": "https://www.ynet.co.il/news/article/hkvidwn11qx",
    "time": "Sat, 19 Dec 2026 22:29:32 +0200",
    "ts": 1797712172.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400357",
@@ -470,8 +451,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400357",
    "time": "Sat, 19 Dec 2026 20:28:09 GMT",
    "ts": 1797712089.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bjma4wewqe",
@@ -480,8 +460,7 @@
    "url": "https://www.ynet.co.il/news/article/bjma4wewqe",
    "time": "Sat, 19 Dec 2026 22:26:46 +0200",
    "ts": 1797712006.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjsvude11me",
@@ -490,8 +469,7 @@
    "url": "https://www.ynet.co.il/news/article/bjsvude11me",
    "time": "Sat, 19 Dec 2026 22:24:44 +0200",
    "ts": 1797711884.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966747",
@@ -500,8 +478,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966747",
    "time": "Sat, 19 Dec 2026 20:23:15 GMT",
    "ts": 1797711795.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019291-אחרי-3-ימים-שוחררה-בת-16-שנעצרה-ביום",
@@ -510,8 +487,7 @@
    "url": "https://www.srugim.co.il/101019291-אחרי-3-ימים-שוחררה-בת-16-שנעצרה-ביום",
    "time": "Sat, 19 Dec 2026 20:22:47 GMT",
    "ts": 1797711767.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383966746",
@@ -520,8 +496,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966746",
    "time": "Sat, 19 Dec 2026 20:22:25 GMT",
    "ts": 1797711745.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019290-ברוך-דיין-האמת-הרב-שמואל-ארציאל-זל-הלך",
@@ -540,8 +515,7 @@
    "url": "https://www.srugim.co.il/101019290-ברוך-דיין-האמת-שמואל-ארציאל-זל-הלך",
    "time": "Sat, 19 Dec 2026 20:22:16 GMT",
    "ts": 1797711736.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-live-news-2026-12-19",
@@ -550,8 +524,7 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-19",
    "time": "Sat, 19 Dec 2026 20:22:08 GMT",
    "ts": 1797711728.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-ry4pld4z7l",
@@ -560,8 +533,7 @@
    "url": "https://www.ynet.co.il/news/article/ry4pld4z7l",
    "time": "Sat, 19 Dec 2026 22:20:53 +0200",
    "ts": 1797711653.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sjbpbwebxl",
@@ -570,8 +542,7 @@
    "url": "https://www.ynet.co.il/news/article/sjbpbwebxl",
    "time": "Sat, 19 Dec 2026 22:17:17 +0200",
    "ts": 1797711437.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400352",
@@ -580,8 +551,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1400352",
    "time": "Sat, 19 Dec 2026 20:16:30 GMT",
    "ts": 1797711390.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hktaqdeb7l",
@@ -590,8 +560,7 @@
    "url": "https://www.ynet.co.il/news/article/hktaqdeb7l",
    "time": "Sat, 19 Dec 2026 22:14:34 +0200",
    "ts": 1797711274.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019289-רבני-חבד-נגד-החרדים-בממשלת-איזנקוט-סכנה",
@@ -600,8 +569,7 @@
    "url": "https://www.srugim.co.il/101019289-רבני-חבד-נגד-החרדים-בממשלת-איזנקוט-סכנה",
    "time": "Sat, 19 Dec 2026 20:06:39 GMT",
    "ts": 1797710799.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-two-minors-arrested-bus-driver-attack",
@@ -623,7 +591,7 @@
   },
   {
    "id": "ynet-542151",
-   "title": "דקה 75: ברצלונה - סוסיאדד 0:3",
+   "title": "דקה 79: ברצלונה - סוסיאדד 0:3",
    "text": "",
    "url": "https://livegame.ynet.co.il/games/542151",
    "time": "Sat, 19 Dec 2026 22:01:19 +0200",
@@ -13682,33 +13650,6 @@
    "url": "https://www.srugim.co.il/101019106-עוד-3000-שקל-בחודש-לחכ-התוכנית-של",
    "time": "Wed, 16 Dec 2026 18:56:28 GMT",
    "ts": 1797447388.0,
-   "src": "srugim"
-  },
-  {
-   "id": "maariv-article-1399485",
-   "title": "חשד להשלכת רימון לעבר בניין במודיעין שבו מתגורר עובד שב\"ס",
-   "text": "רימון רסס הושלך הערב לעבר בניין מגורים ברחוב יער חניתה במודיעין. בעקבות הפיצוץ נגרם נזק ללובי הבניין, ובשלב זה לא ידוע על נפגעים. בבניין מתגורר עובד שירות בתי הסוהר, אולם במשטרה סבורים בשלב זה כי מדובר ככל הנראה בטעות בזיהוי. בעקבות דיווח שהתקבל במוקד 100 של המשטרה על שמיעת פיצוץ, הוזעקו למקום כוחות משטרה, שאיתרו את הזירה ומבדיקה ראשונית עלה החשד כי מדובר בהשלכת רימון רסס לעבר הבניין. שוטרי תחנת מודיעין במרחב אייל פתחו בחקירת נסיבות האירוע והחלו באיסוף ממצאים וראיות מהזירה.",
-   "url": "https://www.maariv.co.il/breaking-news/article-1399485",
-   "time": "Wed, 16 Dec 2026 18:55:39 GMT",
-   "ts": 1797447339.0,
-   "src": "maariv"
-  },
-  {
-   "id": "maariv-article-1399484",
-   "title": "אחד מכל חמישה ישראלים צמצם או ניתק קשר - בגלל דבר אחד",
-   "text": "הציבור הישראלי ממשיך להאמין ביכולתה של החברה להישאר מלוכדת, אך בחיי היומיום האמונה הזו מאתגרת לעיתים סביב שולחן המשפחה, בין חברים ובמקום העבודה. כך עולה מהפעימה השביעית של סקר \"ברומטר החברה הישראלית\" של המרכז לאימפקט יהודי, שנערך בתחילת החודש. על פי הסקר, 71% מהישראלים מדווחים כי המחלוקות הציבוריות חדרו בחודשים האחרונים למערכות היחסים האישיות שלהם. 51% נמנעו מלדבר על נושאים שעל סדר היום עם קרובים כדי לשמור על השקט, 41% נקלעו לוויכוח קשה עם בן משפחה או חבר קרוב, ו-38% הסתירו את דעותיהם בעבודה. 19% - כמעט אחד מכל חמישה - צמצמו או הפסיקו קשר עם מישהו בגלל עמדותיו. מערכת הבחירות נתפסת כגורם שהעמיק את השסעים ולא כגורם מאחד: 62% סבורים שהיא העמיקה את הפערים בחברה הישראלית, ורק 4% סבורים שהיא צמצמה אותם. תחושת שחיקה דומה עולה גם ביחס לערבות ההדדית: 56% סבורים שהיא נחלשה בשנה האחרונה, ורק 13% סבורים שהתחזקה. התחושה חריפה במיוחד בקרב בני 55 ומעלה (68%), אך גם מחצית מהצעירים בני 18&ndash;34 שותפים לה. לצד זאת, האמונה בלכידות כעיקרון נותרה איתנה. 73% מסכימים כי ישראל יכולה להיות חברה מלוכדת למרות הפערים החברתיים הקיימים בה - בדומה לשיא שנמדד באוגוסט ולעומת 63% בנובמבר 2024.  גם האמונה בדו-קיום בין יהודים לערבים עלתה, מ-35% בינואר ל-44% כיום, אך היא נותרת הנושא שבו הפערים בין הקבוצות הם החדים ביותר בברומטר: 74% במגזר הערבי ו-52% מהחילונים מאמינים בדו-קיום, לעומת 32% מהמסורתיים ו-17% בלבד בקרב דתיים וחרדים. מאחורי מצב רוח לאומי יציב מסתתרות תנועות הפוכות. 42% צופים שבחצי השנה הקרובה יהיה טוב יותר לחיות במדינה, בדומה לינואר. אולם, האופטימיות עלתה בקרב חילונים (מ-27% ל-41%) ובמגזר הערבי (מ-41% ל-63%), וירדה בקרב מסורתיים (מ-47% ל-32%) ובקרב דתיים וחרדים (מ-68% ל-41%). הסקר מצביע גם על כך שהחשיפה לאנטישמיות ברשת הפכה לשגרה. 68% מהישראלים נתקלו בשלושת החודשים האחרונים בתכנים אנטישמיים או מסיתים נגד יהודים ברשתות החברתיות, ו-43% נתקלים בהם לפחות פעם בשבוע. בקרב בני 18&ndash;34 שיעור החשיפה מגיע ל-76%. במקביל, 86% מסכימים כי המקום הבטוח ביותר ליהודים הוא מדינת ישראל, והחיבור למדינה מתחזק מחדש: 41% מרגישים יותר חיבור למוסדות המדינה וסמליה מאז 7 באוקטובר, לעומת 32% בנובמבר 2025, ושיעור המרגישים פחות חיבור ירד מ-35% ל-20%. \"הנתונים מציגים חברה שמאמינה בעצמה, אבל מתקשה לממש את האמונה הזו בחיי היומיום\", ציין יו\"ר המרכז לאימפקט יהודי, רוברט זינגר. \"כמעט שלושה מכל ארבעה ישראלים מאמינים שאנחנו יכולים להיות חברה מלוכדת, והחיבור למדינה מתחזק מחדש, וזהו מקור כוח של ממש. אבל כשאחד מכל חמישה ישראלים צמצם או ניתק קשר עם מישהו בגלל עמדותיו, ומחצית שותקים מול בני משפחתם רק כדי לשמור על השקט, זו נורה אדומה שאסור להתעלם ממנה\". הסקר נערך על ידי קבוצת גיאוקרטוגרפיה עבור המרכז לאימפקט יהודי. המחקר בוצע בקרב מדגם ארצי ומייצג של 500 משיבים (גברים ונשים בגילאי 18 ומעלה), כולל המגזר היהודי והמגזר הערבי על פי חלקם באוכלוסייה.",
-   "url": "https://www.maariv.co.il/news/politics/article-1399484",
-   "time": "Wed, 16 Dec 2026 18:51:07 GMT",
-   "ts": 1797447067.0,
-   "src": "maariv"
-  },
-  {
-   "id": "srugim-101019105-יועץ-ראש-הממשלה-התפטר-מתפקידו",
-   "title": "יועץ ראש הממשלה התפטר מתפקידו",
-   "text": "יועץ ראש הממשלה לענייני שבויים ונעדרים, גל הירש, התפטר מתפקידו במסגרת חילופי התפקידים בצמרת הדרג המקצועי בעקבות הקמת הממשלה החדשה",
-   "url": "https://www.srugim.co.il/101019105-יועץ-ראש-הממשלה-התפטר-מתפקידו",
-   "time": "Wed, 16 Dec 2026 18:49:35 GMT",
-   "ts": 1797446975.0,
    "src": "srugim"
   }
  ]
