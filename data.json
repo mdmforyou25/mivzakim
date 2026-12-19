@@ -6,10 +6,9 @@
    "text": "על רקע גל האלימות כלפי אזרחים ערבים, פורום העסקים יוצא בקמפיין תחת הכותרת \"ההסתה הורגת אותנו\". במקביל, מנכ\"לי ביג ודלק ישראל הפיצו מכתבי תמיכה לעובדים הערבים והתחייבו לסביבת עבודה בטוחה: \"פוליטיקאים רעים מחרחרים ריב ומדון\"",
    "url": "https://finance.walla.co.il/item/3880023",
    "time": "Sat, 19 Dec 2026 21:12:00 GMT",
-   "ts": 1797712641.7804081,
+   "ts": 1797712969.8089645,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-3880025",
@@ -17,10 +16,27 @@
    "text": "באגף התקציבים מזהירים כי מתווה הסדרת השירות \"מבטל את מערך התמריצים שהביא לעלייה בהיקפי הגיוס בשנתיים האחרונות\", ומתריעים מפני פגיעה בתוצר לנפש והמשך נטל מילואים כבד. ההשלכות הכלכליות נאמדות בעשרות מיליארדי שקלים בשנה",
    "url": "https://finance.walla.co.il/item/3880025",
    "time": "Sat, 19 Dec 2026 21:37:00 GMT",
-   "ts": 1797712641.780355,
+   "ts": 1797712969.8089294,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
+  },
+  {
+   "id": "walla-383966748",
+   "title": "משרד התחבורה: מפגינים טיפסו על עמודי חשמל בתחנת ההגנה תוך סיכון חייהם",
+   "text": "משרד התחבורה עדכן הערב (שבת) כי התקבלו דיווחים על מפגינים שטיפסו על עמודי החשמל בתחנת הרכבת תל אביב ההגנה תוך סיכון חיים ממשי. בעקבות כניסת מפגינים למסילות חלים שיבושים ועיכובים בתנועת הרכבות. הרכבות המגיעות מצפון נוסעות עד תחנת סבידור מרכז, ומדרום עד תחנת ההגנה, ללא מעבר בתחנת השלום. משרד התחבורה קרא לנוסעים להישמע להנחיות צוותי הרכבת והמשטרה.",
+   "url": "https://www.walla.co.il/news/breaking-news/383966748",
+   "time": "Sat, 19 Dec 2026 20:35:36 GMT",
+   "ts": 1797712536.0,
+   "src": "walla"
+  },
+  {
+   "id": "ynet-r1mctwew7l",
+   "title": "משרד התחבורה: מפגינים טיפסו על עמודי חשמל בתחנת רכבת, \"סיכון חיים ממשי\"",
+   "text": "משרד התחבורה מסר כי התקבלו דיווחים על מפגינים שטיפסו על עמודי חשמל בתחנת רכבת ההגנה, תוך סיכון חיים ממשי. תנועת הרכבות מתנהלת בשעה זו עד תחנת סבידור מרכז מצפון ועד ההגנה מדרום, אין מעבר דרך תחנת שלום.",
+   "url": "https://www.ynet.co.il/news/article/r1mctwew7l",
+   "time": "Sat, 19 Dec 2026 22:35:28 +0200",
+   "ts": 1797712528.0,
+   "src": "ynet"
   },
   {
    "id": "srugim-101019292-מאות-חוסמים-את-איילון-המשטרה-חסרת-אונים",
@@ -29,8 +45,7 @@
    "url": "https://www.srugim.co.il/101019292-מאות-חוסמים-את-איילון-המשטרה-חסרת-אונים",
    "time": "Sat, 19 Dec 2026 20:32:22 GMT",
    "ts": 1797712342.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rjwq00vv11ql",
@@ -40,8 +55,7 @@
    "time": "Sat, 19 Dec 2026 22:31:53 +0200",
    "ts": 1797712313.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "i24-right-wing-protest-tel-aviv-road-closures",
@@ -50,8 +64,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/right-wing-protest-tel-aviv-road-closures",
    "time": "Sat, 19 Dec 2026 20:31:08 GMT",
    "ts": 1797712268.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-b1dnudn11xl",
@@ -60,8 +73,7 @@
    "url": "https://www.ynet.co.il/news/article/b1dnudn11xl",
    "time": "Sat, 19 Dec 2026 22:31:03 +0200",
    "ts": 1797712263.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hkvidwn11qx",
@@ -70,8 +82,7 @@
    "url": "https://www.ynet.co.il/news/article/hkvidwn11qx",
    "time": "Sat, 19 Dec 2026 22:29:32 +0200",
    "ts": 1797712172.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400357",
@@ -90,8 +101,7 @@
    "url": "https://www.ynet.co.il/news/article/bjma4wewqe",
    "time": "Sat, 19 Dec 2026 22:26:46 +0200",
    "ts": 1797712006.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjsvude11me",
@@ -100,8 +110,7 @@
    "url": "https://www.ynet.co.il/news/article/bjsvude11me",
    "time": "Sat, 19 Dec 2026 22:24:44 +0200",
    "ts": 1797711884.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966747",
@@ -110,8 +119,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966747",
    "time": "Sat, 19 Dec 2026 20:23:15 GMT",
    "ts": 1797711795.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383966746",
@@ -120,8 +128,16 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966746",
    "time": "Sat, 19 Dec 2026 20:22:25 GMT",
    "ts": 1797711745.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
+  },
+  {
+   "id": "srugim-101019290-ברוך-דיין-האמת-הרב-שמואל-ארציאל-זל-הלך",
+   "title": "ברוך דיין האמת: הרב שמואל ארציאל ז\"ל הלך לעולמו",
+   "text": "הרב שמואל שומרון (חזקיהו) ארציאל, הילד הראשון שנולד בשומרון לאחר חידוש ההתיישבות היהודית באזור, הלך לעולמו בגיל 50 לאחר מאבק ממושך במחלת הסרטן",
+   "url": "https://www.srugim.co.il/101019290-ברוך-דיין-האמת-הרב-שמואל-ארציאל-זל-הלך",
+   "time": "Sat, 19 Dec 2026 20:22:16 GMT",
+   "ts": 1797711736.0,
+   "src": "srugim"
   },
   {
    "id": "i24-live-news-2026-12-19",
@@ -130,8 +146,7 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-19",
    "time": "Sat, 19 Dec 2026 20:22:08 GMT",
    "ts": 1797711728.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-ry4pld4z7l",
@@ -140,8 +155,7 @@
    "url": "https://www.ynet.co.il/news/article/ry4pld4z7l",
    "time": "Sat, 19 Dec 2026 22:20:53 +0200",
    "ts": 1797711653.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sjbpbwebxl",
@@ -150,8 +164,7 @@
    "url": "https://www.ynet.co.il/news/article/sjbpbwebxl",
    "time": "Sat, 19 Dec 2026 22:17:17 +0200",
    "ts": 1797711437.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400352",
@@ -170,8 +183,7 @@
    "url": "https://www.ynet.co.il/news/article/hktaqdeb7l",
    "time": "Sat, 19 Dec 2026 22:14:34 +0200",
    "ts": 1797711274.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019289-רבני-חבד-נגד-החרדים-בממשלת-איזנקוט-סכנה",
@@ -180,8 +192,7 @@
    "url": "https://www.srugim.co.il/101019289-רבני-חבד-נגד-החרדים-בממשלת-איזנקוט-סכנה",
    "time": "Sat, 19 Dec 2026 20:06:39 GMT",
    "ts": 1797710799.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-two-minors-arrested-bus-driver-attack",
@@ -190,8 +201,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/two-minors-arrested-bus-driver-attack",
    "time": "Sat, 19 Dec 2026 20:05:15 GMT",
    "ts": 1797710715.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-bjxrwdv11mx",
@@ -200,19 +210,17 @@
    "url": "https://www.ynet.co.il/news/article/bjxrwdv11mx",
    "time": "Sat, 19 Dec 2026 22:05:00 +0200",
    "ts": 1797710700.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-542151",
-   "title": "דקה 28: ברצלונה - סוסיאדד 0:2",
+   "title": "דקה 32: ברצלונה - סוסיאדד 0:2",
    "text": "",
    "url": "https://livegame.ynet.co.il/games/542151",
    "time": "Sat, 19 Dec 2026 22:01:19 +0200",
    "ts": 1797710479.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1400350",
@@ -226,13 +234,12 @@
   },
   {
    "id": "ynet-rkqrzv411mx",
-   "title": "\"השמיעו אמירות גזעניות\": נערים תקפו בהרצליה נהג אוטובוס שפונה לבי\"ח, שניים נעצרו",
+   "title": "ריססו עם גז פלפל וקיללו: נערים תקפו נהג אוטובוס ערבי שפונה לבי\"ח, שניים נעצרו",
    "text": "על רקע הפגנות האופוזיציה נגד הממשלה, המשטרה עדכנה כי עצרה הערב (מוצאי שבת) שני נערים בחשד לתקיפת נהג אוטובוס בהרצליה. \"התקבל דיווח במשטרה אודות קבוצת נערים שעל פי החשד תקפו נהג אוטובוס ברחוב סוקולוב בהרצליה, תוך השמעת אמירות גזעניות וריסוס גז פלפל לעברו\", נמסר.    \"שוטרי תחנת גלילות שהגיעו למקום הבחינו בקבוצת נערים שהחלו להימלט ובתום מרדף רגלי עצרו שני חשודים, בני 15 ו-16, תושבי השרון\". לפי הודעה המשטרה, נהג האוטובוס נפצע קל ופונה לבית החולים. החשודים הועברו לחקירה בתחנת גלילות. מתנגדי ממשלת איזנקוט יצאו הערב להפגין בצומת קפלן בתל אביב - מוצ\"ש שני ברציפות - כשברקע שורת אירועי אלימות, הסתה ותקיפות גזעניות נגד אזרחים ערבים בימים האחרונים. המפגינים חסמו את נתיבי איילון ליד דרך השלום ובמקום נרשמו עימותים עם שוטרים. בנוסף, מפגינים עלו על מסילת הרכבת בתחנת השלום. אמש, נהגים ערבים במערך התחבורה הציבורית \"נעים בסופ\"ש\" בתל אביב היו נתונים לשורת התנכלויות, שכללו יריקות, קללות, זריקת אבנים וחסימת דרכם של אוטובוסים. בעקבות האירועים וחששם של הנהגים לחייהם, הופסקה פעילותו של קו 709 בסביבות השעה 23:00, כשלוש שעות וחצי לפני מועד סיום השירות המתוכנן. בעקבות המקרים, פקחי אגף סל\"ע של עיריית תל אביב-יפו ילוו את האוטובוסים במוקדים המועדים לפורענות הערב.",
    "url": "https://www.ynet.co.il/news/article/rkqrzv411mx",
    "time": "Sat, 19 Dec 2026 22:00:18 +0200",
    "ts": 1797710418.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966745",
@@ -241,8 +248,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966745",
    "time": "Sat, 19 Dec 2026 20:00:01 GMT",
    "ts": 1797710401.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bkdi11vnbql",
@@ -251,8 +257,7 @@
    "url": "https://www.ynet.co.il/news/article/bkdi11vnbql",
    "time": "Sat, 19 Dec 2026 21:57:41 +0200",
    "ts": 1797710261.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hktebvew7x",
@@ -261,8 +266,7 @@
    "url": "https://www.ynet.co.il/news/article/hktebvew7x",
    "time": "Sat, 19 Dec 2026 21:55:10 +0200",
    "ts": 1797710110.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-byvklvnwme",
@@ -271,8 +275,7 @@
    "url": "https://www.ynet.co.il/news/article/byvklvnwme",
    "time": "Sat, 19 Dec 2026 21:54:24 +0200",
    "ts": 1797710064.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966744",
@@ -281,8 +284,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966744",
    "time": "Sat, 19 Dec 2026 19:52:42 GMT",
    "ts": 1797709962.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-s10ggpnbxe",
@@ -291,8 +293,7 @@
    "url": "https://www.ynet.co.il/news/article/s10ggpnbxe",
    "time": "Sat, 19 Dec 2026 21:52:25 +0200",
    "ts": 1797709945.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019288-כאוס-בתל-אביב-תנועת-הרכבת-נעצרה-איילון",
@@ -301,8 +302,7 @@
    "url": "https://www.srugim.co.il/101019288-כאוס-בתל-אביב-תנועת-הרכבת-נעצרה-איילון",
    "time": "Sat, 19 Dec 2026 19:51:27 GMT",
    "ts": 1797709887.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1400343",
@@ -321,8 +321,7 @@
    "url": "https://www.srugim.co.il/101019287-במקום-צעקות-לימוד-תורה-המחאה-מול-ביתה-של",
    "time": "Sat, 19 Dec 2026 19:49:54 GMT",
    "ts": 1797709794.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1400342",
@@ -351,8 +350,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/protesters-gather-outside-kahana-home",
    "time": "Sat, 19 Dec 2026 19:45:28 GMT",
    "ts": 1797709528.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-r1wpclv11xg",
@@ -361,8 +359,7 @@
    "url": "https://www.ynet.co.il/news/article/r1wpclv11xg",
    "time": "Sat, 19 Dec 2026 21:45:07 +0200",
    "ts": 1797709507.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-b1wmclnwxg",
@@ -371,8 +368,7 @@
    "url": "https://www.ynet.co.il/news/article/b1wmclnwxg",
    "time": "Sat, 19 Dec 2026 21:43:21 +0200",
    "ts": 1797709401.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bj2c3lvb7g",
@@ -381,8 +377,7 @@
    "url": "https://www.ynet.co.il/news/article/bj2c3lvb7g",
    "time": "Sat, 19 Dec 2026 21:42:01 +0200",
    "ts": 1797709321.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sjxi9lnwxl",
@@ -391,8 +386,7 @@
    "url": "https://www.ynet.co.il/news/article/sjxi9lnwxl",
    "time": "Sat, 19 Dec 2026 21:36:48 +0200",
    "ts": 1797709008.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-byxyilnbqe",
@@ -401,8 +395,7 @@
    "url": "https://www.ynet.co.il/news/article/byxyilnbqe",
    "time": "Sat, 19 Dec 2026 21:34:14 +0200",
    "ts": 1797708854.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-infant-critical-man-serious-route-899-crash",
@@ -411,8 +404,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/infant-critical-man-serious-route-899-crash",
    "time": "Sat, 19 Dec 2026 19:32:12 GMT",
    "ts": 1797708732.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383966743",
@@ -421,8 +413,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966743",
    "time": "Sat, 19 Dec 2026 19:31:07 GMT",
    "ts": 1797708667.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400338",
@@ -451,8 +442,7 @@
    "url": "https://www.ynet.co.il/news/article/rkastuv117l",
    "time": "Sat, 19 Dec 2026 21:24:50 +0200",
    "ts": 1797708290.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019286-אגף-התקציבים-נגד-איזנקוט-יעלה-למשק",
@@ -461,8 +451,7 @@
    "url": "https://www.srugim.co.il/101019286-אגף-התקציבים-נגד-איזנקוט-יעלה-למשק",
    "time": "Sat, 19 Dec 2026 19:24:20 GMT",
    "ts": 1797708260.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rknifu4zqe",
@@ -471,8 +460,7 @@
    "url": "https://www.ynet.co.il/news/article/rknifu4zqe",
    "time": "Sat, 19 Dec 2026 21:23:14 +0200",
    "ts": 1797708194.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966742",
@@ -481,8 +469,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966742",
    "time": "Sat, 19 Dec 2026 19:22:53 GMT",
    "ts": 1797708173.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-b111d00ue11qe",
@@ -491,8 +478,7 @@
    "url": "https://www.ynet.co.il/news/article/b111d00ue11qe",
    "time": "Sat, 19 Dec 2026 21:20:55 +0200",
    "ts": 1797708055.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h100yuuv11qx",
@@ -501,8 +487,7 @@
    "url": "https://www.ynet.co.il/news/article/h100yuuv11qx",
    "time": "Sat, 19 Dec 2026 21:17:42 +0200",
    "ts": 1797707862.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019285-ברוך-דיין-האמת-נפטר-אביגדור-אסקין",
@@ -511,8 +496,7 @@
    "url": "https://www.srugim.co.il/101019285-ברוך-דיין-האמת-נפטר-אביגדור-אסקין",
    "time": "Sat, 19 Dec 2026 19:17:09 GMT",
    "ts": 1797707829.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1400336",
@@ -531,8 +515,7 @@
    "url": "https://www.ynet.co.il/news/article/hyqrruebmg",
    "time": "Sat, 19 Dec 2026 21:14:49 +0200",
    "ts": 1797707689.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400334",
@@ -581,8 +564,7 @@
    "url": "https://www.ynet.co.il/news/article/r1vm4uvbmg",
    "time": "Sat, 19 Dec 2026 21:06:47 +0200",
    "ts": 1797707207.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400330",
@@ -13688,33 +13670,6 @@
    "ts": 1797443220.0,
    "src": "walla",
    "cat": "ספורט"
-  },
-  {
-   "id": "walla-383966384",
-   "title": "התקרית בסוריה: שתי נשים מכוח האו\"ם פונו לרמב\"ם, אחת מהן במצב קשה",
-   "text": "לבית החולים רמב\"ם בחיפה פונו הערב (רביעי) שתי נשים וגבר מכוח האו\"ם שנפצעו מירי צה\"ל בשוגג בדרום סוריה. אחת הנשים והגבר במצב קשה, והאישה הנוספת במצב בינוני.",
-   "url": "https://www.walla.co.il/news/breaking-news/383966384",
-   "time": "Wed, 16 Dec 2026 17:41:39 GMT",
-   "ts": 1797442899.0,
-   "src": "walla"
-  },
-  {
-   "id": "srugim-101019100-תפנית-באירוע-הדריסה-בשומרון-אלו-הפרטים",
-   "title": "תפנית באירוע הדריסה בשומרון: אלו הפרטים החדשים",
-   "text": "פרטים חדשים על אירוע הדריסה בצומת יצהר מעלים כי הנהג הפלסטיני פגע בשוגג בחייל צה”ל, לאחר שאבנים יודו לעבר רכבו",
-   "url": "https://www.srugim.co.il/101019100-תפנית-באירוע-הדריסה-בשומרון-אלו-הפרטים",
-   "time": "Wed, 16 Dec 2026 17:38:45 GMT",
-   "ts": 1797442725.0,
-   "src": "srugim"
-  },
-  {
-   "id": "ynet-hyztqsx117l",
-   "title": "תיעוד: פינוי אנשי האו\"ם שנפצעו בסוריה לבית החולים רמב\"ם בחיפה",
-   "text": "תיעוד מפינוי הפצועים בקרב כוחות האו\"ם בסוריה לבית החולים רמב\"ם בחיפה.",
-   "url": "https://www.ynet.co.il/news/article/hyztqsx117l",
-   "time": "Wed, 16 Dec 2026 19:38:09 +0200",
-   "ts": 1797442689.0,
-   "src": "ynet"
   }
  ]
 }
