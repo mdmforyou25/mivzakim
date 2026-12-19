@@ -1,14 +1,22 @@
 {
  "items": [
   {
+   "id": "maariv-article-1400388",
+   "title": "לראשונה לאחר כניסתו לתפקיד: ראש הממשלה איזנקוט שוחח עם נשיא איחוד האמירויות",
+   "text": "ראש הממשלה גדי איזנקוט שוחח לראשונה עם נשיא איחוד האמירויות, השייח' מוחמד בן זאיד מטעמו של איזנקוט, נמסר: \"ראש הממשלה הודה לנשיא האמירתי על ברכותיו לרגל כניסתו לתפקיד ועל איחולי ההצלחה.  במהלך השיחה דנו שני המנהיגים ביחסים הבילטרליים בין ישראל לאיחוד האמירויות ובדרכים להעמיק ולפתח את שיתוף הפעולה בין המדינות. רה\"מ איזנקוט הביע את הערכתו למנהיגותו, לחזונו ולהחלטתו ההיסטורית של הנשיא בן זאיד לחתום על הסכמי אברהם ולהוביל לכינון היחסים בין שתי המדינות. ראש הממשלה הדגיש את מחויבותו להמשך חיזוק היחסים בין ישראל לאיחוד האמירויות, וציין כי בכוונתו לפעול להרחבת שיתוף הפעולה בין המדינות הן בתחומים הביטחוניים והן בתחומים האזרחיים, ובהם השקעות, אנרגיה, מים וטכנולוגיה.",
+   "url": "https://www.maariv.co.il/breaking-news/article-1400388",
+   "time": "Sat, 19 Dec 2026 22:40:57 GMT",
+   "ts": 1797720057.0,
+   "src": "maariv"
+  },
+  {
    "id": "ynet-bjlpiye11mg",
    "title": "המשטרה: נתיבי איילון נפתחו לתנועה במחלף משה דיין",
    "text": "המשטרה הודיעה כי נתיבי איילון במחלף משה דיין בראשון לציון נפתחו לתנועה, לאחר שנחסמו בעקבות המחאה נגד הממשלה.",
    "url": "https://www.ynet.co.il/news/article/bjlpiye11mg",
    "time": "Sun, 20 Dec 2026 00:34:14 +0200",
    "ts": 1797719654.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966762",
@@ -17,8 +25,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966762",
    "time": "Sat, 19 Dec 2026 22:33:01 GMT",
    "ts": 1797719581.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-s1ozlk4bme",
@@ -27,8 +34,7 @@
    "url": "https://www.ynet.co.il/news/article/s1ozlk4bme",
    "time": "Sun, 20 Dec 2026 00:32:50 +0200",
    "ts": 1797719570.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400387",
@@ -37,8 +43,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400387",
    "time": "Sat, 19 Dec 2026 22:30:36 GMT",
    "ts": 1797719436.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bjq57tebql",
@@ -47,8 +52,7 @@
    "url": "https://www.ynet.co.il/news/article/bjq57tebql",
    "time": "Sun, 20 Dec 2026 00:22:48 +0200",
    "ts": 1797718968.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966761",
@@ -57,8 +61,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966761",
    "time": "Sat, 19 Dec 2026 22:13:19 GMT",
    "ts": 1797718399.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-b1dmef4zmg",
@@ -67,8 +70,7 @@
    "url": "https://www.ynet.co.il/news/article/b1dmef4zmg",
    "time": "Sun, 20 Dec 2026 00:12:09 +0200",
    "ts": 1797718329.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400386",
@@ -77,8 +79,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400386",
    "time": "Sat, 19 Dec 2026 22:07:01 GMT",
    "ts": 1797718021.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hyh8000n11qg",
@@ -87,8 +88,7 @@
    "url": "https://www.ynet.co.il/news/article/hyh8000n11qg",
    "time": "Sun, 20 Dec 2026 00:01:42 +0200",
    "ts": 1797717702.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-right-wing-protest-tel-aviv-road-closures",
@@ -97,8 +97,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/right-wing-protest-tel-aviv-road-closures",
    "time": "Sat, 19 Dec 2026 22:00:02 GMT",
    "ts": 1797717602.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383966620",
@@ -108,8 +107,7 @@
    "time": "Sat, 19 Dec 2026 22:00:00 GMT",
    "ts": 1797717600.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "walla-383966558",
@@ -119,8 +117,7 @@
    "time": "Sat, 19 Dec 2026 22:00:00 GMT",
    "ts": 1797717600.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "ynet-yokra14994923",
@@ -130,8 +127,7 @@
    "time": "Sun, 20 Dec 2026 00:00:00 +0200",
    "ts": 1797717600.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "maariv-article-1400384",
@@ -140,8 +136,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400384",
    "time": "Sat, 19 Dec 2026 21:59:02 GMT",
    "ts": 1797717542.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bkenpoezqx",
@@ -150,8 +145,7 @@
    "url": "https://www.ynet.co.il/news/article/bkenpoezqx",
    "time": "Sat, 19 Dec 2026 23:58:55 +0200",
    "ts": 1797717535.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-byo4pov11mx",
@@ -160,8 +154,7 @@
    "url": "https://www.ynet.co.il/news/article/byo4pov11mx",
    "time": "Sat, 19 Dec 2026 23:56:51 +0200",
    "ts": 1797717411.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1rqjdn11qe",
@@ -170,8 +163,7 @@
    "url": "https://www.ynet.co.il/news/article/r1rqjdn11qe",
    "time": "Sat, 19 Dec 2026 23:53:35 +0200",
    "ts": 1797717215.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966758",
@@ -180,8 +172,7 @@
    "url": "https://www.walla.co.il/news/israel/383966758",
    "time": "Sat, 19 Dec 2026 21:53:28 GMT",
    "ts": 1797717208.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400382",
@@ -190,8 +181,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400382",
    "time": "Sat, 19 Dec 2026 21:48:45 GMT",
    "ts": 1797716925.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-synpvoe11qx",
@@ -200,8 +190,7 @@
    "url": "https://www.ynet.co.il/news/article/synpvoe11qx",
    "time": "Sat, 19 Dec 2026 23:47:34 +0200",
    "ts": 1797716854.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400381",
@@ -210,8 +199,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400381",
    "time": "Sat, 19 Dec 2026 21:47:21 GMT",
    "ts": 1797716841.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1ywou4bmx",
@@ -220,8 +208,7 @@
    "url": "https://www.ynet.co.il/news/article/b1ywou4bmx",
    "time": "Sat, 19 Dec 2026 23:46:02 +0200",
    "ts": 1797716762.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjrz9dvb7g",
@@ -230,8 +217,7 @@
    "url": "https://www.ynet.co.il/news/article/bjrz9dvb7g",
    "time": "Sat, 19 Dec 2026 23:44:43 +0200",
    "ts": 1797716683.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966757",
@@ -240,8 +226,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966757",
    "time": "Sat, 19 Dec 2026 21:44:21 GMT",
    "ts": 1797716661.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-i24news-reporter-hurt-by-gas-ayalon-protesters",
@@ -250,8 +235,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/i24news-reporter-hurt-by-gas-ayalon-protesters",
    "time": "Sat, 19 Dec 2026 21:43:09 GMT",
    "ts": 1797716589.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-bjqeo00ebxx",
@@ -260,8 +244,7 @@
    "url": "https://www.ynet.co.il/news/article/bjqeo00ebxx",
    "time": "Sat, 19 Dec 2026 23:38:30 +0200",
    "ts": 1797716310.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400379",
@@ -270,8 +253,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400379",
    "time": "Sat, 19 Dec 2026 21:38:21 GMT",
    "ts": 1797716301.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019297-משטרת-יאיר-גולן-שוטר-הטיח-באלימות-ילד",
@@ -280,8 +262,7 @@
    "url": "https://www.srugim.co.il/101019297-משטרת-יאיר-גולן-שוטר-הטיח-באלימות-ילד",
    "time": "Sat, 19 Dec 2026 21:37:28 GMT",
    "ts": 1797716248.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-3880025",
@@ -291,8 +272,7 @@
    "time": "Sat, 19 Dec 2026 21:37:00 GMT",
    "ts": 1797716220.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383966756",
@@ -301,8 +281,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966756",
    "time": "Sat, 19 Dec 2026 21:32:47 GMT",
    "ts": 1797715967.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019296-הרב-סתיו-נגד-חסימת-כהנא-חילול-השם-איום",
@@ -311,8 +290,7 @@
    "url": "https://www.srugim.co.il/101019296-הרב-סתיו-נגד-חסימת-כהנא-חילול-השם-איום",
    "time": "Sat, 19 Dec 2026 21:31:43 GMT",
    "ts": 1797715903.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1400378",
@@ -321,8 +299,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400378",
    "time": "Sat, 19 Dec 2026 21:29:15 GMT",
    "ts": 1797715755.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bj5aloebqx",
@@ -331,8 +308,7 @@
    "url": "https://www.ynet.co.il/news/article/bj5aloebqx",
    "time": "Sat, 19 Dec 2026 23:29:13 +0200",
    "ts": 1797715753.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400377",
@@ -341,8 +317,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400377",
    "time": "Sat, 19 Dec 2026 21:28:05 GMT",
    "ts": 1797715685.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rkjuhd4b7g",
@@ -351,8 +326,7 @@
    "url": "https://www.ynet.co.il/news/article/rkjuhd4b7g",
    "time": "Sat, 19 Dec 2026 23:27:24 +0200",
    "ts": 1797715644.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019295-בן-גביר-חטף-מהמכתזית-למה-לימין-אסור",
@@ -361,8 +335,7 @@
    "url": "https://www.srugim.co.il/101019295-בן-גביר-חטף-מהמכתזית-למה-לימין-אסור",
    "time": "Sat, 19 Dec 2026 21:23:54 GMT",
    "ts": 1797715434.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-sjqvnue117e",
@@ -371,8 +344,7 @@
    "url": "https://www.ynet.co.il/news/article/sjqvnue117e",
    "time": "Sat, 19 Dec 2026 23:20:59 +0200",
    "ts": 1797715259.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400373",
@@ -381,8 +353,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400373",
    "time": "Sat, 19 Dec 2026 21:20:49 GMT",
    "ts": 1797715249.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bk2vnu4bql",
@@ -391,8 +362,7 @@
    "url": "https://www.ynet.co.il/news/article/bk2vnu4bql",
    "time": "Sat, 19 Dec 2026 23:20:27 +0200",
    "ts": 1797715227.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966755",
@@ -401,8 +371,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966755",
    "time": "Sat, 19 Dec 2026 21:16:20 GMT",
    "ts": 1797714980.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-byo3q00v117e",
@@ -411,8 +380,7 @@
    "url": "https://www.ynet.co.il/news/article/byo3q00v117e",
    "time": "Sat, 19 Dec 2026 23:16:07 +0200",
    "ts": 1797714967.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400371",
@@ -421,8 +389,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400371",
    "time": "Sat, 19 Dec 2026 21:14:59 GMT",
    "ts": 1797714899.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bkckxo411qg",
@@ -431,8 +398,7 @@
    "url": "https://www.ynet.co.il/news/article/bkckxo411qg",
    "time": "Sat, 19 Dec 2026 23:12:24 +0200",
    "ts": 1797714744.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-3880023",
@@ -442,8 +408,7 @@
    "time": "Sat, 19 Dec 2026 21:12:00 GMT",
    "ts": 1797714720.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383966754",
@@ -452,8 +417,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966754",
    "time": "Sat, 19 Dec 2026 21:11:56 GMT",
    "ts": 1797714716.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjanzdez7e",
@@ -462,8 +426,7 @@
    "url": "https://www.ynet.co.il/news/article/rjanzdez7e",
    "time": "Sat, 19 Dec 2026 23:10:55 +0200",
    "ts": 1797714655.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-bullet-found-outside-yair-golan-home",
@@ -472,8 +435,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/bullet-found-outside-yair-golan-home",
    "time": "Sat, 19 Dec 2026 21:09:59 GMT",
    "ts": 1797714599.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1400370",
@@ -482,8 +444,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400370",
    "time": "Sat, 19 Dec 2026 21:09:48 GMT",
    "ts": 1797714588.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-h1r11e00v117e",
@@ -492,8 +453,7 @@
    "url": "https://www.ynet.co.il/news/article/h1r11e00v117e",
    "time": "Sat, 19 Dec 2026 23:08:01 +0200",
    "ts": 1797714481.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400368",
@@ -502,8 +462,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400368",
    "time": "Sat, 19 Dec 2026 21:06:49 GMT",
    "ts": 1797714409.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966753",
@@ -512,8 +471,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966753",
    "time": "Sat, 19 Dec 2026 21:01:22 GMT",
    "ts": 1797714082.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400365",
@@ -522,8 +480,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1400365",
    "time": "Sat, 19 Dec 2026 20:58:51 GMT",
    "ts": 1797713931.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019294-סון-הר-מלך-כשאני-פה-אני-לא-מרגישה-שום",
@@ -532,8 +489,7 @@
    "url": "https://www.srugim.co.il/101019294-סון-הר-מלך-כשאני-פה-אני-לא-מרגישה-שום",
    "time": "Sat, 19 Dec 2026 20:58:49 GMT",
    "ts": 1797713929.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383966752",
@@ -542,8 +498,7 @@
    "url": "https://www.walla.co.il/news/israel/383966752",
    "time": "Sat, 19 Dec 2026 20:56:52 GMT",
    "ts": 1797713812.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400364",
@@ -552,8 +507,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400364",
    "time": "Sat, 19 Dec 2026 20:56:24 GMT",
    "ts": 1797713784.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-ry095dvwql",
@@ -562,8 +516,7 @@
    "url": "https://www.ynet.co.il/news/article/ry095dvwql",
    "time": "Sat, 19 Dec 2026 22:55:09 +0200",
    "ts": 1797713709.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400363",
@@ -572,8 +525,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400363",
    "time": "Sat, 19 Dec 2026 20:53:19 GMT",
    "ts": 1797713599.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-infant-critical-man-serious-route-899-crash",
@@ -582,8 +534,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/infant-critical-man-serious-route-899-crash",
    "time": "Sat, 19 Dec 2026 20:49:57 GMT",
    "ts": 1797713397.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383966751",
@@ -592,8 +543,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966751",
    "time": "Sat, 19 Dec 2026 20:48:29 GMT",
    "ts": 1797713309.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019293-תם-עידן-במועצת-ישע-ישראל-גנץ-מסיים-שי",
@@ -602,8 +552,7 @@
    "url": "https://www.srugim.co.il/101019293-תם-עידן-במועצת-ישע-ישראל-גנץ-מסיים-שי",
    "time": "Sat, 19 Dec 2026 20:48:25 GMT",
    "ts": 1797713305.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hjbp2de11xl",
@@ -13703,15 +13652,6 @@
    "time": "Wed, 16 Dec 2026 19:49:17 GMT",
    "ts": 1797450557.0,
    "src": "walla"
-  },
-  {
-   "id": "ynet-h1d2pixwxe",
-   "title": "תקפו ערבים, וחופשיים: מחסום הפחד שנפרץ - וההנחיות של גולן למפכ\"ל",
-   "text": "יממה חלפה מאז מסע הציד הגזעני שבו תקפו מתפרעים בירושלים אזרחים ערבים, והמשטרה עדיין לא הצליחה להגיע כמעט לאף אחד מהם. בסרטונים היו חלקם רעולי פנים, אולם הם עשו זאת לעיני קציני משטרה ושוטרים. חלק אחר מהמתפרעים היה בפנים גלויות, אבל עדיין לא נעצר ומסתובב חופשי.     אמש עצרה המשטרה ארבעה חשודים בסך הכול. שלושה מהם בחשד לתקיפת שוטרים, ורק אחד נוסף בחשד לתקיפת אזרח. בצהריים הודיעה המשטרה כי ביקשה להאריך את מעצרם של ארבעת החשודים, אבל בית המשפט שחרר אותם בתנאים מגבילים, במילים פשוטות - מאחר שמדובר בנערים.  בין השאר נאסר עליהם לפי הוראת בית המשפט להשתתף בהפגנה אסורה. המשטרה ביקשה להגיש ערר והם יישארו במעצר עד מחר, אז צפוי דיון בעניינם. לפחות אחד מהחשודים זרק אבן לעבר משאית עומדת - אבל בית המשפט קבע כי אין מסוכנות ממנו ולכן אין סיבה להשאירו במעצר, גם אם להמשך חקירה.    מאחר שרוב החשודים לא נעצרו בשטח על ידי השוטרים - אף שחלק מהמעשים היו לנגד עיניהם - נאלצת המשטרה עכשיו לעבור למישור המודיעיני - מצוד שיכול לקחת זמן ועשוי לדרוש משאבים גדולים יותר מאלה שהוקצו אמש. במשטרה הקימו צוות חקירה מיוחד אחרי רצף התקיפות שכוונו לאזרחים ערבים. \"המשטרה תמשיך לפעול על מנת לאתר מעורבים נוספים באירועי האלימות ולהביאם לחקירה\", נמסר היום בהודעת המשטרה. האירועים האלימים אמש הביאו את השר לביטחון פנים יאיר גולן לזמן אליו היום את מפכ\"ל המשטרה דני לוי. השניים נועדו בכנסת ודנו בהיערכות המשטרה להפגנות. גולן, כך מסרה לשכתו, ביקש לקבל סקירה והבהיר שלא תהיה כל סובלנות כלפי גילויי אלימות. \"השר תיאם עם המפכ״ל שהמשטרה תפעל בנחישות, ותפעיל את מלוא סמכויותיה והכלים העומדים לרשותה כדי לבלום את האלימות, להגן על הציבור ולמצות את הדין עם האחראים\", אמרו בלשכת גולן. \"השר מחזק את ידי המשטרה בפעילותה המורכבת והמתמשכת, והדגיש כי חופש המחאה הוא זכות יסוד בדמוקרטיה, וכי על המשטרה מוטלת החובה להגן עליו. לצד זאת, אין להשלים עם הסתה לאלימות והסתה לגזענות\". המתפרעים אמש תועדו בין השאר תוקפים שליח וולט בגשר המיתרים לקול קריאות \"ערבי, ערבי\" - ואז מפילים את תכולת סל האופנוע שלו בהמשך, בדרך בגין, תקפו רכב של אזרחית ערבייה, הסבו לו נזק וניפצו את השמשות תקפו נהג אוטובוס ערבי - שנאלץ לנטוש את ופנה לטיפול רפואי ובהמשך ניסו לתקוף רוכבי אופנוע ערבים. אחד מהם איבד שליטה וביצע תאונה עצמית. כל זאת לעיני השוטרים. נהג האוטובוס שהותקף אמש שוחח הערב עם שרת התחבורה קרן טרנר. בפוסט שפרסמה בחשבון ברשת X, היא תיארה מה אמר לה: \"אני לא אויב, אני רק רוצה להתפרנס בשלום\". היא הוסיפה: \"כבר 28 שנים שהוא עובד כנהג, משרת את הציבור, וכל מה שהוא מבקש הוא להגיע לעבודה, להתפרנס בכבוד ולחזור הביתה בשלום. הוא סיפר לי על הפחד שמלווה אותו ואת חבריו לעבודה כאשר הם מגיעים למשמרת ועולים לנהוג באוטובוסים. היה לי קשה מאוד לשמוע את הדברים. \"אסור לנו כחברה להשלים עם אלימות, עם גזענות ועם הסתה כלפי אזרחי ישראל הערבים. ולנו, כנבחרי ציבור, יש אחריות כפולה למילים שאנחנו בוחרים לומר. הזכות לצאת בבוקר לעבודה, ללא פחד, ולחזור הביתה בשלום היא זכות בסיסית של כל אדם במדינה שלנו\".   ההתפרעויות בירושלים באו אחרי שבמוצאי השבת הותקפו בנתיבי איילון בתל אביב אזרחים ערבים גם כן. חשודים מעטים, אם בכלל, נעצרו. ביום שבת הקרוב במחאה המתוכננת, גם בצל הפגישה עם גולן, צפויה המשטרה להציב בקפלן כ-1,000 שוטרים ולתת דגש עם כוח מיוחד לנושא הלאומני. הערב פרסם ראש האופוזיציה בנימין נתניהו סרטון שבו קרא להגיע להפגין - אף שהוא בעצמו לא מגיע, לדבריו מסיבות ביטחוניות. \"שמרו על החוק, בלי אלימות\", הדגיש נתניהו. \"נשמיע את קולנו ונפיל את ממשלת האסון הזאת\". גזענות כמעט כקונצנזוס אחד המאפיינים המדאיגים שמזהים בשיח ברשתות החברתיות הוא שבני נוער וצעירים כבר לא בהכרח מסתתרים מאחורי חשבונות פיקטיביים או זהויות בדויות כשהם נוגעים בהסתה. חלק מהפרסומים המסיתים מופצים מחשבונותיהם האישיים, מה שנראה כפריצה של מחסום הפחד מפני רשויות אכיפת החוק אצל אותם צעירים.  אבל זה לא רק זה: גם הבושה החברתית נשחקה. השמעה של ביטויי גזענות ואיומים באלימות כבר לא גוררת אחריה תגובות מתנגדות, ולעיתים מזכה אותם דווקא בלא מעט תשומת לב.   חלק ניכר מהשיח במחנה הימין מוקדש לניסיון לייצר משוואה בין מחאות קפלן בתקופת ממשלת נתניהו לבין המחאות נגד ממשלת איזנקוט. אלא שבחסות הוויכוח על הלגיטימיות של חסימת כבישים ועל אכיפה בררנית, מתפתחת תופעה אחרת: ההתנגדות הפוליטית לממשלה שבה חברות המפלגות הערביות מקבלת אצל חלק מהמפגינים ביטוי של אלימות כלפי האוכלוסייה הערבית עצמה.  מבחינת אותם פורעים, נהג אוטובוס, שליח וולט או נהגת שנקלעה לחסימת כביש הופכים לכתובת לפריקת הזעם הפוליטי. מנהיגי המחאה, לעת עתה, לא מציבים גבולות ברורים בפני תומכיהם. הערב ניסה לעשות זאת נתניהו, בלי להזכיר את המתקפות האלימות נגד האזרחים הערבים. אין סיבה להתלונן האלימות כלפי ערבים בירושלים אינה תופעה חדשה. ממסמך שגובש בקליניקה לזכויות אדם באוניברסיטת תל אביב והועבר באוגוסט ליועצת המשפטית לממשלה עולה כי בשנת 2025 תועדו בירושלים 12 תקיפות נהגי אוטובוס בשבוע אחד, ובמקרה אחר תשע תקיפות בתוך יממה. רובם המכריע של הנהגים שהותקפו על רקע גזעני הם ערבים, ואילו התוקפים הם ברובם נערים יהודים.   לצד היקף האלימות, הנתונים מצביעים גם על פערים משמעותיים באכיפה: במדגם של 81 תלונות מתועדות על תקיפת נהגים, כ-95% מהתיקים שהטיפול בהם הסתיים - נסגרו. חלק מהנהגים העידו כי חדלו להגיש תלונות למשטרה בשל אובדן האמון במערכת.",
-   "url": "https://www.ynet.co.il/news/article/h1d2pixwxe",
-   "time": "Wed, 16 Dec 2026 21:48:13 +0200",
-   "ts": 1797450493.0,
-   "src": "ynet"
   }
  ]
 }
