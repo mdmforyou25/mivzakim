@@ -6,10 +6,9 @@
    "text": "על רקע גל האלימות כלפי אזרחים ערבים, פורום העסקים יוצא בקמפיין תחת הכותרת \"ההסתה הורגת אותנו\". במקביל, מנכ\"לי ביג ודלק ישראל הפיצו מכתבי תמיכה לעובדים הערבים והתחייבו לסביבת עבודה בטוחה: \"פוליטיקאים רעים מחרחרים ריב ומדון\"",
    "url": "https://finance.walla.co.il/item/3880023",
    "time": "Sat, 19 Dec 2026 21:12:00 GMT",
-   "ts": 1797706178.078722,
+   "ts": 1797706463.6600668,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-3880025",
@@ -17,10 +16,18 @@
    "text": "באגף התקציבים מזהירים כי מתווה הסדרת השירות \"מבטל את מערך התמריצים שהביא לעלייה בהיקפי הגיוס בשנתיים האחרונות\", ומתריעים מפני פגיעה בתוצר לנפש והמשך נטל מילואים כבד. ההשלכות הכלכליות נאמדות בעשרות מיליארדי שקלים בשנה",
    "url": "https://finance.walla.co.il/item/3880025",
    "time": "Sat, 19 Dec 2026 21:37:00 GMT",
-   "ts": 1797706178.0786803,
+   "ts": 1797706463.6600332,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
+  },
+  {
+   "id": "i24-right-wing-protest-tel-aviv-road-closures",
+   "title": "מחאת הימין בתל אביב: אלפי מפגינים במקום, נתיבי איילון ורחובות מרכזיים נחסמו לתנועה",
+   "text": "המונים להפגין נגד הממשלה במרכז תל אביב • נתניהו צפוי לשאת דברים במהלך העצרת • כבישים מרכזיים נחסמו באזור צומת קפלן • גולן: \"המשטרה תפעל באיפוק - אך לא ניתן לטרור להשתולל ברחובות ישראל\"",
+   "url": "https://www.i24news.tv/he/news/news/local/right-wing-protest-tel-aviv-road-closures",
+   "time": "Sat, 19 Dec 2026 18:51:24 GMT",
+   "ts": 1797706284.0,
+   "src": "i24"
   },
   {
    "id": "maariv-article-1400323",
@@ -39,8 +46,7 @@
    "url": "https://www.ynet.co.il/news/article/hywtklewxe",
    "time": "Sat, 19 Dec 2026 20:43:11 +0200",
    "ts": 1797705791.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019283-החלה-הפגנת-הימין-נתניהו-לא-צפוי-להגיע",
@@ -49,8 +55,7 @@
    "url": "https://www.srugim.co.il/101019283-החלה-הפגנת-הימין-נתניהו-לא-צפוי-להגיע",
    "time": "Sat, 19 Dec 2026 18:41:41 GMT",
    "ts": 1797705701.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rj1tasvbqe",
@@ -59,18 +64,16 @@
    "url": "https://www.ynet.co.il/news/article/rj1tasvbqe",
    "time": "Sat, 19 Dec 2026 20:40:22 +0200",
    "ts": 1797705622.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hks6pbewqx",
-   "title": "מפגינים מחו מחוץ לביתו של מנסור עבאס",
+   "title": "עשרות מפגינים מחוץ לביתו של מנסור עבאס",
    "text": "כמה מפגינים הגיעו אל מחוץ לביתו של יו\"ר רע\"מ מנסור עבאס ביישוב מרר שבגליל התחתון.",
    "url": "https://www.ynet.co.il/news/article/hks6pbewqx",
    "time": "Sat, 19 Dec 2026 20:39:22 +0200",
    "ts": 1797705562.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966740",
@@ -79,8 +82,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966740",
    "time": "Sat, 19 Dec 2026 18:36:21 GMT",
    "ts": 1797705381.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400320",
@@ -109,8 +111,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966739",
    "time": "Sat, 19 Dec 2026 18:32:44 GMT",
    "ts": 1797705164.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bj00upsv11ql",
@@ -119,8 +120,7 @@
    "url": "https://www.ynet.co.il/news/article/bj00upsv11ql",
    "time": "Sat, 19 Dec 2026 20:32:32 +0200",
    "ts": 1797705152.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400316",
@@ -134,13 +134,12 @@
   },
   {
    "id": "i24-budget-division-opposes-draft-outline-reservist",
-   "title": "אגף התקציבים נגד מתווה הגיוס: עלול להנציח את התלות במשרתי המילואים ולהביא לירידה בתוצר לנפש",
+   "title": "אגף התקציבים נגד מתווה הגיוס: יגרום לפגיעה בתוצר לנפש השווה למחיקת חצי מענף ההייטק",
    "text": "על פי דוח של האגף, המתווה לא ייתן מענה למחסור של כ-12 אלף חיילי חובה בצה\"ל • עלותם הכלכלית למשק של משרתי המילואים נאמדת בכ-170 מיליארד שקל בשנים 2023–2026 • שימור מנגנון גיל הפטור עלול להעמיק את הפגיעה בתעסוקת גברים חרדים",
    "url": "https://www.i24news.tv/he/news/economic/budget-division-opposes-draft-outline-reservist",
    "time": "Sat, 19 Dec 2026 18:30:38 GMT",
    "ts": 1797705038.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hkwy3hv11xe",
@@ -149,8 +148,7 @@
    "url": "https://www.ynet.co.il/news/article/hkwy3hv11xe",
    "time": "Sat, 19 Dec 2026 20:30:05 +0200",
    "ts": 1797705005.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400315",
@@ -169,8 +167,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/protesters-gather-outside-kahana-home",
    "time": "Sat, 19 Dec 2026 18:26:14 GMT",
    "ts": 1797704774.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1400314",
@@ -189,8 +186,7 @@
    "url": "https://www.ynet.co.il/news/article/bjtryhvzmg",
    "time": "Sat, 19 Dec 2026 20:23:42 +0200",
    "ts": 1797704622.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400313",
@@ -209,8 +205,7 @@
    "url": "https://www.ynet.co.il/news/article/sj11hyh4117g",
    "time": "Sat, 19 Dec 2026 20:20:52 +0200",
    "ts": 1797704452.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-special-forces-deployed-west-bank-unusual-alert",
@@ -219,8 +214,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/special-forces-deployed-west-bank-unusual-alert",
    "time": "Sat, 19 Dec 2026 18:19:37 GMT",
    "ts": 1797704377.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383966737",
@@ -229,8 +223,7 @@
    "url": "https://www.walla.co.il/news/israel/383966737",
    "time": "Sat, 19 Dec 2026 18:17:32 GMT",
    "ts": 1797704252.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383966736",
@@ -239,8 +232,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966736",
    "time": "Sat, 19 Dec 2026 18:14:47 GMT",
    "ts": 1797704087.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hkteornbxg",
@@ -249,18 +241,7 @@
    "url": "https://www.ynet.co.il/news/article/hkteornbxg",
    "time": "Sat, 19 Dec 2026 20:10:48 +0200",
    "ts": 1797703848.0,
-   "src": "ynet",
-   "audio": 1
-  },
-  {
-   "id": "i24-right-wing-protest-tel-aviv-road-closures",
-   "title": "החלה מחאת הימין בת\"א: המשטרה חסמה את איילון דרום באזור שדרות רוקח, עומס תנועה כבדים באזור",
-   "text": "המונים צפויים להפגין נגד הממשלה במרכז תל אביב • נתניהו צפוי לשאת דברים במהלך העצרת • כבישים מרכזיים נחסמו באזור צומת קפלן • גולן: \"המשטרה תפעל באיפוק - אך לא ניתן לטרור להשתולל ברחובות ישראל\"",
-   "url": "https://www.i24news.tv/he/news/news/local/right-wing-protest-tel-aviv-road-closures",
-   "time": "Sat, 19 Dec 2026 18:09:07 GMT",
-   "ts": 1797703747.0,
-   "src": "i24",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h1eldsnwmg",
@@ -269,8 +250,7 @@
    "url": "https://www.ynet.co.il/news/article/h1eldsnwmg",
    "time": "Sat, 19 Dec 2026 20:06:22 +0200",
    "ts": 1797703582.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rjvu1hnb7g",
@@ -279,8 +259,7 @@
    "url": "https://www.ynet.co.il/news/article/rjvu1hnb7g",
    "time": "Sat, 19 Dec 2026 20:06:22 +0200",
    "ts": 1797703582.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966735",
@@ -289,8 +268,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966735",
    "time": "Sat, 19 Dec 2026 18:04:52 GMT",
    "ts": 1797703492.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-s1jqhhnz7e",
@@ -299,8 +277,7 @@
    "url": "https://www.ynet.co.il/news/article/s1jqhhnz7e",
    "time": "Sat, 19 Dec 2026 20:02:53 +0200",
    "ts": 1797703373.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rj2lns4b7l",
@@ -309,8 +286,7 @@
    "url": "https://www.ynet.co.il/news/article/rj2lns4b7l",
    "time": "Sat, 19 Dec 2026 20:00:03 +0200",
    "ts": 1797703203.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-russia-blamed-serbia-explosives-factory-blasts",
@@ -319,8 +295,7 @@
    "url": "https://www.i24news.tv/he/news/international/europe/russia-blamed-serbia-explosives-factory-blasts",
    "time": "Sat, 19 Dec 2026 17:57:52 GMT",
    "ts": 1797703072.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1400310",
@@ -339,8 +314,7 @@
    "url": "https://www.ynet.co.il/news/article/ryzvdhvewmx",
    "time": "Sat, 19 Dec 2026 19:57:16 +0200",
    "ts": 1797703036.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966734",
@@ -349,8 +323,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966734",
    "time": "Sat, 19 Dec 2026 17:56:52 GMT",
    "ts": 1797703012.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400302",
@@ -369,8 +342,7 @@
    "url": "https://www.ynet.co.il/news/article/h1zh1b4117x",
    "time": "Sat, 19 Dec 2026 19:52:16 +0200",
    "ts": 1797702736.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400307",
@@ -429,8 +401,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966732",
    "time": "Sat, 19 Dec 2026 17:28:16 GMT",
    "ts": 1797701296.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019281-עשרות-מפגינים-בבני-דקלים-שם-התארח-מתן",
@@ -439,8 +410,7 @@
    "url": "https://www.srugim.co.il/101019281-עשרות-מפגינים-בבני-דקלים-שם-התארח-מתן",
    "time": "Sat, 19 Dec 2026 17:28:09 GMT",
    "ts": 1797701289.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-s1pdpvnwqx",
@@ -449,8 +419,7 @@
    "url": "https://www.ynet.co.il/news/article/s1pdpvnwqx",
    "time": "Sat, 19 Dec 2026 19:24:58 +0200",
    "ts": 1797701098.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bydciv4117l",
@@ -459,8 +428,7 @@
    "url": "https://www.ynet.co.il/news/article/bydciv4117l",
    "time": "Sat, 19 Dec 2026 19:22:41 +0200",
    "ts": 1797700961.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400297",
@@ -500,8 +468,7 @@
    "time": "Sat, 19 Dec 2026 19:16:01 +0200",
    "ts": 1797700561.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "i24-live-news-2026-12-19",
@@ -510,8 +477,7 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-19",
    "time": "Sat, 19 Dec 2026 17:10:59 GMT",
    "ts": 1797700259.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383966730",
@@ -520,8 +486,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966730",
    "time": "Sat, 19 Dec 2026 17:08:27 GMT",
    "ts": 1797700107.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-syolv44zxx",
@@ -530,8 +495,7 @@
    "url": "https://www.ynet.co.il/news/article/syolv44zxx",
    "time": "Sat, 19 Dec 2026 19:05:53 +0200",
    "ts": 1797699953.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hjrxuvn11qx",
@@ -540,8 +504,7 @@
    "url": "https://www.ynet.co.il/news/article/hjrxuvn11qx",
    "time": "Sat, 19 Dec 2026 19:05:25 +0200",
    "ts": 1797699925.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400289",
@@ -570,8 +533,7 @@
    "url": "https://www.ynet.co.il/news/article/hje9wnnbmx",
    "time": "Sat, 19 Dec 2026 18:59:26 +0200",
    "ts": 1797699566.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rka00renzxx",
@@ -580,8 +542,7 @@
    "url": "https://www.ynet.co.il/news/article/rka00renzxx",
    "time": "Sat, 19 Dec 2026 18:56:06 +0200",
    "ts": 1797699366.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019280-יוסי-דגן-נחושים-לתת-כוח-לצהל-לתקוף-ולחזק",
@@ -590,8 +551,7 @@
    "url": "https://www.srugim.co.il/101019280-יוסי-דגן-נחושים-לתת-כוח-לצהל-לתקוף-ולחזק",
    "time": "Sat, 19 Dec 2026 16:55:57 GMT",
    "ts": 1797699357.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1400285",
