@@ -1,14 +1,60 @@
 {
  "items": [
   {
+   "id": "i24-right-wing-protest-tel-aviv-road-closures",
+   "title": "מחאת הימין: מאות מפגינים הדליקו אש באיילון וחסמו את תנועת הרכבות; המשטרה: למעלה מעשרה שוטרים נפצעו",
+   "text": "המונים הגיעו להפגין נגד הממשלה במרכז תל אביב • מאות בני אדם ירדו לנתיבי איילון, המשטרה שלחה מכת\"זית • רכבת ישראל: אנשים נכנסו לשטח המסילה סמוך לתחנת השלום",
+   "url": "https://www.i24news.tv/he/news/news/local/right-wing-protest-tel-aviv-road-closures",
+   "time": "Sat, 19 Dec 2026 22:00:02 GMT",
+   "ts": 1797717602.0,
+   "src": "i24"
+  },
+  {
+   "id": "walla-383966620",
+   "title": "מסמכי אפשטיין נגרסו לאלפי פיסות. סטודנט בן 20 חיבר אותן מחדש",
+   "text": "שלושה ימים אחרי ש ג'פרי אפשטיין נעצר בחשד לסחר בקטינות למטרות מין, באי הפרטי שלו כבר דנו בשאלה מי מ-42 העובדים יישאר בתפקידו. \"לצערנו, אין לנו כרגע מספיק עבודה לכל 42 העובדים בליטל סנט ג'יימס\", כתבה אן רודריגז במייל מ-9 ביולי 2019. בהמשך פירטה מי לדעתה צריך להישאר באי עד להודעה חדשה. המייל הודפס, ועל גב הדף הופיעה רשימה נוספת - של העובדים שלא נבחרו. כדי לגלות מי נשאר מחוץ לרשימה צריך פשוט להפוך את הדף.",
+   "url": "https://www.walla.co.il/tech/tech-news/383966620",
+   "time": "Sat, 19 Dec 2026 22:00:00 GMT",
+   "ts": 1797717600.0,
+   "src": "walla",
+   "cat": "תרבות"
+  },
+  {
+   "id": "walla-383966558",
+   "title": "\"והירח לדם\" - האם החלודה שהתגלתה על הירח היא סימן תנ\"כי לסוף העולם?",
+   "text": "גם אם הפעם האחרונה שבה פתחתם תנ\"ך היתה בבגרות, יש סיכוי טוב שאתם יודעים לדקלם בעל פה לפחות פסוק אחד מספר יואל. פעם בשנה, בליל הסדר, אנחנו קוראים בהגדה \" ונתתי מופתים בשמים ובארץ, דם ואש ותימרות עשן \", ורבים מאיתנו גם מטפטפים שלוש טיפות יין מהכוס לצלחת. זוכרים מה כתוב בפסוק הבא?",
+   "url": "https://www.walla.co.il/tech/science/383966558",
+   "time": "Sat, 19 Dec 2026 22:00:00 GMT",
+   "ts": 1797717600.0,
+   "src": "walla",
+   "cat": "תרבות"
+  },
+  {
+   "id": "ynet-bkenpoezqx",
+   "title": "תיעוד: שוטר נפגע בראשו ממוט ברזל שהשליך מפגין",
+   "text": "המשטרה פרסמה תיעוד שבו נראה מפגין משליך מוט ברזל לעבר הכוחות, ופוגע בראשו של אחד מהם.",
+   "url": "https://www.ynet.co.il/news/article/bkenpoezqx",
+   "time": "Sat, 19 Dec 2026 23:58:55 +0200",
+   "ts": 1797717535.0,
+   "src": "ynet"
+  },
+  {
+   "id": "ynet-byo4pov11mx",
+   "title": "המפגינים פונו מהמסילות, תנועת הרכבות בת\"א והמרכז חוזרת לסדרה",
+   "text": "רכבת ישראל עדכנה כי פונו כל המפגינים שירדו למסילות, ותנועת הרכבות באזור תל אביב והמרכז חוזרת לסדרה בהדרגה.",
+   "url": "https://www.ynet.co.il/news/article/byo4pov11mx",
+   "time": "Sat, 19 Dec 2026 23:56:51 +0200",
+   "ts": 1797717411.0,
+   "src": "ynet"
+  },
+  {
    "id": "ynet-r1rqjdn11qe",
    "title": "מפגינים טיפסו על מכת\"זית, פירקו גדר ענקית והציבו על איילון",
    "text": "אלפי מפרי סדר הקיפו מכת\"זית משטרתית בנתיבי איילון וניסו לטפס עליה. בתגובה, המכת\"זית נמלטה מהמקום. המפגינים צועדים צפונה על נתיבי איילון, אחרי שפרצו את כל החסימות המשטרתיות. בנוסף, מפגינים תלשו גדר ענקית והשליכו אותה על הכביש.",
    "url": "https://www.ynet.co.il/news/article/r1rqjdn11qe",
    "time": "Sat, 19 Dec 2026 23:53:35 +0200",
    "ts": 1797717215.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966758",
@@ -17,8 +63,7 @@
    "url": "https://www.walla.co.il/news/israel/383966758",
    "time": "Sat, 19 Dec 2026 21:53:28 GMT",
    "ts": 1797717208.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400382",
@@ -37,8 +82,7 @@
    "url": "https://www.ynet.co.il/news/article/synpvoe11qx",
    "time": "Sat, 19 Dec 2026 23:47:34 +0200",
    "ts": 1797716854.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400381",
@@ -57,8 +101,7 @@
    "url": "https://www.ynet.co.il/news/article/b1ywou4bmx",
    "time": "Sat, 19 Dec 2026 23:46:02 +0200",
    "ts": 1797716762.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjrz9dvb7g",
@@ -67,8 +110,7 @@
    "url": "https://www.ynet.co.il/news/article/bjrz9dvb7g",
    "time": "Sat, 19 Dec 2026 23:44:43 +0200",
    "ts": 1797716683.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966757",
@@ -77,8 +119,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966757",
    "time": "Sat, 19 Dec 2026 21:44:21 GMT",
    "ts": 1797716661.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-i24news-reporter-hurt-by-gas-ayalon-protesters",
@@ -87,18 +128,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/i24news-reporter-hurt-by-gas-ayalon-protesters",
    "time": "Sat, 19 Dec 2026 21:43:09 GMT",
    "ts": 1797716589.0,
-   "src": "i24",
-   "audio": 1
-  },
-  {
-   "id": "i24-right-wing-protest-tel-aviv-road-closures",
-   "title": "מחאת הימין: מאות מפגינים הדליקו אש באיילון וחסמו את תנועת הרכבות; המשטרה: למעלה מעשרה שוטרים נפצעו",
-   "text": "המונים הגיעו להפגין נגד הממשלה במרכז תל אביב • מאות בני אדם ירדו לנתיבי איילון, המשטרה שלחה מכת\"זית • רכבת ישראל: אנשים נכנסו לשטח המסילה סמוך לתחנת השלום",
-   "url": "https://www.i24news.tv/he/news/news/local/right-wing-protest-tel-aviv-road-closures",
-   "time": "Sat, 19 Dec 2026 21:40:14 GMT",
-   "ts": 1797716414.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-bjqeo00ebxx",
@@ -107,8 +137,7 @@
    "url": "https://www.ynet.co.il/news/article/bjqeo00ebxx",
    "time": "Sat, 19 Dec 2026 23:38:30 +0200",
    "ts": 1797716310.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400379",
@@ -127,8 +156,7 @@
    "url": "https://www.srugim.co.il/101019297-משטרת-יאיר-גולן-שוטר-הטיח-באלימות-ילד",
    "time": "Sat, 19 Dec 2026 21:37:28 GMT",
    "ts": 1797716248.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-3880025",
@@ -138,8 +166,7 @@
    "time": "Sat, 19 Dec 2026 21:37:00 GMT",
    "ts": 1797716220.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383966756",
@@ -148,8 +175,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966756",
    "time": "Sat, 19 Dec 2026 21:32:47 GMT",
    "ts": 1797715967.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019296-הרב-סתיו-נגד-חסימת-כהנא-חילול-השם-איום",
@@ -158,8 +184,7 @@
    "url": "https://www.srugim.co.il/101019296-הרב-סתיו-נגד-חסימת-כהנא-חילול-השם-איום",
    "time": "Sat, 19 Dec 2026 21:31:43 GMT",
    "ts": 1797715903.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1400378",
@@ -178,8 +203,7 @@
    "url": "https://www.ynet.co.il/news/article/bj5aloebqx",
    "time": "Sat, 19 Dec 2026 23:29:13 +0200",
    "ts": 1797715753.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400377",
@@ -198,8 +222,7 @@
    "url": "https://www.ynet.co.il/news/article/rkjuhd4b7g",
    "time": "Sat, 19 Dec 2026 23:27:24 +0200",
    "ts": 1797715644.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019295-בן-גביר-חטף-מהמכתזית-למה-לימין-אסור",
@@ -208,8 +231,7 @@
    "url": "https://www.srugim.co.il/101019295-בן-גביר-חטף-מהמכתזית-למה-לימין-אסור",
    "time": "Sat, 19 Dec 2026 21:23:54 GMT",
    "ts": 1797715434.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-sjqvnue117e",
@@ -218,8 +240,7 @@
    "url": "https://www.ynet.co.il/news/article/sjqvnue117e",
    "time": "Sat, 19 Dec 2026 23:20:59 +0200",
    "ts": 1797715259.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400373",
@@ -238,8 +259,7 @@
    "url": "https://www.ynet.co.il/news/article/bk2vnu4bql",
    "time": "Sat, 19 Dec 2026 23:20:27 +0200",
    "ts": 1797715227.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966755",
@@ -248,8 +268,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966755",
    "time": "Sat, 19 Dec 2026 21:16:20 GMT",
    "ts": 1797714980.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-byo3q00v117e",
@@ -258,8 +277,7 @@
    "url": "https://www.ynet.co.il/news/article/byo3q00v117e",
    "time": "Sat, 19 Dec 2026 23:16:07 +0200",
    "ts": 1797714967.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400371",
@@ -278,8 +296,7 @@
    "url": "https://www.ynet.co.il/news/article/bkckxo411qg",
    "time": "Sat, 19 Dec 2026 23:12:24 +0200",
    "ts": 1797714744.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-3880023",
@@ -289,8 +306,7 @@
    "time": "Sat, 19 Dec 2026 21:12:00 GMT",
    "ts": 1797714720.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383966754",
@@ -299,8 +315,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966754",
    "time": "Sat, 19 Dec 2026 21:11:56 GMT",
    "ts": 1797714716.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjanzdez7e",
@@ -309,8 +324,7 @@
    "url": "https://www.ynet.co.il/news/article/rjanzdez7e",
    "time": "Sat, 19 Dec 2026 23:10:55 +0200",
    "ts": 1797714655.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-bullet-found-outside-yair-golan-home",
@@ -319,8 +333,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/bullet-found-outside-yair-golan-home",
    "time": "Sat, 19 Dec 2026 21:09:59 GMT",
    "ts": 1797714599.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1400370",
@@ -339,8 +352,7 @@
    "url": "https://www.ynet.co.il/news/article/h1r11e00v117e",
    "time": "Sat, 19 Dec 2026 23:08:01 +0200",
    "ts": 1797714481.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400368",
@@ -359,8 +371,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966753",
    "time": "Sat, 19 Dec 2026 21:01:22 GMT",
    "ts": 1797714082.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400365",
@@ -379,8 +390,7 @@
    "url": "https://www.srugim.co.il/101019294-סון-הר-מלך-כשאני-פה-אני-לא-מרגישה-שום",
    "time": "Sat, 19 Dec 2026 20:58:49 GMT",
    "ts": 1797713929.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383966752",
@@ -389,8 +399,7 @@
    "url": "https://www.walla.co.il/news/israel/383966752",
    "time": "Sat, 19 Dec 2026 20:56:52 GMT",
    "ts": 1797713812.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400364",
@@ -409,8 +418,7 @@
    "url": "https://www.ynet.co.il/news/article/ry095dvwql",
    "time": "Sat, 19 Dec 2026 22:55:09 +0200",
    "ts": 1797713709.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400363",
@@ -429,8 +437,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/infant-critical-man-serious-route-899-crash",
    "time": "Sat, 19 Dec 2026 20:49:57 GMT",
    "ts": 1797713397.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383966751",
@@ -439,8 +446,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966751",
    "time": "Sat, 19 Dec 2026 20:48:29 GMT",
    "ts": 1797713309.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019293-תם-עידן-במועצת-ישע-ישראל-גנץ-מסיים-שי",
@@ -449,8 +455,7 @@
    "url": "https://www.srugim.co.il/101019293-תם-עידן-במועצת-ישע-ישראל-גנץ-מסיים-שי",
    "time": "Sat, 19 Dec 2026 20:48:25 GMT",
    "ts": 1797713305.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hjbp2de11xl",
@@ -459,8 +464,7 @@
    "url": "https://www.ynet.co.il/news/article/hjbp2de11xl",
    "time": "Sat, 19 Dec 2026 22:47:24 +0200",
    "ts": 1797713244.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966750",
@@ -469,8 +473,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966750",
    "time": "Sat, 19 Dec 2026 20:47:14 GMT",
    "ts": 1797713234.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400362",
@@ -489,8 +492,7 @@
    "url": "https://www.ynet.co.il/news/article/HyG9nvVZ7g",
    "time": "Sat, 19 Dec 2026 22:43:53 +0200",
    "ts": 1797713033.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966749",
@@ -499,8 +501,7 @@
    "url": "https://www.walla.co.il/news/israel/383966749",
    "time": "Sat, 19 Dec 2026 20:38:44 GMT",
    "ts": 1797712724.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400360",
@@ -519,8 +520,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966748",
    "time": "Sat, 19 Dec 2026 20:35:36 GMT",
    "ts": 1797712536.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-r1mctwew7l",
@@ -529,8 +529,7 @@
    "url": "https://www.ynet.co.il/news/article/r1mctwew7l",
    "time": "Sat, 19 Dec 2026 22:35:28 +0200",
    "ts": 1797712528.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019292-מאות-חוסמים-את-איילון-המשטרה-חסרת-אונים",
@@ -539,8 +538,7 @@
    "url": "https://www.srugim.co.il/101019292-מאות-חוסמים-את-איילון-המשטרה-חסרת-אונים",
    "time": "Sat, 19 Dec 2026 20:32:22 GMT",
    "ts": 1797712342.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rjwq00vv11ql",
@@ -550,8 +548,7 @@
    "time": "Sat, 19 Dec 2026 22:31:53 +0200",
    "ts": 1797712313.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-b1dnudn11xl",
@@ -560,8 +557,7 @@
    "url": "https://www.ynet.co.il/news/article/b1dnudn11xl",
    "time": "Sat, 19 Dec 2026 22:31:03 +0200",
    "ts": 1797712263.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hkvidwn11qx",
@@ -570,8 +566,7 @@
    "url": "https://www.ynet.co.il/news/article/hkvidwn11qx",
    "time": "Sat, 19 Dec 2026 22:29:32 +0200",
    "ts": 1797712172.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400357",
@@ -590,8 +585,7 @@
    "url": "https://www.ynet.co.il/news/article/bjma4wewqe",
    "time": "Sat, 19 Dec 2026 22:26:46 +0200",
    "ts": 1797712006.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjsvude11me",
@@ -600,8 +594,7 @@
    "url": "https://www.ynet.co.il/news/article/bjsvude11me",
    "time": "Sat, 19 Dec 2026 22:24:44 +0200",
    "ts": 1797711884.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966747",
@@ -722,7 +715,7 @@
   },
   {
    "id": "ynet-542151",
-   "title": "דקה 85: ברצלונה - סוסיאדד 0:3",
+   "title": "דקה 89: ברצלונה - סוסיאדד 0:3",
    "text": "",
    "url": "https://livegame.ynet.co.il/games/542151",
    "time": "Sat, 19 Dec 2026 22:01:19 +0200",
@@ -13673,42 +13666,6 @@
    "time": "Wed, 16 Dec 2026 19:24:39 GMT",
    "ts": 1797449079.0,
    "src": "maariv"
-  },
-  {
-   "id": "walla-383966398",
-   "title": "שריפה במפעל כימיקלים בטקסס: התושבים באזור הונחו להישאר במבנים",
-   "text": "שריפה פרצה הערב (רביעי) במפעל הכימיקלים של חברת ליאונדלבאזל בצ'אנלוויו שבטקסס, ובעקבותיה הורו הרשויות לתושבים בסביבה להישאר במבנים, כך דווח ברשת פוקס ניוז. מהחברה נמסר כי התפשטות האש נבלמה וכי עד כה לא דווח על נפגעים.",
-   "url": "https://www.walla.co.il/news/breaking-news/383966398",
-   "time": "Wed, 16 Dec 2026 19:21:09 GMT",
-   "ts": 1797448869.0,
-   "src": "walla"
-  },
-  {
-   "id": "ynet-bybgfdg117e",
-   "title": "אחרי הופעת הבכורה בקבוצה הבוגרת: אוריין גורן בדרך להארכת חוזה בברצלונה",
-   "text": "שחקן הכדורגל הישראלי אוריין גורן, בן ה-17 מפתח תקווה, במגעים להאריך את החוזה שלו מול ברצלונה. אמש, אחרי הופעת הבכורה שלו במדי הקבוצה הבוגרת, דווח באתר \"ספורט\" הקטלאני, כי המגעים בין ברצלונה לנציגיו של הקשר הישראלי מתקדמים היטב, ושני הצדדים מעוניינים להשלים את החתימה עד 15 במרץ 2027, יום הולדתו ה-18 של השחקן. חוזהו הנוכחי מסתיים ביוני 2028, אך במועדון מעוניינים להקדים את המהלך ולהבטיח את הישארותו לשנים נוספות.",
-   "url": "https://www.ynet.co.il/news/article/bybgfdg117e",
-   "time": "Wed, 16 Dec 2026 21:16:10 +0200",
-   "ts": 1797448570.0,
-   "src": "ynet"
-  },
-  {
-   "id": "i24-sohlberg-herzog-oppose-inquiry-commission-nominees",
-   "title": "סולברג והרצוג התנגדו להודעת נשיא העליון על המועמדים לוועדת החקירה לטבח | אבישי גרינצייג",
-   "text": "לשיטתו של הנשיא הרצוג, היה נכון להמתין ולהכריז על הרכב מלא ומוסכם של חברי הוועדה  • בתוך כך, נעשו גישושים מול המשנה לשעבר ליועץ המשפטי לממשלה, ד\"ר רועי שיינדורף, במטרה לבחון את הצטרפותו כחבר בוועדה - אך הוא סירב",
-   "url": "https://www.i24news.tv/he/news/news/law/sohlberg-herzog-oppose-inquiry-commission-nominees",
-   "time": "Wed, 16 Dec 2026 19:11:28 GMT",
-   "ts": 1797448288.0,
-   "src": "i24"
-  },
-  {
-   "id": "ynet-hkl1xwxw7x",
-   "title": "השירות המטאורולוגי: שיאניות הגשם היו זכרון יעקב ואשדוד, חשש מהצפות מקומיות",
-   "text": "השירות המטאורולוגי עדכן כי הגשמים התחזקו בשעות אחר הצהרים, ובשעות הערב הגיעו לשרון וגוש דן. קיים חשש מהצפות מקומיות לאורך מישור החוף המרכזי והדרומי. שיאניות הגשם היו זכרון יעקב ואשדוד, שם ירדו משעות הבוקר ועד הערב 35 מ\"מ גשם. בתל אביב ירדו הערב כ-20 מ\"מ בשעה בודדת. בעין כרמל ובבנימינה 30 מ\"מ ובחיפה 25 מ\"מ. הגשמים ימשכו בשעות הקרובות וידרמו גם לחוף הדרומי וצפון הנגב. מחר הגשמים צפויים להסתיים בהדרגה.",
-   "url": "https://www.ynet.co.il/news/article/hkl1xwxw7x",
-   "time": "Wed, 16 Dec 2026 21:09:25 +0200",
-   "ts": 1797448165.0,
-   "src": "ynet"
   }
  ]
 }
