@@ -1,14 +1,31 @@
 {
  "items": [
   {
+   "id": "ynet-r1rqjdn11qe",
+   "title": "מפגינים טיפסו על מכת\"זית, פירקו גדר ענקית והציבו על איילון",
+   "text": "אלפי מפרי סדר הקיפו מכת\"זית משטרתית בנתיבי איילון וניסו לטפס עליה. בתגובה, המכת\"זית נמלטה מהמקום. המפגינים צועדים צפונה על נתיבי איילון, אחרי שפרצו את כל החסימות המשטרתיות. בנוסף, מפגינים תלשו גדר ענקית והשליכו אותה על הכביש.",
+   "url": "https://www.ynet.co.il/news/article/r1rqjdn11qe",
+   "time": "Sat, 19 Dec 2026 23:53:35 +0200",
+   "ts": 1797717215.0,
+   "src": "ynet"
+  },
+  {
+   "id": "walla-383966758",
+   "title": "מנכ\"ל הריאלי בחיפה קורא לפעולה נגד הגזענות: \"האחריות שלנו אינה מסתכמת בכך שלא נהיה גזענים בעצמנו\"",
+   "text": "מנכ\"ל בית הספר הריאלי העברי בחיפה, עדו מזורסקי, יצא הערב (שבת) בקריאת אזהרה מפני גילויי הגזענות בחברה הישראלית וקרא לתלמידי בית הספר, להוריהם ולצוותי החינוך לפעול נגדם.\n\n \"אירועי הגזענות שאנו עדים להם בתקופה האחרונה מדאיגים אותי מאוד, לא רק בשל חומרתם, אלא בעיקר בשל מה שהם עלולים להעיד על החברה שבה אנו חיים ועל הערכים שעליהם אנו מבקשים לחנך\", כתב מזורסקי במכתב למשפחת בית הספר.",
+   "url": "https://www.walla.co.il/news/israel/383966758",
+   "time": "Sat, 19 Dec 2026 21:53:28 GMT",
+   "ts": 1797717208.0,
+   "src": "walla"
+  },
+  {
    "id": "maariv-article-1400382",
    "title": "שרת התחבורה על חוסר תגבור הרכבות: \"נתחקר את ההתנהלות ונפיק לקחים\"",
    "text": "לשכת שרת התחבורה והבטיחות בדרכים, קרן טרנר:  \"לקראת סוף השבוע השרה עודכנה כי בחברת רכבת ישראל קיימו הערכות לתגבור תנועת הרכבות לקראת ההפגנה הצפויה במוצאי השבת. בפועל, כבר בדרך אל ההפגנה נוצרו עומסים בלתי סבירים והתפתחו אירועי בטיחות קשים שהובילו לעצירת השירות הרכבתי. נלמד את האירוע, נתחקר את ההתנהלות ונפיק את הלקחים הנדרשים, במטרה להבטיח את בטיחות הנוסעים לצד שמירה על חופש התנועה ועל הזכות של כלל אזרחי מדינת ישראל להפגין\". לכתבה המלאה &gt;&gt;",
    "url": "https://www.maariv.co.il/breaking-news/article-1400382",
    "time": "Sat, 19 Dec 2026 21:48:45 GMT",
    "ts": 1797716925.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-synpvoe11qx",
@@ -17,8 +34,7 @@
    "url": "https://www.ynet.co.il/news/article/synpvoe11qx",
    "time": "Sat, 19 Dec 2026 23:47:34 +0200",
    "ts": 1797716854.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400381",
@@ -27,8 +43,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400381",
    "time": "Sat, 19 Dec 2026 21:47:21 GMT",
    "ts": 1797716841.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1ywou4bmx",
@@ -37,8 +52,7 @@
    "url": "https://www.ynet.co.il/news/article/b1ywou4bmx",
    "time": "Sat, 19 Dec 2026 23:46:02 +0200",
    "ts": 1797716762.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjrz9dvb7g",
@@ -47,8 +61,7 @@
    "url": "https://www.ynet.co.il/news/article/bjrz9dvb7g",
    "time": "Sat, 19 Dec 2026 23:44:43 +0200",
    "ts": 1797716683.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966757",
@@ -57,8 +70,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966757",
    "time": "Sat, 19 Dec 2026 21:44:21 GMT",
    "ts": 1797716661.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-i24news-reporter-hurt-by-gas-ayalon-protesters",
@@ -67,8 +79,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/i24news-reporter-hurt-by-gas-ayalon-protesters",
    "time": "Sat, 19 Dec 2026 21:43:09 GMT",
    "ts": 1797716589.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-right-wing-protest-tel-aviv-road-closures",
@@ -77,8 +88,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/right-wing-protest-tel-aviv-road-closures",
    "time": "Sat, 19 Dec 2026 21:40:14 GMT",
    "ts": 1797716414.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-bjqeo00ebxx",
@@ -87,8 +97,7 @@
    "url": "https://www.ynet.co.il/news/article/bjqeo00ebxx",
    "time": "Sat, 19 Dec 2026 23:38:30 +0200",
    "ts": 1797716310.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400379",
@@ -97,8 +106,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400379",
    "time": "Sat, 19 Dec 2026 21:38:21 GMT",
    "ts": 1797716301.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019297-משטרת-יאיר-גולן-שוטר-הטיח-באלימות-ילד",
@@ -107,8 +115,7 @@
    "url": "https://www.srugim.co.il/101019297-משטרת-יאיר-גולן-שוטר-הטיח-באלימות-ילד",
    "time": "Sat, 19 Dec 2026 21:37:28 GMT",
    "ts": 1797716248.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-3880025",
@@ -118,8 +125,7 @@
    "time": "Sat, 19 Dec 2026 21:37:00 GMT",
    "ts": 1797716220.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383966756",
@@ -128,8 +134,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966756",
    "time": "Sat, 19 Dec 2026 21:32:47 GMT",
    "ts": 1797715967.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019296-הרב-סתיו-נגד-חסימת-כהנא-חילול-השם-איום",
@@ -138,8 +143,7 @@
    "url": "https://www.srugim.co.il/101019296-הרב-סתיו-נגד-חסימת-כהנא-חילול-השם-איום",
    "time": "Sat, 19 Dec 2026 21:31:43 GMT",
    "ts": 1797715903.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1400378",
@@ -148,8 +152,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400378",
    "time": "Sat, 19 Dec 2026 21:29:15 GMT",
    "ts": 1797715755.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bj5aloebqx",
@@ -158,8 +161,7 @@
    "url": "https://www.ynet.co.il/news/article/bj5aloebqx",
    "time": "Sat, 19 Dec 2026 23:29:13 +0200",
    "ts": 1797715753.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400377",
@@ -168,8 +170,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400377",
    "time": "Sat, 19 Dec 2026 21:28:05 GMT",
    "ts": 1797715685.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rkjuhd4b7g",
@@ -178,8 +179,7 @@
    "url": "https://www.ynet.co.il/news/article/rkjuhd4b7g",
    "time": "Sat, 19 Dec 2026 23:27:24 +0200",
    "ts": 1797715644.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019295-בן-גביר-חטף-מהמכתזית-למה-לימין-אסור",
@@ -188,8 +188,7 @@
    "url": "https://www.srugim.co.il/101019295-בן-גביר-חטף-מהמכתזית-למה-לימין-אסור",
    "time": "Sat, 19 Dec 2026 21:23:54 GMT",
    "ts": 1797715434.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-sjqvnue117e",
@@ -198,8 +197,7 @@
    "url": "https://www.ynet.co.il/news/article/sjqvnue117e",
    "time": "Sat, 19 Dec 2026 23:20:59 +0200",
    "ts": 1797715259.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400373",
@@ -208,8 +206,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400373",
    "time": "Sat, 19 Dec 2026 21:20:49 GMT",
    "ts": 1797715249.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bk2vnu4bql",
@@ -218,8 +215,7 @@
    "url": "https://www.ynet.co.il/news/article/bk2vnu4bql",
    "time": "Sat, 19 Dec 2026 23:20:27 +0200",
    "ts": 1797715227.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966755",
@@ -228,8 +224,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966755",
    "time": "Sat, 19 Dec 2026 21:16:20 GMT",
    "ts": 1797714980.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-byo3q00v117e",
@@ -238,8 +233,7 @@
    "url": "https://www.ynet.co.il/news/article/byo3q00v117e",
    "time": "Sat, 19 Dec 2026 23:16:07 +0200",
    "ts": 1797714967.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400371",
@@ -248,8 +242,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400371",
    "time": "Sat, 19 Dec 2026 21:14:59 GMT",
    "ts": 1797714899.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bkckxo411qg",
@@ -258,8 +251,7 @@
    "url": "https://www.ynet.co.il/news/article/bkckxo411qg",
    "time": "Sat, 19 Dec 2026 23:12:24 +0200",
    "ts": 1797714744.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-3880023",
@@ -269,8 +261,7 @@
    "time": "Sat, 19 Dec 2026 21:12:00 GMT",
    "ts": 1797714720.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383966754",
@@ -279,8 +270,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966754",
    "time": "Sat, 19 Dec 2026 21:11:56 GMT",
    "ts": 1797714716.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjanzdez7e",
@@ -289,8 +279,7 @@
    "url": "https://www.ynet.co.il/news/article/rjanzdez7e",
    "time": "Sat, 19 Dec 2026 23:10:55 +0200",
    "ts": 1797714655.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-bullet-found-outside-yair-golan-home",
@@ -299,8 +288,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/bullet-found-outside-yair-golan-home",
    "time": "Sat, 19 Dec 2026 21:09:59 GMT",
    "ts": 1797714599.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1400370",
@@ -309,8 +297,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400370",
    "time": "Sat, 19 Dec 2026 21:09:48 GMT",
    "ts": 1797714588.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-h1r11e00v117e",
@@ -319,8 +306,7 @@
    "url": "https://www.ynet.co.il/news/article/h1r11e00v117e",
    "time": "Sat, 19 Dec 2026 23:08:01 +0200",
    "ts": 1797714481.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400368",
@@ -329,8 +315,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400368",
    "time": "Sat, 19 Dec 2026 21:06:49 GMT",
    "ts": 1797714409.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966753",
@@ -339,8 +324,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966753",
    "time": "Sat, 19 Dec 2026 21:01:22 GMT",
    "ts": 1797714082.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400365",
@@ -349,8 +333,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1400365",
    "time": "Sat, 19 Dec 2026 20:58:51 GMT",
    "ts": 1797713931.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019294-סון-הר-מלך-כשאני-פה-אני-לא-מרגישה-שום",
@@ -359,8 +342,7 @@
    "url": "https://www.srugim.co.il/101019294-סון-הר-מלך-כשאני-פה-אני-לא-מרגישה-שום",
    "time": "Sat, 19 Dec 2026 20:58:49 GMT",
    "ts": 1797713929.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383966752",
@@ -369,8 +351,7 @@
    "url": "https://www.walla.co.il/news/israel/383966752",
    "time": "Sat, 19 Dec 2026 20:56:52 GMT",
    "ts": 1797713812.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400364",
@@ -379,8 +360,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400364",
    "time": "Sat, 19 Dec 2026 20:56:24 GMT",
    "ts": 1797713784.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-ry095dvwql",
@@ -389,8 +369,7 @@
    "url": "https://www.ynet.co.il/news/article/ry095dvwql",
    "time": "Sat, 19 Dec 2026 22:55:09 +0200",
    "ts": 1797713709.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400363",
@@ -399,8 +378,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400363",
    "time": "Sat, 19 Dec 2026 20:53:19 GMT",
    "ts": 1797713599.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-infant-critical-man-serious-route-899-crash",
@@ -409,8 +387,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/infant-critical-man-serious-route-899-crash",
    "time": "Sat, 19 Dec 2026 20:49:57 GMT",
    "ts": 1797713397.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383966751",
@@ -419,8 +396,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966751",
    "time": "Sat, 19 Dec 2026 20:48:29 GMT",
    "ts": 1797713309.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019293-תם-עידן-במועצת-ישע-ישראל-גנץ-מסיים-שי",
@@ -429,8 +405,7 @@
    "url": "https://www.srugim.co.il/101019293-תם-עידן-במועצת-ישע-ישראל-גנץ-מסיים-שי",
    "time": "Sat, 19 Dec 2026 20:48:25 GMT",
    "ts": 1797713305.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hjbp2de11xl",
@@ -439,8 +414,7 @@
    "url": "https://www.ynet.co.il/news/article/hjbp2de11xl",
    "time": "Sat, 19 Dec 2026 22:47:24 +0200",
    "ts": 1797713244.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966750",
@@ -449,8 +423,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966750",
    "time": "Sat, 19 Dec 2026 20:47:14 GMT",
    "ts": 1797713234.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400362",
@@ -459,8 +432,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400362",
    "time": "Sat, 19 Dec 2026 20:46:09 GMT",
    "ts": 1797713169.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-HyG9nvVZ7g",
@@ -469,8 +441,7 @@
    "url": "https://www.ynet.co.il/news/article/HyG9nvVZ7g",
    "time": "Sat, 19 Dec 2026 22:43:53 +0200",
    "ts": 1797713033.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966749",
@@ -479,8 +450,7 @@
    "url": "https://www.walla.co.il/news/israel/383966749",
    "time": "Sat, 19 Dec 2026 20:38:44 GMT",
    "ts": 1797712724.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400360",
@@ -489,8 +459,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400360",
    "time": "Sat, 19 Dec 2026 20:38:03 GMT",
    "ts": 1797712683.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383966748",
@@ -499,8 +468,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966748",
    "time": "Sat, 19 Dec 2026 20:35:36 GMT",
    "ts": 1797712536.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-r1mctwew7l",
@@ -509,8 +477,7 @@
    "url": "https://www.ynet.co.il/news/article/r1mctwew7l",
    "time": "Sat, 19 Dec 2026 22:35:28 +0200",
    "ts": 1797712528.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019292-מאות-חוסמים-את-איילון-המשטרה-חסרת-אונים",
@@ -519,8 +486,7 @@
    "url": "https://www.srugim.co.il/101019292-מאות-חוסמים-את-איילון-המשטרה-חסרת-אונים",
    "time": "Sat, 19 Dec 2026 20:32:22 GMT",
    "ts": 1797712342.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rjwq00vv11ql",
@@ -530,8 +496,7 @@
    "time": "Sat, 19 Dec 2026 22:31:53 +0200",
    "ts": 1797712313.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-b1dnudn11xl",
@@ -540,8 +505,7 @@
    "url": "https://www.ynet.co.il/news/article/b1dnudn11xl",
    "time": "Sat, 19 Dec 2026 22:31:03 +0200",
    "ts": 1797712263.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hkvidwn11qx",
@@ -550,8 +514,7 @@
    "url": "https://www.ynet.co.il/news/article/hkvidwn11qx",
    "time": "Sat, 19 Dec 2026 22:29:32 +0200",
    "ts": 1797712172.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1400357",
@@ -560,8 +523,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400357",
    "time": "Sat, 19 Dec 2026 20:28:09 GMT",
    "ts": 1797712089.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bjma4wewqe",
@@ -570,8 +532,7 @@
    "url": "https://www.ynet.co.il/news/article/bjma4wewqe",
    "time": "Sat, 19 Dec 2026 22:26:46 +0200",
    "ts": 1797712006.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjsvude11me",
@@ -580,8 +541,7 @@
    "url": "https://www.ynet.co.il/news/article/bjsvude11me",
    "time": "Sat, 19 Dec 2026 22:24:44 +0200",
    "ts": 1797711884.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966747",
@@ -590,8 +550,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966747",
    "time": "Sat, 19 Dec 2026 20:23:15 GMT",
    "ts": 1797711795.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019291-אחרי-3-ימים-שוחררה-בת-16-שנעצרה-ביום",
@@ -600,8 +559,7 @@
    "url": "https://www.srugim.co.il/101019291-אחרי-3-ימים-שוחררה-בת-16-שנעצרה-ביום",
    "time": "Sat, 19 Dec 2026 20:22:47 GMT",
    "ts": 1797711767.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383966746",
@@ -704,7 +662,7 @@
   },
   {
    "id": "ynet-542151",
-   "title": "דקה 79: ברצלונה - סוסיאדד 0:3",
+   "title": "דקה 85: ברצלונה - סוסיאדד 0:3",
    "text": "",
    "url": "https://livegame.ynet.co.il/games/542151",
    "time": "Sat, 19 Dec 2026 22:01:19 +0200",
@@ -13691,24 +13649,6 @@
    "time": "Wed, 16 Dec 2026 21:09:25 +0200",
    "ts": 1797448165.0,
    "src": "ynet"
-  },
-  {
-   "id": "srugim-101019108-כמו-בסרטים-שודד-במסכת-פנים-מרוקן-חנות",
-   "title": "כמו בסרטים: שודד במסכת פנים מרוקן חנות תכשיטים",
-   "text": "שוד דרמטי של חנות תכשיטים בכפר הפלסטיני בידיה בשומרון פוענח, כשמאבטחים במחסום תפסו את השודדים עם תחמושת ומסכת פנים. צפו בתיעוד של השוד מתוך מצלמות האבטחה",
-   "url": "https://www.srugim.co.il/101019108-כמו-בסרטים-שודד-במסכת-פנים-מרוקן-חנות",
-   "time": "Wed, 16 Dec 2026 19:05:24 GMT",
-   "ts": 1797447924.0,
-   "src": "srugim"
-  },
-  {
-   "id": "srugim-101019107-עמית-סגל-מאבד-את-זה-אל-תפנה-אליי-חלאה",
-   "title": "עמית סגל מאבד את זה: \"אל תפנה אליי חלאה\"",
-   "text": "הערה פרטית הובילה לחילופי דברים חריפים בין שני עיתונאי חדשות 12. עיתונאי חדשות 12 העלה צילום מסך של התגובה הפוגענית שקיבל, וסגל סירב להתנצל על כך",
-   "url": "https://www.srugim.co.il/101019107-עמית-סגל-מאבד-את-זה-אל-תפנה-אליי-חלאה",
-   "time": "Wed, 16 Dec 2026 19:04:37 GMT",
-   "ts": 1797447877.0,
-   "src": "srugim"
   }
  ]
 }
