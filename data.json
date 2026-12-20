@@ -8,7 +8,8 @@
    "time": "Sun, 20 Dec 2026 15:00:00 GMT",
    "ts": 1797776135.572062,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3880120",
@@ -18,7 +19,8 @@
    "time": "Sun, 20 Dec 2026 15:37:00 GMT",
    "ts": 1797776135.572038,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3880123",
@@ -28,7 +30,8 @@
    "time": "Sun, 20 Dec 2026 16:19:00 GMT",
    "ts": 1797776135.5720065,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "srugim-101019367-באמצע-תפילת-מנחה-שוטרים-פיזרו-הפגנה-מול",
@@ -37,7 +40,8 @@
    "url": "https://www.srugim.co.il/101019367-באמצע-תפילת-מנחה-שוטרים-פיזרו-הפגנה-מול",
    "time": "Sun, 20 Dec 2026 14:13:17 GMT",
    "ts": 1797775997.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101019369-דריכות-במערכת-הפוליטית-נתניהו-ישא-הצהרה",
@@ -46,7 +50,8 @@
    "url": "https://www.srugim.co.il/101019369-דריכות-במערכת-הפוליטית-נתניהו-ישא-הצהרה",
    "time": "Sun, 20 Dec 2026 14:12:27 GMT",
    "ts": 1797775947.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1400629",
@@ -55,7 +60,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400629",
    "time": "Sun, 20 Dec 2026 14:11:14 GMT",
    "ts": 1797775874.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-hj8qbvsbmx",
@@ -64,7 +70,8 @@
    "url": "https://www.ynet.co.il/news/article/hj8qbvsbmx",
    "time": "Sun, 20 Dec 2026 16:10:53 +0200",
    "ts": 1797775853.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-bk2dvlhzxe",
@@ -73,7 +80,8 @@
    "url": "https://www.ynet.co.il/news/article/bk2dvlhzxe",
    "time": "Sun, 20 Dec 2026 16:10:10 +0200",
    "ts": 1797775810.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-s1evlvbw7g",
@@ -82,7 +90,8 @@
    "url": "https://www.ynet.co.il/news/article/s1evlvbw7g",
    "time": "Sun, 20 Dec 2026 16:05:29 +0200",
    "ts": 1797775529.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1400626",
@@ -91,7 +100,8 @@
    "url": "https://www.maariv.co.il/news/viral/article-1400626",
    "time": "Sun, 20 Dec 2026 14:05:25 GMT",
    "ts": 1797775525.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383966879",
@@ -100,7 +110,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966879",
    "time": "Sun, 20 Dec 2026 14:05:18 GMT",
    "ts": 1797775518.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1400627",
@@ -109,7 +120,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400627",
    "time": "Sun, 20 Dec 2026 14:05:16 GMT",
    "ts": 1797775516.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-ry0t2ihwqx",
@@ -119,7 +131,8 @@
    "time": "Sun, 20 Dec 2026 16:04:15 +0200",
    "ts": 1797775455.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "maariv-article-1400624",
@@ -128,7 +141,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1400624",
    "time": "Sun, 20 Dec 2026 14:02:46 GMT",
    "ts": 1797775366.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383966878",
@@ -137,7 +151,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966878",
    "time": "Sun, 20 Dec 2026 13:59:32 GMT",
    "ts": 1797775172.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1400625",
@@ -146,7 +161,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400625",
    "time": "Sun, 20 Dec 2026 13:57:30 GMT",
    "ts": 1797775050.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101019366-אלימות-וסמים-איראן-הכריזה-איסור-על-gta",
@@ -155,7 +171,8 @@
    "url": "https://www.srugim.co.il/101019366-אלימות-וסמים-איראן-הכריזה-איסור-על-gta",
    "time": "Sun, 20 Dec 2026 13:56:57 GMT",
    "ts": 1797775017.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-sy6valr11ql",
@@ -164,7 +181,8 @@
    "url": "https://www.ynet.co.il/news/article/sy6valr11ql",
    "time": "Sun, 20 Dec 2026 15:54:47 +0200",
    "ts": 1797774887.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1400618",
@@ -173,7 +191,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400618",
    "time": "Sun, 20 Dec 2026 13:49:53 GMT",
    "ts": 1797774593.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-ry2dfihzml",
@@ -182,7 +201,8 @@
    "url": "https://www.ynet.co.il/news/article/ry2dfihzml",
    "time": "Sun, 20 Dec 2026 15:47:46 +0200",
    "ts": 1797774466.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383966876",
@@ -191,7 +211,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966876",
    "time": "Sun, 20 Dec 2026 13:46:59 GMT",
    "ts": 1797774419.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1400615",
@@ -200,7 +221,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400615",
    "time": "Sun, 20 Dec 2026 13:43:46 GMT",
    "ts": 1797774226.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101019365-בדיוק-מה-שצריך-בצאת-הצום-מאפינס-גבינות",
@@ -209,7 +231,8 @@
    "url": "https://www.srugim.co.il/101019365-בדיוק-מה-שצריך-בצאת-הצום-מאפינס-גבינות",
    "time": "Sun, 20 Dec 2026 13:43:11 GMT",
    "ts": 1797774191.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-s1b9furzxg",
@@ -218,7 +241,8 @@
    "url": "https://www.ynet.co.il/news/article/s1b9furzxg",
    "time": "Sun, 20 Dec 2026 15:39:01 +0200",
    "ts": 1797773941.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101019364-אחרי-שנה-של-עיכובים-יאיר-גולן-הפך-את",
@@ -227,7 +251,8 @@
    "url": "https://www.srugim.co.il/101019364-אחרי-שנה-של-עיכובים-יאיר-גולן-הפך-את",
    "time": "Sun, 20 Dec 2026 13:35:38 GMT",
    "ts": 1797773738.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1400611",
@@ -236,7 +261,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400611",
    "time": "Sun, 20 Dec 2026 13:35:04 GMT",
    "ts": 1797773704.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-s10f5vr11ql",
@@ -245,7 +271,8 @@
    "url": "https://www.ynet.co.il/news/article/s10f5vr11ql",
    "time": "Sun, 20 Dec 2026 15:34:00 +0200",
    "ts": 1797773640.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-sjutdih11xl",
@@ -254,7 +281,8 @@
    "url": "https://www.ynet.co.il/news/article/sjutdih11xl",
    "time": "Sun, 20 Dec 2026 15:33:32 +0200",
    "ts": 1797773612.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383966868",
@@ -263,7 +291,8 @@
    "url": "https://www.walla.co.il/news/israel/383966868",
    "time": "Sun, 20 Dec 2026 13:32:31 GMT",
    "ts": 1797773551.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101019363-לקראת-הפגישה-עם-טראמפ-איזנקוט-נפגש-עם",
@@ -272,7 +301,8 @@
    "url": "https://www.srugim.co.il/101019363-לקראת-הפגישה-עם-טראמפ-איזנקוט-נפגש-עם",
    "time": "Sun, 20 Dec 2026 13:29:20 GMT",
    "ts": 1797773360.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-h1tuv8sbxe",
@@ -281,7 +311,8 @@
    "url": "https://www.ynet.co.il/news/article/h1tuv8sbxe",
    "time": "Sun, 20 Dec 2026 15:27:49 +0200",
    "ts": 1797773269.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101019362-לפני-מותה-הבקשה-האחרונה-של-לירית-בלבן-זל",
@@ -290,7 +321,8 @@
    "url": "https://www.srugim.co.il/101019362-לפני-מותה-הבקשה-האחרונה-של-לירית-בלבן-זל",
    "time": "Sun, 20 Dec 2026 13:27:16 GMT",
    "ts": 1797773236.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383966875",
@@ -299,7 +331,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966875",
    "time": "Sun, 20 Dec 2026 13:26:21 GMT",
    "ts": 1797773181.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "i24-live-news-20-12-2026",
@@ -308,7 +341,8 @@
    "url": "https://www.i24news.tv/he/news/news/live-news-20-12-2026",
    "time": "Sun, 20 Dec 2026 13:26:18 GMT",
    "ts": 1797773178.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "ynet-s1yom8swqe",
@@ -318,7 +352,8 @@
    "time": "Sun, 20 Dec 2026 15:25:55 +0200",
    "ts": 1797773155.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "maariv-article-1400606",
@@ -327,7 +362,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400606",
    "time": "Sun, 20 Dec 2026 13:24:55 GMT",
    "ts": 1797773095.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101019361-ההחלטה-של-איזנקוט-שהרתיחה-את-הליכוד-איזה",
@@ -336,7 +372,8 @@
    "url": "https://www.srugim.co.il/101019361-ההחלטה-של-איזנקוט-שהרתיחה-את-הליכוד-איזה",
    "time": "Sun, 20 Dec 2026 13:23:42 GMT",
    "ts": 1797773022.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-3880097",
@@ -346,7 +383,8 @@
    "time": "Sun, 20 Dec 2026 13:21:00 GMT",
    "ts": 1797772860.0,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "maariv-article-1400600",
@@ -355,7 +393,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1400600",
    "time": "Sun, 20 Dec 2026 13:16:14 GMT",
    "ts": 1797772574.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1400602",
@@ -364,7 +403,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400602",
    "time": "Sun, 20 Dec 2026 13:13:56 GMT",
    "ts": 1797772436.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383966873",
@@ -373,7 +413,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966873",
    "time": "Sun, 20 Dec 2026 13:09:34 GMT",
    "ts": 1797772174.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "walla-383966872",
@@ -382,7 +423,8 @@
    "url": "https://www.walla.co.il/news/israel/383966872",
    "time": "Sun, 20 Dec 2026 13:05:22 GMT",
    "ts": 1797771922.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-h11gm8bwxx",
@@ -391,7 +433,8 @@
    "url": "https://www.ynet.co.il/news/article/h11gm8bwxx",
    "time": "Sun, 20 Dec 2026 15:04:03 +0200",
    "ts": 1797771843.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-3880108",
@@ -401,7 +444,8 @@
    "time": "Sun, 20 Dec 2026 13:00:00 GMT",
    "ts": 1797771600.0,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "ynet-bjpever11qg",
@@ -410,7 +454,8 @@
    "url": "https://www.ynet.co.il/news/article/bjpever11qg",
    "time": "Sun, 20 Dec 2026 14:59:28 +0200",
    "ts": 1797771568.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101019345-קרא-ויקרה-הספר-גדול-ונורא-מסתבך-בגדול",
@@ -419,7 +464,8 @@
    "url": "https://www.srugim.co.il/101019345-קרא-ויקרה-הספר-גדול-ונורא-מסתבך-בגדול",
    "time": "Sun, 20 Dec 2026 12:59:08 GMT",
    "ts": 1797771548.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1400592",
@@ -428,7 +474,8 @@
    "url": "https://www.maariv.co.il/news/viral/article-1400592",
    "time": "Sun, 20 Dec 2026 12:58:46 GMT",
    "ts": 1797771526.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "i24-iran-tehran-car-bomb-tech-expert",
@@ -437,7 +484,8 @@
    "url": "https://www.i24news.tv/he/news/international/middle-east/iran-tehran-car-bomb-tech-expert",
    "time": "Sun, 20 Dec 2026 12:58:39 GMT",
    "ts": 1797771519.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "srugim-101019360-ועדת-חוק-הגיוס-החדשה-ארגוני-המשרתים-בחוץ",
@@ -446,7 +494,8 @@
    "url": "https://www.srugim.co.il/101019360-ועדת-חוק-הגיוס-החדשה-ארגוני-המשרתים-בחוץ",
    "time": "Sun, 20 Dec 2026 12:56:29 GMT",
    "ts": 1797771389.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1400591",
@@ -455,7 +504,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400591",
    "time": "Sun, 20 Dec 2026 12:54:35 GMT",
    "ts": 1797771275.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-3880095",
@@ -465,7 +515,8 @@
    "time": "Sun, 20 Dec 2026 12:54:00 GMT",
    "ts": 1797771240.0,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "ynet-s1hnzbhz7x",
@@ -474,7 +525,8 @@
    "url": "https://www.ynet.co.il/news/article/s1hnzbhz7x",
    "time": "Sun, 20 Dec 2026 14:52:07 +0200",
    "ts": 1797771127.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-b1vkjirwml",
@@ -483,7 +535,8 @@
    "url": "https://www.ynet.co.il/news/article/b1vkjirwml",
    "time": "Sun, 20 Dec 2026 14:50:45 +0200",
    "ts": 1797771045.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383966867",
@@ -492,7 +545,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966867",
    "time": "Sun, 20 Dec 2026 12:47:44 GMT",
    "ts": 1797770864.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-b1kspbrb7x",
@@ -501,7 +555,8 @@
    "url": "https://www.ynet.co.il/news/article/b1kspbrb7x",
    "time": "Sun, 20 Dec 2026 14:46:01 +0200",
    "ts": 1797770761.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1400589",
@@ -510,7 +565,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1400589",
    "time": "Sun, 20 Dec 2026 12:45:13 GMT",
    "ts": 1797770713.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383966865",
@@ -519,7 +575,8 @@
    "url": "https://www.walla.co.il/news/israel/383966865",
    "time": "Sun, 20 Dec 2026 12:43:23 GMT",
    "ts": 1797770603.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-r1ilhhsbqe",
@@ -528,7 +585,8 @@
    "url": "https://www.ynet.co.il/news/article/r1ilhhsbqe",
    "time": "Sun, 20 Dec 2026 14:41:51 +0200",
    "ts": 1797770511.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "i24-naor-zion-ofira-assayag-lawsuit",
@@ -537,7 +595,8 @@
    "url": "https://www.i24news.tv/he/news/news/law/naor-zion-ofira-assayag-lawsuit",
    "time": "Sun, 20 Dec 2026 12:41:49 GMT",
    "ts": 1797770509.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "maariv-article-1400588",
@@ -546,7 +605,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400588",
    "time": "Sun, 20 Dec 2026 12:40:51 GMT",
    "ts": 1797770451.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101019357-התפתחות-נוספת-בפרשת-הפצרית-תוך-עשרה-ימים",
