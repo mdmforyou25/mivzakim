@@ -8,7 +8,8 @@
    "time": "Mon, 21 Dec 2026 12:03:00 GMT",
    "ts": 1797853967.551352,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3880217",
@@ -18,7 +19,8 @@
    "time": "Mon, 21 Dec 2026 13:30:00 GMT",
    "ts": 1797853967.5513296,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3880223",
@@ -28,7 +30,8 @@
    "time": "Mon, 21 Dec 2026 14:00:00 GMT",
    "ts": 1797853967.551302,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3880203",
@@ -38,7 +41,8 @@
    "time": "Mon, 21 Dec 2026 14:36:00 GMT",
    "ts": 1797853967.5512655,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "srugim-101019471-דובר-הרשימה-המשותפת-מאשים-את-ממשלת",
@@ -47,7 +51,8 @@
    "url": "https://www.srugim.co.il/101019471-דובר-הרשימה-המשותפת-מאשים-את-ממשלת",
    "time": "Mon, 21 Dec 2026 11:48:58 GMT",
    "ts": 1797853738.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-s1ytecl11qg",
@@ -57,7 +62,8 @@
    "time": "Mon, 21 Dec 2026 13:45:48 +0200",
    "ts": 1797853548.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "srugim-101019470-דפנה-ליאל-נתניהו-לא-עשה-זאת-עד-לרגע-זה",
@@ -66,7 +72,8 @@
    "url": "https://www.srugim.co.il/101019470-דפנה-ליאל-נתניהו-לא-עשה-זאת-עד-לרגע-זה",
    "time": "Mon, 21 Dec 2026 11:45:05 GMT",
    "ts": 1797853505.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383966871",
@@ -76,7 +83,8 @@
    "time": "Mon, 21 Dec 2026 11:45:00 GMT",
    "ts": 1797853500.0,
    "src": "walla",
-   "cat": "תרבות"
+   "cat": "תרבות",
+   "audio": 1
   },
   {
    "id": "maariv-article-1400977",
@@ -95,7 +103,8 @@
    "url": "https://www.srugim.co.il/101019468-עמית-סגל-זה-המבחן-הראשון-של-ממשלת",
    "time": "Mon, 21 Dec 2026 11:37:11 GMT",
    "ts": 1797853031.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-syab4kiz7l",
@@ -105,7 +114,8 @@
    "time": "Mon, 21 Dec 2026 13:35:10 +0200",
    "ts": 1797852910.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "maariv-article-1400971",
@@ -124,7 +134,8 @@
    "url": "https://www.srugim.co.il/101019467-אחרי-שנפגש-עם-איזנקוט-ונתניהו-הרצוג",
    "time": "Mon, 21 Dec 2026 11:31:29 GMT",
    "ts": 1797852689.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1400960",
@@ -153,7 +164,8 @@
    "url": "https://www.ynet.co.il/news/article/rkFF6tIWXe",
    "time": "Mon, 21 Dec 2026 13:29:04 +0200",
    "ts": 1797852544.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383967031",
@@ -162,7 +174,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967031",
    "time": "Mon, 21 Dec 2026 11:28:52 GMT",
    "ts": 1797852532.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101019466-אחרי-שנדחק-בליכוד-התפקיד-החדש-של-זאב",
@@ -171,7 +184,8 @@
    "url": "https://www.srugim.co.il/101019466-אחרי-שנדחק-בליכוד-התפקיד-החדש-של-זאב",
    "time": "Mon, 21 Dec 2026 11:27:38 GMT",
    "ts": 1797852458.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-sycjht8b7e",
@@ -180,7 +194,8 @@
    "url": "https://www.ynet.co.il/news/article/sycjht8b7e",
    "time": "Mon, 21 Dec 2026 13:27:17 +0200",
    "ts": 1797852437.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1400967",
@@ -209,7 +224,8 @@
    "url": "https://www.walla.co.il/news/israel/383967028",
    "time": "Mon, 21 Dec 2026 11:25:21 GMT",
    "ts": 1797852321.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1400965",
@@ -248,7 +264,8 @@
    "url": "https://www.srugim.co.il/101019463-השר-לשעבר-מהימין-בתמיכה-מפתיעה-לשרה",
    "time": "Mon, 21 Dec 2026 11:21:27 GMT",
    "ts": 1797852087.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "i24-two-men-found-injured-one-dies-central-israel",
@@ -257,7 +274,8 @@
    "url": "https://www.i24news.tv/he/news/news/local/two-men-found-injured-one-dies-central-israel",
    "time": "Mon, 21 Dec 2026 11:19:16 GMT",
    "ts": 1797851956.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "ynet-ry9slyuwqg",
@@ -267,7 +285,8 @@
    "time": "Mon, 21 Dec 2026 13:18:30 +0200",
    "ts": 1797851910.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "maariv-article-1400958",
@@ -286,7 +305,8 @@
    "url": "https://www.ynet.co.il/news/article/hkrq5tizql",
    "time": "Mon, 21 Dec 2026 13:17:26 +0200",
    "ts": 1797851846.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-s1mfdolbxx",
@@ -295,7 +315,8 @@
    "url": "https://www.ynet.co.il/news/article/s1mfdolbxx",
    "time": "Mon, 21 Dec 2026 13:16:20 +0200",
    "ts": 1797851780.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-skmdykuwme",
@@ -304,7 +325,8 @@
    "url": "https://www.ynet.co.il/news/article/skmdykuwme",
    "time": "Mon, 21 Dec 2026 13:15:47 +0200",
    "ts": 1797851747.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383967026",
@@ -313,7 +335,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967026",
    "time": "Mon, 21 Dec 2026 11:15:10 GMT",
    "ts": 1797851710.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-bjqqktuz7e",
@@ -322,7 +345,8 @@
    "url": "https://www.ynet.co.il/news/article/bjqqktuz7e",
    "time": "Mon, 21 Dec 2026 13:14:50 +0200",
    "ts": 1797851690.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-skhbkkibmg",
@@ -331,7 +355,8 @@
    "url": "https://www.ynet.co.il/news/article/skhbkkibmg",
    "time": "Mon, 21 Dec 2026 13:13:34 +0200",
    "ts": 1797851614.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1400956",
@@ -350,7 +375,8 @@
    "url": "https://www.ynet.co.il/news/article/b1il00tuwqg",
    "time": "Mon, 21 Dec 2026 13:11:11 +0200",
    "ts": 1797851471.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-s1uqwo811mg",
@@ -359,7 +385,8 @@
    "url": "https://www.ynet.co.il/news/article/s1uqwo811mg",
    "time": "Mon, 21 Dec 2026 13:10:36 +0200",
    "ts": 1797851436.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-skhrsyi117e",
@@ -368,7 +395,8 @@
    "url": "https://www.ynet.co.il/news/article/skhrsyi117e",
    "time": "Mon, 21 Dec 2026 13:06:42 +0200",
    "ts": 1797851202.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101019465-אילה-חסון-תוקפת-עושה-סיבוב-על-מדינת",
@@ -377,7 +405,8 @@
    "url": "https://www.srugim.co.il/101019465-אילה-חסון-תוקפת-עושה-סיבוב-על-מדינת",
    "time": "Mon, 21 Dec 2026 11:06:38 GMT",
    "ts": 1797851198.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383967025",
@@ -386,7 +415,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967025",
    "time": "Mon, 21 Dec 2026 11:06:16 GMT",
    "ts": 1797851176.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "i24-second-digital-bank-launches-israel",
@@ -395,7 +425,8 @@
    "url": "https://www.i24news.tv/he/news/economic/second-digital-bank-launches-israel",
    "time": "Mon, 21 Dec 2026 11:04:32 GMT",
    "ts": 1797851072.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "srugim-101019464-יום-הולדת-שמח-עשרה-דברים-שלא-ידעתם-על",
@@ -404,7 +435,8 @@
    "url": "https://www.srugim.co.il/101019464-יום-הולדת-שמח-עשרה-דברים-שלא-ידעתם-על",
    "time": "Mon, 21 Dec 2026 11:01:27 GMT",
    "ts": 1797850887.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1400952",
@@ -424,7 +456,8 @@
    "time": "Mon, 21 Dec 2026 12:59:17 +0200",
    "ts": 1797850757.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "i24-ariel-horror-garden-case-another-suspect-arrested",
@@ -433,7 +466,8 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/ariel-horror-garden-case-another-suspect-arrested",
    "time": "Mon, 21 Dec 2026 10:57:38 GMT",
    "ts": 1797850658.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "ynet-sjpenflbqg",
@@ -442,7 +476,8 @@
    "url": "https://www.ynet.co.il/news/article/sjpenflbqg",
    "time": "Mon, 21 Dec 2026 12:53:01 +0200",
    "ts": 1797850381.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1400953",
@@ -461,7 +496,8 @@
    "url": "https://www.srugim.co.il/101019462-מזל-טוב-עמית-פרקש-בבשורה-מרגשת",
    "time": "Mon, 21 Dec 2026 10:51:07 GMT",
    "ts": 1797850267.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-rk0nfflwqe",
@@ -470,7 +506,8 @@
    "url": "https://www.ynet.co.il/news/article/rk0nfflwqe",
    "time": "Mon, 21 Dec 2026 12:48:34 +0200",
    "ts": 1797850114.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383967022",
@@ -479,7 +516,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967022",
    "time": "Mon, 21 Dec 2026 10:46:59 GMT",
    "ts": 1797850019.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "i24-cbs-socioeconomic-index-2023",
@@ -488,7 +526,8 @@
    "url": "https://www.i24news.tv/he/news/news/local/cbs-socioeconomic-index-2023",
    "time": "Mon, 21 Dec 2026 10:44:49 GMT",
    "ts": 1797849889.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "srugim-101019461-מסתבכת-תביעת-ענק-נגד-מעיין-אדם",
@@ -497,7 +536,8 @@
    "url": "https://www.srugim.co.il/101019461-מסתבכת-תביעת-ענק-נגד-מעיין-אדם",
    "time": "Mon, 21 Dec 2026 10:41:46 GMT",
    "ts": 1797849706.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1400949",
@@ -516,7 +556,8 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/noel-abergil-detention-extended-amos-lavie",
    "time": "Mon, 21 Dec 2026 10:40:07 GMT",
    "ts": 1797849607.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "maariv-article-1400948",
@@ -535,7 +576,8 @@
    "url": "https://www.ynet.co.il/news/article/skwzgh11b7l",
    "time": "Mon, 21 Dec 2026 12:36:37 +0200",
    "ts": 1797849397.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-skss0008zmx",
@@ -544,7 +586,8 @@
    "url": "https://www.ynet.co.il/news/article/skss0008zmx",
    "time": "Mon, 21 Dec 2026 12:33:46 +0200",
    "ts": 1797849226.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101019460-ההחלטה-הראשונה-של-השר-גלעד-קריב-בכל",
@@ -553,7 +596,8 @@
    "url": "https://www.srugim.co.il/101019460-ההחלטה-הראשונה-של-השר-גלעד-קריב-בכל",
    "time": "Mon, 21 Dec 2026 10:32:57 GMT",
    "ts": 1797849177.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1400932",
