@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "ynet-bjjdvvubxe",
+   "title": "הלך לעולמו פרנקי ואלי, סולן להקת ארבע העונות",
+   "text": "פרנקי ואלי, סולן להקת ארבע העונות ואחד הקולות המזוהים ביותר בתולדות הפופ האמריקני, הלך לעולמו בגיל 92. על מותו הודיעו בני משפחתו ונציגי הלהקה בהצהרה משותפת שפורסמה ברשתות החברתיות.",
+   "url": "https://www.ynet.co.il/news/article/bjjdvvubxe",
+   "time": "Mon, 21 Dec 2026 07:09:40 +0200",
+   "ts": 1797829780.0,
+   "src": "ynet"
+  },
+  {
+   "id": "walla-383966968",
+   "title": "פרנקי ואלי, סולן להקת ארבע העונות, מת בגיל 92",
+   "text": "הזמר האמריקני פרנקי ואלי, סולן להקת ארבע העונות (The Four Seasons), מת אמש (ראשון) בגיל 92, כך דיווח מגזין People. ואלי היה מזוהה עם שורת להיטים משנות ה-60, בהם \"Sherry\" ו-\"Rag Doll\", שזכו לעדנה מחודשת במחזמר ובסרט \"ג'רזי בויז\". סוכנות הידיעות רויטרס טרם הצליחה לאמת את הדיווח באופן עצמאי.",
+   "url": "https://www.walla.co.il/news/breaking-news/383966968",
+   "time": "Mon, 21 Dec 2026 05:07:54 GMT",
+   "ts": 1797829674.0,
+   "src": "walla"
+  },
+  {
    "id": "maariv-article-1400808",
    "title": "גבר בן 23 נפצע באירוע אלימות בצפון",
    "text": "גבר בן 23 נפצע באירוע אלימות בכאוכב אבו אל היגא. חובשים ופראמדיקים של מד\"א העניקו לו טיפול רפואי ופינו אותו לבי\"ח רמב\"ם במצב בינוני כשהוא סובל מפציעה חודרת.",
@@ -9,6 +27,15 @@
    "ts": 1797829577.0,
    "src": "maariv",
    "audio": 1
+  },
+  {
+   "id": "walla-383966967",
+   "title": "תחזית מזג האוויר: עלייה בטמפרטורות והתחממות נוספת מחר",
+   "text": "מזג האוויר היום (שני) יהיה מעונן חלקית עד מעונן, עם עלייה קלה בטמפרטורות שיחזרו לממוצע העונתי. רוחות מזרחיות ערות ינשבו בעיקר בהרי הצפון ויתחזקו במהלך הלילה. מחר צפוי מזג אוויר בהיר עם התחממות נוספת, והטמפרטורות יהיו מעט גבוהות מהממוצע לעונה ברוב אזורי הארץ.",
+   "url": "https://www.walla.co.il/news/breaking-news/383966967",
+   "time": "Mon, 21 Dec 2026 05:05:12 GMT",
+   "ts": 1797829512.0,
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400805",
@@ -27,8 +54,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/jericho-border-police-hamas-arrests",
    "time": "Mon, 21 Dec 2026 05:00:00 GMT",
    "ts": 1797829200.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-r14ya6rwqg",
@@ -38,8 +64,7 @@
    "time": "Mon, 21 Dec 2026 06:59:43 +0200",
    "ts": 1797829183.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-one542330",
@@ -49,8 +74,7 @@
    "time": "Mon, 21 Dec 2026 06:57:40 +0200",
    "ts": 1797829060.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101019412-בחצות-שעון-ישראל-איזנקוט-ייפגש-עם-טראמפ",
@@ -59,8 +83,7 @@
    "url": "https://www.srugim.co.il/101019412-בחצות-שעון-ישראל-איזנקוט-ייפגש-עם-טראמפ",
    "time": "Mon, 21 Dec 2026 04:57:35 GMT",
    "ts": 1797829055.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1400803",
@@ -80,8 +103,7 @@
    "time": "Mon, 21 Dec 2026 06:53:27 +0200",
    "ts": 1797828807.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-skxg16b11qe",
@@ -91,8 +113,7 @@
    "time": "Mon, 21 Dec 2026 06:53:02 +0200",
    "ts": 1797828782.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-hkz7jtswxx",
@@ -102,8 +123,7 @@
    "time": "Mon, 21 Dec 2026 06:52:26 +0200",
    "ts": 1797828746.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-h1enr3mzxx",
@@ -113,8 +133,7 @@
    "time": "Mon, 21 Dec 2026 06:51:55 +0200",
    "ts": 1797828715.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-yokra14992818",
@@ -123,8 +142,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14992818",
    "time": "Mon, 21 Dec 2026 06:51:21 +0200",
    "ts": 1797828681.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019411-דרמה-בנתבג-נוסע-הצליח-להיכנס-למטוס-ללא",
@@ -133,8 +151,7 @@
    "url": "https://www.srugim.co.il/101019411-דרמה-בנתבג-נוסע-הצליח-להיכנס-למטוס-ללא",
    "time": "Mon, 21 Dec 2026 04:51:05 GMT",
    "ts": 1797828665.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-h13zhxlw7g",
@@ -143,8 +160,7 @@
    "url": "https://www.ynet.co.il/news/article/h13zhxlw7g",
    "time": "Mon, 21 Dec 2026 06:49:54 +0200",
    "ts": 1797828594.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-b9hfzvmei",
@@ -153,8 +169,7 @@
    "url": "https://www.ynet.co.il/news/article/b9hfzvmei",
    "time": "Mon, 21 Dec 2026 06:18:15 +0200",
    "ts": 1797826695.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966965",
@@ -163,8 +178,7 @@
    "url": "https://www.walla.co.il/news/israel/383966965",
    "time": "Mon, 21 Dec 2026 04:15:03 GMT",
    "ts": 1797826503.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383966964",
@@ -173,8 +187,7 @@
    "url": "https://www.walla.co.il/news/israel/383966964",
    "time": "Mon, 21 Dec 2026 04:13:08 GMT",
    "ts": 1797826388.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-yokra14996276",
@@ -183,8 +196,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14996276",
    "time": "Mon, 21 Dec 2026 06:12:51 +0200",
    "ts": 1797826371.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966863",
@@ -193,8 +205,7 @@
    "url": "https://www.walla.co.il/news/israel/383966863",
    "time": "Mon, 21 Dec 2026 04:06:34 GMT",
    "ts": 1797825994.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1400795",
@@ -284,8 +295,7 @@
    "time": "Mon, 21 Dec 2026 04:00:00 GMT",
    "ts": 1797825600.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "walla-383966844",
@@ -295,8 +305,7 @@
    "time": "Mon, 21 Dec 2026 04:00:00 GMT",
    "ts": 1797825600.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "i24-israel-weather-forecast-warming",
@@ -305,8 +314,7 @@
    "url": "https://www.i24news.tv/he/news/weather/israel-weather-forecast-warming",
    "time": "Mon, 21 Dec 2026 04:00:00 GMT",
    "ts": 1797825600.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-rjsvgm811qx",
@@ -315,8 +323,7 @@
    "url": "https://www.ynet.co.il/news/article/rjsvgm811qx",
    "time": "Mon, 21 Dec 2026 05:52:38 +0200",
    "ts": 1797825158.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966966",
@@ -325,8 +332,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966966",
    "time": "Mon, 21 Dec 2026 03:34:12 GMT",
    "ts": 1797824052.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-avengers-doomsday-dune-box-office-record",
@@ -335,8 +341,7 @@
    "url": "https://www.i24news.tv/he/news/culture/avengers-doomsday-dune-box-office-record",
    "time": "Mon, 21 Dec 2026 03:17:11 GMT",
    "ts": 1797823031.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-bj8pam21h",
@@ -345,8 +350,7 @@
    "url": "https://www.ynet.co.il/news/theheadline/article/bj8pam21h",
    "time": "Mon, 21 Dec 2026 05:00:00 +0200",
    "ts": 1797822000.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-ry1111szlzmx",
@@ -355,8 +359,7 @@
    "url": "https://www.ynet.co.il/news/article/ry1111szlzmx",
    "time": "Mon, 21 Dec 2026 04:58:18 +0200",
    "ts": 1797821898.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-ry1134wuwqx",
@@ -365,8 +368,7 @@
    "url": "https://www.ynet.co.il/news/article/ry1134wuwqx",
    "time": "Mon, 21 Dec 2026 03:46:49 +0200",
    "ts": 1797817609.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966962",
@@ -375,8 +377,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966962",
    "time": "Mon, 21 Dec 2026 01:34:12 GMT",
    "ts": 1797816852.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rklwtxi11me",
@@ -385,8 +386,7 @@
    "url": "https://www.ynet.co.il/news/article/rklwtxi11me",
    "time": "Mon, 21 Dec 2026 02:57:08 +0200",
    "ts": 1797814628.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966961",
@@ -395,8 +395,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966961",
    "time": "Sun, 20 Dec 2026 23:59:47 GMT",
    "ts": 1797811187.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-h1ag1y8wmg",
@@ -405,8 +404,7 @@
    "url": "https://www.ynet.co.il/news/article/h1ag1y8wmg",
    "time": "Mon, 21 Dec 2026 01:54:05 +0200",
    "ts": 1797810845.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sk3zzph117g",
@@ -416,8 +414,7 @@
    "time": "Mon, 21 Dec 2026 01:30:00 +0200",
    "ts": 1797809400.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-bkwbftbbme",
@@ -427,8 +424,7 @@
    "time": "Mon, 21 Dec 2026 01:30:00 +0200",
    "ts": 1797809400.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-hy9qythbqe",
@@ -438,8 +434,7 @@
    "time": "Mon, 21 Dec 2026 01:30:00 +0200",
    "ts": 1797809400.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-s1vp76bwmg",
@@ -449,8 +444,7 @@
    "time": "Mon, 21 Dec 2026 01:30:00 +0200",
    "ts": 1797809400.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383966960",
@@ -459,8 +453,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966960",
    "time": "Sun, 20 Dec 2026 22:46:30 GMT",
    "ts": 1797806790.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjn7qahb7g",
@@ -469,8 +462,7 @@
    "url": "https://www.ynet.co.il/news/article/rjn7qahb7g",
    "time": "Mon, 21 Dec 2026 00:43:48 +0200",
    "ts": 1797806628.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966959",
@@ -479,8 +471,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966959",
    "time": "Sun, 20 Dec 2026 22:37:07 GMT",
    "ts": 1797806227.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-minister-yair-golan-crime-cabinet",
@@ -489,8 +480,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/minister-yair-golan-crime-cabinet",
    "time": "Sun, 20 Dec 2026 22:36:26 GMT",
    "ts": 1797806186.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1400796",
@@ -509,8 +499,7 @@
    "url": "https://www.ynet.co.il/news/article/rkmxlcbz7x",
    "time": "Mon, 21 Dec 2026 00:28:13 +0200",
    "ts": 1797805693.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hyxghrsbxl",
@@ -519,8 +508,7 @@
    "url": "https://www.ynet.co.il/news/article/hyxghrsbxl",
    "time": "Mon, 21 Dec 2026 00:22:28 +0200",
    "ts": 1797805348.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-umm-al-fahm-psychologist-murder",
@@ -529,8 +517,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/umm-al-fahm-psychologist-murder",
    "time": "Sun, 20 Dec 2026 22:18:42 GMT",
    "ts": 1797805122.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-bjsnios11xx",
@@ -539,8 +526,7 @@
    "url": "https://www.ynet.co.il/news/article/bjsnios11xx",
    "time": "Mon, 21 Dec 2026 00:18:21 +0200",
    "ts": 1797805101.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hjzngshwqx",
@@ -549,8 +535,7 @@
    "url": "https://www.ynet.co.il/news/article/hjzngshwqx",
    "time": "Mon, 21 Dec 2026 00:15:41 +0200",
    "ts": 1797804941.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14996806",
@@ -559,8 +544,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14996806",
    "time": "Mon, 21 Dec 2026 00:08:00 +0200",
    "ts": 1797804480.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14996674",
@@ -569,8 +553,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14996674",
    "time": "Mon, 21 Dec 2026 00:06:00 +0200",
    "ts": 1797804360.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966957",
@@ -579,8 +562,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383966957",
    "time": "Sun, 20 Dec 2026 22:05:37 GMT",
    "ts": 1797804337.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-yokra14996283",
@@ -589,8 +571,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14996283",
    "time": "Mon, 21 Dec 2026 00:04:00 +0200",
    "ts": 1797804240.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14996457",
@@ -599,8 +580,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14996457",
    "time": "Mon, 21 Dec 2026 00:02:00 +0200",
    "ts": 1797804120.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383966824",
@@ -610,8 +590,7 @@
    "time": "Sun, 20 Dec 2026 22:01:00 GMT",
    "ts": 1797804060.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "ynet-syjxrab11qx",
@@ -13684,33 +13663,6 @@
    "time": "Thu, 17 Dec 2026 22:02:56 +0200",
    "ts": 1797537776.0,
    "src": "ynet"
-  },
-  {
-   "id": "ynet-hk8dk6bbmx",
-   "title": "כל הכבישים שנחסמו בהפגנות נגד הממשלה נפתחו",
-   "text": "חברת נתיבי ישראל עדכנה כי כלל הכבישים שנחסמו בעקבות הפגנות נפתחו.",
-   "url": "https://www.ynet.co.il/news/article/hk8dk6bbmx",
-   "time": "Thu, 17 Dec 2026 22:01:43 +0200",
-   "ts": 1797537703.0,
-   "src": "ynet"
-  },
-  {
-   "id": "walla-383966586",
-   "title": "איזנקוט נפגש עם מפקד סנטקום ודן עמו באתגרים הביטחוניים באזור",
-   "text": "ראש הממשלה גדי איזנקוט נפגש הערב (חמישי) עם מפקד סנטקום, אדמירל בראד קופר, בלשכתו בירושלים, בהשתתפות הרמטכ\"ל אייל זמיר ושגריר ארצות הברית בישראל מייק האקבי. בפגישה דנו המשתתפים באתגרים הביטחוניים במזרח התיכון ובהמשך התיאום ושיתוף הפעולה בין הצבאות. איזנקוט הביע הערכה להישגים הצבאיים המשותפים והדגיש את חשיבות השותפות הביטחונית בין ישראל לארצות הברית.",
-   "url": "https://www.walla.co.il/news/breaking-news/383966586",
-   "time": "Thu, 17 Dec 2026 20:00:00 GMT",
-   "ts": 1797537600.0,
-   "src": "walla"
-  },
-  {
-   "id": "srugim-101019234-ברקת-עונה-לפטר-אתה-תמנה-ותדיח-נבחרים",
-   "title": "ברקת עונה לפטר: \"אתה תמנה ותדיח נבחרים?\"",
-   "text": "הקרבות בליכוד: אחרי שח\"כ דוד פטר הודיע כי יפנה לבית הדין של הליכוד בדרישה לבטל את חברותו של ברקת האחרון משיב: \"שוריינת בלי פריימריז ועם קיצור פז\"ם, מי שלח אותך?\"",
-   "url": "https://www.srugim.co.il/101019234-ברקת-עונה-לפטר-אתה-תמנה-ותדיח-נבחרים",
-   "time": "Thu, 17 Dec 2026 19:56:45 GMT",
-   "ts": 1797537405.0,
-   "src": "srugim"
   }
  ]
 }
