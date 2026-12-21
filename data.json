@@ -8,7 +8,8 @@
    "time": "Mon, 21 Dec 2026 19:23:00 GMT",
    "ts": 1797875316.4654958,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "ynet-hyk8qjpz7g",
@@ -17,7 +18,8 @@
    "url": "https://www.ynet.co.il/news/article/hyk8qjpz7g",
    "time": "Mon, 21 Dec 2026 19:45:54 +0200",
    "ts": 1797875154.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-sk6sqjw117e",
@@ -26,7 +28,8 @@
    "url": "https://www.ynet.co.il/news/article/sk6sqjw117e",
    "time": "Mon, 21 Dec 2026 19:44:09 +0200",
    "ts": 1797875049.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-3880254",
@@ -36,7 +39,8 @@
    "time": "Mon, 21 Dec 2026 17:42:00 GMT",
    "ts": 1797874920.0,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "i24-abramovich-helped-russia-build-payment-network",
@@ -45,7 +49,8 @@
    "url": "https://www.i24news.tv/he/news/international/abramovich-helped-russia-build-payment-network",
    "time": "Mon, 21 Dec 2026 17:37:41 GMT",
    "ts": 1797874661.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401109",
@@ -64,7 +69,8 @@
    "url": "https://www.srugim.co.il/101019522-הביקורת-מתוך-סיעת-איזנקוט-אמרנו-שנביא",
    "time": "Mon, 21 Dec 2026 17:36:38 GMT",
    "ts": 1797874598.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101019521-סון-הר-מלך-יוצאת-למלחמה-במפיצי-השקר",
@@ -73,7 +79,8 @@
    "url": "https://www.srugim.co.il/101019521-סון-הר-מלך-יוצאת-למלחמה-במפיצי-השקר",
    "time": "Mon, 21 Dec 2026 17:36:24 GMT",
    "ts": 1797874584.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-rktuf2811qx",
@@ -82,7 +89,8 @@
    "url": "https://www.ynet.co.il/news/article/rktuf2811qx",
    "time": "Mon, 21 Dec 2026 19:36:01 +0200",
    "ts": 1797874561.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401108",
@@ -101,7 +109,8 @@
    "url": "https://www.ynet.co.il/news/article/hkvfekvwxx",
    "time": "Mon, 21 Dec 2026 19:33:15 +0200",
    "ts": 1797874395.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "i24-rabid-cow-found-lower-galilee-seven-treated",
@@ -110,7 +119,8 @@
    "url": "https://www.i24news.tv/he/news/news/health/rabid-cow-found-lower-galilee-seven-treated",
    "time": "Mon, 21 Dec 2026 17:33:05 GMT",
    "ts": 1797874385.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "srugim-101019518-משרד-הבריאות-מזהיר-מי-שבא-במגע-לפנות",
@@ -119,7 +129,8 @@
    "url": "https://www.srugim.co.il/101019518-משרד-הבריאות-מזהיר-מי-שבא-במגע-לפנות",
    "time": "Mon, 21 Dec 2026 17:32:06 GMT",
    "ts": 1797874326.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101019519-בנט-על-רם-בן-ברק-איזו-בושה",
@@ -128,7 +139,8 @@
    "url": "https://www.srugim.co.il/101019519-בנט-על-רם-בן-ברק-איזו-בושה",
    "time": "Mon, 21 Dec 2026 17:27:45 GMT",
    "ts": 1797874065.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-rkd2r0l11me",
@@ -137,7 +149,8 @@
    "url": "https://www.ynet.co.il/news/article/rkd2r0l11me",
    "time": "Mon, 21 Dec 2026 19:26:44 +0200",
    "ts": 1797874004.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383967102",
@@ -146,7 +159,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967102",
    "time": "Mon, 21 Dec 2026 17:25:40 GMT",
    "ts": 1797873940.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "i24-mohammed-vi-letter-to-eizenkot",
@@ -155,7 +169,8 @@
    "url": "https://www.i24news.tv/he/news/news/diplomacy/mohammed-vi-letter-to-eizenkot",
    "time": "Mon, 21 Dec 2026 17:22:58 GMT",
    "ts": 1797873778.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "srugim-101019517-איש-הימין-יוצא-נגד-חסימות-הכבישים-לא",
@@ -164,7 +179,8 @@
    "url": "https://www.srugim.co.il/101019517-איש-הימין-יוצא-נגד-חסימות-הכבישים-לא",
    "time": "Mon, 21 Dec 2026 17:22:12 GMT",
    "ts": 1797873732.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401103",
@@ -183,7 +199,8 @@
    "url": "https://www.ynet.co.il/news/article/hkcetcu117l",
    "time": "Mon, 21 Dec 2026 19:14:44 +0200",
    "ts": 1797873284.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-one542368",
@@ -193,7 +210,8 @@
    "time": "Mon, 21 Dec 2026 19:12:56 +0200",
    "ts": 1797873176.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "srugim-101019515-בעקבות-הסערה-הרב-סטפנסקי-מתנצל-וגונז",
@@ -202,7 +220,8 @@
    "url": "https://www.srugim.co.il/101019515-בעקבות-הסערה-הרב-סטפנסקי-מתנצל-וגונז",
    "time": "Mon, 21 Dec 2026 17:06:10 GMT",
    "ts": 1797872770.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383967101",
@@ -211,7 +230,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967101",
    "time": "Mon, 21 Dec 2026 17:05:53 GMT",
    "ts": 1797872753.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-hyvro08zml",
@@ -220,7 +240,8 @@
    "url": "https://www.ynet.co.il/news/article/hyvro08zml",
    "time": "Mon, 21 Dec 2026 19:03:59 +0200",
    "ts": 1797872639.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101019516-הסיר-המושלם-לחורף-מרק-פטריות-קרמי-ומפנק",
@@ -229,7 +250,8 @@
    "url": "https://www.srugim.co.il/101019516-הסיר-המושלם-לחורף-מרק-פטריות-קרמי-ומפנק",
    "time": "Mon, 21 Dec 2026 17:00:05 GMT",
    "ts": 1797872405.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-hjevm2lzme",
@@ -239,7 +261,8 @@
    "time": "Mon, 21 Dec 2026 19:00:03 +0200",
    "ts": 1797872403.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "i24-eisenkot-trump-summit-agenda-attendees",
@@ -248,7 +271,8 @@
    "url": "https://www.i24news.tv/he/news/news/diplomacy/eisenkot-trump-summit-agenda-attendees",
    "time": "Mon, 21 Dec 2026 17:00:00 GMT",
    "ts": 1797872400.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "i24-israel-tech-exits-2026",
@@ -257,7 +281,8 @@
    "url": "https://www.i24news.tv/he/news/economic/israel-tech-exits-2026",
    "time": "Mon, 21 Dec 2026 17:00:00 GMT",
    "ts": 1797872400.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "walla-383967098",
@@ -266,7 +291,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967098",
    "time": "Mon, 21 Dec 2026 16:58:12 GMT",
    "ts": 1797872292.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401093",
@@ -286,7 +312,8 @@
    "time": "Mon, 21 Dec 2026 18:48:39 +0200",
    "ts": 1797871719.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "ynet-b1i511ribqe",
@@ -295,7 +322,8 @@
    "url": "https://www.ynet.co.il/news/article/b1i511ribqe",
    "time": "Mon, 21 Dec 2026 18:46:49 +0200",
    "ts": 1797871609.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101019458-לחנך-ולשחרר-תנו-לצעירים-להפגין-בלי-הגבלה",
@@ -304,7 +332,8 @@
    "url": "https://www.srugim.co.il/101019458-לחנך-ולשחרר-תנו-לצעירים-להפגין-בלי-הגבלה",
    "time": "Mon, 21 Dec 2026 16:43:44 GMT",
    "ts": 1797871424.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101019514-אחרי-החיסול-בטהרן-שני-איראנים-חוסלו",
@@ -313,7 +342,8 @@
    "url": "https://www.srugim.co.il/101019514-אחרי-החיסול-בטהרן-שני-איראנים-חוסלו",
    "time": "Mon, 21 Dec 2026 16:42:21 GMT",
    "ts": 1797871341.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101019513-הלום-קרב-כואב-לי-הלב-בן-ברק-תיקח-אקמול",
@@ -322,7 +352,8 @@
    "url": "https://www.srugim.co.il/101019513-הלום-קרב-כואב-לי-הלב-בן-ברק-תיקח-אקמול",
    "time": "Mon, 21 Dec 2026 16:41:33 GMT",
    "ts": 1797871293.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101019510-כוכב-חולית-נגד-איזנקוט-אין-לי-ציפיות",
@@ -331,7 +362,8 @@
    "url": "https://www.srugim.co.il/101019510-כוכב-חולית-נגד-איזנקוט-אין-לי-ציפיות",
    "time": "Mon, 21 Dec 2026 16:38:44 GMT",
    "ts": 1797871124.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-rjq4mrizxg",
@@ -340,7 +372,8 @@
    "url": "https://www.ynet.co.il/news/article/rjq4mrizxg",
    "time": "Mon, 21 Dec 2026 18:37:56 +0200",
    "ts": 1797871076.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401094",
@@ -359,7 +392,8 @@
    "url": "https://www.i24news.tv/he/news/international/middle-east/iraq-vehicle-strike-four-killed",
    "time": "Mon, 21 Dec 2026 16:36:50 GMT",
    "ts": 1797871010.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "ynet-sy1fm0ibmx",
@@ -369,7 +403,8 @@
    "time": "Mon, 21 Dec 2026 18:33:09 +0200",
    "ts": 1797870789.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "srugim-101019509-תלונה-במשטרה-נגד-הקצין-שהציע-לירות-על",
@@ -378,7 +413,8 @@
    "url": "https://www.srugim.co.il/101019509-תלונה-במשטרה-נגד-הקצין-שהציע-לירות-על",
    "time": "Mon, 21 Dec 2026 16:32:34 GMT",
    "ts": 1797870754.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-hyktza8zql",
@@ -387,7 +423,8 @@
    "url": "https://www.ynet.co.il/news/article/hyktza8zql",
    "time": "Mon, 21 Dec 2026 18:30:34 +0200",
    "ts": 1797870634.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101019508-חוזר-לישראל-ביתר-ירושלים-עם-החתמה-מסקרנת",
@@ -396,7 +433,8 @@
    "url": "https://www.srugim.co.il/101019508-חוזר-לישראל-ביתר-ירושלים-עם-החתמה-מסקרנת",
    "time": "Mon, 21 Dec 2026 16:28:44 GMT",
    "ts": 1797870524.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101019506-הטמפ-מזנקות-רוחות-ואובך-תחזית-מזג-אוויר",
@@ -405,7 +443,8 @@
    "url": "https://www.srugim.co.il/101019506-הטמפ-מזנקות-רוחות-ואובך-תחזית-מזג-אוויר",
    "time": "Mon, 21 Dec 2026 16:28:20 GMT",
    "ts": 1797870500.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401092",
@@ -424,7 +463,8 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-21",
    "time": "Mon, 21 Dec 2026 16:24:40 GMT",
    "ts": 1797870280.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "ynet-Sy00XMCUW7x",
@@ -433,7 +473,8 @@
    "url": "https://www.ynet.co.il/news/article/Sy00XMCUW7x",
    "time": "Mon, 21 Dec 2026 18:21:52 +0200",
    "ts": 1797870112.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101019507-איזנקוט-באזהרה-חריפה-למנהיגים-אתם-משחקים",
@@ -442,7 +483,8 @@
    "url": "https://www.srugim.co.il/101019507-איזנקוט-באזהרה-חריפה-למנהיגים-אתם-משחקים",
    "time": "Mon, 21 Dec 2026 16:21:12 GMT",
    "ts": 1797870072.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "i24-malkieli-eisenkot-yashar-party-name",
@@ -451,7 +493,8 @@
    "url": "https://www.i24news.tv/he/news/news/politics/malkieli-eisenkot-yashar-party-name",
    "time": "Mon, 21 Dec 2026 16:20:42 GMT",
    "ts": 1797870042.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "walla-383967094",
@@ -460,7 +503,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967094",
    "time": "Mon, 21 Dec 2026 16:20:33 GMT",
    "ts": 1797870033.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "walla-383967093",
@@ -469,7 +513,8 @@
    "url": "https://www.walla.co.il/news/israel/383967093",
    "time": "Mon, 21 Dec 2026 16:20:11 GMT",
    "ts": 1797870011.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-s1avy0u117x",
@@ -478,7 +523,8 @@
    "url": "https://www.ynet.co.il/news/article/s1avy0u117x",
    "time": "Mon, 21 Dec 2026 18:19:25 +0200",
    "ts": 1797869965.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401089",
@@ -517,7 +563,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967092",
    "time": "Mon, 21 Dec 2026 16:10:39 GMT",
    "ts": 1797869439.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401081",
@@ -546,7 +593,8 @@
    "url": "https://www.srugim.co.il/101019451-עוגת-שוקולד-בננה-עסיסית-בקערה-אחת-ובלי",
    "time": "Mon, 21 Dec 2026 16:05:00 GMT",
    "ts": 1797869100.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101019505-שוטרים-פרצו-לכולל-ועצרו-באלימות-תלמידים",
@@ -555,7 +603,8 @@
    "url": "https://www.srugim.co.il/101019505-שוטרים-פרצו-לכולל-ועצרו-באלימות-תלמידים",
    "time": "Mon, 21 Dec 2026 16:04:43 GMT",
    "ts": 1797869083.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-sjjnlhuzqe",
