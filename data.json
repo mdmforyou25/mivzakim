@@ -6,20 +6,45 @@
    "text": "אגף הכלכלן הראשי פרסם את התחזית המעודכנת לקראת גיבוש תקציב 2028-2027, שמצביעה על זינוק חד לעומת ההערכות הקודמות",
    "url": "https://finance.walla.co.il/item/3880254",
    "time": "Mon, 21 Dec 2026 17:42:00 GMT",
-   "ts": 1797868612.0502872,
+   "ts": 1797868931.7983167,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
+  },
+  {
+   "id": "srugim-101019503-הייתי-מנקה-בתים-ובוכה-הווידוי-של-לירית",
+   "title": "\"הייתי מנקה בתים ובוכה\": הווידוי של לירית בלבן ז״ל נחשף לאחר מותה",
+   "text": "בקטע מפודקאסט שהתפרסם לאחר מותה, סיפרה לירית בלבן ז\"ל על הימים שבהם עבדה בניקיון בתים ועל הקשיים שחוותה בתחילת הקריירה שלה",
+   "url": "https://www.srugim.co.il/101019503-הייתי-מנקה-בתים-ובוכה-הווידוי-של-לירית",
+   "time": "Mon, 21 Dec 2026 15:58:42 GMT",
+   "ts": 1797868722.0,
+   "src": "srugim"
+  },
+  {
+   "id": "ynet-r1of96l117x",
+   "title": "דיווחים ערביים: איראנים נהרגו בשריפת רכב בעיראק, טענות שנפגע מכטב\"ם אמריקני",
+   "text": "סוכנות הידיעות העיראקית \"נאיא\", המזוהה עם הציר השיעי, דיווחה כי ארבעה בני אדם נהרגו ואדם נוסף נפצע בתקיפה של כטב\"ם אמריקני בכביש המהיר הבינלאומי בגדד-בצרה, בדרום עיראק. לפי ערוץ \"אל-חדת'\" הסעודי, \"שני איראנים נהרגו בשריפת הרכב, דיווחים סותרים בנוגע לנסיבות השריפה\". גם בסאברין המזוהה עם המיליציות הפרו איראניות בעיראק דווח על \"הרוגים בעקבות תקיפה אמריקנית שכוונה לעבר כלי רכב בכביש המהיר בצרה-בגדד\".",
+   "url": "https://www.ynet.co.il/news/article/r1of96l117x",
+   "time": "Mon, 21 Dec 2026 17:58:14 +0200",
+   "ts": 1797868694.0,
+   "src": "ynet"
+  },
+  {
+   "id": "srugim-101019504-דובר-צהל-עדכון-חשוב-לשעות-הקרובות",
+   "title": "דובר צה\"ל: עדכון חשוב לשעות הקרובות",
+   "text": "בהודעה שפורסמה לתושבי הדרום מבהיר צה\"ל כי כוחותינו פועלים להשמדת תשתיות ברצועת עזה. אילו יישובים נמצאים במרחב?",
+   "url": "https://www.srugim.co.il/101019504-דובר-צהל-עדכון-חשוב-לשעות-הקרובות",
+   "time": "Mon, 21 Dec 2026 15:57:37 GMT",
+   "ts": 1797868657.0,
+   "src": "srugim"
   },
   {
    "id": "i24-beitar-jerusalem-fan-jailed-flare-child",
-   "title": "אוהד בית\"ר י-ם שירה במשחק זיקוק ופגע בילד יישלח לכלא: \"חשיבות להרתעת הרבים\"",
+   "title": "מאסר בפועל לאוהד בית\"ר י-ם שירה במשחק זיקוק ופגע בילד: \"חשיבות להרתעת הרבים\"",
    "text": "ירין שמואל הורשע במסגרת עסקת טיעון בעבירות של גרימת חבלה חמורה ובאיסור יידוי חפץ • הילד שנפגע מהזיקוק פונה אז לביה\"ח כשהוא סובל מכוויות בדרגה 2 • בית המשפט: \"מעשה חמור ביותר\"",
    "url": "https://www.i24news.tv/he/news/news/law/beitar-jerusalem-fan-jailed-flare-child",
-   "time": "Mon, 21 Dec 2026 15:52:52 GMT",
-   "ts": 1797868372.0,
-   "src": "i24",
-   "audio": 1
+   "time": "Mon, 21 Dec 2026 15:55:53 GMT",
+   "ts": 1797868553.0,
+   "src": "i24"
   },
   {
    "id": "maariv-article-1401076",
@@ -28,8 +53,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401076",
    "time": "Mon, 21 Dec 2026 15:49:28 GMT",
    "ts": 1797868168.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967088",
@@ -39,8 +63,7 @@
    "time": "Mon, 21 Dec 2026 15:48:53 GMT",
    "ts": 1797868133.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "ynet-b1iprt811ql",
@@ -49,8 +72,7 @@
    "url": "https://www.ynet.co.il/news/article/b1iprt811ql",
    "time": "Mon, 21 Dec 2026 17:48:46 +0200",
    "ts": 1797868126.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bkuxvalwqe",
@@ -59,8 +81,7 @@
    "url": "https://www.ynet.co.il/news/article/bkuxvalwqe",
    "time": "Mon, 21 Dec 2026 17:48:43 +0200",
    "ts": 1797868123.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967087",
@@ -69,8 +90,16 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967087",
    "time": "Mon, 21 Dec 2026 15:48:43 GMT",
    "ts": 1797868123.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
+  },
+  {
+   "id": "srugim-101019502-אי-האמון-הראשון-באיזנקוט-זה-מה-שבחר-בנט",
+   "title": "אי האמון הראשון באיזנקוט: זה מה שבחר בנט לעשות",
+   "text": "שתי הצעות אי האמון שהגישו סיעות האופוזיציה נדחו במליאת הכנסת. נפתלי בנט נמנע בהצבעה, בעוד שלא נרשמו קולות נגד ההצעות",
+   "url": "https://www.srugim.co.il/101019502-אי-האמון-הראשון-באיזנקוט-זה-מה-שבחר-בנט",
+   "time": "Mon, 21 Dec 2026 15:46:54 GMT",
+   "ts": 1797868014.0,
+   "src": "srugim"
   },
   {
    "id": "srugim-101019501-ישר-מהתנור-פודינג-שוקולד-מושלם-לחורף",
@@ -79,8 +108,7 @@
    "url": "https://www.srugim.co.il/101019501-ישר-מהתנור-פודינג-שוקולד-מושלם-לחורף",
    "time": "Mon, 21 Dec 2026 15:46:03 GMT",
    "ts": 1797867963.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967085",
@@ -89,8 +117,16 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967085",
    "time": "Mon, 21 Dec 2026 15:43:34 GMT",
    "ts": 1797867814.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
+  },
+  {
+   "id": "i24-israel-cyber-attacks-data-leak",
+   "title": "\"רעידת אדמה\" בסייבר: קריאה דחופה לעדכן את מערכות האבטחה בישראל",
+   "text": "אלפי פרטים אישיים נחשפו בפגיעה בשלושה ספקים דיגיטליים, אך ללא פרטי אשראי או פגיעה בתשתיות קריטיות • התקיפות מנצלות חולשות אבטחה חמורות, בחלקן באופן אוטונומי על ידי סוכני בינה מלאכותית",
+   "url": "https://www.i24news.tv/he/news/science-and-technology/israel-cyber-attacks-data-leak",
+   "time": "Mon, 21 Dec 2026 15:42:52 GMT",
+   "ts": 1797867772.0,
+   "src": "i24"
   },
   {
    "id": "maariv-article-1401074",
@@ -99,8 +135,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401074",
    "time": "Mon, 21 Dec 2026 15:40:04 GMT",
    "ts": 1797867604.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hjvfi6iwxx",
@@ -109,8 +144,7 @@
    "url": "https://www.ynet.co.il/news/article/hjvfi6iwxx",
    "time": "Mon, 21 Dec 2026 17:33:33 +0200",
    "ts": 1797867213.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-skprb68wql",
@@ -120,8 +154,7 @@
    "time": "Mon, 21 Dec 2026 17:30:22 +0200",
    "ts": 1797867022.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-rkuhsplzqg",
@@ -130,8 +163,7 @@
    "url": "https://www.ynet.co.il/news/article/rkuhsplzqg",
    "time": "Mon, 21 Dec 2026 17:30:18 +0200",
    "ts": 1797867018.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019498-בעקבות-האסון-הכבד-עיריית-בית-שמש-בהודעה",
@@ -140,8 +172,7 @@
    "url": "https://www.srugim.co.il/101019498-בעקבות-האסון-הכבד-עיריית-בית-שמש-בהודעה",
    "time": "Mon, 21 Dec 2026 15:29:38 GMT",
    "ts": 1797866978.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1401077",
@@ -150,8 +181,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401077",
    "time": "Mon, 21 Dec 2026 15:29:27 GMT",
    "ts": 1797866967.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019500-מתכוננים-למשהו-משלוח-נשק-עצום-הגיע",
@@ -160,8 +190,7 @@
    "url": "https://www.srugim.co.il/101019500-מתכוננים-למשהו-משלוח-נשק-עצום-הגיע",
    "time": "Mon, 21 Dec 2026 15:29:27 GMT",
    "ts": 1797866967.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101019499-החגיגות-בטדי-הסתיימו-בכלא-העונש-לאוהד",
@@ -170,8 +199,7 @@
    "url": "https://www.srugim.co.il/101019499-החגיגות-בטדי-הסתיימו-בכלא-העונש-לאוהד",
    "time": "Mon, 21 Dec 2026 15:27:30 GMT",
    "ts": 1797866850.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-rioters-vandalize-military-engineering-vehicle",
@@ -180,8 +208,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/rioters-vandalize-military-engineering-vehicle",
    "time": "Mon, 21 Dec 2026 15:26:45 GMT",
    "ts": 1797866805.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-sjfpqp8117e",
@@ -190,8 +217,7 @@
    "url": "https://www.ynet.co.il/news/article/sjfpqp8117e",
    "time": "Mon, 21 Dec 2026 17:26:37 +0200",
    "ts": 1797866797.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967082",
@@ -200,8 +226,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967082",
    "time": "Mon, 21 Dec 2026 15:26:16 GMT",
    "ts": 1797866776.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1401073",
@@ -210,8 +235,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401073",
    "time": "Mon, 21 Dec 2026 15:24:49 GMT",
    "ts": 1797866689.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967081",
@@ -220,8 +244,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967081",
    "time": "Mon, 21 Dec 2026 15:22:13 GMT",
    "ts": 1797866533.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-3880236",
@@ -231,8 +254,7 @@
    "time": "Mon, 21 Dec 2026 15:22:00 GMT",
    "ts": 1797866520.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101019496-משרד-הביטחון-עדכון-חשוב-לימים-הקרובים",
@@ -241,8 +263,7 @@
    "url": "https://www.srugim.co.il/101019496-משרד-הביטחון-עדכון-חשוב-לימים-הקרובים",
    "time": "Mon, 21 Dec 2026 15:21:19 GMT",
    "ts": 1797866479.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101019497-יום-הולדת-שמח-עשרה-דברים-שלא-ידעתם-על",
@@ -251,18 +272,16 @@
    "url": "https://www.srugim.co.il/101019497-יום-הולדת-שמח-עשרה-דברים-שלא-ידעתם-על",
    "time": "Mon, 21 Dec 2026 15:19:16 GMT",
    "ts": 1797866356.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bjxar3i11ql",
-   "title": "רשות הטבע והגנים: חוף פלמחים - האתר המבוקר ביותר ב-2026",
+   "title": "רשות הטבע והגנים: האתר המבוקר ביותר ב-2026 - חוף פלמחים",
    "text": "רשות הטבע והגנים פרסמה נתוני סיכום לשנת 2026, והכריזה כי הגן הלאומי חוף פלמחים שומר על מעמדו כאתר המבוקר ביותר של הרשות, עם כמעט 1.6 מיליון ביקורים, פי 3.3 ממספר הביקורים באתר שבמקום השני. בהמשך הדירוג נרשמו כמה שינויים מעניינים: גן השלושה (הסחנה) טיפס למקום השני, שמורת הטבע המג'רסה רשמה זינוק של 53% במספר הביקורים ועקפה את הבניאס, ואילו שתיים משמורות הטבע האהובות בצפון – תל דן ונחל שניר – נפלטו מרשימת 15 האתרים המובילים.",
    "url": "https://www.ynet.co.il/news/article/bjxar3i11ql",
    "time": "Mon, 21 Dec 2026 17:18:54 +0200",
    "ts": 1797866334.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1401071",
@@ -271,8 +290,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401071",
    "time": "Mon, 21 Dec 2026 15:17:46 GMT",
    "ts": 1797866266.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401070",
@@ -281,8 +299,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401070",
    "time": "Mon, 21 Dec 2026 15:17:44 GMT",
    "ts": 1797866264.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bjx00lp8bml",
@@ -291,8 +308,7 @@
    "url": "https://www.ynet.co.il/news/article/bjx00lp8bml",
    "time": "Mon, 21 Dec 2026 17:15:21 +0200",
    "ts": 1797866121.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967078",
@@ -301,8 +317,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967078",
    "time": "Mon, 21 Dec 2026 15:15:09 GMT",
    "ts": 1797866109.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hyamwnl11me",
@@ -312,8 +327,7 @@
    "time": "Mon, 21 Dec 2026 17:14:56 +0200",
    "ts": 1797866096.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1401068",
@@ -322,8 +336,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1401068",
    "time": "Mon, 21 Dec 2026 15:14:49 GMT",
    "ts": 1797866089.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967077",
@@ -332,8 +345,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967077",
    "time": "Mon, 21 Dec 2026 15:14:49 GMT",
    "ts": 1797866089.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-girl-8-killed-bus-collision-beit-shemesh",
@@ -342,8 +354,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/girl-8-killed-bus-collision-beit-shemesh",
    "time": "Mon, 21 Dec 2026 15:12:08 GMT",
    "ts": 1797865928.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-byfa63ibme",
@@ -353,8 +364,7 @@
    "time": "Mon, 21 Dec 2026 17:10:59 +0200",
    "ts": 1797865859.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "srugim-101019495-שמונה-שנים-אחרי-הפיגוע-הסיפור-של-יעל-שבח",
@@ -363,8 +373,7 @@
    "url": "https://www.srugim.co.il/101019495-שמונה-שנים-אחרי-הפיגוע-הסיפור-של-יעל-שבח",
    "time": "Mon, 21 Dec 2026 15:10:30 GMT",
    "ts": 1797865830.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967074",
@@ -373,8 +382,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967074",
    "time": "Mon, 21 Dec 2026 15:06:58 GMT",
    "ts": 1797865618.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019494-הזמר-הישראלי-תוקף-את-מפגיני-הימין-חבורת",
@@ -383,8 +391,7 @@
    "url": "https://www.srugim.co.il/101019494-הזמר-הישראלי-תוקף-את-מפגיני-הימין-חבורת",
    "time": "Mon, 21 Dec 2026 15:04:22 GMT",
    "ts": 1797865462.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rkikrhi11ml",
@@ -393,8 +400,7 @@
    "url": "https://www.ynet.co.il/news/article/rkikrhi11ml",
    "time": "Mon, 21 Dec 2026 17:04:07 +0200",
    "ts": 1797865447.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-b1iq028wml",
@@ -403,8 +409,7 @@
    "url": "https://www.ynet.co.il/news/article/b1iq028wml",
    "time": "Mon, 21 Dec 2026 17:02:59 +0200",
    "ts": 1797865379.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hjevm2lzme",
@@ -414,8 +419,7 @@
    "time": "Mon, 21 Dec 2026 17:00:43 +0200",
    "ts": 1797865243.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-3880233",
@@ -425,8 +429,7 @@
    "time": "Mon, 21 Dec 2026 15:00:00 GMT",
    "ts": 1797865200.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101019492-יועז-הנדל-מבהיר-לליברמן-יש-לך-48-שעות",
@@ -435,8 +438,7 @@
    "url": "https://www.srugim.co.il/101019492-יועז-הנדל-מבהיר-לליברמן-יש-לך-48-שעות",
    "time": "Mon, 21 Dec 2026 14:58:56 GMT",
    "ts": 1797865136.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101019493-ארוחת-הערב-המושלמת-לחורף-פשטידת-בצל",
@@ -445,8 +447,7 @@
    "url": "https://www.srugim.co.il/101019493-ארוחת-הערב-המושלמת-לחורף-פשטידת-בצל",
    "time": "Mon, 21 Dec 2026 14:58:25 GMT",
    "ts": 1797865105.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1401060",
@@ -455,8 +456,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1401060",
    "time": "Mon, 21 Dec 2026 14:58:00 GMT",
    "ts": 1797865080.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401065",
@@ -465,8 +465,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1401065",
    "time": "Mon, 21 Dec 2026 14:57:25 GMT",
    "ts": 1797865045.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-s1vp76bwmg",
@@ -476,8 +475,7 @@
    "time": "Mon, 21 Dec 2026 16:55:35 +0200",
    "ts": 1797864935.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-hjkesh8zme",
@@ -486,8 +484,7 @@
    "url": "https://www.ynet.co.il/news/article/hjkesh8zme",
    "time": "Mon, 21 Dec 2026 16:55:23 +0200",
    "ts": 1797864923.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-french-foreign-minister-confrontation-kerem-shalom",
@@ -496,8 +493,7 @@
    "url": "https://www.i24news.tv/he/news/news/diplomacy/french-foreign-minister-confrontation-kerem-shalom",
    "time": "Mon, 21 Dec 2026 14:47:56 GMT",
    "ts": 1797864476.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1401063",
@@ -506,8 +502,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401063",
    "time": "Mon, 21 Dec 2026 14:46:21 GMT",
    "ts": 1797864381.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-s1zje38wqg",
@@ -516,8 +511,7 @@
    "url": "https://www.ynet.co.il/news/article/s1zje38wqg",
    "time": "Mon, 21 Dec 2026 16:44:49 +0200",
    "ts": 1797864289.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-s1hit3uz7g",
@@ -526,8 +520,7 @@
    "url": "https://www.ynet.co.il/news/article/s1hit3uz7g",
    "time": "Mon, 21 Dec 2026 16:42:16 +0200",
    "ts": 1797864136.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019490-איום-חדש-על-ישראל-נפתח-במתקפת-טילים",
@@ -536,8 +529,7 @@
    "url": "https://www.srugim.co.il/101019490-איום-חדש-על-ישראל-נפתח-במתקפת-טילים",
    "time": "Mon, 21 Dec 2026 14:41:15 GMT",
    "ts": 1797864075.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101019491-בשורה-לכלכלה-הישראלית-האוצר-מזניק-את",
@@ -546,8 +538,7 @@
    "url": "https://www.srugim.co.il/101019491-בשורה-לכלכלה-הישראלית-האוצר-מזניק-את",
    "time": "Mon, 21 Dec 2026 14:38:46 GMT",
    "ts": 1797863926.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-3880203",
@@ -557,8 +548,7 @@
    "time": "Mon, 21 Dec 2026 14:36:00 GMT",
    "ts": 1797863760.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-hjjwfh8zqx",
@@ -567,8 +557,7 @@
    "url": "https://www.ynet.co.il/news/article/hjjwfh8zqx",
    "time": "Mon, 21 Dec 2026 16:35:54 +0200",
    "ts": 1797863754.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967068",
@@ -578,8 +567,7 @@
    "time": "Mon, 21 Dec 2026 14:34:52 GMT",
    "ts": 1797863692.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "ynet-sjlednubxl",
@@ -588,8 +576,7 @@
    "url": "https://www.ynet.co.il/news/article/sjlednubxl",
    "time": "Mon, 21 Dec 2026 16:34:26 +0200",
    "ts": 1797863666.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjmtb3uw7e",
@@ -599,8 +586,7 @@
    "time": "Mon, 21 Dec 2026 16:31:01 +0200",
    "ts": 1797863461.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-bkv2i3uzxe",
@@ -609,8 +595,7 @@
    "url": "https://www.ynet.co.il/news/article/bkv2i3uzxe",
    "time": "Mon, 21 Dec 2026 16:30:39 +0200",
    "ts": 1797863439.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1401045",
@@ -13650,51 +13635,6 @@
    "time": "Sat, 19 Dec 2026 03:39:31 +0200",
    "ts": 1797644371.0,
    "src": "ynet"
-  },
-  {
-   "id": "ynet-skymxwmbxx",
-   "title": "הפלסטינים: סגר הוטל על שכם",
-   "text": "הפלסטינים מדווחים שסגר הוטל על שכם ועל כפרים בסביבתה.",
-   "url": "https://www.ynet.co.il/news/article/skymxwmbxx",
-   "time": "Sat, 19 Dec 2026 03:38:58 +0200",
-   "ts": 1797644338.0,
-   "src": "ynet"
-  },
-  {
-   "id": "walla-383966683",
-   "title": "ממשל טראמפ נתבע בגין שימוש בנתוני נוסעים לצורך מעצר מהגרים",
-   "text": "ארגוני זכויות מהגרים ואיגודי עובדים הגישו אמש (שישי) תביעה נגד ממשל טראמפ בדרישה להפסיק את השימוש בנתוני נוסעים לצורך מעצר מהגרים בנמלי התעופה בארצות הברית. לטענת התובעים, המדיניות הובילה לזינוק של עד 800% במספר המעצרים בתוך חודש אחד, ובמסגרתה נעצרו גם נוסעים ששהו במדינה כחוק. המשרד לביטחון המולדת לא הגיב לפניית רויטרס בנושא.",
-   "url": "https://www.walla.co.il/news/breaking-news/383966683",
-   "time": "Sat, 19 Dec 2026 01:27:37 GMT",
-   "ts": 1797643657.0,
-   "src": "walla"
-  },
-  {
-   "id": "ynet-bk611wu7zml",
-   "title": "דיווח: בכירים בצבא ארה\"ב ערכו דיון באפשרות לפלישה לקובה",
-   "text": "בכירים בצבא ארה\"ב ערכו דיון שעניינו תכנון כניסה רגלית אפשרית לשטח קובה, במבצע שמסתמך על הכוחות האמריקניים בבסיסים בפלורידה ובמפרץ מקסיקו. כך מסרו שלושה גורמים ל-CNN. מועד המבצע ומטרתו, כך דווח, עדיין לא ברורים. לפי אותם גורמים וגורם נוסף ששירת בעבר בצבא האמריקני אך נותר מעורה בפרטים, ראש הסגל של שר ההגנה פיט הגסת', ריקי בוריה, הוביל את הדיון החשאי.",
-   "url": "https://www.ynet.co.il/news/article/bk611wu7zml",
-   "time": "Sat, 19 Dec 2026 03:01:04 +0200",
-   "ts": 1797642064.0,
-   "src": "ynet"
-  },
-  {
-   "id": "ynet-b1g8csqzxx",
-   "title": "הפלסטינים: סגר הוטל על שכם",
-   "text": "הפלסטינים מדווחים שסגר הוטל על שכם ועל כפרים בסביבתה.",
-   "url": "https://www.ynet.co.il/news/article/b1g8csqzxx",
-   "time": "Sat, 19 Dec 2026 02:24:03 +0200",
-   "ts": 1797639843.0,
-   "src": "ynet"
-  },
-  {
-   "id": "walla-383966682",
-   "title": "רוסיה: פצוע ו-350 תושבים פונו בעקבות מתקפת כטב\"מים אוקראינית",
-   "text": "אדם אחד נפצע ו-350 תושבים פונו מבתיהם הלילה (שבת) בעקבות מתקפת כטב\"מים אוקראינית בעיר רוסטוב על הדון שבדרום רוסיה. מושל המחוז מסר כי שלושה בנייני מגורים נפגעו במתקפה וכי הפצוע פונה לבית החולים. צוותי חירום פועלים בזירה.",
-   "url": "https://www.walla.co.il/news/breaking-news/383966682",
-   "time": "Fri, 18 Dec 2026 23:48:02 GMT",
-   "ts": 1797637682.0,
-   "src": "walla"
   }
  ]
 }
