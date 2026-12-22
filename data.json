@@ -8,7 +8,8 @@
    "time": "Tue, 22 Dec 2026 12:15:00 GMT",
    "ts": 1797941602.731364,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3880337",
@@ -18,7 +19,8 @@
    "time": "Tue, 22 Dec 2026 13:31:00 GMT",
    "ts": 1797941602.731339,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3880338",
@@ -28,7 +30,8 @@
    "time": "Tue, 22 Dec 2026 13:35:00 GMT",
    "ts": 1797941602.7313051,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "srugim-101019643-אליסף-פרץ-בווידוי-אישי-חשוף-במשך-חודשיים",
@@ -37,7 +40,8 @@
    "url": "https://www.srugim.co.il/101019643-אליסף-פרץ-בווידוי-אישי-חשוף-במשך-חודשיים",
    "time": "Tue, 22 Dec 2026 12:02:57 GMT",
    "ts": 1797940977.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "i24-ariel-daycare-abuse-three-defendants-rearrested",
@@ -46,7 +50,8 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/ariel-daycare-abuse-three-defendants-rearrested",
    "time": "Tue, 22 Dec 2026 12:02:05 GMT",
    "ts": 1797940925.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "walla-383967215",
@@ -55,7 +60,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967215",
    "time": "Tue, 22 Dec 2026 12:00:42 GMT",
    "ts": 1797940842.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401352",
@@ -75,7 +81,8 @@
    "time": "Tue, 22 Dec 2026 13:57:02 +0200",
    "ts": 1797940622.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "ynet-hkfbgj00wxx",
@@ -84,7 +91,8 @@
    "url": "https://www.ynet.co.il/news/article/hkfbgj00wxx",
    "time": "Tue, 22 Dec 2026 13:56:51 +0200",
    "ts": 1797940611.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101019633-לסרב-להצעה-ווארט-הלכה-לאיבוד-בדרך-לחופה",
@@ -93,7 +101,8 @@
    "url": "https://www.srugim.co.il/101019633-לסרב-להצעה-ווארט-הלכה-לאיבוד-בדרך-לחופה",
    "time": "Tue, 22 Dec 2026 11:56:02 GMT",
    "ts": 1797940562.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-ry3bmkozmx",
@@ -102,7 +111,8 @@
    "url": "https://www.ynet.co.il/news/article/ry3bmkozmx",
    "time": "Tue, 22 Dec 2026 13:51:44 +0200",
    "ts": 1797940304.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401349",
@@ -121,7 +131,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967212",
    "time": "Tue, 22 Dec 2026 11:49:17 GMT",
    "ts": 1797940157.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "i24-pango-annual-summary-parking-law-effect",
@@ -130,7 +141,8 @@
    "url": "https://www.i24news.tv/he/news/news/local/pango-annual-summary-parking-law-effect",
    "time": "Tue, 22 Dec 2026 11:48:17 GMT",
    "ts": 1797940097.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401347",
@@ -149,7 +161,8 @@
    "url": "https://www.ynet.co.il/news/article/sjju11jdbmg",
    "time": "Tue, 22 Dec 2026 13:45:46 +0200",
    "ts": 1797939946.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-ryaroavzqe",
@@ -158,7 +171,8 @@
    "url": "https://www.ynet.co.il/news/article/ryaroavzqe",
    "time": "Tue, 22 Dec 2026 13:41:50 +0200",
    "ts": 1797939710.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401346",
@@ -178,7 +192,8 @@
    "time": "Tue, 22 Dec 2026 11:38:00 GMT",
    "ts": 1797939480.0,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401343",
@@ -197,7 +212,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967208",
    "time": "Tue, 22 Dec 2026 11:33:16 GMT",
    "ts": 1797939196.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101019642-בעקבות-זעם-המעריצים-דיסני-מכניסה-שינוי",
@@ -206,7 +222,8 @@
    "url": "https://www.srugim.co.il/101019642-בעקבות-זעם-המעריצים-דיסני-מכניסה-שינוי",
    "time": "Tue, 22 Dec 2026 11:33:16 GMT",
    "ts": 1797939196.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "i24-netanyahu-denies-eisenkot-iran-strike-plan",
@@ -215,7 +232,8 @@
    "url": "https://www.i24news.tv/he/news/news/politics/netanyahu-denies-eisenkot-iran-strike-plan",
    "time": "Tue, 22 Dec 2026 11:28:52 GMT",
    "ts": 1797938932.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "ynet-bjrt60d117g",
@@ -224,7 +242,8 @@
    "url": "https://www.ynet.co.il/news/article/bjrt60d117g",
    "time": "Tue, 22 Dec 2026 13:27:47 +0200",
    "ts": 1797938867.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "i24-knesset-committees-divided-opposition-gets-five",
@@ -233,7 +252,8 @@
    "url": "https://www.i24news.tv/he/news/news/politics/knesset-committees-divided-opposition-gets-five",
    "time": "Tue, 22 Dec 2026 11:27:19 GMT",
    "ts": 1797938839.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "ynet-sj8ivpd11xe",
@@ -242,7 +262,8 @@
    "url": "https://www.ynet.co.il/news/article/sj8ivpd11xe",
    "time": "Tue, 22 Dec 2026 13:26:33 +0200",
    "ts": 1797938793.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101019641-לא-היה-מאמין-הצעד-הבא-של-אורן-להב",
@@ -251,7 +272,8 @@
    "url": "https://www.srugim.co.il/101019641-לא-היה-מאמין-הצעד-הבא-של-אורן-להב",
    "time": "Tue, 22 Dec 2026 11:25:35 GMT",
    "ts": 1797938735.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101019640-נמאס-לו-איזנקוט-בתגובה-קצרה-להאשמות-של",
@@ -260,7 +282,8 @@
    "url": "https://www.srugim.co.il/101019640-נמאס-לו-איזנקוט-בתגובה-קצרה-להאשמות-של",
    "time": "Tue, 22 Dec 2026 11:24:45 GMT",
    "ts": 1797938685.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-3880316",
@@ -270,7 +293,8 @@
    "time": "Tue, 22 Dec 2026 11:24:00 GMT",
    "ts": 1797938640.0,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "ynet-rj089rp11qe",
@@ -279,7 +303,8 @@
    "url": "https://www.ynet.co.il/news/article/rj089rp11qe",
    "time": "Tue, 22 Dec 2026 13:23:29 +0200",
    "ts": 1797938609.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401337",
@@ -298,7 +323,8 @@
    "url": "https://www.ynet.co.il/news/article/b1xispdzql",
    "time": "Tue, 22 Dec 2026 13:21:44 +0200",
    "ts": 1797938504.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-hyvusrpbqx",
@@ -308,7 +334,8 @@
    "time": "Tue, 22 Dec 2026 13:19:30 +0200",
    "ts": 1797938370.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401338",
@@ -327,7 +354,8 @@
    "url": "https://www.i24news.tv/he/news/culture/tamir-greenberg-vietnam-festival-cancelled",
    "time": "Tue, 22 Dec 2026 11:16:50 GMT",
    "ts": 1797938210.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "srugim-101019639-מכין-את-בקבוק-התבערה-ומשליך-על-השוטרים",
@@ -336,7 +364,8 @@
    "url": "https://www.srugim.co.il/101019639-מכין-את-בקבוק-התבערה-ומשליך-על-השוטרים",
    "time": "Tue, 22 Dec 2026 11:15:47 GMT",
    "ts": 1797938147.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-h1fcfcdzql",
@@ -345,7 +374,8 @@
    "url": "https://www.ynet.co.il/news/article/h1fcfcdzql",
    "time": "Tue, 22 Dec 2026 13:13:24 +0200",
    "ts": 1797938004.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401333",
@@ -384,7 +414,8 @@
    "url": "https://www.i24news.tv/he/news/economic/bank-of-israel-urges-tax-hikes-longer-school-week",
    "time": "Tue, 22 Dec 2026 11:10:30 GMT",
    "ts": 1797937830.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "walla-383967206",
@@ -393,7 +424,8 @@
    "url": "https://www.walla.co.il/news/israel/383967206",
    "time": "Tue, 22 Dec 2026 11:10:25 GMT",
    "ts": 1797937825.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-sjzqyrw11qg",
@@ -402,7 +434,8 @@
    "url": "https://www.ynet.co.il/news/article/sjzqyrw11qg",
    "time": "Tue, 22 Dec 2026 13:08:51 +0200",
    "ts": 1797937731.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383967205",
@@ -411,7 +444,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967205",
    "time": "Tue, 22 Dec 2026 11:08:41 GMT",
    "ts": 1797937721.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401331",
@@ -430,7 +464,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967204",
    "time": "Tue, 22 Dec 2026 11:05:37 GMT",
    "ts": 1797937537.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-rjejfrvbxx",
@@ -439,7 +474,8 @@
    "url": "https://www.ynet.co.il/news/article/rjejfrvbxx",
    "time": "Tue, 22 Dec 2026 13:05:16 +0200",
    "ts": 1797937516.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401330",
@@ -458,7 +494,8 @@
    "url": "https://www.srugim.co.il/101019638-יאיר-שרקי-נאלץ-להזעיק-את-המשטרה-הימנע",
    "time": "Tue, 22 Dec 2026 11:01:50 GMT",
    "ts": 1797937310.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-s1ic3h811mg",
@@ -468,7 +505,8 @@
    "time": "Tue, 22 Dec 2026 13:01:43 +0200",
    "ts": 1797937303.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "srugim-101019637-כוכב-סופרמן-חושף-זו-ההפתעה-הגדולה-שמחכה",
@@ -477,7 +515,8 @@
    "url": "https://www.srugim.co.il/101019637-כוכב-סופרמן-חושף-זו-ההפתעה-הגדולה-שמחכה",
    "time": "Tue, 22 Dec 2026 11:01:27 GMT",
    "ts": 1797937287.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-bkvpi0v117x",
@@ -486,7 +525,8 @@
    "url": "https://www.ynet.co.il/news/article/bkvpi0v117x",
    "time": "Tue, 22 Dec 2026 13:01:18 +0200",
    "ts": 1797937278.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-hkv1scwwmg",
@@ -495,7 +535,8 @@
    "url": "https://www.ynet.co.il/news/article/hkv1scwwmg",
    "time": "Tue, 22 Dec 2026 13:00:48 +0200",
    "ts": 1797937248.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "i24-katz-told-rabbi-hirsch-iran-strike",
@@ -504,7 +545,8 @@
    "url": "https://www.i24news.tv/he/news/news/politics/katz-told-rabbi-hirsch-iran-strike",
    "time": "Tue, 22 Dec 2026 10:58:23 GMT",
    "ts": 1797937103.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "walla-383967202",
@@ -513,7 +555,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967202",
    "time": "Tue, 22 Dec 2026 10:57:52 GMT",
    "ts": 1797937072.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101019636-טיבי-מונה-לראשות-הוועדה-הלומי-הקרב-זעקו",
@@ -522,7 +565,8 @@
    "url": "https://www.srugim.co.il/101019636-טיבי-מונה-לראשות-הוועדה-הלומי-הקרב-זעקו",
    "time": "Tue, 22 Dec 2026 10:57:17 GMT",
    "ts": 1797937037.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401329",
@@ -541,7 +585,8 @@
    "url": "https://www.srugim.co.il/101019635-אלמוג-בוקר-נחרד-מהתיעוד-כואב-בגוף",
    "time": "Tue, 22 Dec 2026 10:55:02 GMT",
    "ts": 1797936902.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101019634-נתניהו-מודה-ביומי-האחרון-הורתי-לתקוף",
@@ -550,7 +595,8 @@
    "url": "https://www.srugim.co.il/101019634-נתניהו-מודה-ביומי-האחרון-הורתי-לתקוף",
    "time": "Tue, 22 Dec 2026 10:53:01 GMT",
    "ts": 1797936781.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101019629-אבישי-בן-חיים-מטרת-הממשלה-החדשה-איננה",
@@ -559,7 +605,8 @@
    "url": "https://www.srugim.co.il/101019629-אבישי-בן-חיים-מטרת-הממשלה-החדשה-איננה",
    "time": "Tue, 22 Dec 2026 10:50:56 GMT",
    "ts": 1797936656.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-by1c4cpzxx",
