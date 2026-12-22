@@ -8,7 +8,8 @@
    "time": "Tue, 22 Dec 2026 13:31:00 GMT",
    "ts": 1797942571.7219326,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3880338",
@@ -18,7 +19,8 @@
    "time": "Tue, 22 Dec 2026 13:35:00 GMT",
    "ts": 1797942571.7218606,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-383967218",
@@ -27,7 +29,8 @@
    "url": "https://www.walla.co.il/news/israel/383967218",
    "time": "Tue, 22 Dec 2026 12:25:50 GMT",
    "ts": 1797942350.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "i24-acri-tells-police-protester-violence-no-excuse",
@@ -36,7 +39,8 @@
    "url": "https://www.i24news.tv/he/news/news/local/acri-tells-police-protester-violence-no-excuse",
    "time": "Tue, 22 Dec 2026 12:24:47 GMT",
    "ts": 1797942287.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "ynet-H1Kk3100bme",
@@ -45,7 +49,8 @@
    "url": "https://www.ynet.co.il/news/article/H1Kk3100bme",
    "time": "Tue, 22 Dec 2026 14:24:01 +0200",
    "ts": 1797942241.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101019648-מתן-פרץ-מתפוצץ-על-הפגנות-הימין-זה-מביש",
@@ -54,7 +59,8 @@
    "url": "https://www.srugim.co.il/101019648-מתן-פרץ-מתפוצץ-על-הפגנות-הימין-זה-מביש",
    "time": "Tue, 22 Dec 2026 12:21:12 GMT",
    "ts": 1797942072.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101019647-אליעד-שרגא-נגד-המינוי-בממשלת-איזנקוט",
@@ -63,7 +69,8 @@
    "url": "https://www.srugim.co.il/101019647-אליעד-שרגא-נגד-המינוי-בממשלת-איזנקוט",
    "time": "Tue, 22 Dec 2026 12:20:52 GMT",
    "ts": 1797942052.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-rkpi4kowqg",
@@ -72,7 +79,8 @@
    "url": "https://www.ynet.co.il/news/article/rkpi4kowqg",
    "time": "Tue, 22 Dec 2026 14:17:26 +0200",
    "ts": 1797941846.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401359",
@@ -81,7 +89,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401359",
    "time": "Tue, 22 Dec 2026 12:16:57 GMT",
    "ts": 1797941817.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-3880324",
@@ -91,7 +100,8 @@
    "time": "Tue, 22 Dec 2026 12:15:00 GMT",
    "ts": 1797941700.0,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "srugim-101019646-משרד-המשפטים-בהודעת-אזהרה-לציבור",
@@ -100,7 +110,8 @@
    "url": "https://www.srugim.co.il/101019646-משרד-המשפטים-בהודעת-אזהרה-לציבור",
    "time": "Tue, 22 Dec 2026 12:13:36 GMT",
    "ts": 1797941616.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401357",
@@ -109,7 +120,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401357",
    "time": "Tue, 22 Dec 2026 12:13:17 GMT",
    "ts": 1797941597.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "i24-netanyahu-backs-down-constitutional-crisis",
@@ -118,7 +130,8 @@
    "url": "https://www.i24news.tv/he/news/i24news-shows/talking-news/netanyahu-backs-down-constitutional-crisis",
    "time": "Tue, 22 Dec 2026 12:12:19 GMT",
    "ts": 1797941539.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401355",
@@ -127,7 +140,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401355",
    "time": "Tue, 22 Dec 2026 12:07:36 GMT",
    "ts": 1797941256.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101019643-אליסף-פרץ-בווידוי-אישי-חשוף-במשך-חודשיים",
@@ -136,7 +150,8 @@
    "url": "https://www.srugim.co.il/101019643-אליסף-פרץ-בווידוי-אישי-חשוף-במשך-חודשיים",
    "time": "Tue, 22 Dec 2026 12:02:57 GMT",
    "ts": 1797940977.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383967216",
@@ -145,7 +160,8 @@
    "url": "https://www.walla.co.il/sheva/israel/383967216",
    "time": "Tue, 22 Dec 2026 12:02:25 GMT",
    "ts": 1797940945.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "i24-ariel-daycare-abuse-three-defendants-rearrested",
@@ -154,7 +170,8 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/ariel-daycare-abuse-three-defendants-rearrested",
    "time": "Tue, 22 Dec 2026 12:02:05 GMT",
    "ts": 1797940925.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "walla-383967215",
@@ -163,7 +180,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967215",
    "time": "Tue, 22 Dec 2026 12:00:42 GMT",
    "ts": 1797940842.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401352",
@@ -172,7 +190,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401352",
    "time": "Tue, 22 Dec 2026 11:59:15 GMT",
    "ts": 1797940755.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-hygi4100117x",
@@ -182,7 +201,8 @@
    "time": "Tue, 22 Dec 2026 13:57:02 +0200",
    "ts": 1797940622.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "ynet-hkfbgj00wxx",
@@ -191,7 +211,8 @@
    "url": "https://www.ynet.co.il/news/article/hkfbgj00wxx",
    "time": "Tue, 22 Dec 2026 13:56:51 +0200",
    "ts": 1797940611.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101019633-לסרב-להצעה-ווארט-הלכה-לאיבוד-בדרך-לחופה",
@@ -200,7 +221,8 @@
    "url": "https://www.srugim.co.il/101019633-לסרב-להצעה-ווארט-הלכה-לאיבוד-בדרך-לחופה",
    "time": "Tue, 22 Dec 2026 11:56:02 GMT",
    "ts": 1797940562.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101019644-מצאתי-את-הפטיסרי-המושלם-לטיול-הבא-שלכם",
@@ -209,7 +231,8 @@
    "url": "https://www.srugim.co.il/101019644-מצאתי-את-הפטיסרי-המושלם-לטיול-הבא-שלכם",
    "time": "Tue, 22 Dec 2026 11:52:37 GMT",
    "ts": 1797940357.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-ry3bmkozmx",
@@ -218,7 +241,8 @@
    "url": "https://www.ynet.co.il/news/article/ry3bmkozmx",
    "time": "Tue, 22 Dec 2026 13:51:44 +0200",
    "ts": 1797940304.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401349",
@@ -227,7 +251,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401349",
    "time": "Tue, 22 Dec 2026 11:51:14 GMT",
    "ts": 1797940274.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383967212",
@@ -236,7 +261,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967212",
    "time": "Tue, 22 Dec 2026 11:49:17 GMT",
    "ts": 1797940157.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "i24-pango-annual-summary-parking-law-effect",
@@ -245,7 +271,8 @@
    "url": "https://www.i24news.tv/he/news/news/local/pango-annual-summary-parking-law-effect",
    "time": "Tue, 22 Dec 2026 11:48:17 GMT",
    "ts": 1797940097.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401347",
@@ -254,7 +281,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401347",
    "time": "Tue, 22 Dec 2026 11:46:31 GMT",
    "ts": 1797939991.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-sjju11jdbmg",
@@ -263,7 +291,8 @@
    "url": "https://www.ynet.co.il/news/article/sjju11jdbmg",
    "time": "Tue, 22 Dec 2026 13:45:46 +0200",
    "ts": 1797939946.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-ryaroavzqe",
@@ -272,7 +301,8 @@
    "url": "https://www.ynet.co.il/news/article/ryaroavzqe",
    "time": "Tue, 22 Dec 2026 13:41:50 +0200",
    "ts": 1797939710.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401346",
@@ -281,7 +311,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401346",
    "time": "Tue, 22 Dec 2026 11:40:11 GMT",
    "ts": 1797939611.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-3880320",
@@ -291,7 +322,8 @@
    "time": "Tue, 22 Dec 2026 11:38:00 GMT",
    "ts": 1797939480.0,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401343",
@@ -300,7 +332,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401343",
    "time": "Tue, 22 Dec 2026 11:34:45 GMT",
    "ts": 1797939285.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383967208",
@@ -309,7 +342,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967208",
    "time": "Tue, 22 Dec 2026 11:33:16 GMT",
    "ts": 1797939196.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101019642-בעקבות-זעם-המעריצים-דיסני-מכניסה-שינוי",
@@ -318,7 +352,8 @@
    "url": "https://www.srugim.co.il/101019642-בעקבות-זעם-המעריצים-דיסני-מכניסה-שינוי",
    "time": "Tue, 22 Dec 2026 11:33:16 GMT",
    "ts": 1797939196.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "i24-netanyahu-denies-eisenkot-iran-strike-plan",
@@ -327,7 +362,8 @@
    "url": "https://www.i24news.tv/he/news/news/politics/netanyahu-denies-eisenkot-iran-strike-plan",
    "time": "Tue, 22 Dec 2026 11:28:52 GMT",
    "ts": 1797938932.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "ynet-bjrt60d117g",
@@ -336,7 +372,8 @@
    "url": "https://www.ynet.co.il/news/article/bjrt60d117g",
    "time": "Tue, 22 Dec 2026 13:27:47 +0200",
    "ts": 1797938867.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "i24-knesset-committees-divided-opposition-gets-five",
@@ -345,7 +382,8 @@
    "url": "https://www.i24news.tv/he/news/news/politics/knesset-committees-divided-opposition-gets-five",
    "time": "Tue, 22 Dec 2026 11:27:19 GMT",
    "ts": 1797938839.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "ynet-sj8ivpd11xe",
@@ -354,7 +392,8 @@
    "url": "https://www.ynet.co.il/news/article/sj8ivpd11xe",
    "time": "Tue, 22 Dec 2026 13:26:33 +0200",
    "ts": 1797938793.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101019641-לא-היה-מאמין-הצעד-הבא-של-אורן-להב",
@@ -363,7 +402,8 @@
    "url": "https://www.srugim.co.il/101019641-לא-היה-מאמין-הצעד-הבא-של-אורן-להב",
    "time": "Tue, 22 Dec 2026 11:25:35 GMT",
    "ts": 1797938735.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101019640-נמאס-לו-איזנקוט-בתגובה-קצרה-להאשמות-של",
@@ -372,7 +412,8 @@
    "url": "https://www.srugim.co.il/101019640-נמאס-לו-איזנקוט-בתגובה-קצרה-להאשמות-של",
    "time": "Tue, 22 Dec 2026 11:24:45 GMT",
    "ts": 1797938685.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-3880316",
@@ -382,7 +423,8 @@
    "time": "Tue, 22 Dec 2026 11:24:00 GMT",
    "ts": 1797938640.0,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "ynet-rj089rp11qe",
@@ -391,7 +433,8 @@
    "url": "https://www.ynet.co.il/news/article/rj089rp11qe",
    "time": "Tue, 22 Dec 2026 13:23:29 +0200",
    "ts": 1797938609.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401337",
@@ -400,7 +443,8 @@
    "url": "https://www.maariv.co.il/news/viral/article-1401337",
    "time": "Tue, 22 Dec 2026 11:22:51 GMT",
    "ts": 1797938571.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-b1xispdzql",
@@ -409,7 +453,8 @@
    "url": "https://www.ynet.co.il/news/article/b1xispdzql",
    "time": "Tue, 22 Dec 2026 13:21:44 +0200",
    "ts": 1797938504.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-hyvusrpbqx",
@@ -419,7 +464,8 @@
    "time": "Tue, 22 Dec 2026 13:19:30 +0200",
    "ts": 1797938370.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401338",
@@ -428,7 +474,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401338",
    "time": "Tue, 22 Dec 2026 11:18:12 GMT",
    "ts": 1797938292.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "i24-tamir-greenberg-vietnam-festival-cancelled",
@@ -437,7 +484,8 @@
    "url": "https://www.i24news.tv/he/news/culture/tamir-greenberg-vietnam-festival-cancelled",
    "time": "Tue, 22 Dec 2026 11:16:50 GMT",
    "ts": 1797938210.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "srugim-101019639-מכין-את-בקבוק-התבערה-ומשליך-על-השוטרים",
@@ -446,7 +494,8 @@
    "url": "https://www.srugim.co.il/101019639-מכין-את-בקבוק-התבערה-ומשליך-על-השוטרים",
    "time": "Tue, 22 Dec 2026 11:15:47 GMT",
    "ts": 1797938147.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-h1fcfcdzql",
@@ -455,7 +504,8 @@
    "url": "https://www.ynet.co.il/news/article/h1fcfcdzql",
    "time": "Tue, 22 Dec 2026 13:13:24 +0200",
    "ts": 1797938004.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401333",
@@ -464,7 +514,8 @@
    "url": "https://www.maariv.co.il/news/israel/article-1401333",
    "time": "Tue, 22 Dec 2026 11:12:04 GMT",
    "ts": 1797937924.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401336",
@@ -473,7 +524,8 @@
    "url": "https://www.maariv.co.il/news/health/article-1401336",
    "time": "Tue, 22 Dec 2026 11:11:53 GMT",
    "ts": 1797937913.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401334",
@@ -482,7 +534,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401334",
    "time": "Tue, 22 Dec 2026 11:11:20 GMT",
    "ts": 1797937880.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "i24-bank-of-israel-urges-tax-hikes-longer-school-week",
@@ -491,7 +544,8 @@
    "url": "https://www.i24news.tv/he/news/economic/bank-of-israel-urges-tax-hikes-longer-school-week",
    "time": "Tue, 22 Dec 2026 11:10:30 GMT",
    "ts": 1797937830.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "walla-383967206",
@@ -500,7 +554,8 @@
    "url": "https://www.walla.co.il/news/israel/383967206",
    "time": "Tue, 22 Dec 2026 11:10:25 GMT",
    "ts": 1797937825.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-sjzqyrw11qg",
@@ -509,7 +564,8 @@
    "url": "https://www.ynet.co.il/news/article/sjzqyrw11qg",
    "time": "Tue, 22 Dec 2026 13:08:51 +0200",
    "ts": 1797937731.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383967205",
@@ -518,7 +574,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967205",
    "time": "Tue, 22 Dec 2026 11:08:41 GMT",
    "ts": 1797937721.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401331",
@@ -527,7 +584,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401331",
    "time": "Tue, 22 Dec 2026 11:07:08 GMT",
    "ts": 1797937628.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383967204",
@@ -536,7 +594,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967204",
    "time": "Tue, 22 Dec 2026 11:05:37 GMT",
    "ts": 1797937537.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-rjejfrvbxx",
@@ -545,7 +604,8 @@
    "url": "https://www.ynet.co.il/news/article/rjejfrvbxx",
    "time": "Tue, 22 Dec 2026 13:05:16 +0200",
    "ts": 1797937516.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401330",
