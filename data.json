@@ -7,8 +7,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967305",
    "time": "Tue, 22 Dec 2026 19:36:51 GMT",
    "ts": 1797968211.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019701-הפרשן-הפוליטי-מעריך-זו-הבעיה-הכי-גדולה",
@@ -17,8 +16,7 @@
    "url": "https://www.srugim.co.il/101019701-הפרשן-הפוליטי-מעריך-זו-הבעיה-הכי-גדולה",
    "time": "Tue, 22 Dec 2026 19:36:07 GMT",
    "ts": 1797968167.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967304",
@@ -27,19 +25,17 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967304",
    "time": "Tue, 22 Dec 2026 19:31:53 GMT",
    "ts": 1797967913.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383967302",
    "title": "אחרי החסימה: אינסטינקט חזר לפעילות בוואטסאפ בישראל",
-   "text": "סוכן הבינה המלאכותית הישראלי אינסטינקט (Instinct) חזר הערב (שלישי) לפעילות בוואטסאפ, לאחר שנחסם על ידי מטא בשבוע שעבר. לפי דיווח בכלכליסט, משתמשים בישראל כבר מצליחים לשוב ולשוחח עם הסוכן באמצעות אפליקציית המסרים.\n\n כזכור, החסימה הגיעה בעקבות שינוי במדיניות של מטא בנוגע לפעילותם של סוכני בינה מלאכותית חיצוניים בוואטסאפ. בעקבות המהלך פנתה רשות התחרות לבית הדין לתחרות, שהוציא צו מניעה זמני נגד ענקית הטכנולוגיה.",
+   "text": "יותר משבוע לאחר שנחסם על ידי מטא, סוכן הבינה המלאכותית אינסטינקט (Instinct) חוזר הערב (שלישי) לפעילות בוואטסאפ בישראל. הסרת החסימה מגיעה בעקבות ההסכמות בין ענקית הטכנולוגיה לרשות התחרות.\n\n כזכור, ב-14 בדצמבר חסמה מטא את פעילותו של אינסטינקט בוואטסאפ בישראל, כחלק משינוי מדיניות שנועד להגביל את פעילותם של סוכני בינה מלאכותית חיצוניים באפליקציית המסרים. בעקבות המהלך ועשרות תלונות שהתקבלו ברשות התחרות, פנתה הרשות לבית הדין לתחרות, שהוציא צו מניעה זמני נגד מטא ווואטסאפ.",
    "url": "https://www.walla.co.il/tech/tech-news/383967302",
    "time": "Tue, 22 Dec 2026 19:27:48 GMT",
    "ts": 1797967668.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "maariv-article-1401502",
@@ -48,8 +44,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1401502",
    "time": "Tue, 22 Dec 2026 19:27:45 GMT",
    "ts": 1797967665.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401501",
@@ -58,8 +53,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401501",
    "time": "Tue, 22 Dec 2026 19:27:13 GMT",
    "ts": 1797967633.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019700-נחשף-המגעים-הסודיים-של-איזנקוט-ונתניהו",
@@ -68,8 +62,7 @@
    "url": "https://www.srugim.co.il/101019700-נחשף-המגעים-הסודיים-של-איזנקוט-ונתניהו",
    "time": "Tue, 22 Dec 2026 19:23:08 GMT",
    "ts": 1797967388.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1401504",
@@ -78,8 +71,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401504",
    "time": "Tue, 22 Dec 2026 19:22:32 GMT",
    "ts": 1797967352.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967300",
@@ -88,8 +80,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967300",
    "time": "Tue, 22 Dec 2026 19:20:41 GMT",
    "ts": 1797967241.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-jewish-terror-suspects-kaplan-protest-security",
@@ -98,8 +89,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/jewish-terror-suspects-kaplan-protest-security",
    "time": "Tue, 22 Dec 2026 19:20:05 GMT",
    "ts": 1797967205.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-r1gxhsoz7l",
@@ -108,8 +98,7 @@
    "url": "https://www.ynet.co.il/news/article/r1gxhsoz7l",
    "time": "Tue, 22 Dec 2026 21:19:40 +0200",
    "ts": 1797967180.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967299",
@@ -118,8 +107,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967299",
    "time": "Tue, 22 Dec 2026 19:18:57 GMT",
    "ts": 1797967137.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hjaxqhuz7x",
@@ -128,8 +116,7 @@
    "url": "https://www.ynet.co.il/news/article/hjaxqhuz7x",
    "time": "Tue, 22 Dec 2026 21:13:44 +0200",
    "ts": 1797966824.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1401499",
@@ -138,8 +125,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401499",
    "time": "Tue, 22 Dec 2026 19:09:14 GMT",
    "ts": 1797966554.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hj3pseowmg",
@@ -148,8 +134,7 @@
    "url": "https://www.ynet.co.il/news/article/hj3pseowmg",
    "time": "Tue, 22 Dec 2026 21:05:06 +0200",
    "ts": 1797966306.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967297",
@@ -158,8 +143,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967297",
    "time": "Tue, 22 Dec 2026 19:04:39 GMT",
    "ts": 1797966279.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-golan-police-meeting-haimanot-kasau-disappearance",
@@ -168,8 +152,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/golan-police-meeting-haimanot-kasau-disappearance",
    "time": "Tue, 22 Dec 2026 19:04:22 GMT",
    "ts": 1797966262.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-judicial-selection-committee-election-preparations",
@@ -178,8 +161,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/judicial-selection-committee-election-preparations",
    "time": "Tue, 22 Dec 2026 19:00:45 GMT",
    "ts": 1797966045.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-b1kburoz7x",
@@ -188,8 +170,7 @@
    "url": "https://www.ynet.co.il/news/article/b1kburoz7x",
    "time": "Tue, 22 Dec 2026 21:00:44 +0200",
    "ts": 1797966044.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967295",
@@ -198,8 +179,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967295",
    "time": "Tue, 22 Dec 2026 18:58:47 GMT",
    "ts": 1797965927.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1401496",
@@ -208,8 +188,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401496",
    "time": "Tue, 22 Dec 2026 18:53:14 GMT",
    "ts": 1797965594.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401495",
@@ -218,8 +197,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1401495",
    "time": "Tue, 22 Dec 2026 18:51:57 GMT",
    "ts": 1797965517.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967294",
@@ -228,8 +206,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967294",
    "time": "Tue, 22 Dec 2026 18:50:51 GMT",
    "ts": 1797965451.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1401494",
@@ -238,8 +215,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401494",
    "time": "Tue, 22 Dec 2026 18:50:22 GMT",
    "ts": 1797965422.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967293",
@@ -248,8 +224,7 @@
    "url": "https://www.walla.co.il/news/israel/383967293",
    "time": "Tue, 22 Dec 2026 18:49:48 GMT",
    "ts": 1797965388.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-eisenkot-trump-summit-arab-demands",
@@ -258,8 +233,7 @@
    "url": "https://www.i24news.tv/he/news/news/diplomacy/eisenkot-trump-summit-arab-demands",
    "time": "Tue, 22 Dec 2026 18:49:45 GMT",
    "ts": 1797965385.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-by4lzb00b7x",
@@ -269,8 +243,7 @@
    "time": "Tue, 22 Dec 2026 20:48:52 +0200",
    "ts": 1797965332.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "srugim-101019699-החכית-מישראל-ביתנו-מפתיעה-הרב-לנדו-פורץ",
@@ -279,8 +252,7 @@
    "url": "https://www.srugim.co.il/101019699-החכית-מישראל-ביתנו-מפתיעה-הרב-לנדו-פורץ",
    "time": "Tue, 22 Dec 2026 18:47:24 GMT",
    "ts": 1797965244.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1401491",
@@ -289,19 +261,17 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401491",
    "time": "Tue, 22 Dec 2026 18:44:57 GMT",
    "ts": 1797965097.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-one542438",
-   "title": "רבע 2, 01:53: הפועל ת\"א - פרטיזן 35:47",
+   "title": "מחצית: הפועל ת\"א - פרטיזן 41:52",
    "text": "עידן חדש בהפועל תל אביב. האדומים מארחים בשעה זו את פרטיזן בלגרד בארנה בסופיה במסגרת המחזור ה-19 ביורוליג, במשחק הבכורה של סרג'יו סקריולו על הקווים. סגנית האלופה הישראלית רוצה לחזור למסלול הניצחונות במפעל האירופי, בו היא מחזיקה במאזן של שמונה ניצחונות ועשרה הפסדים.האדומים מגיעים להתמודדות לאחר שני הפסדים רצופים ביורוליג, לפנרבחצ'ה ולז'לגיריס קובנה, כשמול הליטאים נכנעו 110:109 במשחקו האחרון של דימיטריס איטודיס בתפקיד. בשבת, תחת הדרכתו של ברק לדרר, גברו 78:86 על מכבי ראשון לציון, כשוואסיליה מיציץ' חזר לפרקט וקלע 16 נקודות.מלבד השינויים בצוות המקצועי, שכוללים גם את הצטרפותו של שרון דרוקר כעוזרו של סקריולו, האדומים הודיעו אתמול  על החתמתו של ג'ארד באטלר עד תום עונת 2028/29. המאמן האיטלקי ינסה לייצב את הקבוצה, בדגש על שיפור משחק ההגנה שלה.מנגד, חניכיו של ז'ואן פניארויה מגיעים לאחר שני הפסדים רצופים במפעל, לאנאדולו אפס ולאולימפיאקוס, ומחזיקים במאזן של עשרה ניצחונות ושמונה הפסדים. במפגש האחרון בין הקבוצות, בחודש ינואר, הסרבים חזרו מפיגור של 27 נקודות בדרך לניצחון 101:104 לאחר הארכה.רבע ראשון:חמישיית הפועל תל אביב: וסיליה מיציץ', אלייז'ה בראיינט, אמיר קופי, זאק לידיי ודן אוטורו.חמישיית פרטיזן בלגרד: קרליק ג'ונס, אלסנדרו פאיולה, רוברט פרנקס, למאר סטיבנס וקבאריוס הייז.",
    "url": "https://www.ynet.co.il/sport/article/one542438",
    "time": "Tue, 22 Dec 2026 20:44:55 +0200",
    "ts": 1797965095.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1401487",
@@ -310,8 +280,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401487",
    "time": "Tue, 22 Dec 2026 18:43:58 GMT",
    "ts": 1797965038.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401488",
@@ -320,8 +289,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401488",
    "time": "Tue, 22 Dec 2026 18:42:55 GMT",
    "ts": 1797964975.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rkbvqr00zqe",
@@ -330,8 +298,7 @@
    "url": "https://www.ynet.co.il/news/article/rkbvqr00zqe",
    "time": "Tue, 22 Dec 2026 20:41:37 +0200",
    "ts": 1797964897.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hjl6zbuw7g",
@@ -340,8 +307,7 @@
    "url": "https://www.ynet.co.il/news/article/hjl6zbuw7g",
    "time": "Tue, 22 Dec 2026 20:36:38 +0200",
    "ts": 1797964598.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hkqowsowxe",
@@ -350,8 +316,7 @@
    "url": "https://www.ynet.co.il/news/article/hkqowsowxe",
    "time": "Tue, 22 Dec 2026 20:36:22 +0200",
    "ts": 1797964582.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967292",
@@ -360,8 +325,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967292",
    "time": "Tue, 22 Dec 2026 18:36:21 GMT",
    "ts": 1797964581.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-us-path-leaves-israel-without-decisive-victory",
@@ -370,8 +334,7 @@
    "url": "https://www.i24news.tv/he/news/opinion-and-analysis/us-path-leaves-israel-without-decisive-victory",
    "time": "Tue, 22 Dec 2026 18:36:11 GMT",
    "ts": 1797964571.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hkf47400zql",
@@ -380,8 +343,7 @@
    "url": "https://www.ynet.co.il/news/article/hkf47400zql",
    "time": "Tue, 22 Dec 2026 20:32:31 +0200",
    "ts": 1797964351.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1401483",
@@ -390,8 +352,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1401483",
    "time": "Tue, 22 Dec 2026 18:32:00 GMT",
    "ts": 1797964320.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019698-נשאר-בצהל-זה-התפקיד-הבא-של-גיא-מרקיזנו",
@@ -400,8 +361,7 @@
    "url": "https://www.srugim.co.il/101019698-נשאר-בצהל-זה-התפקיד-הבא-של-גיא-מרקיזנו",
    "time": "Tue, 22 Dec 2026 18:29:32 GMT",
    "ts": 1797964172.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-live-news-2026-12-22",
@@ -410,8 +370,7 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-22",
    "time": "Tue, 22 Dec 2026 18:27:04 GMT",
    "ts": 1797964024.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-eisenkot-expected-to-land-in-us-before-trump",
@@ -420,8 +379,7 @@
    "url": "https://www.i24news.tv/he/news/news/diplomacy/eisenkot-expected-to-land-in-us-before-trump",
    "time": "Tue, 22 Dec 2026 18:26:12 GMT",
    "ts": 1797963972.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383967291",
@@ -430,8 +388,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967291",
    "time": "Tue, 22 Dec 2026 18:25:52 GMT",
    "ts": 1797963952.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hjexqn00117e",
@@ -441,8 +398,7 @@
    "time": "Tue, 22 Dec 2026 20:24:01 +0200",
    "ts": 1797963841.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "srugim-101019697-עסקת-ענק-בקמעונאות-המזון-האחים-ספיר-בדרך",
@@ -451,8 +407,7 @@
    "url": "https://www.srugim.co.il/101019697-עסקת-ענק-בקמעונאות-המזון-האחים-ספיר-בדרך",
    "time": "Tue, 22 Dec 2026 18:23:25 GMT",
    "ts": 1797963805.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1401480",
@@ -461,8 +416,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401480",
    "time": "Tue, 22 Dec 2026 18:18:57 GMT",
    "ts": 1797963537.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967289",
@@ -471,8 +425,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967289",
    "time": "Tue, 22 Dec 2026 18:17:02 GMT",
    "ts": 1797963422.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-skvxaeuzqx",
@@ -481,8 +434,7 @@
    "url": "https://www.ynet.co.il/news/article/skvxaeuzqx",
    "time": "Tue, 22 Dec 2026 20:16:40 +0200",
    "ts": 1797963400.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967288",
@@ -491,8 +443,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967288",
    "time": "Tue, 22 Dec 2026 18:11:33 GMT",
    "ts": 1797963093.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383967287",
@@ -501,8 +452,7 @@
    "url": "https://www.walla.co.il/news/israel/383967287",
    "time": "Tue, 22 Dec 2026 18:09:06 GMT",
    "ts": 1797962946.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-united-torah-judaism-asher-goldknopf-dispute",
@@ -511,8 +461,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/united-torah-judaism-asher-goldknopf-dispute",
    "time": "Tue, 22 Dec 2026 18:07:32 GMT",
    "ts": 1797962852.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101019696-צהל-בעדכון-חשוב-לתושבי-הצפון",
@@ -521,8 +470,7 @@
    "url": "https://www.srugim.co.il/101019696-צהל-בעדכון-חשוב-לתושבי-הצפון",
    "time": "Tue, 22 Dec 2026 18:07:20 GMT",
    "ts": 1797962840.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bj4ygxdbqx",
@@ -531,8 +479,7 @@
    "url": "https://www.ynet.co.il/news/article/bj4ygxdbqx",
    "time": "Tue, 22 Dec 2026 20:06:34 +0200",
    "ts": 1797962794.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1401476",
@@ -541,8 +488,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401476",
    "time": "Tue, 22 Dec 2026 18:05:40 GMT",
    "ts": 1797962740.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019695-השר-של-לפיד-בבשורה-קשה-לחרדים",
@@ -551,8 +497,7 @@
    "url": "https://www.srugim.co.il/101019695-השר-של-לפיד-בבשורה-קשה-לחרדים",
    "time": "Tue, 22 Dec 2026 18:03:22 GMT",
    "ts": 1797962602.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rjadlmd11xe",
@@ -561,8 +506,7 @@
    "url": "https://www.ynet.co.il/news/article/rjadlmd11xe",
    "time": "Tue, 22 Dec 2026 19:56:58 +0200",
    "ts": 1797962218.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967285",
@@ -571,8 +515,7 @@
    "url": "https://www.walla.co.il/news/israel/383967285",
    "time": "Tue, 22 Dec 2026 17:53:31 GMT",
    "ts": 1797962011.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383967284",
@@ -581,8 +524,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967284",
    "time": "Tue, 22 Dec 2026 17:53:07 GMT",
    "ts": 1797961987.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019694-האקדמיה-ללשון-חושפת-המילה-שכולנו-אומרים",
@@ -591,8 +533,7 @@
    "url": "https://www.srugim.co.il/101019694-האקדמיה-ללשון-חושפת-המילה-שכולנו-אומרים",
    "time": "Tue, 22 Dec 2026 17:52:59 GMT",
    "ts": 1797961979.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1401472",
@@ -601,8 +542,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1401472",
    "time": "Tue, 22 Dec 2026 17:52:50 GMT",
    "ts": 1797961970.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bj7hgvubml",
