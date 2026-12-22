@@ -1,14 +1,22 @@
 {
  "items": [
   {
+   "id": "srugim-101019693-פרופ-משה-כהן-אליה-הבטיחו-לנו-בטחוניסט",
+   "title": "פרופ' משה כהן אליה: הבטיחו לנו בטחוניסט, וקיבלנו קפלניסט",
+   "text": "פרופ' משה כהן אליה מגיב לסערת ההתפקדות לדמוקרטים: \"מכרו לנו ביטחוניסט וקיבלת קפלניסט על סטרואידים\"",
+   "url": "https://www.srugim.co.il/101019693-פרופ-משה-כהן-אליה-הבטיחו-לנו-בטחוניסט",
+   "time": "Tue, 22 Dec 2026 17:42:06 GMT",
+   "ts": 1797961326.0,
+   "src": "srugim"
+  },
+  {
    "id": "srugim-101019692-לכבוד-הפגישה-הראשונה-המתנה-המיוחדת-של",
    "title": "לכבוד הפגישה הראשונה: המתנה המיוחדת של איזנקוט לטראמפ",
-   "text": "",
+   "text": "ראש הממשלה גדי איזנקוט יעניק לנשיא ארה\"ב דונלד טראמפ פסל מיוחד כמתנה אישית לרגל פגישתם הראשונה. בהקדשה נכתב כי \"בני גל ולוחמי צה״ל יצאו למשימה, אתה השלמת אותה\"",
    "url": "https://www.srugim.co.il/101019692-לכבוד-הפגישה-הראשונה-המתנה-המיוחדת-של",
    "time": "Tue, 22 Dec 2026 17:35:55 GMT",
    "ts": 1797960955.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967281",
@@ -17,8 +25,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967281",
    "time": "Tue, 22 Dec 2026 17:28:39 GMT",
    "ts": 1797960519.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1401470",
@@ -31,14 +38,22 @@
    "audio": 1
   },
   {
+   "id": "i24-netanyahu-attacks-eisenkot-over-gaza",
+   "title": "נתניהו תוקף: \"איזנקוט וחבורתו מוותרים בעזה ומנסים להסתתר מאחורי טענות שקריות\"",
+   "text": "יו\"ר האופוזיציה נתניהו תקף את ראש הממשלה איזנקוט וטען כי הוא \"מוותר בעזה\", תוך שהוא מציג את הקווים האדומים של עמדתו: ללא שיקום, נסיגה או כניסת ועדה טכנוקרטית לפני פירוק חמאס מנשקו ופירוז הרצועה • במקביל, פירט את מה שלדבריו כן אושר – כוח ייצוב בינלאומי מצומצם למשימת הפירוז ועבודות תשתית בסיסיות בלבד",
+   "url": "https://www.i24news.tv/he/news/news/politics/netanyahu-attacks-eisenkot-over-gaza",
+   "time": "Tue, 22 Dec 2026 17:27:13 GMT",
+   "ts": 1797960433.0,
+   "src": "i24"
+  },
+  {
    "id": "walla-383967280",
    "title": "ארה\"ב פרסמה התרעות ביטחוניות לאזרחיה במזרח התיכון",
    "text": "ארצות הברית פרסמה היום (שלישי) שורת התרעות ביטחוניות לאזרחיה במזרח התיכון, על רקע התגברות האיום מפני תקיפות החות'ים ומאמצים איראניים לפגוע בגורמי ממשל ובמתקנים אמריקניים באזור.",
    "url": "https://www.walla.co.il/news/breaking-news/383967280",
    "time": "Tue, 22 Dec 2026 17:24:21 GMT",
    "ts": 1797960261.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1401466",
@@ -67,8 +82,7 @@
    "url": "https://www.srugim.co.il/101019687-אזהרה-דחופה-לישראלים-שמרו-1000-שח-מזומן",
    "time": "Tue, 22 Dec 2026 17:18:55 GMT",
    "ts": 1797959935.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101019691-נתניהו-במתקפה-חריפה-איזנקוט-מתקפל-בעזה",
@@ -77,8 +91,7 @@
    "url": "https://www.srugim.co.il/101019691-נתניהו-במתקפה-חריפה-איזנקוט-מתקפל-בעזה",
    "time": "Tue, 22 Dec 2026 17:18:44 GMT",
    "ts": 1797959924.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967278",
@@ -87,8 +100,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967278",
    "time": "Tue, 22 Dec 2026 17:16:41 GMT",
    "ts": 1797959801.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-sapir-group-carrefour-israel-deal",
@@ -97,8 +109,7 @@
    "url": "https://www.i24news.tv/he/news/economic/sapir-group-carrefour-israel-deal",
    "time": "Tue, 22 Dec 2026 17:14:33 GMT",
    "ts": 1797959673.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1401455",
@@ -128,8 +139,7 @@
    "time": "Tue, 22 Dec 2026 19:11:42 +0200",
    "ts": 1797959502.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "srugim-101019688-האזהרה-החשאית-של-ארהב-סיכוי-להסלמה-בזירת",
@@ -138,8 +148,7 @@
    "url": "https://www.srugim.co.il/101019688-האזהרה-החשאית-של-ארהב-סיכוי-להסלמה-בזירת",
    "time": "Tue, 22 Dec 2026 17:11:24 GMT",
    "ts": 1797959484.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101019686-הלם-בעזה-ישראל-הנחיתה-מכה-אנושה-על-חמאס",
@@ -148,8 +157,7 @@
    "url": "https://www.srugim.co.il/101019686-הלם-בעזה-ישראל-הנחיתה-מכה-אנושה-על-חמאס",
    "time": "Tue, 22 Dec 2026 17:08:22 GMT",
    "ts": 1797959302.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hy246mdzxe",
@@ -158,8 +166,7 @@
    "url": "https://www.ynet.co.il/news/article/hy246mdzxe",
    "time": "Tue, 22 Dec 2026 19:06:51 +0200",
    "ts": 1797959211.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967277",
@@ -168,8 +175,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967277",
    "time": "Tue, 22 Dec 2026 17:06:17 GMT",
    "ts": 1797959177.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjxrybuzql",
@@ -178,8 +184,7 @@
    "url": "https://www.ynet.co.il/news/article/rjxrybuzql",
    "time": "Tue, 22 Dec 2026 19:06:08 +0200",
    "ts": 1797959168.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-lebanese-official-talks-with-israel-resume-january",
@@ -188,8 +193,7 @@
    "url": "https://www.i24news.tv/he/news/international/middle-east/lebanese-official-talks-with-israel-resume-january",
    "time": "Tue, 22 Dec 2026 17:05:43 GMT",
    "ts": 1797959143.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383967276",
@@ -198,8 +202,7 @@
    "url": "https://www.walla.co.il/news/israel/383967276",
    "time": "Tue, 22 Dec 2026 17:05:14 GMT",
    "ts": 1797959114.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-live-news-2026-12-22",
@@ -208,8 +211,7 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-22",
    "time": "Tue, 22 Dec 2026 17:04:49 GMT",
    "ts": 1797959089.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1401461",
@@ -238,8 +240,7 @@
    "url": "https://www.ynet.co.il/news/article/hykl3m00zmx",
    "time": "Tue, 22 Dec 2026 19:01:05 +0200",
    "ts": 1797958865.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h16iomub7g",
@@ -248,8 +249,7 @@
    "url": "https://www.ynet.co.il/news/article/h16iomub7g",
    "time": "Tue, 22 Dec 2026 19:00:49 +0200",
    "ts": 1797958849.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1401460",
@@ -268,8 +268,7 @@
    "url": "https://www.walla.co.il/news/israel/383967273",
    "time": "Tue, 22 Dec 2026 16:58:24 GMT",
    "ts": 1797958704.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019685-מפכל-המשטרה-מבהיר-מי-שיתקוף-נפעל-נגדו",
@@ -278,8 +277,7 @@
    "url": "https://www.srugim.co.il/101019685-מפכל-המשטרה-מבהיר-מי-שיתקוף-נפעל-נגדו",
    "time": "Tue, 22 Dec 2026 16:57:23 GMT",
    "ts": 1797958643.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-sky4fxd117l",
@@ -288,8 +286,7 @@
    "url": "https://www.ynet.co.il/news/article/sky4fxd117l",
    "time": "Tue, 22 Dec 2026 18:56:01 +0200",
    "ts": 1797958561.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sk11mkfdb7g",
@@ -298,8 +295,7 @@
    "url": "https://www.ynet.co.il/news/article/sk11mkfdb7g",
    "time": "Tue, 22 Dec 2026 18:54:21 +0200",
    "ts": 1797958461.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019684-בית-המשפט-מנחית-מכה-כואבת-על-מאי-גולן",
@@ -308,8 +304,7 @@
    "url": "https://www.srugim.co.il/101019684-בית-המשפט-מנחית-מכה-כואבת-על-מאי-גולן",
    "time": "Tue, 22 Dec 2026 16:50:16 GMT",
    "ts": 1797958216.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101019645-חידון-ספורט-קשה-במיוחד-נראה-אתכם-מוציאים",
@@ -318,8 +313,7 @@
    "url": "https://www.srugim.co.il/101019645-חידון-ספורט-קשה-במיוחד-נראה-אתכם-מוציאים",
    "time": "Tue, 22 Dec 2026 16:49:39 GMT",
    "ts": 1797958179.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-r1gby700wme",
@@ -328,8 +322,7 @@
    "url": "https://www.ynet.co.il/news/article/r1gby700wme",
    "time": "Tue, 22 Dec 2026 18:48:46 +0200",
    "ts": 1797958126.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rjrbkxo11mg",
@@ -339,8 +332,7 @@
    "time": "Tue, 22 Dec 2026 18:47:32 +0200",
    "ts": 1797958052.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101019683-עמית-סגל-מזהיר-צריך-לקוות-מאד-שאיזנקוט",
@@ -349,8 +341,7 @@
    "url": "https://www.srugim.co.il/101019683-עמית-סגל-מזהיר-צריך-לקוות-מאד-שאיזנקוט",
    "time": "Tue, 22 Dec 2026 16:45:50 GMT",
    "ts": 1797957950.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-police-commissioner-dani-levy-arab-mayors",
@@ -359,8 +350,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/police-commissioner-dani-levy-arab-mayors",
    "time": "Tue, 22 Dec 2026 16:44:42 GMT",
    "ts": 1797957882.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383967272",
@@ -369,8 +359,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967272",
    "time": "Tue, 22 Dec 2026 16:43:59 GMT",
    "ts": 1797957839.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1401447",
@@ -389,8 +378,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967270",
    "time": "Tue, 22 Dec 2026 16:40:07 GMT",
    "ts": 1797957607.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019682-העיתונאי-החרדי-לראשי-יהדות-התורה-אל",
@@ -399,8 +387,7 @@
    "url": "https://www.srugim.co.il/101019682-העיתונאי-החרדי-לראשי-יהדות-התורה-אל",
    "time": "Tue, 22 Dec 2026 16:28:37 GMT",
    "ts": 1797956917.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101019681-החבר-של-לפיד-מקרון-מציב-אולטימטום",
@@ -409,8 +396,7 @@
    "url": "https://www.srugim.co.il/101019681-החבר-של-לפיד-מקרון-מציב-אולטימטום",
    "time": "Tue, 22 Dec 2026 16:23:53 GMT",
    "ts": 1797956633.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101019680-בנט-מפרגן-לחכ-מהמפלגה-של-איזנקוט-כמה",
@@ -419,8 +405,7 @@
    "url": "https://www.srugim.co.il/101019680-בנט-מפרגן-לחכ-מהמפלגה-של-איזנקוט-כמה",
    "time": "Tue, 22 Dec 2026 16:22:19 GMT",
    "ts": 1797956539.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967269",
@@ -429,8 +414,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967269",
    "time": "Tue, 22 Dec 2026 16:19:57 GMT",
    "ts": 1797956397.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019679-המשטרה-מבקשת-את-עזרת-הציבור-באיתור-נעדרת",
@@ -439,8 +423,7 @@
    "url": "https://www.srugim.co.il/101019679-המשטרה-מבקשת-את-עזרת-הציבור-באיתור-נעדרת",
    "time": "Tue, 22 Dec 2026 16:18:05 GMT",
    "ts": 1797956285.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rkuexqowme",
@@ -449,8 +432,7 @@
    "url": "https://www.ynet.co.il/news/article/rkuexqowme",
    "time": "Tue, 22 Dec 2026 18:12:49 +0200",
    "ts": 1797955969.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hy2xyxuzxe",
@@ -460,8 +442,7 @@
    "time": "Tue, 22 Dec 2026 18:07:44 +0200",
    "ts": 1797955664.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1401440",
@@ -480,8 +461,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967267",
    "time": "Tue, 22 Dec 2026 16:06:00 GMT",
    "ts": 1797955560.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019677-עלייה-בטמפ-הסערה-הבאה-בדרך-תחזית-מזג",
@@ -490,8 +470,7 @@
    "url": "https://www.srugim.co.il/101019677-עלייה-בטמפ-הסערה-הבאה-בדרך-תחזית-מזג",
    "time": "Tue, 22 Dec 2026 16:05:53 GMT",
    "ts": 1797955553.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1401441",
@@ -511,8 +490,7 @@
    "time": "Tue, 22 Dec 2026 18:00:00 +0200",
    "ts": 1797955200.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101019678-תשכחו-מהטוסט-הרגיל-גלילי-טורטייה-במילוי",
@@ -521,8 +499,7 @@
    "url": "https://www.srugim.co.il/101019678-תשכחו-מהטוסט-הרגיל-גלילי-טורטייה-במילוי",
    "time": "Tue, 22 Dec 2026 15:59:31 GMT",
    "ts": 1797955171.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1401438",
@@ -541,8 +518,7 @@
    "url": "https://www.srugim.co.il/101019675-היועץ-הבכיר-הניצחון-הכפול-של-נתניהו-על",
    "time": "Tue, 22 Dec 2026 15:54:07 GMT",
    "ts": 1797954847.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1401435",
@@ -561,8 +537,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967266",
    "time": "Tue, 22 Dec 2026 15:52:15 GMT",
    "ts": 1797954735.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-skfssg0011xg",
@@ -572,8 +547,7 @@
    "time": "Tue, 22 Dec 2026 17:50:51 +0200",
    "ts": 1797954651.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "srugim-101019676-בדרך-לסרט-רביעי-ליאם-ניסן-חושף-את",
@@ -582,8 +556,7 @@
    "url": "https://www.srugim.co.il/101019676-בדרך-לסרט-רביעי-ליאם-ניסן-חושף-את",
    "time": "Tue, 22 Dec 2026 15:49:48 GMT",
    "ts": 1797954588.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rj1vumdbqe",
@@ -592,8 +565,7 @@
    "url": "https://www.ynet.co.il/news/article/rj1vumdbqe",
    "time": "Tue, 22 Dec 2026 17:49:40 +0200",
    "ts": 1797954580.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjmrdm0011ml",
@@ -603,8 +575,7 @@
    "time": "Tue, 22 Dec 2026 17:45:57 +0200",
    "ts": 1797954357.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "i24-maradona-doctor-sentenced-ten-years-prison",
@@ -13682,24 +13653,6 @@
    "time": "Sun, 20 Dec 2026 12:47:44 GMT",
    "ts": 1797770864.0,
    "src": "walla"
-  },
-  {
-   "id": "ynet-b1kspbrb7x",
-   "title": "דיווח איראני: פיצוץ הרכבים באזור טהרן - אירוע ביטחוני. מדענים נהרגו",
-   "text": "סוכנות תסנים האיראנית דיווחה כי פיצוצי הרכבים מוקדם יותר הם \"עניין ביטחוני\". \"בשעה 08:30 היום, התפוצץ רכב מסוג ניסאן בצבע כחול באזור אמיראבאד שבספאדאשת, בנתיב נסיעתו של מומחה בכיר\", דיווחו. \"המומחה והנהג שלו חוסלו ונהרגו\".",
-   "url": "https://www.ynet.co.il/news/article/b1kspbrb7x",
-   "time": "Sun, 20 Dec 2026 14:46:01 +0200",
-   "ts": 1797770761.0,
-   "src": "ynet"
-  },
-  {
-   "id": "maariv-article-1400589",
-   "title": "אחרי 14 שנות השבתה: פולין חזרה לסוריה",
-   "text": "שר החוץ של סוריה, אסעד חסן א־שיבאני, ניצל היום (ראשון) מסיבת עיתונאים משותפת בדמשק עם מקבילו הפולני, רדוסלב סיקורסקי, כדי להחריף את הטון נגד ישראל ולדרוש את נסיגת כוחותיה מדרום סוריה. א־שיבאני כינה את מדיניות ישראל כלפי ארצו \"בלתי חוקית\", וקרא לקהילה הבינלאומית להפעיל עליה לחץ כדי שתיסוג מהשטחים שאליהם נכנסה לאחר נפילת משטר אסד. בדיווח של סוכנות הידיעות הסורית סאנא צוטט א־שיבאני כמי שהדגיש את מחויבותה של דמשק להסכמים הבינלאומיים ולמסלול המדיני. \"סוריה נותרת מחויבת להסכם הפרדת הכוחות מ־1974 ולמנדט של כוח האו\"ם להפרדת הכוחות\", אמר, והוסיף כי \"אנו מקווים שהלחץ הבינלאומי בעקבות ההפרות הישראליות והתקיפות נגד משלחת האו\"ם יוביל לנסיגת ישראל מהשטח הסורי שכוחותיה נכנסו אליו לאחר 8 בדצמבר 2024\". לדבריו, \"אנו מחויבים לדיפלומטיה\", והוא אף הודה לפולין על תמיכתה בהחלטת האו\"ם בעניין הגולן, על סיועה בפינוי מוקשים ועל תרומתה לכוח אונדו\"ף.  🇵🇱 Poland / 🇸🇾 Syria \"TODAY WE REOPEN OUR EMBASSY IN DAMASCUS\" &mdash; POLISH FOREIGN MINISTER RADOSŁAW SIKORSKI ANNOUNCES HISTORIC DIPLOMATIC RETURN TO SYRIA. Damascus, 20 December 2026 &mdash; Standing at Tishreen Palace alongside Syrian officials, Poland's top diplomat pledged Warsaw would become a partner in Syria's development, modernization, and growth, while signaling renewed EU-Syria partnership talks. Is Europe racing to rebuild influence in post-Assad Syria? &mdash; Silent Politics◾️ (@silentpolitics1) December 20, 2026    הדברים נאמרו על רקע מתיחות גוברת בדרום סוריה, ימים ספורים לאחר התקרית הקטלנית ב־16 בדצמבר, שבה נהרגו ארבעה חיילי או\"ם נפאלים מכוח אונדו\"ף ו־11 נפצעו מירי ארטילרי של צה\"ל. בישראל הבהירו כי הירי בוצע בשוגג, ואילו מועצת הביטחון של האו\"ם האריכה למחרת פה אחד את המנדט של הכוח עד אמצע יוני 2027. אתמול דרש א־שיבאני, לצד שר החוץ של נפאל, להקים ועדת חקירה בינלאומית עצמאית בראשות האו\"ם, וטען כי מאז נפילת משטר בשאר אל־אסד ב־8 בדצמבר 2024 ביצעה ישראל יותר מ־5,000 הפרות בשטח סוריה. אחרי 14 שנות השבתה - פולין חזרה לסוריה במרכז ביקורו של סיקורסקי עמדה ההכרזה על פתיחתה מחדש של שגרירות פולין בדמשק לאחר 14 שנות השבתה, לצד חתימה על מזכר הבנות להתייעצויות מדיניות ושדרוג הנציגות הסורית בוורשה. א־שיבאני הגדיר את המהלך \"רגע היסטורי\" בשלב המעבר של סוריה, ימים אחדים לאחר ציון שנתיים להפלת המשטר הקודם. סיקורסקי תיאר את שובם של הדיפלומטים הפולנים כפתיחת פרק חדש ביחסים, ואמר כי \"היום איננו רק פותחים מחדש את השגרירות שלנו, אלא גם מניחים את היסודות לשיתוף פעולה בשנים הבאות\". הוא ציין כי מאז 2012 העבירה פולין יותר מ־500 מיליון דולר לסורים בארצם ובמדינות השכנות, והאיחוד האירופי הקצה 250 מיליון אירו בשנים האחרונות. \"סוריה יציבה ומשגשגת היא אינטרס של פולין ושל אירופה, ולסורים יש זכות לשוב בבטחה\", סיכם, בעוד דמשק הביעה תקווה לחתום ב־2027 על הסכם שותפות עם האיחוד האירופי.",
-   "url": "https://www.maariv.co.il/news/world/article-1400589",
-   "time": "Sun, 20 Dec 2026 12:45:13 GMT",
-   "ts": 1797770713.0,
-   "src": "maariv"
   }
  ]
 }
