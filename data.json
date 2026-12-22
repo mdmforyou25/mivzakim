@@ -1,14 +1,31 @@
 {
  "items": [
   {
+   "id": "walla-383967254",
+   "title": "לפיד שוחח עם שר החוץ הבלגי: \"בכוונתנו לחדש את הדיאלוג בין המדינות\"",
+   "text": "שר החוץ יאיר לפיד הודיע היום (שלישי) בפוסט ברשת X כי שוחח עם מקבילו הבלגי, מקסים פרבו, שבירך אותו על הקמת הממשלה החדשה. לדברי לפיד, השניים דנו בחידוש הדיאלוג בין המדינות ובדרכים להבטיח את ביטחון תושבי ישראל והאזור, וסיכמו להיפגש בקרוב.",
+   "url": "https://www.walla.co.il/news/breaking-news/383967254",
+   "time": "Tue, 22 Dec 2026 14:50:04 GMT",
+   "ts": 1797951004.0,
+   "src": "walla"
+  },
+  {
+   "id": "walla-383967252",
+   "title": "גבר נהרג וצעיר נפצע קשה בהתהפכות באגי בנגב",
+   "text": "גבר כבן 30 נהרג היום (שלישי) וצעיר כבן 20 נפצע קשה בהתהפכות באגי בשטח סמוך לביר הדאג' שבנגב. צוותי מד\"א קבעו את מותו של הגבר במקום ופינו את הצעיר לבית החולים סורוקה כשהוא סובל מחבלה רב-מערכתית ומצבו קשה ויציב.",
+   "url": "https://www.walla.co.il/news/breaking-news/383967252",
+   "time": "Tue, 22 Dec 2026 14:47:38 GMT",
+   "ts": 1797950858.0,
+   "src": "walla"
+  },
+  {
    "id": "ynet-sysji11db7x",
    "title": "הגסת' זומן למסור עדות בפני הסנאט על התנהלותו במלחמה נגד איראן",
    "text": "שר ההגנה פיט הגסת' זומן למסור עדות בפני ועדת הכוחות המזוינים של הסנאט האמריקני על אופן ניהול המלחמה נגד איראן. לפי הדיווח ב\"ניו יורק טיימס\", יו\"ר הוועדה ג'ק ריד מסר במכתב להגסת' כי הוא מצפה שבעדותו יתייחס להתנהלות הפנטגון, המדדים להשגת יעדים אסטרטגיים, מניין הנפגעים האמריקנים, הטענות לפגיעה באזרחים, העלויות הכספיות של המלחמה, המחסור בתחמושת בוושינגטון, והדרכים לסיום המלחמה. שר ההגנה האמריקני צפוי להעיד ב-12 בינואר, וזו תהיה הפעם הראשונה מאז יולי שיעיד בפני הקונגרס בנושא.",
    "url": "https://www.ynet.co.il/news/article/sysji11db7x",
    "time": "Tue, 22 Dec 2026 16:42:20 +0200",
    "ts": 1797950540.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967251",
@@ -17,8 +34,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967251",
    "time": "Tue, 22 Dec 2026 14:41:26 GMT",
    "ts": 1797950486.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjarle00w7x",
@@ -27,8 +43,7 @@
    "url": "https://www.ynet.co.il/news/article/rjarle00w7x",
    "time": "Tue, 22 Dec 2026 16:40:08 +0200",
    "ts": 1797950408.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1401410",
@@ -37,8 +52,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401410",
    "time": "Tue, 22 Dec 2026 14:37:01 GMT",
    "ts": 1797950221.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401409",
@@ -47,8 +61,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1401409",
    "time": "Tue, 22 Dec 2026 14:35:18 GMT",
    "ts": 1797950118.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401408",
@@ -57,8 +70,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1401408",
    "time": "Tue, 22 Dec 2026 14:33:38 GMT",
    "ts": 1797950018.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019668-שבועיים-אחרי-הקמת-הממשלה-המהלך-הדרמטי-של",
@@ -67,8 +79,7 @@
    "url": "https://www.srugim.co.il/101019668-שבועיים-אחרי-הקמת-הממשלה-המהלך-הדרמטי-של",
    "time": "Tue, 22 Dec 2026 14:32:51 GMT",
    "ts": 1797949971.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-new-mk-reveals-ptsd-tank-fired-friend-killed",
@@ -77,8 +88,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/new-mk-reveals-ptsd-tank-fired-friend-killed",
    "time": "Tue, 22 Dec 2026 14:30:14 GMT",
    "ts": 1797949814.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hyqt00w00b7l",
@@ -88,8 +98,7 @@
    "time": "Tue, 22 Dec 2026 16:30:08 +0200",
    "ts": 1797949808.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-rjkrdz0011xg",
@@ -98,8 +107,16 @@
    "url": "https://www.ynet.co.il/news/article/rjkrdz0011xg",
    "time": "Tue, 22 Dec 2026 16:30:04 +0200",
    "ts": 1797949804.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
+  },
+  {
+   "id": "srugim-101019667-מזל-טוב-כוכב-דברים-מוזרים-התחתן",
+   "title": "מזל טוב: כוכב ״דברים מוזרים״ התחתן",
+   "text": "אחרי כמעט עשור של זוגיות ושלוש שנות אירוסים, כוכב סדרת הלהיט של נטפליקס \"דברים מוזרים\" ובת זוגו הדוגמנית נישאו בטקס רומנטי מול האוקיינוס באוסטרליה",
+   "url": "https://www.srugim.co.il/101019667-מזל-טוב-כוכב-דברים-מוזרים-התחתן",
+   "time": "Tue, 22 Dec 2026 14:26:50 GMT",
+   "ts": 1797949610.0,
+   "src": "srugim"
   },
   {
    "id": "srugim-101019666-השירות-המטאורולוגי-בעדכון-משמח",
@@ -108,8 +125,7 @@
    "url": "https://www.srugim.co.il/101019666-השירות-המטאורולוגי-בעדכון-משמח",
    "time": "Tue, 22 Dec 2026 14:24:51 GMT",
    "ts": 1797949491.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967249",
@@ -118,8 +134,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967249",
    "time": "Tue, 22 Dec 2026 14:24:44 GMT",
    "ts": 1797949484.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383967248",
@@ -128,8 +143,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967248",
    "time": "Tue, 22 Dec 2026 14:22:39 GMT",
    "ts": 1797949359.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rymdtxdwme",
@@ -138,8 +152,7 @@
    "url": "https://www.ynet.co.il/news/article/rymdtxdwme",
    "time": "Tue, 22 Dec 2026 16:22:28 +0200",
    "ts": 1797949348.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sjm0l11ubqg",
@@ -149,8 +162,7 @@
    "time": "Tue, 22 Dec 2026 16:21:12 +0200",
    "ts": 1797949272.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101019665-אחרי-שנים-של-געגועים-בשורה-מרגשת-למעריצי",
@@ -159,8 +171,7 @@
    "url": "https://www.srugim.co.il/101019665-אחרי-שנים-של-געגועים-בשורה-מרגשת-למעריצי",
    "time": "Tue, 22 Dec 2026 14:13:15 GMT",
    "ts": 1797948795.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101019663-לפיד-מאמץ-את-הביטוי-של-גולן-אינתיפאדת",
@@ -169,8 +180,7 @@
    "url": "https://www.srugim.co.il/101019663-לפיד-מאמץ-את-הביטוי-של-גולן-אינתיפאדת",
    "time": "Tue, 22 Dec 2026 14:10:26 GMT",
    "ts": 1797948626.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1401400",
@@ -179,8 +189,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401400",
    "time": "Tue, 22 Dec 2026 14:09:11 GMT",
    "ts": 1797948551.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401399",
@@ -189,8 +198,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401399",
    "time": "Tue, 22 Dec 2026 14:09:05 GMT",
    "ts": 1797948545.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-r16yqbuwml",
@@ -199,8 +207,7 @@
    "url": "https://www.ynet.co.il/news/article/r16yqbuwml",
    "time": "Tue, 22 Dec 2026 16:08:23 +0200",
    "ts": 1797948503.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967245",
@@ -209,8 +216,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967245",
    "time": "Tue, 22 Dec 2026 14:07:43 GMT",
    "ts": 1797948463.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019664-פתחו-את-החנות-וגילו-רבע-טון-כסף-נעלם",
@@ -219,8 +225,7 @@
    "url": "https://www.srugim.co.il/101019664-פתחו-את-החנות-וגילו-רבע-טון-כסף-נעלם",
    "time": "Tue, 22 Dec 2026 14:07:41 GMT",
    "ts": 1797948461.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101019661-זעם-על-התנהלות-נתניהו-מסוכנת-הזויה-ולא",
@@ -229,8 +234,7 @@
    "url": "https://www.srugim.co.il/101019661-זעם-על-התנהלות-נתניהו-מסוכנת-הזויה-ולא",
    "time": "Tue, 22 Dec 2026 14:06:18 GMT",
    "ts": 1797948378.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-man-arrested-after-offering-free-lawyers-at-right",
@@ -239,8 +243,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/man-arrested-after-offering-free-lawyers-at-right",
    "time": "Tue, 22 Dec 2026 14:05:07 GMT",
    "ts": 1797948307.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1401394",
@@ -249,8 +252,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1401394",
    "time": "Tue, 22 Dec 2026 14:01:37 GMT",
    "ts": 1797948097.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967244",
@@ -259,8 +261,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967244",
    "time": "Tue, 22 Dec 2026 14:01:00 GMT",
    "ts": 1797948060.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1401392",
@@ -269,8 +270,7 @@
    "url": "https://www.maariv.co.il/news/health/article-1401392",
    "time": "Tue, 22 Dec 2026 14:00:21 GMT",
    "ts": 1797948021.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-french-foreign-minister-body-language-lebanon",
@@ -279,8 +279,7 @@
    "url": "https://www.i24news.tv/he/news/international/middle-east/french-foreign-minister-body-language-lebanon",
    "time": "Tue, 22 Dec 2026 14:00:09 GMT",
    "ts": 1797948009.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-finance-ministry-unveils-partnership-tax-reform",
@@ -289,8 +288,7 @@
    "url": "https://www.i24news.tv/he/news/economic/finance-ministry-unveils-partnership-tax-reform",
    "time": "Tue, 22 Dec 2026 14:00:00 GMT",
    "ts": 1797948000.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hybhaxdbqg",
@@ -300,8 +298,7 @@
    "time": "Tue, 22 Dec 2026 15:57:56 +0200",
    "ts": 1797947876.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-skyfalo11qg",
@@ -311,8 +308,7 @@
    "time": "Tue, 22 Dec 2026 15:57:13 +0200",
    "ts": 1797947833.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "walla-383967243",
@@ -321,8 +317,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967243",
    "time": "Tue, 22 Dec 2026 13:57:08 GMT",
    "ts": 1797947828.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019662-במקום-טרור-דגלי-צהל-הונפו-במתחם-אונרא",
@@ -331,8 +326,7 @@
    "url": "https://www.srugim.co.il/101019662-במקום-טרור-דגלי-צהל-הונפו-במתחם-אונרא",
    "time": "Tue, 22 Dec 2026 13:55:30 GMT",
    "ts": 1797947730.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1401396",
@@ -341,8 +335,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401396",
    "time": "Tue, 22 Dec 2026 13:53:09 GMT",
    "ts": 1797947589.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967240",
@@ -351,8 +344,7 @@
    "url": "https://www.walla.co.il/sheva/israel/383967240",
    "time": "Tue, 22 Dec 2026 13:51:50 GMT",
    "ts": 1797947510.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019657-מצר-חדמש-או-עלה-בידי-מה-תהיה-מילת-השנה",
@@ -361,8 +353,7 @@
    "url": "https://www.srugim.co.il/101019657-מצר-חדמש-או-עלה-בידי-מה-תהיה-מילת-השנה",
    "time": "Tue, 22 Dec 2026 13:48:40 GMT",
    "ts": 1797947320.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101019660-מאפינס-שוקולד-וניל-מתכון-ל-12-יחידות",
@@ -371,8 +362,7 @@
    "url": "https://www.srugim.co.il/101019660-מאפינס-שוקולד-וניל-מתכון-ל-12-יחידות",
    "time": "Tue, 22 Dec 2026 13:48:06 GMT",
    "ts": 1797947286.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1401393",
@@ -381,8 +371,7 @@
    "url": "https://www.maariv.co.il/news/health/article-1401393",
    "time": "Tue, 22 Dec 2026 13:47:14 GMT",
    "ts": 1797947234.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-h15zaxdzql",
@@ -392,8 +381,7 @@
    "time": "Tue, 22 Dec 2026 15:45:59 +0200",
    "ts": 1797947159.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1401390",
@@ -402,8 +390,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1401390",
    "time": "Tue, 22 Dec 2026 13:39:31 GMT",
    "ts": 1797946771.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019659-לקראת-הפגישה-עם-טראמפ-איזנקוט-נחת-בארהב",
@@ -412,8 +399,7 @@
    "url": "https://www.srugim.co.il/101019659-לקראת-הפגישה-עם-טראמפ-איזנקוט-נחת-בארהב",
    "time": "Tue, 22 Dec 2026 13:35:47 GMT",
    "ts": 1797946547.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-3880338",
@@ -423,8 +409,7 @@
    "time": "Tue, 22 Dec 2026 13:35:00 GMT",
    "ts": 1797946500.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-syukyeozmg",
@@ -434,8 +419,7 @@
    "time": "Tue, 22 Dec 2026 15:32:00 +0200",
    "ts": 1797946320.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "walla-3880337",
@@ -445,8 +429,7 @@
    "time": "Tue, 22 Dec 2026 13:31:00 GMT",
    "ts": 1797946260.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101019658-אחרי-הפגז-בחרמון-זו-הדרישה-של-נפאל",
@@ -455,8 +438,7 @@
    "url": "https://www.srugim.co.il/101019658-אחרי-הפגז-בחרמון-זו-הדרישה-של-נפאל",
    "time": "Tue, 22 Dec 2026 13:30:54 GMT",
    "ts": 1797946254.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bjihlk0011xe",
@@ -465,8 +447,7 @@
    "url": "https://www.ynet.co.il/news/article/bjihlk0011xe",
    "time": "Tue, 22 Dec 2026 15:30:25 +0200",
    "ts": 1797946225.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-eisenkot-expected-to-land-in-us-before-trump",
@@ -475,8 +456,7 @@
    "url": "https://www.i24news.tv/he/news/news/diplomacy/eisenkot-expected-to-land-in-us-before-trump",
    "time": "Tue, 22 Dec 2026 13:27:56 GMT",
    "ts": 1797946076.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hjpiuedz7e",
@@ -485,8 +465,7 @@
    "url": "https://www.ynet.co.il/news/article/hjpiuedz7e",
    "time": "Tue, 22 Dec 2026 15:26:59 +0200",
    "ts": 1797946019.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967225",
@@ -495,8 +474,7 @@
    "url": "https://www.walla.co.il/sheva/israel/383967225",
    "time": "Tue, 22 Dec 2026 13:26:40 GMT",
    "ts": 1797946000.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hjd1qgozmx",
@@ -505,8 +483,7 @@
    "url": "https://www.ynet.co.il/news/article/hjd1qgozmx",
    "time": "Tue, 22 Dec 2026 15:24:46 +0200",
    "ts": 1797945886.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hkxds6d11ml",
@@ -515,8 +492,7 @@
    "url": "https://www.ynet.co.il/news/article/hkxds6d11ml",
    "time": "Tue, 22 Dec 2026 15:23:11 +0200",
    "ts": 1797945791.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1401385",
@@ -525,8 +501,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401385",
    "time": "Tue, 22 Dec 2026 13:22:55 GMT",
    "ts": 1797945775.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401382",
@@ -535,8 +510,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1401382",
    "time": "Tue, 22 Dec 2026 13:22:53 GMT",
    "ts": 1797945773.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019655-400-שקל-לשעת-תה-בירושלים-בדקנו-אם-זה",
@@ -545,8 +519,7 @@
    "url": "https://www.srugim.co.il/101019655-400-שקל-לשעת-תה-בירושלים-בדקנו-אם-זה",
    "time": "Tue, 22 Dec 2026 13:22:35 GMT",
    "ts": 1797945755.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-sk00bseob7x",
@@ -555,8 +528,7 @@
    "url": "https://www.ynet.co.il/news/article/sk00bseob7x",
    "time": "Tue, 22 Dec 2026 15:21:50 +0200",
    "ts": 1797945710.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019656-אחרי-שנים-של-עשן-הבשורה-הגדולה-לתושבי",
@@ -565,8 +537,7 @@
    "url": "https://www.srugim.co.il/101019656-אחרי-שנים-של-עשן-הבשורה-הגדולה-לתושבי",
    "time": "Tue, 22 Dec 2026 13:20:39 GMT",
    "ts": 1797945639.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967234",
@@ -575,8 +546,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967234",
    "time": "Tue, 22 Dec 2026 13:20:34 GMT",
    "ts": 1797945634.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383967232",
@@ -585,8 +555,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967232",
    "time": "Tue, 22 Dec 2026 13:17:23 GMT",
    "ts": 1797945443.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1401381",
@@ -595,8 +564,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401381",
    "time": "Tue, 22 Dec 2026 13:16:14 GMT",
    "ts": 1797945374.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967231",
@@ -605,8 +573,7 @@
    "url": "https://www.walla.co.il/news/israel/383967231",
    "time": "Tue, 22 Dec 2026 13:15:45 GMT",
    "ts": 1797945345.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1401379",
@@ -13682,33 +13649,6 @@
    "url": "https://www.maariv.co.il/news/politics/article-1400538",
    "time": "Sun, 20 Dec 2026 10:27:56 GMT",
    "ts": 1797762476.0,
-   "src": "maariv"
-  },
-  {
-   "id": "srugim-101019341-ילדי-גן-הכינו-הפתעה-לעובדי-הניקיון-של",
-   "title": "ההפתעה שהכינו ילדי הגן לעובדי הניקיון של העיר",
-   "text": "מבזק החדשות הטובות של \"סרוגים\"  והשבוע: חיילת שנסעה שלוש שעות כדי להודות לרב יגאל כהן על השינוי בחייה, ילדי גן בבית שאן שהכינו ארוחת בוקר לעובדי הניקיון, ותלמידים שקיבלו את המחנך שלהם בחזרה מהמילואים עם הפתעה מרגשת",
-   "url": "https://www.srugim.co.il/101019341-ילדי-גן-הכינו-הפתעה-לעובדי-הניקיון-של",
-   "time": "Sun, 20 Dec 2026 10:26:45 GMT",
-   "ts": 1797762405.0,
-   "src": "srugim"
-  },
-  {
-   "id": "ynet-hy3viqh11xx",
-   "title": "ליברמן: נאריך את השירות הסדיר בצה\"ל לשלוש שנים",
-   "text": "שר הביטחון אביגדור ליברמן אמר אחרי אישור החלטת הממשלה כי \"היום הנחנו את היסודות להסדרה כוללת של סוגיית השירות במדינת ישראל. עם גיבוש המתווה על ידי ועדת שקדי, נפעל לקידום חוק שירות אזרחי וחוק מילואים חדש, להארכת השירות הסדיר ל-36 חודשים וליישום המלצות ועדת מור יוסף לשיקום פצועי צה\"ל. מכלול הצעדים הללו נועד לתת מענה מקיף לכלל סוגיות השירות\".",
-   "url": "https://www.ynet.co.il/news/article/hy3viqh11xx",
-   "time": "Sun, 20 Dec 2026 12:23:28 +0200",
-   "ts": 1797762208.0,
-   "src": "ynet"
-  },
-  {
-   "id": "maariv-article-1400525",
-   "title": "הטקס שלא התקיים כמעט 2,000 שנה חוזר לירושלים - ויש כבר תאריך",
-   "text": "תוכנית יוצאת דופן המתגבשת בימים אלה בישראל מעוררת עניין בקרב חוגים דתיים ברחבי העולם. במרכזה עומד הניסיון לחדש את טקס שריפת הפרה האדומה, שנועד לאפשר טהרה מטומאת המת ולא התקיים במתכונתו ההלכתית המלאה זה כמעט 2,000 שנה. עבור חלק מהנוצרים האוונגליסטים, חידוש המצווה והקמת בית המקדש השלישי הם אבני דרך בהתגשמות נבואות אחרית הימים. בכתבה שפורסמה אתמול (שבת) בעיתון ה\"טיימס\" הבריטי הוצגה מעורבותו של ביירון סטינסון, נוצרי אוונגליסט מטקסס, שסייע להביא לישראל חמש פרות אדומות בשנת 2022, לאחר חיפושים נרחבים בחוות בקר ברחבי ארה\"ב.  אלא שכעת מקבל המיזם תפנית משמעותית. המכון הלאומי לחקר פרה אדומה בישראל פרסם תוכנית עבודה מפורטת לחידוש המצווה, ואף הציב תאריך יעד לקיום הטקס בהר הזיתים בירושלים: 3 באוגוסט 2028. על פי המכון, במהלך השנה נולדו בישראל שלוש עגלות אדומות העשויות להתאים לדרישות ההלכה. נוסף על כך, אותרה חלקת קרקע בבעלות פרטית בהר הזיתים שעשויה להתאים לקיום הטקס, וכן אותר כהן המיועד להשתתף בו. עם זאת, הדרך לקיום המצווה עדיין ארוכה. על הפרה לעמוד בדרישות הלכתיות מחמירות הנוגעות לצבע שערה, להיעדר מומים ולכך שלא שימשה לעבודה. גם מקום קיום הטקס והכשרת הכהן מחייבים היערכות מיוחדת וקבלת אישורים. ביולי 2025 נערך בשומרון תרגול של שריפת פרה אדומה שנפסלה לשימוש במצווה. האפר שהופק בתרגול אינו כשר לשימוש בטקסי הטהרה על פי ההלכה.  בין מצווה יהודית לנבואה אפוקליפטית מקורה של מצוות הפרה האדומה בספר במדבר, שבו מתואר כיצד שימש אפר הפרה לטהרה מטומאת המת. בקרב קבוצות יהודיות הפועלות לחידוש עבודת המקדש, קיום המצווה נתפס כצעד משמעותי בדרך להגשמת חזונן. אולם בקרב חלק מהנוצרים האוונגליסטים זוכה המהלך לפרשנות נוספת. לפי אמונתם, הקמת בית המקדש השלישי בירושלים קשורה לשורת אירועים עתידיים שבשיאם צפויה שיבתו של ישו. התוכנית כבר עוררה התנגדות מצד גורמים ברשות הפלסטינית, החוששים כי חידוש הטקס יוביל להרחבת הפעילות הדתית היהודית בהר הבית. לפי המכון, עלותו הכוללת של המיזם מוערכת ב-10 עד 13 מיליון שקל. בשלב זה מדובר ביוזמה של עמותה עצמאית, ולא בתוכנית ממשלתית מאושרת להקמת בית המקדש השלישי. גם מועד קיום הטקס נותר בגדר יעד התלוי בהשלמת ההכנות.",
-   "url": "https://www.maariv.co.il/news/viral/article-1400525",
-   "time": "Sun, 20 Dec 2026 10:22:52 GMT",
-   "ts": 1797762172.0,
    "src": "maariv"
   }
  ]
