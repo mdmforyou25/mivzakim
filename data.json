@@ -1,14 +1,22 @@
 {
  "items": [
   {
+   "id": "ynet-byek6zuwqe",
+   "title": "הרוג ופצוע קשה בהתהפכות רכב שטח בנגב",
+   "text": "גבר בשנות ה-30 לחייו נהרג בהתהפכות רכב שטח סמוך לכפר הבדואי ביר הדאג' שבצפון הנגב. צוותי מד\"א קבעו את מותו במקום ומפנים לבית החולים סורוקה פצוע בשנות ה-20 לחייו שנפצע באורח קשה.",
+   "url": "https://www.ynet.co.il/news/article/byek6zuwqe",
+   "time": "Tue, 22 Dec 2026 16:51:59 +0200",
+   "ts": 1797951119.0,
+   "src": "ynet"
+  },
+  {
    "id": "walla-383967254",
    "title": "לפיד שוחח עם שר החוץ הבלגי: \"בכוונתנו לחדש את הדיאלוג בין המדינות\"",
    "text": "שר החוץ יאיר לפיד הודיע היום (שלישי) בפוסט ברשת X כי שוחח עם מקבילו הבלגי, מקסים פרבו, שבירך אותו על הקמת הממשלה החדשה. לדברי לפיד, השניים דנו בחידוש הדיאלוג בין המדינות ובדרכים להבטיח את ביטחון תושבי ישראל והאזור, וסיכמו להיפגש בקרוב.",
    "url": "https://www.walla.co.il/news/breaking-news/383967254",
    "time": "Tue, 22 Dec 2026 14:50:04 GMT",
    "ts": 1797951004.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383967252",
@@ -17,8 +25,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967252",
    "time": "Tue, 22 Dec 2026 14:47:38 GMT",
    "ts": 1797950858.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-sysji11db7x",
@@ -27,8 +34,7 @@
    "url": "https://www.ynet.co.il/news/article/sysji11db7x",
    "time": "Tue, 22 Dec 2026 16:42:20 +0200",
    "ts": 1797950540.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967251",
@@ -37,8 +43,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967251",
    "time": "Tue, 22 Dec 2026 14:41:26 GMT",
    "ts": 1797950486.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjarle00w7x",
@@ -47,8 +52,7 @@
    "url": "https://www.ynet.co.il/news/article/rjarle00w7x",
    "time": "Tue, 22 Dec 2026 16:40:08 +0200",
    "ts": 1797950408.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1401410",
@@ -57,8 +61,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401410",
    "time": "Tue, 22 Dec 2026 14:37:01 GMT",
    "ts": 1797950221.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401409",
@@ -67,8 +70,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1401409",
    "time": "Tue, 22 Dec 2026 14:35:18 GMT",
    "ts": 1797950118.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401408",
@@ -77,8 +79,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1401408",
    "time": "Tue, 22 Dec 2026 14:33:38 GMT",
    "ts": 1797950018.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019668-שבועיים-אחרי-הקמת-הממשלה-המהלך-הדרמטי-של",
@@ -87,8 +88,7 @@
    "url": "https://www.srugim.co.il/101019668-שבועיים-אחרי-הקמת-הממשלה-המהלך-הדרמטי-של",
    "time": "Tue, 22 Dec 2026 14:32:51 GMT",
    "ts": 1797949971.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-new-mk-reveals-ptsd-tank-fired-friend-killed",
@@ -97,8 +97,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/new-mk-reveals-ptsd-tank-fired-friend-killed",
    "time": "Tue, 22 Dec 2026 14:30:14 GMT",
    "ts": 1797949814.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hyqt00w00b7l",
@@ -108,8 +107,7 @@
    "time": "Tue, 22 Dec 2026 16:30:08 +0200",
    "ts": 1797949808.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-rjkrdz0011xg",
@@ -118,8 +116,7 @@
    "url": "https://www.ynet.co.il/news/article/rjkrdz0011xg",
    "time": "Tue, 22 Dec 2026 16:30:04 +0200",
    "ts": 1797949804.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019667-מזל-טוב-כוכב-דברים-מוזרים-התחתן",
@@ -128,8 +125,7 @@
    "url": "https://www.srugim.co.il/101019667-מזל-טוב-כוכב-דברים-מוזרים-התחתן",
    "time": "Tue, 22 Dec 2026 14:26:50 GMT",
    "ts": 1797949610.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101019666-השירות-המטאורולוגי-בעדכון-משמח",
@@ -138,8 +134,7 @@
    "url": "https://www.srugim.co.il/101019666-השירות-המטאורולוגי-בעדכון-משמח",
    "time": "Tue, 22 Dec 2026 14:24:51 GMT",
    "ts": 1797949491.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967249",
@@ -148,8 +143,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967249",
    "time": "Tue, 22 Dec 2026 14:24:44 GMT",
    "ts": 1797949484.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383967248",
@@ -158,8 +152,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967248",
    "time": "Tue, 22 Dec 2026 14:22:39 GMT",
    "ts": 1797949359.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rymdtxdwme",
@@ -168,8 +161,7 @@
    "url": "https://www.ynet.co.il/news/article/rymdtxdwme",
    "time": "Tue, 22 Dec 2026 16:22:28 +0200",
    "ts": 1797949348.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sjm0l11ubqg",
@@ -179,8 +171,7 @@
    "time": "Tue, 22 Dec 2026 16:21:12 +0200",
    "ts": 1797949272.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101019665-אחרי-שנים-של-געגועים-בשורה-מרגשת-למעריצי",
@@ -189,8 +180,7 @@
    "url": "https://www.srugim.co.il/101019665-אחרי-שנים-של-געגועים-בשורה-מרגשת-למעריצי",
    "time": "Tue, 22 Dec 2026 14:13:15 GMT",
    "ts": 1797948795.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101019663-לפיד-מאמץ-את-הביטוי-של-גולן-אינתיפאדת",
@@ -199,8 +189,7 @@
    "url": "https://www.srugim.co.il/101019663-לפיד-מאמץ-את-הביטוי-של-גולן-אינתיפאדת",
    "time": "Tue, 22 Dec 2026 14:10:26 GMT",
    "ts": 1797948626.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1401400",
@@ -209,18 +198,16 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401400",
    "time": "Tue, 22 Dec 2026 14:09:11 GMT",
    "ts": 1797948551.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401399",
-   "title": "אנשי איזנקוט קיוו שנתניהו לא יחבל להם בביקור - ואז הוא פתח את הפה",
+   "title": "בלשכת איזנקוט חששו שנתניהו יחבל בביקור - אז הוא הכין הפתעה: \"רימה אותם\"",
    "text": "מטוס ראש הממשלה, \"כנף ציון\", נחת לפני זמן קצר בפלורידה, לקראת פגישתם של ראש הממשלה גדי איזנקוט ונשיא ארצות הברית דונלד טראמפ. אלא שהביקור המדיני מתקיים בצל מתיחות מול מחנה נתניהו: לאחר שגורמים המזוהים עם ראש האופוזיציה בארצות הברית מתחו ביקורת על הפגישה הצפויה, בסביבת איזנקוט מקווים כי בנימין נתניהו יעניק גיבוי לביקור, ואף חוששים מניסיון לחבל בו. בכיר בלשכת ראש הממשלה מסר לפני הטיסה: \"קודם כול, אני מקווה שביטחון ישראל יעמוד לנגד עיניו של יו\"ר האופוזיציה, אם כי ראיתי גם לא מעט שיקולים אחרים. אני מקווה מאוד שהוא לא חושב לחבל, בטח לא באירועים מבצעיים ובטח לא בביקור הממלכתי\".  NEW: @netanyahu pushes back on claims that he didn't inform the incoming prime minister about a proposed strike on Iran before the handover of power&mdash;revealing he ordered the army to prepare an attack alone if needed. \"Our preference is to act with the United States, but with the United States or without the United States... we will have to act alone.\" Calling the decision not to strike a \"tragic decision,\" he tells @kilmeade Israel \"lost a very valuable window of opportunity.\" &mdash; FOX & Friends (@foxandfriends) December 22, 2026    במקביל לחשש שהביעו בסביבת איזנקוט מפני ניסיונות לחבל בביקורו, התראיין נתניהו לרשת פוקס ניוז, התייחס לפגישה הצפויה עם טראמפ וקרא לפעולה צבאית דחופה נגד איראן: \"הנושא החשוב ביותר הוא לנקוט פעולה נגד איראן שתסייע להפיל את המשטר הזה\", אמר נתניהו. \"אני חושש שלממשלה הנוכחית הייתה הזדמנות לפעול במהירות, בחלון זמן חשוב, כדי למנוע מאיראן לפתח נשק קטלני. אם יחליטו לפעול עכשיו, כבר אמרתי שאתמוך בפעולה כזאת. אבל אני חושב שהזמן אוזל. למעשה, זמן רב כבר אבד, והשעה מתקרבת. חייבים לפעול\". בהמשך, נתניהו הודה כי הוא שוחח עם איזנקוט כבר לפני כמה: \"אמרתי לו: 'תראה, הסכנה לישראל גדולה כל כך עד שמדובר בסכנה קיומית, בגלל מה שאיראן מנסה לפתח כעת'. אמרתי לו: 'בוא נקים ממשלת אחדות. אתה תהיה ראשון ואני אהיה שני'. זה ויתור גדול מצדי, משום שאנחנו המפלגה הגדולה ביותר בפער ניכר, ואני זכיתי ברוב המכריע של קולות היהודים. אבל אמרתי לו: 'קדימה, תקים את הממשלה, אני אהיה מספר שתיים שלך, ונפעל במהירות לנוכח הסכנה הגדולה שניצבת בפנינו'\".  לאחר מכן התייחס נתניהו לדיווחים שלפיהם הורה להיערך לתקיפה באיראן ערב חילופי השלטון, ללא שיתוף של ארצות הברית: \"הוא סירב, ולכן כינסתי את ראשי מערכת הביטחון. אמרתי שאין לנו זמן. ההעדפה שלנו היא לפעול עם ארצות הברית, אבל עם ארצות הברית או בלעדיה, כמי שאמונים על ביטחונה וקיומה של המדינה היהודית היחידה, נצטרך לפעול בעצמנו. לכן נתתי לצבא הוראה להיערך לתקיפה כזאת בתוך ימים ספורים. \"אם איזנקוט יכול להביא את טראמפ להצטרף, מצוין. אם לא, שיפעל. אני אתן לו גיבוי. הם לא מודים שהשיחה הזאת התקיימה ושהמלצנו להם על תוכנית הפעולה הזאת\". נשאל על האלימות - ותקף את איזנקוט בהמשך הריאיון עומת נתניהו עם אירועי האלימות במחאות נגד הממשלה, לרבות תקיפת שוטרים וקריאות נגד ערבים, אך דחה את תיאור האירועים והפנה את האש לעבר איזנקוט ומחאות השמאל בעבר. המראיין בפוקס ניוז שאל: \"אני רוצה לדבר על מה שקורה בישראל. קראת להפגנות, אבל הייתה אלימות. שוטרים נפצעו ואושפזו, ונשמעו קריאות נגד ערבים ברחובות. מה דעתך על כך? האם לכך התכוונת כשקראת לציבור לצאת לרחובות?\"  Fox News: There is violence in Israel. Is that what you envision? Police officers being hurt in the streets, and basically on your urging? Netanyahu: This is a misrepresentation of what is happening in Israel. https://t.co/BEhQAKW8GR &mdash; Clash Report (@clashreport) December 22, 2026    נתניהו השיב: \"זהו סילוף חמור של מה שקורה בישראל. למעשה, ההפך הוא הנכון. המוני ישראלים מכל שכבות האוכלוסייה, נשים וגברים, אבות, אמהות וילדים, דתיים וחילונים, הציפו את הרחובות משום שהם מרגישים שרימו אותם. איזנקוט רימה אותם&hellip;\" כשנשאל במפורש אם הוא מגנה את האלימות, השיב נתניהו: \"כמובן, אבל תראה מה הייתה האלימות. אתה צריך להבין, בריאן, זה סילוף של המציאות. בארבע השנים האחרונות היו הפגנות אלימות של השמאל הקיצוני נגד הממשלה, נגד ממשלה שנבחרה כדין. הם חסמו את הכבישים הראשיים בישראל בשעות העומס, השביתו את נמל התעופה הבינלאומי, תקפו שוטרים ותקפו אותי. הם קראו לרצוח אותי, את אשתי ואת ילדיי. הם ירו פצצות תאורה שכמעט שרפו למוות איש ביטחון ליד ביתי\". בעקבות הריאיון, שר החוץ יאיר לפיד הוציא הודעה בה תקף את נתניהו: \"אינתיפאדת נתניהו ממשיכה לפגוע במדינת ישראל ובטחונה. מעולם לא התראיין ראש אופוזיציה ישראלי בארה״ב שעות ספורות לפני פגישת ראש הממשלה עם נשיא ארצות הברית. נתניהו לא מנסה לפגוע בממשלה, הוא מנסה לפגוע במדינה. מאחל לראש הממשלה, גדי איזנקוט, פגישה מוצלחת, משוכנע שיביא רוח חדשה והישגים למדינת ישראל\". בתוך כך, ברק רביד עדכן שהנשיא טראמפ לא צפה בראיון של נתניהו בפוקס ולא ידע שהוא התקיים.",
    "url": "https://www.maariv.co.il/news/politics/article-1401399",
    "time": "Tue, 22 Dec 2026 14:09:05 GMT",
    "ts": 1797948545.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-r16yqbuwml",
@@ -229,8 +216,7 @@
    "url": "https://www.ynet.co.il/news/article/r16yqbuwml",
    "time": "Tue, 22 Dec 2026 16:08:23 +0200",
    "ts": 1797948503.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967245",
@@ -239,8 +225,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967245",
    "time": "Tue, 22 Dec 2026 14:07:43 GMT",
    "ts": 1797948463.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019664-פתחו-את-החנות-וגילו-רבע-טון-כסף-נעלם",
@@ -249,8 +234,7 @@
    "url": "https://www.srugim.co.il/101019664-פתחו-את-החנות-וגילו-רבע-טון-כסף-נעלם",
    "time": "Tue, 22 Dec 2026 14:07:41 GMT",
    "ts": 1797948461.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101019661-זעם-על-התנהלות-נתניהו-מסוכנת-הזויה-ולא",
@@ -259,8 +243,7 @@
    "url": "https://www.srugim.co.il/101019661-זעם-על-התנהלות-נתניהו-מסוכנת-הזויה-ולא",
    "time": "Tue, 22 Dec 2026 14:06:18 GMT",
    "ts": 1797948378.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-man-arrested-after-offering-free-lawyers-at-right",
@@ -269,8 +252,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/man-arrested-after-offering-free-lawyers-at-right",
    "time": "Tue, 22 Dec 2026 14:05:07 GMT",
    "ts": 1797948307.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1401394",
@@ -279,8 +261,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1401394",
    "time": "Tue, 22 Dec 2026 14:01:37 GMT",
    "ts": 1797948097.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967244",
@@ -289,8 +270,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967244",
    "time": "Tue, 22 Dec 2026 14:01:00 GMT",
    "ts": 1797948060.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1401392",
@@ -299,8 +279,7 @@
    "url": "https://www.maariv.co.il/news/health/article-1401392",
    "time": "Tue, 22 Dec 2026 14:00:21 GMT",
    "ts": 1797948021.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-french-foreign-minister-body-language-lebanon",
@@ -309,8 +288,7 @@
    "url": "https://www.i24news.tv/he/news/international/middle-east/french-foreign-minister-body-language-lebanon",
    "time": "Tue, 22 Dec 2026 14:00:09 GMT",
    "ts": 1797948009.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-finance-ministry-unveils-partnership-tax-reform",
@@ -319,8 +297,7 @@
    "url": "https://www.i24news.tv/he/news/economic/finance-ministry-unveils-partnership-tax-reform",
    "time": "Tue, 22 Dec 2026 14:00:00 GMT",
    "ts": 1797948000.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hybhaxdbqg",
@@ -330,8 +307,7 @@
    "time": "Tue, 22 Dec 2026 15:57:56 +0200",
    "ts": 1797947876.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-skyfalo11qg",
@@ -341,8 +317,7 @@
    "time": "Tue, 22 Dec 2026 15:57:13 +0200",
    "ts": 1797947833.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "walla-383967243",
@@ -351,8 +326,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967243",
    "time": "Tue, 22 Dec 2026 13:57:08 GMT",
    "ts": 1797947828.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019662-במקום-טרור-דגלי-צהל-הונפו-במתחם-אונרא",
@@ -361,8 +335,7 @@
    "url": "https://www.srugim.co.il/101019662-במקום-טרור-דגלי-צהל-הונפו-במתחם-אונרא",
    "time": "Tue, 22 Dec 2026 13:55:30 GMT",
    "ts": 1797947730.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1401396",
@@ -371,8 +344,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401396",
    "time": "Tue, 22 Dec 2026 13:53:09 GMT",
    "ts": 1797947589.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967240",
@@ -381,8 +353,7 @@
    "url": "https://www.walla.co.il/sheva/israel/383967240",
    "time": "Tue, 22 Dec 2026 13:51:50 GMT",
    "ts": 1797947510.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019657-מצר-חדמש-או-עלה-בידי-מה-תהיה-מילת-השנה",
@@ -391,8 +362,7 @@
    "url": "https://www.srugim.co.il/101019657-מצר-חדמש-או-עלה-בידי-מה-תהיה-מילת-השנה",
    "time": "Tue, 22 Dec 2026 13:48:40 GMT",
    "ts": 1797947320.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101019660-מאפינס-שוקולד-וניל-מתכון-ל-12-יחידות",
@@ -401,8 +371,7 @@
    "url": "https://www.srugim.co.il/101019660-מאפינס-שוקולד-וניל-מתכון-ל-12-יחידות",
    "time": "Tue, 22 Dec 2026 13:48:06 GMT",
    "ts": 1797947286.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1401393",
@@ -411,8 +380,7 @@
    "url": "https://www.maariv.co.il/news/health/article-1401393",
    "time": "Tue, 22 Dec 2026 13:47:14 GMT",
    "ts": 1797947234.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-h15zaxdzql",
@@ -422,8 +390,7 @@
    "time": "Tue, 22 Dec 2026 15:45:59 +0200",
    "ts": 1797947159.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1401390",
@@ -432,8 +399,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1401390",
    "time": "Tue, 22 Dec 2026 13:39:31 GMT",
    "ts": 1797946771.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019659-לקראת-הפגישה-עם-טראמפ-איזנקוט-נחת-בארהב",
@@ -442,8 +408,7 @@
    "url": "https://www.srugim.co.il/101019659-לקראת-הפגישה-עם-טראמפ-איזנקוט-נחת-בארהב",
    "time": "Tue, 22 Dec 2026 13:35:47 GMT",
    "ts": 1797946547.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-3880338",
@@ -453,8 +418,7 @@
    "time": "Tue, 22 Dec 2026 13:35:00 GMT",
    "ts": 1797946500.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-syukyeozmg",
@@ -464,8 +428,7 @@
    "time": "Tue, 22 Dec 2026 15:32:00 +0200",
    "ts": 1797946320.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "walla-3880337",
@@ -475,8 +438,7 @@
    "time": "Tue, 22 Dec 2026 13:31:00 GMT",
    "ts": 1797946260.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101019658-אחרי-הפגז-בחרמון-זו-הדרישה-של-נפאל",
@@ -485,8 +447,7 @@
    "url": "https://www.srugim.co.il/101019658-אחרי-הפגז-בחרמון-זו-הדרישה-של-נפאל",
    "time": "Tue, 22 Dec 2026 13:30:54 GMT",
    "ts": 1797946254.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bjihlk0011xe",
@@ -495,8 +456,7 @@
    "url": "https://www.ynet.co.il/news/article/bjihlk0011xe",
    "time": "Tue, 22 Dec 2026 15:30:25 +0200",
    "ts": 1797946225.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-eisenkot-expected-to-land-in-us-before-trump",
@@ -505,8 +465,7 @@
    "url": "https://www.i24news.tv/he/news/news/diplomacy/eisenkot-expected-to-land-in-us-before-trump",
    "time": "Tue, 22 Dec 2026 13:27:56 GMT",
    "ts": 1797946076.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hjpiuedz7e",
@@ -515,8 +474,7 @@
    "url": "https://www.ynet.co.il/news/article/hjpiuedz7e",
    "time": "Tue, 22 Dec 2026 15:26:59 +0200",
    "ts": 1797946019.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967225",
@@ -525,8 +483,7 @@
    "url": "https://www.walla.co.il/sheva/israel/383967225",
    "time": "Tue, 22 Dec 2026 13:26:40 GMT",
    "ts": 1797946000.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hjd1qgozmx",
@@ -535,8 +492,7 @@
    "url": "https://www.ynet.co.il/news/article/hjd1qgozmx",
    "time": "Tue, 22 Dec 2026 15:24:46 +0200",
    "ts": 1797945886.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hkxds6d11ml",
@@ -545,8 +501,7 @@
    "url": "https://www.ynet.co.il/news/article/hkxds6d11ml",
    "time": "Tue, 22 Dec 2026 15:23:11 +0200",
    "ts": 1797945791.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1401385",
@@ -555,8 +510,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401385",
    "time": "Tue, 22 Dec 2026 13:22:55 GMT",
    "ts": 1797945775.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401382",
@@ -565,8 +519,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1401382",
    "time": "Tue, 22 Dec 2026 13:22:53 GMT",
    "ts": 1797945773.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019655-400-שקל-לשעת-תה-בירושלים-בדקנו-אם-זה",
@@ -575,8 +528,7 @@
    "url": "https://www.srugim.co.il/101019655-400-שקל-לשעת-תה-בירושלים-בדקנו-אם-זה",
    "time": "Tue, 22 Dec 2026 13:22:35 GMT",
    "ts": 1797945755.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-sk00bseob7x",
@@ -585,8 +537,7 @@
    "url": "https://www.ynet.co.il/news/article/sk00bseob7x",
    "time": "Tue, 22 Dec 2026 15:21:50 +0200",
    "ts": 1797945710.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019656-אחרי-שנים-של-עשן-הבשורה-הגדולה-לתושבי",
@@ -595,8 +546,7 @@
    "url": "https://www.srugim.co.il/101019656-אחרי-שנים-של-עשן-הבשורה-הגדולה-לתושבי",
    "time": "Tue, 22 Dec 2026 13:20:39 GMT",
    "ts": 1797945639.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967234",
@@ -605,8 +555,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967234",
    "time": "Tue, 22 Dec 2026 13:20:34 GMT",
    "ts": 1797945634.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383967232",
@@ -13700,15 +13649,6 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1400539",
    "time": "Sun, 20 Dec 2026 10:28:56 GMT",
    "ts": 1797762536.0,
-   "src": "maariv"
-  },
-  {
-   "id": "maariv-article-1400538",
-   "title": "הגישושים בקואליציה אצל השותפה של נתניהו - והתשובה שקיבלו: \"אין לנו זכות קיום\"",
-   "text": "ח\"כ יוליה מלינובסקי (ישראל ביתנו) חשפה הבוקר (ראשון) כי פנתה באופן אישי לחברי כנסת ממפלגת הציונות הדתית בראשות בצלאל סמוטריץ', בניסיון לשכנעם להצטרף לממשלת גדי איזנקוט. בריאיון לגדי נס ברדיו צפון 104.5FM סיפרה מלינובסקי כי חברי הכנסת שעמם שוחחה קשרו את עתידה הפוליטי של מפלגתם בברית עם הליכוד. \"אני דיברתי באופן אישי עם ח\"כים בציונות הדתית שיצטרפו, התשובה הייתה 'אין לנו זכות קיום בלי ליכוד'\", סיפרה מלינובסקי. לדבריה, הדלת להצטרפותן של מפלגות מהאופוזיציה לממשלה נותרה פתוחה, לרבות הליכוד עצמה. \"הליכוד מוזמן להצטרף לקואליציה, אבל הביביזם לא נמצא בסולם הערכים\", הבהירה. \"אגב, גם הציונות הדתית, שצביקה מור חבר בה, מוזמנת להצטרף\".  על רקע העימותים בין מפגינים לשוטרים במהלך המחאה נגד הממשלה אמש בתל אביב, יצאה מלינובסקי נגד זיהוי המחאה עם מחנה הימין כולו, וטענה כי המניע המרכזי של המפגינים הוא השבתו של ראש האופוזיציה בנימין נתניהו לשלטון. \"אני מסרבת לקרוא להפגנות עכשיו כהפגנות ימין. אם הימין זו גזענות, אלימות ולהרביץ לשוטרים, אני לא מוכנה לימין כזה\", אמרה. \"ההפגנות כרגע הן לא הפגנות למען מטרה, אלא הפגנה להחזיר את נתניהו לשלטון\", סיכמה.  \"נשקול כל דבר לגופו\" מי שפעל בעצמו לקידום ממשלת אחדות עוד בטרם השבעת הממשלה היה יו\"ר הציונות הדתית, בצלאל סמוטריץ'. במסגרת המאמצים למנוע את הקמתה של ממשלת מיעוט בתמיכת המפלגות הערביות, קיים סמוטריץ' שיחות עם ראש הממשלה לשעבר נפתלי בנט. \"אני לאורך כל התקופה, מלמחרת הבחירות, הופך כל אבן כדי להביא להקמתה של ממשלת אחדות\", אמר סמוטריץ' בישיבת סיעתו, כשנשאל על המגעים עם בנט.  גם לאחר השבעת הממשלה הותיר סמוטריץ' פתח לשיתוף פעולה נקודתי עם הקואליציה. ביום שני האחרון, כשנשאל בישיבת סיעתו אם הציונות הדתית תתמוך בהצעות חוק שתביא ממשלת איזנקוט ושאותן תמצא ראויות, השיב כי \"נשקול כל דבר לגופו\". עם זאת, הבהיר כי בכוונתו לפעול לגיבוש עמדה משותפת עם יתר סיעות האופוזיציה.",
-   "url": "https://www.maariv.co.il/news/politics/article-1400538",
-   "time": "Sun, 20 Dec 2026 10:27:56 GMT",
-   "ts": 1797762476.0,
    "src": "maariv"
   }
  ]
