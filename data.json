@@ -8,7 +8,8 @@
    "time": "Tue, 22 Dec 2026 10:20:00 GMT",
    "ts": 1797931073.0428245,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3877304",
@@ -18,7 +19,8 @@
    "time": "Tue, 22 Dec 2026 10:26:00 GMT",
    "ts": 1797931073.0427856,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3880316",
@@ -28,7 +30,8 @@
    "time": "Tue, 22 Dec 2026 11:24:00 GMT",
    "ts": 1797931073.0427434,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3880320",
@@ -38,7 +41,8 @@
    "time": "Tue, 22 Dec 2026 11:38:00 GMT",
    "ts": 1797931073.042686,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "ynet-ry6itnww7g",
@@ -47,7 +51,8 @@
    "url": "https://www.ynet.co.il/news/article/ry6itnww7g",
    "time": "Tue, 22 Dec 2026 11:14:41 +0200",
    "ts": 1797930881.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401281",
@@ -56,7 +61,8 @@
    "url": "https://www.maariv.co.il/news/law/article-1401281",
    "time": "Tue, 22 Dec 2026 09:13:04 GMT",
    "ts": 1797930784.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101019601-אחרי-שלא-נכנסה-לכנסת-התפקיד-הבא-של-נטעלי",
@@ -65,7 +71,8 @@
    "url": "https://www.srugim.co.il/101019601-אחרי-שלא-נכנסה-לכנסת-התפקיד-הבא-של-נטעלי",
    "time": "Tue, 22 Dec 2026 09:12:27 GMT",
    "ts": 1797930747.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383967185",
@@ -74,7 +81,8 @@
    "url": "https://www.walla.co.il/news/israel/383967185",
    "time": "Tue, 22 Dec 2026 09:12:19 GMT",
    "ts": 1797930739.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101019599-אנחנו-מצטערים-שהצבענו-לאיזנקוט-עשינו",
@@ -83,7 +91,8 @@
    "url": "https://www.srugim.co.il/101019599-אנחנו-מצטערים-שהצבענו-לאיזנקוט-עשינו",
    "time": "Tue, 22 Dec 2026 09:07:02 GMT",
    "ts": 1797930422.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-h1hnbhd11qg",
@@ -93,7 +102,8 @@
    "time": "Tue, 22 Dec 2026 11:06:25 +0200",
    "ts": 1797930385.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "ynet-hjhsrzp11ql",
@@ -103,7 +113,8 @@
    "time": "Tue, 22 Dec 2026 11:03:28 +0200",
    "ts": 1797930208.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "ynet-rj115sfvb7e",
@@ -113,7 +124,8 @@
    "time": "Tue, 22 Dec 2026 11:03:05 +0200",
    "ts": 1797930185.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "i24-katz-told-rabbi-hirsch-iran-strike",
@@ -122,7 +134,8 @@
    "url": "https://www.i24news.tv/he/news/news/politics/katz-told-rabbi-hirsch-iran-strike",
    "time": "Tue, 22 Dec 2026 09:02:42 GMT",
    "ts": 1797930162.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "ynet-skvi5jvw7e",
@@ -131,7 +144,8 @@
    "url": "https://www.ynet.co.il/news/article/skvi5jvw7e",
    "time": "Tue, 22 Dec 2026 11:02:27 +0200",
    "ts": 1797930147.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101019598-יחזור-לגלם-את-הארי-פוטר-דניאל-רדקליף-שם",
@@ -140,7 +154,8 @@
    "url": "https://www.srugim.co.il/101019598-יחזור-לגלם-את-הארי-פוטר-דניאל-רדקליף-שם",
    "time": "Tue, 22 Dec 2026 08:59:48 GMT",
    "ts": 1797929988.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "i24-tel-aviv-restaurant-156-shekel-dessert",
@@ -149,7 +164,8 @@
    "url": "https://www.i24news.tv/he/news/i24news-shows/madad-gilboa/tel-aviv-restaurant-156-shekel-dessert",
    "time": "Tue, 22 Dec 2026 08:59:28 GMT",
    "ts": 1797929968.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "ynet-rynl3jd11xg",
@@ -158,7 +174,8 @@
    "url": "https://www.ynet.co.il/news/article/rynl3jd11xg",
    "time": "Tue, 22 Dec 2026 10:59:00 +0200",
    "ts": 1797929940.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401279",
@@ -167,7 +184,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401279",
    "time": "Tue, 22 Dec 2026 08:58:57 GMT",
    "ts": 1797929937.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-3880298",
@@ -177,7 +195,8 @@
    "time": "Tue, 22 Dec 2026 08:58:00 GMT",
    "ts": 1797929880.0,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "srugim-101019597-רועי-ניק-מספר-זה-מה-שקרה-לי-אחרי-ההצלחה",
@@ -186,7 +205,8 @@
    "url": "https://www.srugim.co.il/101019597-רועי-ניק-מספר-זה-מה-שקרה-לי-אחרי-ההצלחה",
    "time": "Tue, 22 Dec 2026 08:57:19 GMT",
    "ts": 1797929839.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101019593-יועצו-לשעבר-של-נתניהו-חושף-שיחה-מטלטלת",
@@ -195,7 +215,8 @@
    "url": "https://www.srugim.co.il/101019593-יועצו-לשעבר-של-נתניהו-חושף-שיחה-מטלטלת",
    "time": "Tue, 22 Dec 2026 08:55:16 GMT",
    "ts": 1797929716.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401271",
@@ -204,7 +225,8 @@
    "url": "https://www.maariv.co.il/news/viral/article-1401271",
    "time": "Tue, 22 Dec 2026 08:54:00 GMT",
    "ts": 1797929640.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101019596-אחרי-שפרש-מהכנסת-התפקיד-החדש-של-אורי",
@@ -213,7 +235,8 @@
    "url": "https://www.srugim.co.il/101019596-אחרי-שפרש-מהכנסת-התפקיד-החדש-של-אורי",
    "time": "Tue, 22 Dec 2026 08:51:47 GMT",
    "ts": 1797929507.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101019595-המשבר-חוזר-המשטרה-דוחה-את-הנטיעות-בנגב",
@@ -222,7 +245,8 @@
    "url": "https://www.srugim.co.il/101019595-המשבר-חוזר-המשטרה-דוחה-את-הנטיעות-בנגב",
    "time": "Tue, 22 Dec 2026 08:49:45 GMT",
    "ts": 1797929385.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401273",
@@ -231,7 +255,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401273",
    "time": "Tue, 22 Dec 2026 08:48:16 GMT",
    "ts": 1797929296.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-hjgxsnww7l",
@@ -240,7 +265,8 @@
    "url": "https://www.ynet.co.il/news/article/hjgxsnww7l",
    "time": "Tue, 22 Dec 2026 10:47:58 +0200",
    "ts": 1797929278.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401265",
@@ -249,7 +275,8 @@
    "url": "https://www.maariv.co.il/news/law/article-1401265",
    "time": "Tue, 22 Dec 2026 08:45:29 GMT",
    "ts": 1797929129.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101019594-24-שנים-אחרי-הפרידה-מטימברלייק-בריטני",
@@ -258,7 +285,8 @@
    "url": "https://www.srugim.co.il/101019594-24-שנים-אחרי-הפרידה-מטימברלייק-בריטני",
    "time": "Tue, 22 Dec 2026 08:42:43 GMT",
    "ts": 1797928963.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101019591-יועמשית-הכנסת-נכון-לעכשיו-הם-לא-חלק",
@@ -267,7 +295,8 @@
    "url": "https://www.srugim.co.il/101019591-יועמשית-הכנסת-נכון-לעכשיו-הם-לא-חלק",
    "time": "Tue, 22 Dec 2026 08:42:16 GMT",
    "ts": 1797928936.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101019592-גן-עדן-בן-2400-שנה-התגלה-מתחת-לשכבת-אפר",
@@ -276,7 +305,8 @@
    "url": "https://www.srugim.co.il/101019592-גן-עדן-בן-2400-שנה-התגלה-מתחת-לשכבת-אפר",
    "time": "Tue, 22 Dec 2026 08:40:38 GMT",
    "ts": 1797928838.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401269",
@@ -285,7 +315,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401269",
    "time": "Tue, 22 Dec 2026 08:39:43 GMT",
    "ts": 1797928783.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401268",
@@ -294,7 +325,8 @@
    "url": "https://www.maariv.co.il/news/israel/article-1401268",
    "time": "Tue, 22 Dec 2026 08:39:03 GMT",
    "ts": 1797928743.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401267",
@@ -303,7 +335,8 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1401267",
    "time": "Tue, 22 Dec 2026 08:38:26 GMT",
    "ts": 1797928706.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401266",
@@ -312,7 +345,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401266",
    "time": "Tue, 22 Dec 2026 08:38:17 GMT",
    "ts": 1797928697.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101019587-מגיש-חדשות-12-מפרגן-לאחמד-טיבי-אין-ראוי",
@@ -321,7 +355,8 @@
    "url": "https://www.srugim.co.il/101019587-מגיש-חדשות-12-מפרגן-לאחמד-טיבי-אין-ראוי",
    "time": "Tue, 22 Dec 2026 08:36:38 GMT",
    "ts": 1797928598.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101019590-מעצר-חריג-של-בני-זוג-מבנימין",
@@ -330,7 +365,8 @@
    "url": "https://www.srugim.co.il/101019590-מעצר-חריג-של-בני-זוג-מבנימין",
    "time": "Tue, 22 Dec 2026 08:36:15 GMT",
    "ts": 1797928575.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-s1rmrnd11mx",
@@ -339,7 +375,8 @@
    "url": "https://www.ynet.co.il/news/article/s1rmrnd11mx",
    "time": "Tue, 22 Dec 2026 10:36:06 +0200",
    "ts": 1797928566.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401264",
@@ -348,7 +385,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401264",
    "time": "Tue, 22 Dec 2026 08:36:05 GMT",
    "ts": 1797928565.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101019588-מגי-טביבי-חוגגת-זו-ההפתעה-שחיכתה-לה",
@@ -357,7 +395,8 @@
    "url": "https://www.srugim.co.il/101019588-מגי-טביבי-חוגגת-זו-ההפתעה-שחיכתה-לה",
    "time": "Tue, 22 Dec 2026 08:35:08 GMT",
    "ts": 1797928508.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101019589-יעל-שלביה-חושפת-כך-חשבתי-שאכיר-את-בעלי",
@@ -366,7 +405,8 @@
    "url": "https://www.srugim.co.il/101019589-יעל-שלביה-חושפת-כך-חשבתי-שאכיר-את-בעלי",
    "time": "Tue, 22 Dec 2026 08:33:04 GMT",
    "ts": 1797928384.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101019586-יעקב-ברדוגו-תופס-את-הראש-זה-אירוע-מטורף",
@@ -375,7 +415,8 @@
    "url": "https://www.srugim.co.il/101019586-יעקב-ברדוגו-תופס-את-הראש-זה-אירוע-מטורף",
    "time": "Tue, 22 Dec 2026 08:29:18 GMT",
    "ts": 1797928158.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-rk4xojwbqx",
@@ -384,7 +425,8 @@
    "url": "https://www.ynet.co.il/news/article/rk4xojwbqx",
    "time": "Tue, 22 Dec 2026 10:27:59 +0200",
    "ts": 1797928079.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-rjflg2dw7e",
@@ -393,7 +435,8 @@
    "url": "https://www.ynet.co.il/news/article/rjflg2dw7e",
    "time": "Tue, 22 Dec 2026 10:27:08 +0200",
    "ts": 1797928028.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101019469-אלה-המקצועות-שבסכנת-הכחדה-בגלל-בינה",
@@ -402,7 +445,8 @@
    "url": "https://www.srugim.co.il/101019469-אלה-המקצועות-שבסכנת-הכחדה-בגלל-בינה",
    "time": "Tue, 22 Dec 2026 08:27:02 GMT",
    "ts": 1797928022.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401258",
@@ -411,7 +455,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401258",
    "time": "Tue, 22 Dec 2026 08:26:42 GMT",
    "ts": 1797928002.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101019585-חכ-טל-אוחנה-מאותתת-בחיים-לא-אעשה-את-זה",
@@ -420,7 +465,8 @@
    "url": "https://www.srugim.co.il/101019585-חכ-טל-אוחנה-מאותתת-בחיים-לא-אעשה-את-זה",
    "time": "Tue, 22 Dec 2026 08:26:24 GMT",
    "ts": 1797927984.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383967178",
@@ -429,7 +475,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967178",
    "time": "Tue, 22 Dec 2026 08:25:39 GMT",
    "ts": 1797927939.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401255",
@@ -438,7 +485,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401255",
    "time": "Tue, 22 Dec 2026 08:23:39 GMT",
    "ts": 1797927819.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101019582-בן-כספית-על-הדרמה-הפוליטית-ככל-שמתבררים",
@@ -447,7 +495,8 @@
    "url": "https://www.srugim.co.il/101019582-בן-כספית-על-הדרמה-הפוליטית-ככל-שמתבררים",
    "time": "Tue, 22 Dec 2026 08:22:53 GMT",
    "ts": 1797927773.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401251",
@@ -456,7 +505,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401251",
    "time": "Tue, 22 Dec 2026 08:21:32 GMT",
    "ts": 1797927692.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-hkiuznw117x",
@@ -465,7 +515,8 @@
    "url": "https://www.ynet.co.il/news/article/hkiuznw117x",
    "time": "Tue, 22 Dec 2026 10:20:15 +0200",
    "ts": 1797927615.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-sk4gzhp11ml",
@@ -474,7 +525,8 @@
    "url": "https://www.ynet.co.il/news/article/sk4gzhp11ml",
    "time": "Tue, 22 Dec 2026 10:18:07 +0200",
    "ts": 1797927487.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101019584-מתיחות-שיא-איראן-שיגרה-טילים-לעבר-בסיס",
@@ -483,7 +535,8 @@
    "url": "https://www.srugim.co.il/101019584-מתיחות-שיא-איראן-שיגרה-טילים-לעבר-בסיס",
    "time": "Tue, 22 Dec 2026 08:17:02 GMT",
    "ts": 1797927422.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101019583-ארוחת-בוקר-כמו-בבית-קפה-פרנץ-טוסט-קינמון",
@@ -492,7 +545,8 @@
    "url": "https://www.srugim.co.il/101019583-ארוחת-בוקר-כמו-בבית-קפה-פרנץ-טוסט-קינמון",
    "time": "Tue, 22 Dec 2026 08:15:49 GMT",
    "ts": 1797927349.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-ry2pkjd11qe",
@@ -501,7 +555,8 @@
    "url": "https://www.ynet.co.il/news/article/ry2pkjd11qe",
    "time": "Tue, 22 Dec 2026 10:12:23 +0200",
    "ts": 1797927143.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "i24-jerusalem-protest-attacks-caught-on-video",
@@ -510,7 +565,8 @@
    "url": "https://www.i24news.tv/he/news/news/local/jerusalem-protest-attacks-caught-on-video",
    "time": "Tue, 22 Dec 2026 08:09:51 GMT",
    "ts": 1797926991.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "srugim-101019581-חכ-מהליכוד-זו-הסיבה-שאיזנקוט-מיהר-להקים",
@@ -519,7 +575,8 @@
    "url": "https://www.srugim.co.il/101019581-חכ-מהליכוד-זו-הסיבה-שאיזנקוט-מיהר-להקים",
    "time": "Tue, 22 Dec 2026 08:07:53 GMT",
    "ts": 1797926873.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383967175",
@@ -529,7 +586,8 @@
    "time": "Tue, 22 Dec 2026 08:06:09 GMT",
    "ts": 1797926769.0,
    "src": "walla",
-   "cat": "תרבות"
+   "cat": "תרבות",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401248",
@@ -538,7 +596,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401248",
    "time": "Tue, 22 Dec 2026 08:05:36 GMT",
    "ts": 1797926736.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383967174",
@@ -547,7 +606,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967174",
    "time": "Tue, 22 Dec 2026 08:05:30 GMT",
    "ts": 1797926730.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401244",
