@@ -8,7 +8,8 @@
    "time": "Wed, 23 Dec 2026 15:00:00 GMT",
    "ts": 1798031053.4179783,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3880454",
@@ -18,7 +19,8 @@
    "time": "Wed, 23 Dec 2026 15:06:00 GMT",
    "ts": 1798031053.4179492,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3880459",
@@ -28,7 +30,8 @@
    "time": "Wed, 23 Dec 2026 15:34:00 GMT",
    "ts": 1798031053.4179115,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401735",
@@ -37,7 +40,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401735",
    "time": "Wed, 23 Dec 2026 13:03:32 GMT",
    "ts": 1798031012.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-3880442",
@@ -47,7 +51,8 @@
    "time": "Wed, 23 Dec 2026 13:02:00 GMT",
    "ts": 1798030920.0,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "ynet-rkzabht117g",
@@ -56,7 +61,8 @@
    "url": "https://www.ynet.co.il/news/article/rkzabht117g",
    "time": "Wed, 23 Dec 2026 15:01:57 +0200",
    "ts": 1798030917.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101019782-המצרכים-כבר-בבית-עוגת-שוקולד-עסיסית",
@@ -65,7 +71,8 @@
    "url": "https://www.srugim.co.il/101019782-המצרכים-כבר-בבית-עוגת-שוקולד-עסיסית",
    "time": "Wed, 23 Dec 2026 13:00:05 GMT",
    "ts": 1798030805.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-r1b21aiwql",
@@ -75,7 +82,8 @@
    "time": "Wed, 23 Dec 2026 15:00:00 +0200",
    "ts": 1798030800.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "ynet-byxcrsyb7l",
@@ -84,7 +92,8 @@
    "url": "https://www.ynet.co.il/news/article/byxcrsyb7l",
    "time": "Wed, 23 Dec 2026 14:59:50 +0200",
    "ts": 1798030790.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101019781-השירות-המטאורולוגי-בעדכון-חריג",
@@ -93,7 +102,8 @@
    "url": "https://www.srugim.co.il/101019781-השירות-המטאורולוגי-בעדכון-חריג",
    "time": "Wed, 23 Dec 2026 12:59:10 GMT",
    "ts": 1798030750.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-bk9qnmkzxg",
@@ -102,7 +112,8 @@
    "url": "https://www.ynet.co.il/news/article/bk9qnmkzxg",
    "time": "Wed, 23 Dec 2026 14:59:05 +0200",
    "ts": 1798030745.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101019776-בין-האולפנה-למסך-מה-באמת-קורה-בשידוכים",
@@ -111,7 +122,8 @@
    "url": "https://www.srugim.co.il/101019776-בין-האולפנה-למסך-מה-באמת-קורה-בשידוכים",
    "time": "Wed, 23 Dec 2026 12:56:19 GMT",
    "ts": 1798030579.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101019775-סערה-בציונות-הדתית-בעקבות-דבריו-של-הרב",
@@ -120,7 +132,8 @@
    "url": "https://www.srugim.co.il/101019775-סערה-בציונות-הדתית-בעקבות-דבריו-של-הרב",
    "time": "Wed, 23 Dec 2026 12:55:12 GMT",
    "ts": 1798030512.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-rycrwrtwmg",
@@ -129,7 +142,8 @@
    "url": "https://www.ynet.co.il/news/article/rycrwrtwmg",
    "time": "Wed, 23 Dec 2026 14:54:40 +0200",
    "ts": 1798030480.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-hjxgbhkbxe",
@@ -138,7 +152,8 @@
    "url": "https://www.ynet.co.il/news/article/hjxgbhkbxe",
    "time": "Wed, 23 Dec 2026 14:53:50 +0200",
    "ts": 1798030430.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-hyfy7sf11me",
@@ -147,7 +162,8 @@
    "url": "https://www.ynet.co.il/news/article/hyfy7sf11me",
    "time": "Wed, 23 Dec 2026 14:53:33 +0200",
    "ts": 1798030413.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101019779-כץ-באזהרה-דרמטית-לאיזנקוט-הקרקע-תרעד-מול",
@@ -156,7 +172,8 @@
    "url": "https://www.srugim.co.il/101019779-כץ-באזהרה-דרמטית-לאיזנקוט-הקרקע-תרעד-מול",
    "time": "Wed, 23 Dec 2026 12:52:42 GMT",
    "ts": 1798030362.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401730",
@@ -165,7 +182,8 @@
    "url": "https://www.maariv.co.il/news/viral/article-1401730",
    "time": "Wed, 23 Dec 2026 12:51:16 GMT",
    "ts": 1798030276.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-skv1tgy11xg",
@@ -174,7 +192,8 @@
    "url": "https://www.ynet.co.il/news/article/skv1tgy11xg",
    "time": "Wed, 23 Dec 2026 14:51:13 +0200",
    "ts": 1798030273.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101019778-הרמטכל-זמיר-במסר-לחרדים-צבא-העם-צריך-את",
@@ -183,7 +202,8 @@
    "url": "https://www.srugim.co.il/101019778-הרמטכל-זמיר-במסר-לחרדים-צבא-העם-צריך-את",
    "time": "Wed, 23 Dec 2026 12:49:30 GMT",
    "ts": 1798030170.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-ry0b1bybxx",
@@ -192,7 +212,8 @@
    "url": "https://www.ynet.co.il/news/article/ry0b1bybxx",
    "time": "Wed, 23 Dec 2026 14:45:24 +0200",
    "ts": 1798029924.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "i24-chicago-stadium-worker-charged-with-murdering",
@@ -201,7 +222,8 @@
    "url": "https://www.i24news.tv/he/news/international/usa-canada/chicago-stadium-worker-charged-with-murdering",
    "time": "Wed, 23 Dec 2026 12:44:36 GMT",
    "ts": 1798029876.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "srugim-101019777-אחרי-יותר-מ-30-שנה-הלהקה-האהובה-מתפרקת",
@@ -210,7 +232,8 @@
    "url": "https://www.srugim.co.il/101019777-אחרי-יותר-מ-30-שנה-הלהקה-האהובה-מתפרקת",
    "time": "Wed, 23 Dec 2026 12:43:43 GMT",
    "ts": 1798029823.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383967419",
@@ -219,7 +242,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967419",
    "time": "Wed, 23 Dec 2026 12:42:56 GMT",
    "ts": 1798029776.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "i24-netanyahu-us-visit-not-best-performance",
@@ -228,7 +252,8 @@
    "url": "https://www.i24news.tv/he/news/opinion-and-analysis/netanyahu-us-visit-not-best-performance",
    "time": "Wed, 23 Dec 2026 12:41:24 GMT",
    "ts": 1798029684.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "ynet-byrrnnfwqe",
@@ -237,7 +262,8 @@
    "url": "https://www.ynet.co.il/news/article/byrrnnfwqe",
    "time": "Wed, 23 Dec 2026 14:39:32 +0200",
    "ts": 1798029572.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401727",
@@ -246,7 +272,8 @@
    "url": "https://www.maariv.co.il/news/health/article-1401727",
    "time": "Wed, 23 Dec 2026 12:39:09 GMT",
    "ts": 1798029549.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383967418",
@@ -255,7 +282,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967418",
    "time": "Wed, 23 Dec 2026 12:38:37 GMT",
    "ts": 1798029517.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "i24-tucker-carlson-hegseth-iran",
@@ -264,7 +292,8 @@
    "url": "https://www.i24news.tv/he/news/international/usa-canada/tucker-carlson-hegseth-iran",
    "time": "Wed, 23 Dec 2026 12:35:24 GMT",
    "ts": 1798029324.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401726",
@@ -273,7 +302,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401726",
    "time": "Wed, 23 Dec 2026 12:31:50 GMT",
    "ts": 1798029110.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401722",
@@ -282,7 +312,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401722",
    "time": "Wed, 23 Dec 2026 12:29:40 GMT",
    "ts": 1798028980.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101019771-העיתונאי-הבכיר-מובך-מאיזנקוט-יושב-כמו",
@@ -291,7 +322,8 @@
    "url": "https://www.srugim.co.il/101019771-העיתונאי-הבכיר-מובך-מאיזנקוט-יושב-כמו",
    "time": "Wed, 23 Dec 2026 12:28:37 GMT",
    "ts": 1798028917.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-rk05tnkzqg",
@@ -300,7 +332,8 @@
    "url": "https://www.ynet.co.il/news/article/rk05tnkzqg",
    "time": "Wed, 23 Dec 2026 14:28:05 +0200",
    "ts": 1798028885.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401723",
@@ -309,7 +342,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401723",
    "time": "Wed, 23 Dec 2026 12:27:49 GMT",
    "ts": 1798028869.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383967416",
@@ -318,7 +352,8 @@
    "url": "https://www.walla.co.il/news/israel/383967416",
    "time": "Wed, 23 Dec 2026 12:27:40 GMT",
    "ts": 1798028860.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101019773-לפי-ההערכות-זה-הסכום-שעיר-אחת-עשויה-לקבל",
@@ -327,7 +362,8 @@
    "url": "https://www.srugim.co.il/101019773-לפי-ההערכות-זה-הסכום-שעיר-אחת-עשויה-לקבל",
    "time": "Wed, 23 Dec 2026 12:24:12 GMT",
    "ts": 1798028652.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401721",
@@ -336,7 +372,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401721",
    "time": "Wed, 23 Dec 2026 12:24:01 GMT",
    "ts": 1798028641.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401720",
@@ -345,7 +382,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401720",
    "time": "Wed, 23 Dec 2026 12:22:26 GMT",
    "ts": 1798028546.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-sk7snntzmx",
@@ -354,7 +392,8 @@
    "url": "https://www.ynet.co.il/news/article/sk7snntzmx",
    "time": "Wed, 23 Dec 2026 14:21:46 +0200",
    "ts": 1798028506.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401717",
@@ -363,7 +402,8 @@
    "url": "https://www.maariv.co.il/news/law/article-1401717",
    "time": "Wed, 23 Dec 2026 12:19:40 GMT",
    "ts": 1798028380.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383967411",
@@ -373,7 +413,8 @@
    "time": "Wed, 23 Dec 2026 12:18:50 GMT",
    "ts": 1798028330.0,
    "src": "walla",
-   "cat": "תרבות"
+   "cat": "תרבות",
+   "audio": 1
   },
   {
    "id": "srugim-101019772-החרם-על-ישראל-נמשך-זו-המדינה-שתיעדר-גם",
@@ -382,7 +423,8 @@
    "url": "https://www.srugim.co.il/101019772-החרם-על-ישראל-נמשך-זו-המדינה-שתיעדר-גם",
    "time": "Wed, 23 Dec 2026 12:17:15 GMT",
    "ts": 1798028235.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-sjyhb7tzxx",
@@ -392,7 +434,8 @@
    "time": "Wed, 23 Dec 2026 14:15:38 +0200",
    "ts": 1798028138.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "ynet-rjodm4yz7x",
@@ -401,7 +444,8 @@
    "url": "https://www.ynet.co.il/news/article/rjodm4yz7x",
    "time": "Wed, 23 Dec 2026 14:15:02 +0200",
    "ts": 1798028102.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-hj1od4tz7g",
@@ -411,7 +455,8 @@
    "time": "Wed, 23 Dec 2026 14:13:39 +0200",
    "ts": 1798028019.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-383967410",
@@ -420,7 +465,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967410",
    "time": "Wed, 23 Dec 2026 12:12:51 GMT",
    "ts": 1798027971.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "i24-kindergarten-teacher-arrested-toddler-abuse-beit",
@@ -429,7 +475,8 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/kindergarten-teacher-arrested-toddler-abuse-beit",
    "time": "Wed, 23 Dec 2026 12:11:06 GMT",
    "ts": 1798027866.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "srugim-101019768-משבר-פוליטי-ראשון-בממשלת-איזנקוט",
@@ -438,7 +485,8 @@
    "url": "https://www.srugim.co.il/101019768-משבר-פוליטי-ראשון-בממשלת-איזנקוט",
    "time": "Wed, 23 Dec 2026 12:07:58 GMT",
    "ts": 1798027678.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101019769-יור-הפרלמנט-מהמדינה-המוסלמית-בסיור-ראשון",
@@ -447,7 +495,8 @@
    "url": "https://www.srugim.co.il/101019769-יור-הפרלמנט-מהמדינה-המוסלמית-בסיור-ראשון",
    "time": "Wed, 23 Dec 2026 12:01:14 GMT",
    "ts": 1798027274.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383967408",
@@ -456,7 +505,8 @@
    "url": "https://www.walla.co.il/sheva/israel/383967408",
    "time": "Wed, 23 Dec 2026 12:00:13 GMT",
    "ts": 1798027213.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401712",
@@ -465,7 +515,8 @@
    "url": "https://www.maariv.co.il/news/israel/article-1401712",
    "time": "Wed, 23 Dec 2026 12:00:08 GMT",
    "ts": 1798027208.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-hktbdekbmg",
@@ -474,7 +525,8 @@
    "url": "https://www.ynet.co.il/news/article/hktbdekbmg",
    "time": "Wed, 23 Dec 2026 13:59:37 +0200",
    "ts": 1798027177.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-bjzusxkw7x",
@@ -483,7 +535,8 @@
    "url": "https://www.ynet.co.il/news/article/bjzusxkw7x",
    "time": "Wed, 23 Dec 2026 13:59:32 +0200",
    "ts": 1798027172.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383967407",
@@ -492,7 +545,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967407",
    "time": "Wed, 23 Dec 2026 11:59:08 GMT",
    "ts": 1798027148.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101019767-מיה-דגן-בווידוי-אישי-אני-סובלת-מזה-כבר",
@@ -501,7 +555,8 @@
    "url": "https://www.srugim.co.il/101019767-מיה-דגן-בווידוי-אישי-אני-סובלת-מזה-כבר",
    "time": "Wed, 23 Dec 2026 11:46:45 GMT",
    "ts": 1798026405.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-rk9xyxtb7g",
@@ -511,7 +566,8 @@
    "time": "Wed, 23 Dec 2026 13:45:19 +0200",
    "ts": 1798026319.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "walla-3880438",
@@ -521,7 +577,8 @@
    "time": "Wed, 23 Dec 2026 11:45:00 GMT",
    "ts": 1798026300.0,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "srugim-101019765-ליברמן-משתולל-צו-פינוי-נגד-גבעת-יחיש",
@@ -530,7 +587,8 @@
    "url": "https://www.srugim.co.il/101019765-ליברמן-משתולל-צו-פינוי-נגד-גבעת-יחיש",
    "time": "Wed, 23 Dec 2026 11:37:56 GMT",
    "ts": 1798025876.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-3880436",
@@ -540,7 +598,8 @@
    "time": "Wed, 23 Dec 2026 11:35:00 GMT",
    "ts": 1798025700.0,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "ynet-hks011xtw7x",
@@ -549,7 +608,8 @@
    "url": "https://www.ynet.co.il/news/article/hks011xtw7x",
    "time": "Wed, 23 Dec 2026 13:34:07 +0200",
    "ts": 1798025647.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101019766-יונתן-שלו-בווידוי-אישי-זו-היתה-החלטה",
