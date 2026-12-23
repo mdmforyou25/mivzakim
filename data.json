@@ -8,7 +8,8 @@
    "time": "Wed, 23 Dec 2026 09:25:00 GMT",
    "ts": 1798008845.4759722,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3880418",
@@ -18,7 +19,8 @@
    "time": "Wed, 23 Dec 2026 09:39:00 GMT",
    "ts": 1798008845.4759095,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401585",
@@ -27,7 +29,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1401585",
    "time": "Wed, 23 Dec 2026 06:49:10 GMT",
    "ts": 1798008550.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401586",
@@ -36,7 +39,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401586",
    "time": "Wed, 23 Dec 2026 06:48:16 GMT",
    "ts": 1798008496.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101019717-עתירה-לסגור-את-המפעל-שמזהם-את-המרכז",
@@ -45,7 +49,8 @@
    "url": "https://www.srugim.co.il/101019717-עתירה-לסגור-את-המפעל-שמזהם-את-המרכז",
    "time": "Wed, 23 Dec 2026 06:43:41 GMT",
    "ts": 1798008221.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-hkqktkkwxg",
@@ -54,7 +59,8 @@
    "url": "https://www.ynet.co.il/news/article/hkqktkkwxg",
    "time": "Wed, 23 Dec 2026 08:41:31 +0200",
    "ts": 1798008091.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-hkh4ukf11ql",
@@ -63,7 +69,8 @@
    "url": "https://www.ynet.co.il/news/article/hkh4ukf11ql",
    "time": "Wed, 23 Dec 2026 08:40:39 +0200",
    "ts": 1798008039.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401582",
@@ -72,7 +79,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1401582",
    "time": "Wed, 23 Dec 2026 06:39:12 GMT",
    "ts": 1798007952.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-rj3oskkbme",
@@ -81,7 +89,8 @@
    "url": "https://www.ynet.co.il/news/article/rj3oskkbme",
    "time": "Wed, 23 Dec 2026 08:37:49 +0200",
    "ts": 1798007869.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101019716-בממשלת-איזנקוט-בשורה-משמחת-לרשויות",
@@ -90,7 +99,8 @@
    "url": "https://www.srugim.co.il/101019716-בממשלת-איזנקוט-בשורה-משמחת-לרשויות",
    "time": "Wed, 23 Dec 2026 06:36:51 GMT",
    "ts": 1798007811.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401581",
@@ -99,7 +109,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401581",
    "time": "Wed, 23 Dec 2026 06:34:21 GMT",
    "ts": 1798007661.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401507",
@@ -108,7 +119,8 @@
    "url": "https://www.maariv.co.il/news/military/article-1401507",
    "time": "Wed, 23 Dec 2026 06:33:02 GMT",
    "ts": 1798007582.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101019714-ניר-חפץ-בטוח-כך-נתניהו-מתכנן-לחזור-להיות",
@@ -117,7 +129,8 @@
    "url": "https://www.srugim.co.il/101019714-ניר-חפץ-בטוח-כך-נתניהו-מתכנן-לחזור-להיות",
    "time": "Wed, 23 Dec 2026 06:30:38 GMT",
    "ts": 1798007438.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401580",
@@ -126,7 +139,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401580",
    "time": "Wed, 23 Dec 2026 06:30:21 GMT",
    "ts": 1798007421.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401569",
@@ -135,7 +149,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1401569",
    "time": "Wed, 23 Dec 2026 06:22:03 GMT",
    "ts": 1798006923.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401578",
@@ -144,7 +159,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401578",
    "time": "Wed, 23 Dec 2026 06:17:57 GMT",
    "ts": 1798006677.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401577",
@@ -153,7 +169,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401577",
    "time": "Wed, 23 Dec 2026 06:16:23 GMT",
    "ts": 1798006583.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401576",
@@ -162,7 +179,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1401576",
    "time": "Wed, 23 Dec 2026 06:15:43 GMT",
    "ts": 1798006543.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-s1zrdcubqe",
@@ -171,7 +189,8 @@
    "url": "https://www.ynet.co.il/news/article/s1zrdcubqe",
    "time": "Wed, 23 Dec 2026 08:15:28 +0200",
    "ts": 1798006528.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "i24-american-express-ceo-sued-by-security-guard",
@@ -180,7 +199,8 @@
    "url": "https://www.i24news.tv/he/news/international/usa-canada/american-express-ceo-sued-by-security-guard",
    "time": "Wed, 23 Dec 2026 06:15:09 GMT",
    "ts": 1798006509.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401574",
@@ -189,7 +209,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401574",
    "time": "Wed, 23 Dec 2026 06:13:35 GMT",
    "ts": 1798006415.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-rkchh0dbmg",
@@ -198,7 +219,8 @@
    "url": "https://www.ynet.co.il/news/article/rkchh0dbmg",
    "time": "Wed, 23 Dec 2026 08:13:31 +0200",
    "ts": 1798006411.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401573",
@@ -207,7 +229,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401573",
    "time": "Wed, 23 Dec 2026 06:09:21 GMT",
    "ts": 1798006161.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-r1lbgjkzmx",
@@ -216,7 +239,8 @@
    "url": "https://www.ynet.co.il/news/article/r1lbgjkzmx",
    "time": "Wed, 23 Dec 2026 08:06:56 +0200",
    "ts": 1798006016.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401572",
@@ -225,7 +249,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1401572",
    "time": "Wed, 23 Dec 2026 06:05:56 GMT",
    "ts": 1798005956.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-hkquv4ubqe",
@@ -234,7 +259,8 @@
    "url": "https://www.ynet.co.il/news/article/hkquv4ubqe",
    "time": "Wed, 23 Dec 2026 08:00:21 +0200",
    "ts": 1798005621.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-hy11nl800wmx",
@@ -243,7 +269,8 @@
    "url": "https://www.ynet.co.il/news/article/hy11nl800wmx",
    "time": "Wed, 23 Dec 2026 07:57:14 +0200",
    "ts": 1798005434.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-yokra14998852",
@@ -253,7 +280,8 @@
    "time": "Wed, 23 Dec 2026 07:50:21 +0200",
    "ts": 1798005021.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "ynet-bj5001yfw7e",
@@ -262,7 +290,8 @@
    "url": "https://www.ynet.co.il/news/article/bj5001yfw7e",
    "time": "Wed, 23 Dec 2026 07:45:50 +0200",
    "ts": 1798004750.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101019713-הרשת-לועגת-לאיזנקוט-לא-יודע-מילה-באנגלית",
@@ -271,7 +300,8 @@
    "url": "https://www.srugim.co.il/101019713-הרשת-לועגת-לאיזנקוט-לא-יודע-מילה-באנגלית",
    "time": "Wed, 23 Dec 2026 05:42:49 GMT",
    "ts": 1798004569.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401566",
@@ -280,7 +310,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1401566",
    "time": "Wed, 23 Dec 2026 05:42:44 GMT",
    "ts": 1798004564.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401567",
@@ -289,7 +320,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1401567",
    "time": "Wed, 23 Dec 2026 05:31:54 GMT",
    "ts": 1798003914.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-bkurxr00zql",
@@ -298,7 +330,8 @@
    "url": "https://www.ynet.co.il/news/article/bkurxr00zql",
    "time": "Wed, 23 Dec 2026 07:30:23 +0200",
    "ts": 1798003823.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "i24-acre-hummus-showdown-gal-zehavi-picks-winner",
@@ -307,7 +340,8 @@
    "url": "https://www.i24news.tv/he/news/food/acre-hummus-showdown-gal-zehavi-picks-winner",
    "time": "Wed, 23 Dec 2026 05:30:00 GMT",
    "ts": 1798003800.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "ynet-hjp00oaow7e",
@@ -316,7 +350,8 @@
    "url": "https://www.ynet.co.il/news/article/hjp00oaow7e",
    "time": "Wed, 23 Dec 2026 07:29:03 +0200",
    "ts": 1798003743.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383967348",
@@ -325,7 +360,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967348",
    "time": "Wed, 23 Dec 2026 05:26:32 GMT",
    "ts": 1798003592.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-hkvhfcob7g",
@@ -334,7 +370,8 @@
    "url": "https://www.ynet.co.il/news/article/hkvhfcob7g",
    "time": "Wed, 23 Dec 2026 07:24:34 +0200",
    "ts": 1798003474.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101019712-טראמפ-שאל-את-איזנקוט-על-ההפגנות-נגדו-כך",
@@ -343,7 +380,8 @@
    "url": "https://www.srugim.co.il/101019712-טראמפ-שאל-את-איזנקוט-על-ההפגנות-נגדו-כך",
    "time": "Wed, 23 Dec 2026 05:22:36 GMT",
    "ts": 1798003356.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383967347",
@@ -352,7 +390,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967347",
    "time": "Wed, 23 Dec 2026 05:20:39 GMT",
    "ts": 1798003239.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-syhewrd11qx",
@@ -362,7 +401,8 @@
    "time": "Wed, 23 Dec 2026 07:17:37 +0200",
    "ts": 1798003057.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "ynet-rjmq00rdzmg",
@@ -371,7 +411,8 @@
    "url": "https://www.ynet.co.il/news/article/rjmq00rdzmg",
    "time": "Wed, 23 Dec 2026 07:15:43 +0200",
    "ts": 1798002943.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383967346",
@@ -380,7 +421,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967346",
    "time": "Wed, 23 Dec 2026 05:14:47 GMT",
    "ts": 1798002887.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-bjmdvr00bqg",
@@ -389,7 +431,8 @@
    "url": "https://www.ynet.co.il/news/article/bjmdvr00bqg",
    "time": "Wed, 23 Dec 2026 07:11:20 +0200",
    "ts": 1798002680.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "i24-french-jewish-students-open-eilat-medical-school",
@@ -398,7 +441,8 @@
    "url": "https://www.i24news.tv/he/news/news/health/french-jewish-students-open-eilat-medical-school",
    "time": "Wed, 23 Dec 2026 05:10:00 GMT",
    "ts": 1798002600.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "ynet-bji070db7e",
@@ -407,7 +451,8 @@
    "url": "https://www.ynet.co.il/news/article/bji070db7e",
    "time": "Wed, 23 Dec 2026 07:07:48 +0200",
    "ts": 1798002468.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401563",
@@ -416,7 +461,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401563",
    "time": "Wed, 23 Dec 2026 05:06:07 GMT",
    "ts": 1798002367.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-hkzmw1dzqe",
@@ -426,7 +472,8 @@
    "time": "Wed, 23 Dec 2026 07:04:45 +0200",
    "ts": 1798002285.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "ynet-by8kg2pw7x",
@@ -436,7 +483,8 @@
    "time": "Wed, 23 Dec 2026 07:03:56 +0200",
    "ts": 1798002236.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "ynet-yokra14998632",
@@ -446,7 +494,8 @@
    "time": "Wed, 23 Dec 2026 07:03:31 +0200",
    "ts": 1798002211.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "ynet-rjwxihlzxx",
@@ -456,7 +505,8 @@
    "time": "Wed, 23 Dec 2026 07:02:43 +0200",
    "ts": 1798002163.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "srugim-101019711-איזנקוט-על-אירוע-הדריכה-באיראן-עלי-באבא",
@@ -465,7 +515,8 @@
    "url": "https://www.srugim.co.il/101019711-איזנקוט-על-אירוע-הדריכה-באיראן-עלי-באבא",
    "time": "Wed, 23 Dec 2026 05:02:24 GMT",
    "ts": 1798002144.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-s1q2haob7e",
@@ -474,7 +525,8 @@
    "url": "https://www.ynet.co.il/news/article/s1q2haob7e",
    "time": "Wed, 23 Dec 2026 07:02:11 +0200",
    "ts": 1798002131.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-ryo8b0o11me",
@@ -484,7 +536,8 @@
    "time": "Wed, 23 Dec 2026 07:02:10 +0200",
    "ts": 1798002130.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "i24-eisenkot-tells-trump-iran-regime-change-not",
@@ -493,7 +546,8 @@
    "url": "https://www.i24news.tv/he/news/news/diplomacy/eisenkot-tells-trump-iran-regime-change-not",
    "time": "Wed, 23 Dec 2026 05:00:00 GMT",
    "ts": 1798002000.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "ynet-o05dtvzp7",
@@ -503,7 +557,8 @@
    "time": "Wed, 23 Dec 2026 07:00:00 +0200",
    "ts": 1798002000.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "ynet-hyinmtuwxg",
@@ -512,7 +567,8 @@
    "url": "https://www.ynet.co.il/news/article/hyinmtuwxg",
    "time": "Wed, 23 Dec 2026 06:59:36 +0200",
    "ts": 1798001976.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-s5i3vyqxv",
@@ -521,7 +577,8 @@
    "url": "https://www.ynet.co.il/news/article/s5i3vyqxv",
    "time": "Wed, 23 Dec 2026 06:56:55 +0200",
    "ts": 1798001815.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-hyp00slu11xg",
@@ -531,7 +588,8 @@
    "time": "Wed, 23 Dec 2026 06:54:28 +0200",
    "ts": 1798001668.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "srugim-101019710-הרגע-המביך-של-איזנקוט-מול-המצלמות",
@@ -540,7 +598,8 @@
    "url": "https://www.srugim.co.il/101019710-הרגע-המביך-של-איזנקוט-מול-המצלמות",
    "time": "Wed, 23 Dec 2026 04:52:43 GMT",
    "ts": 1798001563.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-yokra14998787",
@@ -549,7 +608,8 @@
    "url": "https://www.ynet.co.il/news/article/yokra14998787",
    "time": "Wed, 23 Dec 2026 06:47:12 +0200",
    "ts": 1798001232.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-one542517",
