@@ -2,13 +2,31 @@
  "items": [
   {
    "id": "ynet-hynewtkz7l",
-   "title": "ח\"כ שרעבי טוען כי הסרטון מהמפגש עם חיילי המילואים הוצא מהקשר",
+   "title": "שרעבי טוען כי הסרטון עם החיילים הוצא מהקשר ומבהיר: \"אני חלק מהקואליציה\"",
    "text": "ח\"כ שרון שרעבי אמר כי הסרטון בו תועד במפגש עם מילואימניקים הוצא מהקשר במטרה לפגוע בו ולהטיל ספק במחויבותו למשרתים. הוא הוסיף: \"המפגש עם לוחמים ומשרתי מילואים בגבול הצפון היה חשוב לי באופן אישי. הגעתי כדי להקשיב לקשיים שהם חווים ולפעול למענם. ברצוני להבהיר ולהדגיש: אני חלק מהקואליציה וחבר בסיעת ישראל ביתנו\". בתיעוד, השיב לחיילים ששאלו אותו האם הוא מתחרט שהצטרף למפלגת ישראל ביתנו בראשות אביגדור ליברמן, \"אני הצבעתי נגד ממשלה שהוא תמך בה אז התשובה ברורה\".",
    "url": "https://www.ynet.co.il/news/article/hynewtkz7l",
    "time": "Wed, 23 Dec 2026 23:51:30 +0200",
    "ts": 1798062690.0,
+   "src": "ynet"
+  },
+  {
+   "id": "srugim-101019848-אחרי-האמירה-נגד-הממשלה-שרון-שרעבי-בתגובה",
+   "title": "אחרי האמירה נגד הממשלה: שרון שרעבי בתגובה ראשונה",
+   "text": "חבר הכנסת מישראל ביתנו התייחס לדבריו במפגש עם מילואימניקים בגבול הצפון והבהיר: \"אני חלק מהקואליציה וחבר בסיעת ישראל ביתנו\"",
+   "url": "https://www.srugim.co.il/101019848-אחרי-האמירה-נגד-הממשלה-שרון-שרעבי-בתגובה",
+   "time": "Wed, 23 Dec 2026 21:51:25 GMT",
+   "ts": 1798062685.0,
+   "src": "srugim"
+  },
+  {
+   "id": "ynet-one542573",
+   "title": "רונאלדו כבש ונפצע, אל נאסר זכתה בסופר קאפ",
+   "text": "אל נאסר חגגה הערב (רביעי) זכייה בסופר קאפ הסעודי, לאחר שגברה 1:3 על אל אהלי בגמר שנערך בכווית. כריסטיאנו רונאלדו עמד במרכז הערב, כשכבש בפנדל והגיע ל-992 שערים בקריירה, אך נאלץ לצאת בעקבות פציעה. סאדיו מאנה חתם את הניצחון עם השער השלישי בדקה ה-88, והעניק לקבוצתו את התואר. אל נאסר עלתה ליתרון כבר בדקה התשיעית, כשראקאן אל ג׳אמדי מצא את הרשת. אל אהלי חזרה למשחק בדקה ה-59, לאחר שאיבן טוני דייק מהנקודה הלבנה וקבע 1:1. אלא שרונאלדו קיבל הזדמנות להחזיר את היתרון לקבוצתו, ובדקה ה-72 ניגש לנקודה הלבנה, לא התבלבל ושלח את הכדור לרשת. בכך הגיע הפנומן הפורטוגלי ל-992 שערים בקריירה, והוא רחוק שמונה כיבושים בלבד מהגעה ל-1,000.   אלא שחמש דקות בלבד לאחר השער, הערב של רונאלדו קיבל תפנית מדאיגה. הפורטוגלי נאלץ לרדת מכר הדשא בדקה ה-77 בעקבות פציעה, וקינגסלי קומאן נכנס במקומו. אל נאסר המשיכה לשמור על היתרון, ובדקה ה-88 היה זה מאנה שכבש את השלישי, חתם את התוצאה על 1:3 והבטיח לקבוצתו את הזכייה בסופר קאפ. עבור רונאלדו מדובר בתואר נוסף לארון הגביעים המפואר שלו, בערב שבו שוב התקרב לציון הדרך ההיסטורי.",
+   "url": "https://www.ynet.co.il/sport/article/one542573",
+   "time": "Wed, 23 Dec 2026 23:50:22 +0200",
+   "ts": 1798062622.0,
    "src": "ynet",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383967512",
@@ -17,8 +35,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967512",
    "time": "Wed, 23 Dec 2026 21:47:46 GMT",
    "ts": 1798062466.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1401865",
@@ -27,8 +44,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401865",
    "time": "Wed, 23 Dec 2026 21:44:39 GMT",
    "ts": 1798062279.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-skog33fz7x",
@@ -37,8 +53,7 @@
    "url": "https://www.ynet.co.il/news/article/skog33fz7x",
    "time": "Wed, 23 Dec 2026 23:41:21 +0200",
    "ts": 1798062081.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-live-news-23-12-26",
@@ -47,8 +62,7 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-23-12-26",
    "time": "Wed, 23 Dec 2026 21:41:11 GMT",
    "ts": 1798062071.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-rkaan3ybqx",
@@ -57,8 +71,7 @@
    "url": "https://www.ynet.co.il/news/article/rkaan3ybqx",
    "time": "Wed, 23 Dec 2026 23:38:45 +0200",
    "ts": 1798061925.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019846-יאיר-גולן-נשאל-על-היחס-השונה-למפגינים",
@@ -67,8 +80,7 @@
    "url": "https://www.srugim.co.il/101019846-יאיר-גולן-נשאל-על-היחס-השונה-למפגינים",
    "time": "Wed, 23 Dec 2026 21:34:08 GMT",
    "ts": 1798061648.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-sjxv6nyb7l",
@@ -77,8 +89,7 @@
    "url": "https://www.ynet.co.il/news/article/sjxv6nyb7l",
    "time": "Wed, 23 Dec 2026 23:31:14 +0200",
    "ts": 1798061474.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967511",
@@ -87,8 +98,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967511",
    "time": "Wed, 23 Dec 2026 21:30:20 GMT",
    "ts": 1798061420.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1401863",
@@ -97,8 +107,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1401863",
    "time": "Wed, 23 Dec 2026 21:19:16 GMT",
    "ts": 1798060756.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401861",
@@ -107,8 +116,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1401861",
    "time": "Wed, 23 Dec 2026 21:19:16 GMT",
    "ts": 1798060756.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019845-גוטליב-שמעה-את-השיחה-ליד-המעלית-והתפוצצה",
@@ -117,8 +125,7 @@
    "url": "https://www.srugim.co.il/101019845-גוטליב-שמעה-את-השיחה-ליד-המעלית-והתפוצצה",
    "time": "Wed, 23 Dec 2026 21:19:07 GMT",
    "ts": 1798060747.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-sji00k2yzme",
@@ -127,8 +134,7 @@
    "url": "https://www.ynet.co.il/news/article/sji00k2yzme",
    "time": "Wed, 23 Dec 2026 23:18:36 +0200",
    "ts": 1798060716.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019844-בעקבות-התחקיר-הרב-אורי-כהן-נעצר-בחשד",
@@ -137,8 +143,7 @@
    "url": "https://www.srugim.co.il/101019844-בעקבות-התחקיר-הרב-אורי-כהן-נעצר-בחשד",
    "time": "Wed, 23 Dec 2026 21:17:29 GMT",
    "ts": 1798060649.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1401862",
@@ -147,8 +152,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401862",
    "time": "Wed, 23 Dec 2026 21:17:12 GMT",
    "ts": 1798060632.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-ofakim-riot-14-arrested",
@@ -157,8 +161,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/ofakim-riot-14-arrested",
    "time": "Wed, 23 Dec 2026 21:16:29 GMT",
    "ts": 1798060589.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383967509",
@@ -167,8 +170,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967509",
    "time": "Wed, 23 Dec 2026 21:16:04 GMT",
    "ts": 1798060564.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bytp00hkzml",
@@ -177,8 +179,7 @@
    "url": "https://www.ynet.co.il/news/article/bytp00hkzml",
    "time": "Wed, 23 Dec 2026 23:11:14 +0200",
    "ts": 1798060274.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-b1edw3twql",
@@ -187,8 +188,7 @@
    "url": "https://www.ynet.co.il/news/article/b1edw3twql",
    "time": "Wed, 23 Dec 2026 23:08:25 +0200",
    "ts": 1798060105.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019843-החכ-מגוש-השינוי-מצטער-שהצטרפתי-אליו",
@@ -197,8 +197,7 @@
    "url": "https://www.srugim.co.il/101019843-החכ-מגוש-השינוי-מצטער-שהצטרפתי-אליו",
    "time": "Wed, 23 Dec 2026 21:07:01 GMT",
    "ts": 1798060021.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967508",
@@ -207,8 +206,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967508",
    "time": "Wed, 23 Dec 2026 21:06:14 GMT",
    "ts": 1798059974.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bje1142k11mg",
@@ -217,8 +215,7 @@
    "url": "https://www.ynet.co.il/news/article/bje1142k11mg",
    "time": "Wed, 23 Dec 2026 23:02:20 +0200",
    "ts": 1798059740.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-one542528",
@@ -228,8 +225,7 @@
    "time": "Wed, 23 Dec 2026 23:01:47 +0200",
    "ts": 1798059707.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "i24-avi-biter-lights-cigarette-during-interview",
@@ -238,8 +234,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/avi-biter-lights-cigarette-during-interview",
    "time": "Wed, 23 Dec 2026 20:58:03 GMT",
    "ts": 1798059483.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hyney3fz7e",
@@ -248,8 +243,7 @@
    "url": "https://www.ynet.co.il/news/article/hyney3fz7e",
    "time": "Wed, 23 Dec 2026 22:56:30 +0200",
    "ts": 1798059390.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967506",
@@ -258,8 +252,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967506",
    "time": "Wed, 23 Dec 2026 20:56:12 GMT",
    "ts": 1798059372.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-byfv73fbqe",
@@ -269,8 +262,7 @@
    "time": "Wed, 23 Dec 2026 22:48:57 +0200",
    "ts": 1798058937.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-h1mi6sf11qe",
@@ -279,8 +271,7 @@
    "url": "https://www.ynet.co.il/news/article/h1mi6sf11qe",
    "time": "Wed, 23 Dec 2026 22:47:10 +0200",
    "ts": 1798058830.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967505",
@@ -289,8 +280,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967505",
    "time": "Wed, 23 Dec 2026 20:39:15 GMT",
    "ts": 1798058355.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019842-אחרי-גולסטאר-ארז-איסקוב-במהלך-עסקי-מפתיע",
@@ -299,8 +289,7 @@
    "url": "https://www.srugim.co.il/101019842-אחרי-גולסטאר-ארז-איסקוב-במהלך-עסקי-מפתיע",
    "time": "Wed, 23 Dec 2026 20:37:13 GMT",
    "ts": 1798058233.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hjadnjt117g",
@@ -309,8 +298,7 @@
    "url": "https://www.ynet.co.il/news/article/hjadnjt117g",
    "time": "Wed, 23 Dec 2026 22:34:59 +0200",
    "ts": 1798058099.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1401851",
@@ -319,8 +307,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1401851",
    "time": "Wed, 23 Dec 2026 20:30:14 GMT",
    "ts": 1798057814.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rkciksybqg",
@@ -329,8 +316,7 @@
    "url": "https://www.ynet.co.il/news/article/rkciksybqg",
    "time": "Wed, 23 Dec 2026 22:27:20 +0200",
    "ts": 1798057640.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019841-המחאה-באופקים-הפכה-לאלימה-שוטרת-נפצעה-14",
@@ -339,8 +325,7 @@
    "url": "https://www.srugim.co.il/101019841-המחאה-באופקים-הפכה-לאלימה-שוטרת-נפצעה-14",
    "time": "Wed, 23 Dec 2026 20:26:46 GMT",
    "ts": 1798057606.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hjy0m9tbxx",
@@ -349,8 +334,7 @@
    "url": "https://www.ynet.co.il/news/article/hjy0m9tbxx",
    "time": "Wed, 23 Dec 2026 22:24:01 +0200",
    "ts": 1798057441.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1401854",
@@ -359,8 +343,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401854",
    "time": "Wed, 23 Dec 2026 20:18:30 GMT",
    "ts": 1798057110.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967503",
@@ -369,8 +352,7 @@
    "url": "https://www.walla.co.il/news/israel/383967503",
    "time": "Wed, 23 Dec 2026 20:18:16 GMT",
    "ts": 1798057096.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383967502",
@@ -379,8 +361,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967502",
    "time": "Wed, 23 Dec 2026 20:15:44 GMT",
    "ts": 1798056944.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bkzeijtwqg",
@@ -389,8 +370,7 @@
    "url": "https://www.ynet.co.il/news/article/bkzeijtwqg",
    "time": "Wed, 23 Dec 2026 22:14:14 +0200",
    "ts": 1798056854.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019840-הרב-אבינר-מעורר-סערה-אסור-לחסום-כבישים",
@@ -399,8 +379,7 @@
    "url": "https://www.srugim.co.il/101019840-הרב-אבינר-מעורר-סערה-אסור-לחסום-כבישים",
    "time": "Wed, 23 Dec 2026 20:11:16 GMT",
    "ts": 1798056676.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1401844",
@@ -409,8 +388,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401844",
    "time": "Wed, 23 Dec 2026 20:10:04 GMT",
    "ts": 1798056604.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401852",
@@ -419,8 +397,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401852",
    "time": "Wed, 23 Dec 2026 20:09:15 GMT",
    "ts": 1798056555.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hkyrdsy11qe",
@@ -429,8 +406,7 @@
    "url": "https://www.ynet.co.il/news/article/hkyrdsy11qe",
    "time": "Wed, 23 Dec 2026 21:58:47 +0200",
    "ts": 1798055927.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967501",
@@ -439,8 +415,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967501",
    "time": "Wed, 23 Dec 2026 19:56:34 GMT",
    "ts": 1798055794.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bjcvjckwxe",
@@ -449,8 +424,7 @@
    "url": "https://www.ynet.co.il/news/article/bjcvjckwxe",
    "time": "Wed, 23 Dec 2026 21:51:05 +0200",
    "ts": 1798055465.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967500",
@@ -460,8 +434,7 @@
    "time": "Wed, 23 Dec 2026 19:50:40 GMT",
    "ts": 1798055440.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "srugim-101019741-המילואמניק-שעבד-עם-יונתן-שלו-תוקף-בגד",
@@ -470,8 +443,7 @@
    "url": "https://www.srugim.co.il/101019741-המילואמניק-שעבד-עם-יונתן-שלו-תוקף-בגד",
    "time": "Wed, 23 Dec 2026 19:49:35 GMT",
    "ts": 1798055375.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-tel-aviv-protest-police-deployment",
@@ -480,8 +452,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/tel-aviv-protest-police-deployment",
    "time": "Wed, 23 Dec 2026 19:47:35 GMT",
    "ts": 1798055255.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383967499",
@@ -490,8 +461,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967499",
    "time": "Wed, 23 Dec 2026 19:43:59 GMT",
    "ts": 1798055039.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1401836",
@@ -500,8 +470,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1401836",
    "time": "Wed, 23 Dec 2026 19:42:31 GMT",
    "ts": 1798054951.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-rani-guili-bravery-medal",
@@ -510,8 +479,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/rani-guili-bravery-medal",
    "time": "Wed, 23 Dec 2026 19:33:29 GMT",
    "ts": 1798054409.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383967497",
@@ -520,8 +488,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967497",
    "time": "Wed, 23 Dec 2026 19:31:35 GMT",
    "ts": 1798054295.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjhheifbme",
@@ -530,8 +497,7 @@
    "url": "https://www.ynet.co.il/news/article/rjhheifbme",
    "time": "Wed, 23 Dec 2026 21:31:21 +0200",
    "ts": 1798054281.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-one542527",
@@ -541,8 +507,7 @@
    "time": "Wed, 23 Dec 2026 21:30:30 +0200",
    "ts": 1798054230.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383967495",
@@ -551,8 +516,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967495",
    "time": "Wed, 23 Dec 2026 19:23:27 GMT",
    "ts": 1798053807.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019839-צחי-ברוורמן-הודיע-ללפיד-מוותר-על-התפקיד",
@@ -561,8 +525,7 @@
    "url": "https://www.srugim.co.il/101019839-צחי-ברוורמן-הודיע-ללפיד-מוותר-על-התפקיד",
    "time": "Wed, 23 Dec 2026 19:21:43 GMT",
    "ts": 1798053703.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-r1d1r5yzqg",
@@ -572,8 +535,7 @@
    "time": "Wed, 23 Dec 2026 21:18:23 +0200",
    "ts": 1798053503.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "i24-fink-protest-face-covering-ban",
@@ -582,8 +544,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/fink-protest-face-covering-ban",
    "time": "Wed, 23 Dec 2026 19:10:32 GMT",
    "ts": 1798053032.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383967494",
@@ -592,8 +553,7 @@
    "url": "https://www.walla.co.il/news/israel/383967494",
    "time": "Wed, 23 Dec 2026 19:09:53 GMT",
    "ts": 1798052993.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383967493",
@@ -602,8 +562,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967493",
    "time": "Wed, 23 Dec 2026 19:08:44 GMT",
    "ts": 1798052924.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019838-למי-שייך-בית-הכנסת",
@@ -13695,24 +13654,6 @@
    "url": "https://www.srugim.co.il/101019518-משרד-הבריאות-מזהיר-מי-שבא-במגע-לפנות",
    "time": "Mon, 21 Dec 2026 17:32:06 GMT",
    "ts": 1797874326.0,
-   "src": "srugim"
-  },
-  {
-   "id": "srugim-101019520-בשורה-למעריצי-הארי-פוטר-גיי-קיי-רולינג",
-   "title": "בשורה למעריצי הארי פוטר: ג'יי קיי רולינג תוציא שני ספרים חדשים",
-   "text": "כמעט שני עשורים אחרי שהסתיימה סדרת ספרי הארי פוטר, ג'יי קיי רולינג מחזירה את המעריצים לעולם הקוסמים עם שני ספרים חדשים שיוקדשו לדמויות אהובות במיוחד",
-   "url": "https://www.srugim.co.il/101019520-בשורה-למעריצי-הארי-פוטר-גיי-קיי-רולינג",
-   "time": "Mon, 21 Dec 2026 17:29:37 GMT",
-   "ts": 1797874177.0,
-   "src": "srugim"
-  },
-  {
-   "id": "srugim-101019519-בנט-על-רם-בן-ברק-איזו-בושה",
-   "title": "בנט על רם בן ברק: \"איזו בושה\"",
-   "text": "נפתלי בנט תקף במליאת הכנסת את דבריו של יו\"ר ועדת החוץ והביטחון להלום הקרב, והאשים את הממשלה ביחסה למאות אלפי המשרתים",
-   "url": "https://www.srugim.co.il/101019519-בנט-על-רם-בן-ברק-איזו-בושה",
-   "time": "Mon, 21 Dec 2026 17:27:45 GMT",
-   "ts": 1797874065.0,
    "src": "srugim"
   }
  ]
