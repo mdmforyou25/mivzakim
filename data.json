@@ -2,13 +2,21 @@
  "items": [
   {
    "id": "ynet-hkyrdsy11qe",
-   "title": "המשטרה: מפירי סדר סמוך לגשר המיתרים חוסמים את הכניסה לירושלים",
+   "title": "המשטרה: מפירי סדר חוסמים את הכניסה לירושלים סמוך לגשר המיתרים",
    "text": "במסגרת ההפגנות נגד הממשלה, המשטרה עדכנה כי מפירי סדר משבשים את התנועה וחוסמים צירים בכניסה לירושלים, סמוך לגשר המיתרים. כוחות המשטרה פועלים במקום.",
    "url": "https://www.ynet.co.il/news/article/hkyrdsy11qe",
    "time": "Wed, 23 Dec 2026 21:58:47 +0200",
    "ts": 1798055927.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
+  },
+  {
+   "id": "walla-383967501",
+   "title": "הפגנת חרדים בירושלים: צירי תנועה נחסמו סמוך לגשר המיתרים",
+   "text": "מפגינים חרדים חוסמים הערב (רביעי) צירי תנועה בכניסה לירושלים, סמוך לגשר המיתרים. מהמשטרה נמסר כי לאחר שהמפגינים סירבו להישמע להוראת קצין משטרה לפנות את הצירים, הכוחות פועלים להשבת הסדר הציבורי.",
+   "url": "https://www.walla.co.il/news/breaking-news/383967501",
+   "time": "Wed, 23 Dec 2026 19:56:34 GMT",
+   "ts": 1798055794.0,
+   "src": "walla"
   },
   {
    "id": "ynet-bjcvjckwxe",
@@ -17,8 +25,7 @@
    "url": "https://www.ynet.co.il/news/article/bjcvjckwxe",
    "time": "Wed, 23 Dec 2026 21:51:05 +0200",
    "ts": 1798055465.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967500",
@@ -28,8 +35,7 @@
    "time": "Wed, 23 Dec 2026 19:50:40 GMT",
    "ts": 1798055440.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "srugim-101019741-המילואמניק-שעבד-עם-יונתן-שלו-תוקף-בגד",
@@ -38,8 +44,7 @@
    "url": "https://www.srugim.co.il/101019741-המילואמניק-שעבד-עם-יונתן-שלו-תוקף-בגד",
    "time": "Wed, 23 Dec 2026 19:49:35 GMT",
    "ts": 1798055375.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-tel-aviv-protest-police-deployment",
@@ -48,8 +53,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/tel-aviv-protest-police-deployment",
    "time": "Wed, 23 Dec 2026 19:47:35 GMT",
    "ts": 1798055255.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383967499",
@@ -58,8 +62,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967499",
    "time": "Wed, 23 Dec 2026 19:43:59 GMT",
    "ts": 1798055039.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1401836",
@@ -68,8 +71,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1401836",
    "time": "Wed, 23 Dec 2026 19:42:31 GMT",
    "ts": 1798054951.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-rani-guili-bravery-medal",
@@ -78,8 +80,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/rani-guili-bravery-medal",
    "time": "Wed, 23 Dec 2026 19:33:29 GMT",
    "ts": 1798054409.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383967497",
@@ -88,8 +89,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967497",
    "time": "Wed, 23 Dec 2026 19:31:35 GMT",
    "ts": 1798054295.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjhheifbme",
@@ -98,8 +98,7 @@
    "url": "https://www.ynet.co.il/news/article/rjhheifbme",
    "time": "Wed, 23 Dec 2026 21:31:21 +0200",
    "ts": 1798054281.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-one542527",
@@ -109,8 +108,7 @@
    "time": "Wed, 23 Dec 2026 21:30:30 +0200",
    "ts": 1798054230.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383967495",
@@ -119,8 +117,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967495",
    "time": "Wed, 23 Dec 2026 19:23:27 GMT",
    "ts": 1798053807.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019839-צחי-ברוורמן-הודיע-ללפיד-מוותר-על-התפקיד",
@@ -129,8 +126,7 @@
    "url": "https://www.srugim.co.il/101019839-צחי-ברוורמן-הודיע-ללפיד-מוותר-על-התפקיד",
    "time": "Wed, 23 Dec 2026 19:21:43 GMT",
    "ts": 1798053703.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-r1d1r5yzqg",
@@ -140,8 +136,7 @@
    "time": "Wed, 23 Dec 2026 21:18:23 +0200",
    "ts": 1798053503.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "i24-fink-protest-face-covering-ban",
@@ -150,8 +145,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/fink-protest-face-covering-ban",
    "time": "Wed, 23 Dec 2026 19:10:32 GMT",
    "ts": 1798053032.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383967494",
@@ -160,8 +154,7 @@
    "url": "https://www.walla.co.il/news/israel/383967494",
    "time": "Wed, 23 Dec 2026 19:09:53 GMT",
    "ts": 1798052993.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383967493",
@@ -170,8 +163,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967493",
    "time": "Wed, 23 Dec 2026 19:08:44 GMT",
    "ts": 1798052924.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019838-למי-שייך-בית-הכנסת",
@@ -180,8 +172,7 @@
    "url": "https://www.srugim.co.il/101019838-למי-שייך-בית-הכנסת",
    "time": "Wed, 23 Dec 2026 19:08:07 GMT",
    "ts": 1798052887.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-tibi-health-committee-chair-appointment-uproar",
@@ -190,8 +181,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/tibi-health-committee-chair-appointment-uproar",
    "time": "Wed, 23 Dec 2026 19:07:01 GMT",
    "ts": 1798052821.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101019837-בשיחה-עם-ראש-ממשלת-בריטניה-איזנקוט",
@@ -200,8 +190,7 @@
    "url": "https://www.srugim.co.il/101019837-בשיחה-עם-ראש-ממשלת-בריטניה-איזנקוט",
    "time": "Wed, 23 Dec 2026 19:06:40 GMT",
    "ts": 1798052800.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101019836-דובר-צהל-הודעה-חשובה-לתושבי-הצפון",
@@ -210,8 +199,7 @@
    "url": "https://www.srugim.co.il/101019836-דובר-צהל-הודעה-חשובה-לתושבי-הצפון",
    "time": "Wed, 23 Dec 2026 19:05:27 GMT",
    "ts": 1798052727.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hkb195k11xl",
@@ -220,8 +208,7 @@
    "url": "https://www.ynet.co.il/news/article/hkb195k11xl",
    "time": "Wed, 23 Dec 2026 21:05:14 +0200",
    "ts": 1798052714.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-b1cs4ftzqg",
@@ -230,8 +217,7 @@
    "url": "https://www.ynet.co.il/news/article/b1cs4ftzqg",
    "time": "Wed, 23 Dec 2026 21:05:12 +0200",
    "ts": 1798052712.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hkbitct11qx",
@@ -240,8 +226,7 @@
    "url": "https://www.ynet.co.il/news/article/hkbitct11qx",
    "time": "Wed, 23 Dec 2026 21:03:07 +0200",
    "ts": 1798052587.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019835-בנט-במתקפה-על-ממשלת-איזנקוט-דורסים-את",
@@ -250,8 +235,7 @@
    "url": "https://www.srugim.co.il/101019835-בנט-במתקפה-על-ממשלת-איזנקוט-דורסים-את",
    "time": "Wed, 23 Dec 2026 19:01:21 GMT",
    "ts": 1798052481.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1401831",
@@ -260,8 +244,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401831",
    "time": "Wed, 23 Dec 2026 19:00:06 GMT",
    "ts": 1798052406.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967489",
@@ -270,8 +253,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967489",
    "time": "Wed, 23 Dec 2026 18:59:44 GMT",
    "ts": 1798052384.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383967488",
@@ -280,8 +262,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967488",
    "time": "Wed, 23 Dec 2026 18:58:53 GMT",
    "ts": 1798052333.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019834-שר-המשפטים-מקדם-הקלה-משמעותית",
@@ -290,8 +271,7 @@
    "url": "https://www.srugim.co.il/101019834-שר-המשפטים-מקדם-הקלה-משמעותית",
    "time": "Wed, 23 Dec 2026 18:58:47 GMT",
    "ts": 1798052327.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-B1EPKcKZQl",
@@ -300,8 +280,7 @@
    "url": "https://www.ynet.co.il/news/article/B1EPKcKZQl",
    "time": "Wed, 23 Dec 2026 20:56:28 +0200",
    "ts": 1798052188.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019833-יור-הרשימה-המשותפת-אנחנו-כוח-פוליטי",
@@ -310,8 +289,7 @@
    "url": "https://www.srugim.co.il/101019833-יור-הרשימה-המשותפת-אנחנו-כוח-פוליטי",
    "time": "Wed, 23 Dec 2026 18:55:03 GMT",
    "ts": 1798052103.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967487",
@@ -320,8 +298,7 @@
    "url": "https://www.walla.co.il/news/israel/383967487",
    "time": "Wed, 23 Dec 2026 18:54:21 GMT",
    "ts": 1798052061.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383967486",
@@ -330,8 +307,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967486",
    "time": "Wed, 23 Dec 2026 18:52:24 GMT",
    "ts": 1798051944.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019832-החכים-שרו-התקווה-טיבי-נבחר-ליור-ועדת",
@@ -340,8 +316,7 @@
    "url": "https://www.srugim.co.il/101019832-החכים-שרו-התקווה-טיבי-נבחר-ליור-ועדת",
    "time": "Wed, 23 Dec 2026 18:50:50 GMT",
    "ts": 1798051850.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101019831-אילה-חסון-במתקפה-על-רביב-דרוקר",
@@ -350,8 +325,7 @@
    "url": "https://www.srugim.co.il/101019831-אילה-חסון-במתקפה-על-רביב-דרוקר",
    "time": "Wed, 23 Dec 2026 18:48:18 GMT",
    "ts": 1798051698.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967485",
@@ -360,8 +334,7 @@
    "url": "https://www.walla.co.il/news/israel/383967485",
    "time": "Wed, 23 Dec 2026 18:46:00 GMT",
    "ts": 1798051560.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-h1y11ucyz7x",
@@ -370,8 +343,7 @@
    "url": "https://www.ynet.co.il/news/article/h1y11ucyz7x",
    "time": "Wed, 23 Dec 2026 20:44:48 +0200",
    "ts": 1798051488.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-israel-2027-budget-tax-measures",
@@ -380,8 +352,7 @@
    "url": "https://www.i24news.tv/he/news/economic/israel-2027-budget-tax-measures",
    "time": "Wed, 23 Dec 2026 18:44:38 GMT",
    "ts": 1798051478.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383967484",
@@ -390,8 +361,7 @@
    "url": "https://www.walla.co.il/news/israel/383967484",
    "time": "Wed, 23 Dec 2026 18:43:52 GMT",
    "ts": 1798051432.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019828-יצחק-עמית-בתגובה-ראשונה-לאירועים-בהפגנות",
@@ -400,8 +370,7 @@
    "url": "https://www.srugim.co.il/101019828-יצחק-עמית-בתגובה-ראשונה-לאירועים-בהפגנות",
    "time": "Wed, 23 Dec 2026 18:42:51 GMT",
    "ts": 1798051371.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-youth-courts-president-protest-detainees",
@@ -410,8 +379,7 @@
    "url": "https://www.i24news.tv/he/news/news/law/youth-courts-president-protest-detainees",
    "time": "Wed, 23 Dec 2026 18:42:20 GMT",
    "ts": 1798051340.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1401826",
@@ -420,8 +388,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1401826",
    "time": "Wed, 23 Dec 2026 18:41:26 GMT",
    "ts": 1798051286.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hy48nctw7e",
@@ -430,8 +397,7 @@
    "url": "https://www.ynet.co.il/news/article/hy48nctw7e",
    "time": "Wed, 23 Dec 2026 20:39:22 +0200",
    "ts": 1798051162.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967483",
@@ -440,8 +406,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967483",
    "time": "Wed, 23 Dec 2026 18:38:33 GMT",
    "ts": 1798051113.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019830-לאחר-הפגישה-עם-איזנקוט-ארהב-צפויה-לצמצם",
@@ -450,8 +415,7 @@
    "url": "https://www.srugim.co.il/101019830-לאחר-הפגישה-עם-איזנקוט-ארהב-צפויה-לצמצם",
    "time": "Wed, 23 Dec 2026 18:36:47 GMT",
    "ts": 1798051007.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101019829-דיווח-הימין-יודר-מהוועדה-לבחירת-שופטים",
@@ -460,8 +424,7 @@
    "url": "https://www.srugim.co.il/101019829-דיווח-הימין-יודר-מהוועדה-לבחירת-שופטים",
    "time": "Wed, 23 Dec 2026 18:36:02 GMT",
    "ts": 1798050962.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hjzi79kbqe",
@@ -470,8 +433,7 @@
    "url": "https://www.ynet.co.il/news/article/hjzi79kbqe",
    "time": "Wed, 23 Dec 2026 20:33:12 +0200",
    "ts": 1798050792.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967482",
@@ -480,8 +442,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967482",
    "time": "Wed, 23 Dec 2026 18:32:21 GMT",
    "ts": 1798050741.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1401825",
@@ -490,8 +451,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401825",
    "time": "Wed, 23 Dec 2026 18:29:39 GMT",
    "ts": 1798050579.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-judicial-selection-committee-arab-party",
@@ -500,8 +460,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/judicial-selection-committee-arab-party",
    "time": "Wed, 23 Dec 2026 18:28:17 GMT",
    "ts": 1798050497.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101019826-המהלך-שמקדם-יצחק-עמית-בוועדת-החקירה-ל-7",
@@ -510,8 +469,7 @@
    "url": "https://www.srugim.co.il/101019826-המהלך-שמקדם-יצחק-עמית-בוועדת-החקירה-ל-7",
    "time": "Wed, 23 Dec 2026 18:28:11 GMT",
    "ts": 1798050491.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-s1gmg5yzqg",
@@ -520,8 +478,7 @@
    "url": "https://www.ynet.co.il/news/article/s1gmg5yzqg",
    "time": "Wed, 23 Dec 2026 20:26:06 +0200",
    "ts": 1798050366.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967481",
@@ -530,8 +487,7 @@
    "url": "https://www.walla.co.il/news/israel/383967481",
    "time": "Wed, 23 Dec 2026 18:22:47 GMT",
    "ts": 1798050167.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjaty9f11xx",
@@ -541,8 +497,7 @@
    "time": "Wed, 23 Dec 2026 20:21:47 +0200",
    "ts": 1798050107.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383967480",
@@ -551,8 +506,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967480",
    "time": "Wed, 23 Dec 2026 18:15:39 GMT",
    "ts": 1798049739.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-r1iqftfb7e",
@@ -561,8 +515,7 @@
    "url": "https://www.ynet.co.il/news/article/r1iqftfb7e",
    "time": "Wed, 23 Dec 2026 20:12:54 +0200",
    "ts": 1798049574.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-ryrrtyf117l",
@@ -572,8 +525,7 @@
    "time": "Wed, 23 Dec 2026 20:07:23 +0200",
    "ts": 1798049243.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1401815",
@@ -582,8 +534,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401815",
    "time": "Wed, 23 Dec 2026 18:01:07 GMT",
    "ts": 1798048867.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-israel-us-forum-iran-chemical-weapons",
@@ -592,8 +543,7 @@
    "url": "https://www.i24news.tv/he/news/news/diplomacy/israel-us-forum-iran-chemical-weapons",
    "time": "Wed, 23 Dec 2026 18:00:20 GMT",
    "ts": 1798048820.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101019824-הקרע-בין-הליכוד-לחרדים-מי-שבוגד-פעם-אחת",
@@ -602,8 +552,7 @@
    "url": "https://www.srugim.co.il/101019824-הקרע-בין-הליכוד-לחרדים-מי-שבוגד-פעם-אחת",
    "time": "Wed, 23 Dec 2026 17:59:45 GMT",
    "ts": 1798048785.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967479",
@@ -13706,15 +13655,6 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401081",
    "time": "Mon, 21 Dec 2026 16:09:25 GMT",
    "ts": 1797869365.0,
-   "src": "maariv"
-  },
-  {
-   "id": "maariv-article-1401083",
-   "title": "גדי איזנקוט מתחייב למועצת השלום - ולא ממהר להיפרד מההסכמות של נתניהו",
-   "text": "ראש הממשלה גדי איזנקוט נפגש היום (שני) עם בכירי מועצת השלום, בהם סר טוני בלייר והנציג העליון לעזה ניקולאי מלאדנוב. הפגישה התקיימה בלשכת ראש הממשלה בירושלים והיוותה חלק מההכנות לקראת פגישתו של ראש הממשלה עם נשיא ארה''ב דונלד טראמפ. בסיום הפגישה, הוציאה מועצת השלום הצהרה בה הודיעה שאיזנקוט אישר כי ממשלתו תיישם במלואם את כל ההסכמים שהושגו בעבר תחת ראש הממשלה לשעבר בנימין נתניהו.   Statement by the Board of Peace on Meeting with Prime Minister Eisenkot https://t.co/0xaBNATRjb &mdash; Board of Peace (@BoardOfPeace) December 21, 2026    הפגישה התמקדה בדברים הבאים: 1. החשיבות הקריטית של פירוז מלא ומאומת של עזה, כאשר שני הצדדים סוקרים את ההתקדמות בתוכניות המבצעיות הרלוונטיות. לפירוז באמצעים דיפלומטיים תהיה הזדמנות אמיתית ותחומה בזמן להצליח. 2. רצף היישום ושלביו ייצמדו לתוכנית השלום המקיפה של הנשיא טראמפ. 3. השיקום ונסיגת הכוחות הישראליים יהיו מותנים בפירוז מאומת. 4. חמאס יישפט על פי מעשיו, לא על פי הצהרותיו. 5. לא תהיה פשרה על ביטחון ישראל בשום שלב. יתר על כן, ראש הממשלה איזנקוט הבהיר למועצת השלום כי אם חמאס לא יעמוד בכך, ישראל לא תקבל את המשך הישארותו של חמאס חמוש ותפעל בהתאם כדי להבטיח את פירוקו המלא מנשקו. בסיום ההצהרה נכתב כך: \"מועצת השלום וממשלת ישראל מאוחדות בשאיפתן לחזון משותף עבור עזה, שבו אנשיה יוכלו לחיות בשלום מתמשך, בביטחון ובשגשוג, חופשיים מדיכויו של חמאס, ושממנה לא יישקף עוד לעולם שום איום על מדינת ישראל. הצוותים המקצועיים של מועצת השלום ימשיכו לעבוד בדחיפות ובתיאום הדוק עם עמיתינו הישראלים כדי לגבש סופית את תוכניות היישום בשבועות הקרובים\".",
-   "url": "https://www.maariv.co.il/news/israel/article-1401083",
-   "time": "Mon, 21 Dec 2026 16:05:45 GMT",
-   "ts": 1797869145.0,
    "src": "maariv"
   }
  ]
