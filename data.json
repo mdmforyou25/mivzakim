@@ -37,7 +37,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967334",
    "time": "Wed, 23 Dec 2026 00:12:41 GMT",
    "ts": 1797984761.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401548",
@@ -86,7 +87,8 @@
    "url": "https://www.ynet.co.il/news/article/r1be3y00b7x",
    "time": "Wed, 23 Dec 2026 01:49:03 +0200",
    "ts": 1797983343.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401544",
@@ -105,7 +107,8 @@
    "url": "https://www.ynet.co.il/news/article/rkm4jyubqg",
    "time": "Wed, 23 Dec 2026 01:45:38 +0200",
    "ts": 1797983138.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-hj3pseowmg",
@@ -114,7 +117,8 @@
    "url": "https://www.ynet.co.il/news/article/hj3pseowmg",
    "time": "Wed, 23 Dec 2026 01:43:20 +0200",
    "ts": 1797983000.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-h1g2ktdwxe",
@@ -123,7 +127,8 @@
    "url": "https://www.ynet.co.il/news/article/h1g2ktdwxe",
    "time": "Wed, 23 Dec 2026 01:37:49 +0200",
    "ts": 1797982669.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-hk4axpo11qx",
@@ -133,7 +138,8 @@
    "time": "Wed, 23 Dec 2026 01:30:00 +0200",
    "ts": 1797982200.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "ynet-r1i4yudwxl",
@@ -143,7 +149,8 @@
    "time": "Wed, 23 Dec 2026 01:30:00 +0200",
    "ts": 1797982200.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "ynet-rk1ixfuzql",
@@ -152,7 +159,8 @@
    "url": "https://www.ynet.co.il/news/article/rk1ixfuzql",
    "time": "Wed, 23 Dec 2026 01:22:34 +0200",
    "ts": 1797981754.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401543",
@@ -171,7 +179,8 @@
    "url": "https://www.walla.co.il/news/israel/383967331",
    "time": "Tue, 22 Dec 2026 23:15:54 GMT",
    "ts": 1797981354.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-byhogfo11ml",
@@ -180,7 +189,8 @@
    "url": "https://www.ynet.co.il/news/article/byhogfo11ml",
    "time": "Wed, 23 Dec 2026 01:08:18 +0200",
    "ts": 1797980898.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-h1tl1kdzml",
@@ -189,7 +199,8 @@
    "url": "https://www.ynet.co.il/news/article/h1tl1kdzml",
    "time": "Wed, 23 Dec 2026 01:07:01 +0200",
    "ts": 1797980821.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383967330",
@@ -198,7 +209,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967330",
    "time": "Tue, 22 Dec 2026 23:04:32 GMT",
    "ts": 1797980672.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "walla-383967329",
@@ -207,7 +219,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967329",
    "time": "Tue, 22 Dec 2026 22:43:55 GMT",
    "ts": 1797979435.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-bjpmod00z7x",
@@ -216,7 +229,8 @@
    "url": "https://www.ynet.co.il/news/article/bjpmod00z7x",
    "time": "Wed, 23 Dec 2026 00:39:28 +0200",
    "ts": 1797979168.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401539",
@@ -235,7 +249,8 @@
    "url": "https://www.ynet.co.il/news/article/sy0llo0011xx",
    "time": "Wed, 23 Dec 2026 00:15:33 +0200",
    "ts": 1797977733.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-hkmhyhobxx",
@@ -244,7 +259,8 @@
    "url": "https://www.ynet.co.il/news/article/hkmhyhobxx",
    "time": "Wed, 23 Dec 2026 00:12:56 +0200",
    "ts": 1797977576.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-yokra14999228",
@@ -253,7 +269,8 @@
    "url": "https://www.ynet.co.il/news/article/yokra14999228",
    "time": "Wed, 23 Dec 2026 00:08:00 +0200",
    "ts": 1797977280.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-bj4ze00o117e",
@@ -262,7 +279,8 @@
    "url": "https://www.ynet.co.il/news/article/bj4ze00o117e",
    "time": "Wed, 23 Dec 2026 00:07:21 +0200",
    "ts": 1797977241.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-yokra14999252",
@@ -271,7 +289,8 @@
    "url": "https://www.ynet.co.il/news/article/yokra14999252",
    "time": "Wed, 23 Dec 2026 00:06:00 +0200",
    "ts": 1797977160.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-one542512",
@@ -281,7 +300,8 @@
    "time": "Wed, 23 Dec 2026 00:05:02 +0200",
    "ts": 1797977102.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "ynet-yokra14999142",
@@ -290,7 +310,8 @@
    "url": "https://www.ynet.co.il/news/article/yokra14999142",
    "time": "Wed, 23 Dec 2026 00:04:00 +0200",
    "ts": 1797977040.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-yokra14999116",
@@ -299,7 +320,8 @@
    "url": "https://www.ynet.co.il/news/article/yokra14999116",
    "time": "Wed, 23 Dec 2026 00:02:00 +0200",
    "ts": 1797976920.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-yokra14998632",
@@ -309,7 +331,8 @@
    "time": "Wed, 23 Dec 2026 00:00:00 +0200",
    "ts": 1797976800.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "ynet-yokra14999079",
@@ -318,7 +341,8 @@
    "url": "https://www.ynet.co.il/news/article/yokra14999079",
    "time": "Wed, 23 Dec 2026 00:00:00 +0200",
    "ts": 1797976800.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-ryp11xdo11xg",
@@ -327,7 +351,8 @@
    "url": "https://www.ynet.co.il/news/article/ryp11xdo11xg",
    "time": "Tue, 22 Dec 2026 23:52:34 +0200",
    "ts": 1797976354.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-sjrohp00wmx",
@@ -336,7 +361,8 @@
    "url": "https://www.ynet.co.il/news/article/sjrohp00wmx",
    "time": "Tue, 22 Dec 2026 23:51:05 +0200",
    "ts": 1797976265.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401537",
@@ -355,7 +381,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967328",
    "time": "Tue, 22 Dec 2026 21:47:27 GMT",
    "ts": 1797976047.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "i24-trump-eisenkot-meeting-iran-nuclear-focus",
@@ -364,7 +391,8 @@
    "url": "https://www.i24news.tv/he/news/news/diplomacy/trump-eisenkot-meeting-iran-nuclear-focus",
    "time": "Tue, 22 Dec 2026 21:45:33 GMT",
    "ts": 1797975933.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "ynet-bjgtawuzme",
@@ -373,7 +401,8 @@
    "url": "https://www.ynet.co.il/news/article/bjgtawuzme",
    "time": "Tue, 22 Dec 2026 23:39:47 +0200",
    "ts": 1797975587.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383967325",
@@ -382,7 +411,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967325",
    "time": "Tue, 22 Dec 2026 21:31:07 GMT",
    "ts": 1797975067.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "walla-383967324",
@@ -391,7 +421,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967324",
    "time": "Tue, 22 Dec 2026 21:30:22 GMT",
    "ts": 1797975022.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-h1hpzwdw7g",
@@ -400,7 +431,8 @@
    "url": "https://www.ynet.co.il/news/article/h1hpzwdw7g",
    "time": "Tue, 22 Dec 2026 23:28:41 +0200",
    "ts": 1797974921.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-hjndqwozxl",
@@ -409,7 +441,8 @@
    "url": "https://www.ynet.co.il/news/article/hjndqwozxl",
    "time": "Tue, 22 Dec 2026 23:28:12 +0200",
    "ts": 1797974892.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383967323",
@@ -418,7 +451,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967323",
    "time": "Tue, 22 Dec 2026 21:26:54 GMT",
    "ts": 1797974814.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401535",
@@ -447,7 +481,8 @@
    "url": "https://www.srugim.co.il/101019705-האלימות-נגד-הימין-קצין-משטרה-מטיח-נערה",
    "time": "Tue, 22 Dec 2026 21:19:17 GMT",
    "ts": 1797974357.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383967322",
@@ -456,7 +491,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967322",
    "time": "Tue, 22 Dec 2026 21:16:48 GMT",
    "ts": 1797974208.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-b1su8vu11qx",
@@ -465,7 +501,8 @@
    "url": "https://www.ynet.co.il/news/article/b1su8vu11qx",
    "time": "Tue, 22 Dec 2026 23:08:21 +0200",
    "ts": 1797973701.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-one542501",
@@ -475,7 +512,8 @@
    "time": "Tue, 22 Dec 2026 23:07:18 +0200",
    "ts": 1797973638.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "i24-spacex-recovers-spacecraft-intact-first-time",
@@ -484,7 +522,8 @@
    "url": "https://www.i24news.tv/he/news/science-and-technology/spacex-recovers-spacecraft-intact-first-time",
    "time": "Tue, 22 Dec 2026 21:03:41 GMT",
    "ts": 1797973421.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "walla-383967320",
@@ -493,7 +532,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967320",
    "time": "Tue, 22 Dec 2026 21:03:31 GMT",
    "ts": 1797973411.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "walla-383967319",
@@ -502,7 +542,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967319",
    "time": "Tue, 22 Dec 2026 20:58:44 GMT",
    "ts": 1797973124.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101019704-הוצעו-ב-200-יורו-לציור-גלילה-בטלפון-חשפה",
@@ -511,7 +552,8 @@
    "url": "https://www.srugim.co.il/101019704-הוצעו-ב-200-יורו-לציור-גלילה-בטלפון-חשפה",
    "time": "Tue, 22 Dec 2026 20:48:03 GMT",
    "ts": 1797972483.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401526",
@@ -530,7 +572,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967318",
    "time": "Tue, 22 Dec 2026 20:41:55 GMT",
    "ts": 1797972115.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401525",
@@ -559,7 +602,8 @@
    "url": "https://www.ynet.co.il/news/article/syn11rld11me",
    "time": "Tue, 22 Dec 2026 22:37:29 +0200",
    "ts": 1797971849.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-hyfztldzqe",
