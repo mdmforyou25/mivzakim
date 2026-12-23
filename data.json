@@ -1,26 +1,14 @@
 {
  "items": [
   {
-   "id": "walla-3880423",
-   "title": "חשש באוצר: אין לשרה כוח פוליטי להעביר תקציב",
-   "text": "בלי מפלגה מאחוריה ועם דרישת ענק של 185 מיליארד שקל לביטחון: באוצר מודאגים שלירן אבישר בן חורין לא תוכל לעמוד בלחץ הקואליציוני",
-   "url": "https://finance.walla.co.il/item/3880423",
-   "time": "Wed, 23 Dec 2026 09:56:00 GMT",
-   "ts": 1798019559.9524958,
-   "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
-  },
-  {
    "id": "walla-3880436",
    "title": "בעקבות העסקה עם האחים ספיר: מנכ\"לית קרפור ישראל תסיים את תפקידה",
    "text": "ענבל הרסון, שמונתה כדי להוביל את תוכנית המפנה ואת הנפקת הרשת, הודיעה על סיום תפקידה בעקבות החלטת קרפור העולמית לעצור את ההנפקה ולהתקדם לעסקת המכירה עם האחים ספיר",
    "url": "https://finance.walla.co.il/item/3880436",
    "time": "Wed, 23 Dec 2026 11:35:00 GMT",
-   "ts": 1798019559.9524744,
+   "ts": 1798019883.4470088,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-3880438",
@@ -28,10 +16,28 @@
    "text": "אחרי שהחשש מפיצוח שיטות ההצפנה תרם לטלטלה בשוק הקריפטו בתחילת דצמבר, אנתרופיק פרסמה אמש עבודות מחקר של קלוד שבוחנות כיצד אפשר לשדרג את אבטחת הביטקוין. המטבע זיקאש זינק ביותר מ-20%, וביטקוין חצה את רף 48 אלף הדולר",
    "url": "https://finance.walla.co.il/item/3880438",
    "time": "Wed, 23 Dec 2026 11:45:00 GMT",
-   "ts": 1798019559.952444,
+   "ts": 1798019883.446956,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
+  },
+  {
+   "id": "walla-3880423",
+   "title": "חשש באוצר: אין לשרה כוח פוליטי להעביר תקציב",
+   "text": "בלי מפלגה מאחוריה ועם דרישת ענק של 185 מיליארד שקל לביטחון: באוצר מודאגים שלירן אבישר בן חורין לא תוכל לעמוד בלחץ הקואליציוני",
+   "url": "https://finance.walla.co.il/item/3880423",
+   "time": "Wed, 23 Dec 2026 09:56:00 GMT",
+   "ts": 1798019760.0,
+   "src": "walla",
+   "cat": "ספורט"
+  },
+  {
+   "id": "maariv-article-1401659",
+   "title": "איש חינוך נעצר בחשד למעשים מגונים בקטינה בת 10 ולהטרדה מינית ברשת",
+   "text": "משטרת ישראל מוסרת כי איש חינוך נעצר בחשד למעשים מגונים בקטינה בת 10 ולהטרדה מינית ברשת. החקירה החלה בעקבות דיווח של הורי הקטינה למוקד 105 של המטה הלאומי להגנה על ילדים ברשת. חוקרי יחידה 105 בלהב 433 פעלו לאיתור החשוד ולמעצרו. החשוד, תושב ביתר עילית בשנות ה־20 לחייו, התכתב עפ״י החשד עם קטינה בת 10, אף שהיה מודע לגילה, דרש ממנה לשלוח לו תמונות מיניות שלה ואף שלח לה תמונה של איבר מינו. החשוד עובד כאיש חינוך במסגרת חינוכית לגיל הרך, לילדים בגילאי 3&ndash;4, באזור מגוריו. הבוקר הובא החשוד לבית המשפט להארכת מעצר בחשד לביצוע מעשה מגונה בקטינה שטרם מלאו לה 14 ולהטרדה מינית. מעצרו הוארך עד יום ראשון. יחידה 105 ממשיכה בחקירה ופועלת לאיתור נפגעות ונפגעים נוספים. ככל שקיים מידע על חשד כי החשוד פגע בקטינים נוספים, ניתן להתקשר למוקד 105 ולדווח על כך.",
+   "url": "https://www.maariv.co.il/breaking-news/article-1401659",
+   "time": "Wed, 23 Dec 2026 09:54:16 GMT",
+   "ts": 1798019656.0,
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401658",
@@ -40,18 +46,25 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401658",
    "time": "Wed, 23 Dec 2026 09:52:31 GMT",
    "ts": 1798019551.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
+  },
+  {
+   "id": "ynet-byubfmkbme",
+   "title": "חשד: מחנך תושב ביתר עילית ביצע מעשים מגונים בבת 10",
+   "text": "המשטרה הודיעה כי עצרה איש חינוך, תושב ביתר עילית בשנות ה-20 לחייו בחשד למעשים מגונים בקטינה בת 10 ולהטרדה מינית ברשת. החשוד התכתב לכאורה עם קטינה בת 10 אף שהיה מודע לגילה, דרש ממנה לשלוח לו תמונות מיניות שלה ואף שלח לה תמונה של איבר מינו. החשוד עובד כאיש חינוך במסגרת חינוכית לילדים בגילאי 3–4 באזור מגוריו.",
+   "url": "https://www.ynet.co.il/news/article/byubfmkbme",
+   "time": "Wed, 23 Dec 2026 11:51:20 +0200",
+   "ts": 1798019480.0,
+   "src": "ynet"
   },
   {
    "id": "i24-educator-arrested-indecent-acts-minor-online",
-   "title": "איש חינוך נעצר בחשד למעשים מגונים בקטינה בת 10 ולהטרדה מינית ברשת",
-   "text": "",
+   "title": "איש חינוך נעצר בחשד להטרדה מינית וביצוע מעשים מגונים בקטינה בת 10",
+   "text": "איש החינוך, תושב ביתר עילית בשנות ה-20 לחייו, התכתב על פי החשד עם הקטינה כשהיה מודע לגילה ודרש ממנה לשלוח לו תמונות מיניות שלה • החשוד אף שלח לה תמונה של איבר מינו • מעצרו הוארך עד ליום ראשון",
    "url": "https://www.i24news.tv/he/news/news/criminal/educator-arrested-indecent-acts-minor-online",
    "time": "Wed, 23 Dec 2026 09:50:24 GMT",
    "ts": 1798019424.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101019746-הצעד-המסוכן-של-איראן-טראמפ-לא-יודע-על-זה",
@@ -60,8 +73,7 @@
    "url": "https://www.srugim.co.il/101019746-הצעד-המסוכן-של-איראן-טראמפ-לא-יודע-על-זה",
    "time": "Wed, 23 Dec 2026 09:49:55 GMT",
    "ts": 1798019395.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967384",
@@ -70,8 +82,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967384",
    "time": "Wed, 23 Dec 2026 09:49:33 GMT",
    "ts": 1798019373.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1401654",
@@ -80,8 +91,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1401654",
    "time": "Wed, 23 Dec 2026 09:48:42 GMT",
    "ts": 1798019322.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401653",
@@ -90,8 +100,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401653",
    "time": "Wed, 23 Dec 2026 09:47:50 GMT",
    "ts": 1798019270.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-byjdrztzqx",
@@ -101,8 +110,7 @@
    "time": "Wed, 23 Dec 2026 11:47:07 +0200",
    "ts": 1798019227.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "maariv-article-1401656",
@@ -111,8 +119,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401656",
    "time": "Wed, 23 Dec 2026 09:47:05 GMT",
    "ts": 1798019225.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401655",
@@ -121,8 +128,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1401655",
    "time": "Wed, 23 Dec 2026 09:45:36 GMT",
    "ts": 1798019136.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019748-יום-הולדת-שמח-עשרה-דברים-שלא-ידעתם-על",
@@ -131,8 +137,7 @@
    "url": "https://www.srugim.co.il/101019748-יום-הולדת-שמח-עשרה-דברים-שלא-ידעתם-על",
    "time": "Wed, 23 Dec 2026 09:44:46 GMT",
    "ts": 1798019086.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101019747-קערת-חזה-עוף-עם-ירקות-שמוכנה-ב-20-דקות",
@@ -141,8 +146,7 @@
    "url": "https://www.srugim.co.il/101019747-קערת-חזה-עוף-עם-ירקות-שמוכנה-ב-20-דקות",
    "time": "Wed, 23 Dec 2026 09:44:23 GMT",
    "ts": 1798019063.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-b1la8mkwmx",
@@ -152,8 +156,7 @@
    "time": "Wed, 23 Dec 2026 11:43:57 +0200",
    "ts": 1798019037.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383967383",
@@ -162,8 +165,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967383",
    "time": "Wed, 23 Dec 2026 09:43:29 GMT",
    "ts": 1798019009.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1401652",
@@ -172,8 +174,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1401652",
    "time": "Wed, 23 Dec 2026 09:41:42 GMT",
    "ts": 1798018902.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967380",
@@ -183,8 +184,7 @@
    "time": "Wed, 23 Dec 2026 09:40:15 GMT",
    "ts": 1798018815.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "maariv-article-1401651",
@@ -193,8 +193,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1401651",
    "time": "Wed, 23 Dec 2026 09:39:09 GMT",
    "ts": 1798018749.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-3880418",
@@ -204,8 +203,7 @@
    "time": "Wed, 23 Dec 2026 09:39:00 GMT",
    "ts": 1798018740.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101019743-אחרי-ההשבתה-המהלך-של-רכבת-ישראל-לקראת",
@@ -214,8 +212,7 @@
    "url": "https://www.srugim.co.il/101019743-אחרי-ההשבתה-המהלך-של-רכבת-ישראל-לקראת",
    "time": "Wed, 23 Dec 2026 09:38:32 GMT",
    "ts": 1798018712.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-s5i3vyqxv",
@@ -224,8 +221,7 @@
    "url": "https://www.ynet.co.il/news/article/s5i3vyqxv",
    "time": "Wed, 23 Dec 2026 11:35:56 +0200",
    "ts": 1798018556.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-border-police-officer-indicted-indecent-act",
@@ -234,8 +230,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/border-police-officer-indicted-indecent-act",
    "time": "Wed, 23 Dec 2026 09:34:39 GMT",
    "ts": 1798018479.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hjxfsgfbxl",
@@ -244,8 +239,7 @@
    "url": "https://www.ynet.co.il/news/article/hjxfsgfbxl",
    "time": "Wed, 23 Dec 2026 11:34:38 +0200",
    "ts": 1798018478.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019744-יריב-לוין-מכה-על-חטא-הליכוד-שילם-על-זה",
@@ -254,8 +248,7 @@
    "url": "https://www.srugim.co.il/101019744-יריב-לוין-מכה-על-חטא-הליכוד-שילם-על-זה",
    "time": "Wed, 23 Dec 2026 09:33:18 GMT",
    "ts": 1798018398.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-skaxnzt11mg",
@@ -265,8 +258,7 @@
    "time": "Wed, 23 Dec 2026 11:32:45 +0200",
    "ts": 1798018365.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "maariv-article-1401646",
@@ -275,8 +267,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1401646",
    "time": "Wed, 23 Dec 2026 09:30:46 GMT",
    "ts": 1798018246.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019745-מאיה-וורטהיימר-מבקשת-שתתפללו-מקסימום-זה",
@@ -285,8 +276,7 @@
    "url": "https://www.srugim.co.il/101019745-מאיה-וורטהיימר-מבקשת-שתתפללו-מקסימום-זה",
    "time": "Wed, 23 Dec 2026 09:30:24 GMT",
    "ts": 1798018224.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-h19qxfkbxx",
@@ -296,8 +286,7 @@
    "time": "Wed, 23 Dec 2026 11:27:25 +0200",
    "ts": 1798018045.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "maariv-article-1401643",
@@ -306,8 +295,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401643",
    "time": "Wed, 23 Dec 2026 09:26:18 GMT",
    "ts": 1798017978.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-3880417",
@@ -317,8 +305,7 @@
    "time": "Wed, 23 Dec 2026 09:25:00 GMT",
    "ts": 1798017900.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-sjbijad11xg",
@@ -328,8 +315,7 @@
    "time": "Wed, 23 Dec 2026 11:23:03 +0200",
    "ts": 1798017783.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-sy5811myzqe",
@@ -339,8 +325,7 @@
    "time": "Wed, 23 Dec 2026 11:22:16 +0200",
    "ts": 1798017736.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-sjkhzmfbmg",
@@ -349,8 +334,7 @@
    "url": "https://www.ynet.co.il/news/article/sjkhzmfbmg",
    "time": "Wed, 23 Dec 2026 11:21:07 +0200",
    "ts": 1798017667.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hk8rawywmg",
@@ -360,8 +344,7 @@
    "time": "Wed, 23 Dec 2026 11:20:12 +0200",
    "ts": 1798017612.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "srugim-101019742-אחרי-החרם-על-ישראל-ההכרעה-הדרמטית-של",
@@ -370,8 +353,7 @@
    "url": "https://www.srugim.co.il/101019742-אחרי-החרם-על-ישראל-ההכרעה-הדרמטית-של",
    "time": "Wed, 23 Dec 2026 09:17:33 GMT",
    "ts": 1798017453.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-judea-samaria-security-budget-2026",
@@ -380,8 +362,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/judea-samaria-security-budget-2026",
    "time": "Wed, 23 Dec 2026 09:16:47 GMT",
    "ts": 1798017407.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-sytvrbfbmx",
@@ -391,8 +372,7 @@
    "time": "Wed, 23 Dec 2026 11:16:00 +0200",
    "ts": 1798017360.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-sjijgmt11qx",
@@ -402,8 +382,7 @@
    "time": "Wed, 23 Dec 2026 11:15:20 +0200",
    "ts": 1798017320.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "srugim-101019740-מנכל-חדשות-12-מזועזע-יש-פה-אירוע-דרמטי",
@@ -412,8 +391,7 @@
    "url": "https://www.srugim.co.il/101019740-מנכל-חדשות-12-מזועזע-יש-פה-אירוע-דרמטי",
    "time": "Wed, 23 Dec 2026 09:14:28 GMT",
    "ts": 1798017268.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967379",
@@ -422,8 +400,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967379",
    "time": "Wed, 23 Dec 2026 09:14:21 GMT",
    "ts": 1798017261.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-h1xlgff11ml",
@@ -432,8 +409,7 @@
    "url": "https://www.ynet.co.il/news/article/h1xlgff11ml",
    "time": "Wed, 23 Dec 2026 11:13:31 +0200",
    "ts": 1798017211.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sy11q4yybqe",
@@ -442,8 +418,7 @@
    "url": "https://www.ynet.co.il/news/article/sy11q4yybqe",
    "time": "Wed, 23 Dec 2026 11:10:57 +0200",
    "ts": 1798017057.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1401638",
@@ -452,8 +427,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1401638",
    "time": "Wed, 23 Dec 2026 09:10:56 GMT",
    "ts": 1798017056.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-skgzklk117x",
@@ -462,8 +436,7 @@
    "url": "https://www.ynet.co.il/news/article/skgzklk117x",
    "time": "Wed, 23 Dec 2026 11:08:18 +0200",
    "ts": 1798016898.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h1scrzt11me",
@@ -472,8 +445,7 @@
    "url": "https://www.ynet.co.il/news/article/h1scrzt11me",
    "time": "Wed, 23 Dec 2026 11:07:22 +0200",
    "ts": 1798016842.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967376",
@@ -482,8 +454,7 @@
    "url": "https://www.walla.co.il/sheva/israel/383967376",
    "time": "Wed, 23 Dec 2026 09:07:07 GMT",
    "ts": 1798016827.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-skemrwkzqe",
@@ -493,8 +464,7 @@
    "time": "Wed, 23 Dec 2026 11:06:34 +0200",
    "ts": 1798016794.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-yokra14999079",
@@ -503,8 +473,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14999079",
    "time": "Wed, 23 Dec 2026 11:06:32 +0200",
    "ts": 1798016792.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hj5alzf11me",
@@ -513,8 +482,7 @@
    "url": "https://www.ynet.co.il/news/article/hj5alzf11me",
    "time": "Wed, 23 Dec 2026 11:04:14 +0200",
    "ts": 1798016654.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967375",
@@ -524,8 +492,7 @@
    "time": "Wed, 23 Dec 2026 09:02:10 GMT",
    "ts": 1798016530.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "ynet-bk8babfzmx",
@@ -535,8 +502,7 @@
    "time": "Wed, 23 Dec 2026 11:01:40 +0200",
    "ts": 1798016500.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "maariv-article-1401633",
@@ -545,8 +511,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1401633",
    "time": "Wed, 23 Dec 2026 09:00:03 GMT",
    "ts": 1798016403.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401631",
@@ -555,8 +520,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1401631",
    "time": "Wed, 23 Dec 2026 08:59:40 GMT",
    "ts": 1798016380.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019739-נחשפה-רשת-הונאת-ענק-בירושלים",
@@ -565,8 +529,7 @@
    "url": "https://www.srugim.co.il/101019739-נחשפה-רשת-הונאת-ענק-בירושלים",
    "time": "Wed, 23 Dec 2026 08:58:14 GMT",
    "ts": 1798016294.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rkpn3ztwxx",
@@ -576,8 +539,7 @@
    "time": "Wed, 23 Dec 2026 10:56:45 +0200",
    "ts": 1798016205.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-r1yqm11f11xg",
@@ -586,8 +548,7 @@
    "url": "https://www.ynet.co.il/news/article/r1yqm11f11xg",
    "time": "Wed, 23 Dec 2026 10:54:25 +0200",
    "ts": 1798016065.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-s1ojcbtb7g",
@@ -597,8 +558,7 @@
    "time": "Wed, 23 Dec 2026 10:52:07 +0200",
    "ts": 1798015927.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "maariv-article-1401634",
@@ -607,8 +567,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401634",
    "time": "Wed, 23 Dec 2026 08:51:32 GMT",
    "ts": 1798015892.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sjrk9wk11xl",
@@ -618,8 +577,7 @@
    "time": "Wed, 23 Dec 2026 10:47:17 +0200",
    "ts": 1798015637.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "srugim-101019738-גננת-נעצרה-בחשד-להתעללות-בפעוטות-בבית",
@@ -13694,24 +13652,6 @@
    "time": "Mon, 21 Dec 2026 07:30:08 GMT",
    "ts": 1797838208.0,
    "src": "maariv"
-  },
-  {
-   "id": "ynet-hjyjsiuz7g",
-   "title": "לנוכח איומים ברצח: השר יאיר גולן יאובטח ברמה הגבוהה ביותר",
-   "text": "השר לביטחון הפנים יאיר גולן הודיע כי לנוכח העלייה באיומים ברצח, קבעו גורמי הביטחון והאבטחה כי רמת האיום הנשקפת לו היא הגבוהה ביותר. בהתאם לכך, הוחלט על תגבור משמעותי של מערך האבטחה סביבו.",
-   "url": "https://www.ynet.co.il/news/article/hjyjsiuz7g",
-   "time": "Mon, 21 Dec 2026 09:28:51 +0200",
-   "ts": 1797838131.0,
-   "src": "ynet"
-  },
-  {
-   "id": "walla-383966981",
-   "title": "בעקבות איומי רצח: האבטחה סביב יאיר גולן תתוגבר משמעותית",
-   "text": "גורמי הביטחון והאבטחה קבעו היום (שני) כי רמת האיום הנשקפת לשר לביטחון הפנים יאיר גולן היא הגבוהה ביותר, בעקבות העלייה באיומים הממשיים לרציחתו. בהתאם להערכת המצב, הוחלט על תגבור משמעותי של מערך האבטחה סביב השר.",
-   "url": "https://www.walla.co.il/news/breaking-news/383966981",
-   "time": "Mon, 21 Dec 2026 07:28:43 GMT",
-   "ts": 1797838123.0,
-   "src": "walla"
   }
  ]
 }
