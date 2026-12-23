@@ -1,26 +1,14 @@
 {
  "items": [
   {
-   "id": "walla-3880436",
-   "title": "בעקבות העסקה עם האחים ספיר: מנכ\"לית קרפור ישראל תסיים את תפקידה",
-   "text": "ענבל הרסון, שמונתה כדי להוביל את תוכנית המפנה ואת הנפקת הרשת, הודיעה על סיום תפקידה בעקבות החלטת קרפור העולמית לעצור את ההנפקה ולהתקדם לעסקת המכירה עם האחים ספיר",
-   "url": "https://finance.walla.co.il/item/3880436",
-   "time": "Wed, 23 Dec 2026 11:35:00 GMT",
-   "ts": 1798025693.2888505,
-   "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
-  },
-  {
    "id": "walla-3880438",
    "title": "הבינה המלאכותית טלטלה את הביטקוין. עכשיו קלוד מתערב",
    "text": "אחרי שהחשש מפיצוח שיטות ההצפנה תרם לטלטלה בשוק הקריפטו בתחילת דצמבר, אנתרופיק פרסמה אמש עבודות מחקר של קלוד שבוחנות כיצד אפשר לשדרג את אבטחת הביטקוין. המטבע זיקאש זינק ביותר מ-20%, וביטקוין חצה את רף 48 אלף הדולר",
    "url": "https://finance.walla.co.il/item/3880438",
    "time": "Wed, 23 Dec 2026 11:45:00 GMT",
-   "ts": 1798025693.288818,
+   "ts": 1798026016.7326088,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-3880442",
@@ -28,10 +16,37 @@
    "text": "החברה נכנסת לשוק המתנות הפרטי עם כרטיס נטען של Mastercard הניתן להוספה לארנק הדיגיטלי ולמימוש בארץ ובעולם",
    "url": "https://finance.walla.co.il/item/3880442",
    "time": "Wed, 23 Dec 2026 13:02:00 GMT",
-   "ts": 1798025693.2887733,
+   "ts": 1798026016.7325642,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
+  },
+  {
+   "id": "srugim-101019765-ליברמן-משתולל-צו-פינוי-נגד-גבעת-יחיש",
+   "title": "ליברמן משתולל: צו פינוי נגד גבעת יחי\"ש ציון בפסגות",
+   "text": "צווי פינוי חולקו לתושבי גבעת יחי\"ש ציון הסמוך לפסגות, לקראת דיון על הריסת המבנים שיתקיים בשבוע הבא",
+   "url": "https://www.srugim.co.il/101019765-ליברמן-משתולל-צו-פינוי-נגד-גבעת-יחיש",
+   "time": "Wed, 23 Dec 2026 11:37:56 GMT",
+   "ts": 1798025876.0,
+   "src": "srugim"
+  },
+  {
+   "id": "walla-3880436",
+   "title": "בעקבות העסקה עם האחים ספיר: מנכ\"לית קרפור ישראל תסיים את תפקידה",
+   "text": "ענבל הרסון, שמונתה כדי להוביל את תוכנית המפנה ואת הנפקת הרשת, הודיעה על סיום תפקידה בעקבות החלטת קרפור העולמית לעצור את ההנפקה ולהתקדם לעסקת המכירה עם האחים ספיר",
+   "url": "https://finance.walla.co.il/item/3880436",
+   "time": "Wed, 23 Dec 2026 11:35:00 GMT",
+   "ts": 1798025700.0,
+   "src": "walla",
+   "cat": "ספורט"
+  },
+  {
+   "id": "ynet-hks011xtw7x",
+   "title": "שאשא ביטון: \"המערכת במשבר, ובשביל לטפל בו צריך שינויים רדיקליים\"",
+   "text": "שרת החינוך לשעבר יפעת שאשא ביטון השתתפה בוועידת החינוך המיוחד של ynet ו\"ידיעות אחרונות\" בשיתוף פרח ישראל. היא אמרה כי \"המערכת במשבר\", וכי לדעתה \"בשביל לטפל בו צריך שינויים רדיקליים - וצריך להתחיל אותם עכשיו\". שאשא ביטון קראה לשנות מהיסוד את המענה לתלמידי החינוך המיוחד: \"התקציב רק הולך וגדל, כי גם המענים הולכים וגדלים, אבל המציאות משתנה בצורה כזו שהמענים לא צריכים לגדול אלא לשנות את פניהם\". בנוסף, הביעה תמיכה בשבוע לימודים של חמישה ימים: \"אבל לא כחלק מתוכנית חיסכון של האוצר, אלא כמהלך פדגוגי\".",
+   "url": "https://www.ynet.co.il/news/article/hks011xtw7x",
+   "time": "Wed, 23 Dec 2026 13:34:07 +0200",
+   "ts": 1798025647.0,
+   "src": "ynet"
   },
   {
    "id": "srugim-101019766-יונתן-שלו-בווידוי-אישי-זו-היתה-החלטה",
@@ -40,8 +55,7 @@
    "url": "https://www.srugim.co.il/101019766-יונתן-שלו-בווידוי-אישי-זו-היתה-החלטה",
    "time": "Wed, 23 Dec 2026 11:31:58 GMT",
    "ts": 1798025518.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hjwhqmfzqg",
@@ -50,8 +64,7 @@
    "url": "https://www.ynet.co.il/news/article/hjwhqmfzqg",
    "time": "Wed, 23 Dec 2026 13:31:29 +0200",
    "ts": 1798025489.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967404",
@@ -60,8 +73,7 @@
    "url": "https://www.walla.co.il/news/israel/383967404",
    "time": "Wed, 23 Dec 2026 11:29:37 GMT",
    "ts": 1798025377.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-ryj00fet11ml",
@@ -70,8 +82,7 @@
    "url": "https://www.ynet.co.il/news/article/ryj00fet11ml",
    "time": "Wed, 23 Dec 2026 13:27:42 +0200",
    "ts": 1798025262.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019764-כתב-אישום-יוגש-נגד-חשוד-שאיים-לרצוח-את",
@@ -80,8 +91,7 @@
    "url": "https://www.srugim.co.il/101019764-כתב-אישום-יוגש-נגד-חשוד-שאיים-לרצוח-את",
    "time": "Wed, 23 Dec 2026 11:19:22 GMT",
    "ts": 1798024762.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hjaitxtw7e",
@@ -90,8 +100,7 @@
    "url": "https://www.ynet.co.il/news/article/hjaitxtw7e",
    "time": "Wed, 23 Dec 2026 13:17:47 +0200",
    "ts": 1798024667.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967400",
@@ -100,8 +109,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967400",
    "time": "Wed, 23 Dec 2026 11:17:20 GMT",
    "ts": 1798024640.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019763-משרד-הבריאות-מעדכן-בדיקת-המעבדה-נמצאה",
@@ -110,8 +118,7 @@
    "url": "https://www.srugim.co.il/101019763-משרד-הבריאות-מעדכן-בדיקת-המעבדה-נמצאה",
    "time": "Wed, 23 Dec 2026 11:17:19 GMT",
    "ts": 1798024639.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-spain-boycotts-eurovision-2027-israel-protest",
@@ -120,8 +127,7 @@
    "url": "https://www.i24news.tv/he/news/culture/spain-boycotts-eurovision-2027-israel-protest",
    "time": "Wed, 23 Dec 2026 11:15:59 GMT",
    "ts": 1798024559.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1401689",
@@ -130,8 +136,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401689",
    "time": "Wed, 23 Dec 2026 11:15:54 GMT",
    "ts": 1798024554.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401696",
@@ -140,8 +145,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401696",
    "time": "Wed, 23 Dec 2026 11:13:59 GMT",
    "ts": 1798024439.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-indictment-kiryat-ata-man-threatened-eisenkot",
@@ -150,8 +154,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/indictment-kiryat-ata-man-threatened-eisenkot",
    "time": "Wed, 23 Dec 2026 11:13:00 GMT",
    "ts": 1798024380.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-HkFi3mK11ml",
@@ -160,8 +163,7 @@
    "url": "https://www.ynet.co.il/news/article/HkFi3mK11ml",
    "time": "Wed, 23 Dec 2026 13:12:33 +0200",
    "ts": 1798024353.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1401693",
@@ -170,8 +172,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1401693",
    "time": "Wed, 23 Dec 2026 11:11:55 GMT",
    "ts": 1798024315.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401690",
@@ -180,8 +181,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1401690",
    "time": "Wed, 23 Dec 2026 11:11:02 GMT",
    "ts": 1798024262.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bkexi7ywql",
@@ -190,8 +190,7 @@
    "url": "https://www.ynet.co.il/news/article/bkexi7ywql",
    "time": "Wed, 23 Dec 2026 13:07:33 +0200",
    "ts": 1798024053.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1wq1qtwmg",
@@ -200,8 +199,7 @@
    "url": "https://www.ynet.co.il/news/article/r1wq1qtwmg",
    "time": "Wed, 23 Dec 2026 13:06:19 +0200",
    "ts": 1798023979.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019761-פרופ-משה-כהן-אליה-רומז-הוא-מנהל-את",
@@ -210,8 +208,7 @@
    "url": "https://www.srugim.co.il/101019761-פרופ-משה-כהן-אליה-רומז-הוא-מנהל-את",
    "time": "Wed, 23 Dec 2026 11:06:13 GMT",
    "ts": 1798023973.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1401691",
@@ -220,8 +217,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401691",
    "time": "Wed, 23 Dec 2026 11:00:51 GMT",
    "ts": 1798023651.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-r1i4yudwxl",
@@ -231,8 +227,7 @@
    "time": "Wed, 23 Dec 2026 13:00:23 +0200",
    "ts": 1798023623.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-bkuuoxf117e",
@@ -241,8 +236,7 @@
    "url": "https://www.ynet.co.il/news/article/bkuuoxf117e",
    "time": "Wed, 23 Dec 2026 12:55:53 +0200",
    "ts": 1798023353.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019759-דרמה-בכנסת-חכים-דורשים-לעצור-מיידית-את",
@@ -251,8 +245,7 @@
    "url": "https://www.srugim.co.il/101019759-דרמה-בכנסת-חכים-דורשים-לעצור-מיידית-את",
    "time": "Wed, 23 Dec 2026 10:55:20 GMT",
    "ts": 1798023320.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967398",
@@ -261,8 +254,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967398",
    "time": "Wed, 23 Dec 2026 10:55:10 GMT",
    "ts": 1798023310.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1401688",
@@ -271,8 +263,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401688",
    "time": "Wed, 23 Dec 2026 10:55:07 GMT",
    "ts": 1798023307.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019760-תשכחו-מהפיתה-עראיס-תפוחי-אדמה-במילוי-בשר",
@@ -281,8 +272,7 @@
    "url": "https://www.srugim.co.il/101019760-תשכחו-מהפיתה-עראיס-תפוחי-אדמה-במילוי-בשר",
    "time": "Wed, 23 Dec 2026 10:54:45 GMT",
    "ts": 1798023285.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1401687",
@@ -291,8 +281,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401687",
    "time": "Wed, 23 Dec 2026 10:53:43 GMT",
    "ts": 1798023223.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401686",
@@ -301,8 +290,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401686",
    "time": "Wed, 23 Dec 2026 10:52:34 GMT",
    "ts": 1798023154.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401685",
@@ -311,8 +299,7 @@
    "url": "https://www.maariv.co.il/news/health/article-1401685",
    "time": "Wed, 23 Dec 2026 10:52:08 GMT",
    "ts": 1798023128.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-eisenkot-trump-meeting-arab-media",
@@ -321,8 +308,7 @@
    "url": "https://www.i24news.tv/he/news/news/eisenkot-trump-meeting-arab-media",
    "time": "Wed, 23 Dec 2026 10:51:21 GMT",
    "ts": 1798023081.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101019758-הכתב-המדיני-משבח-את-איזנקוט-מציאות-שכמעט",
@@ -331,8 +317,7 @@
    "url": "https://www.srugim.co.il/101019758-הכתב-המדיני-משבח-את-איזנקוט-מציאות-שכמעט",
    "time": "Wed, 23 Dec 2026 10:49:41 GMT",
    "ts": 1798022981.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1401683",
@@ -341,8 +326,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401683",
    "time": "Wed, 23 Dec 2026 10:48:48 GMT",
    "ts": 1798022928.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019757-משרד-המשפטים-בהודעה-מטרידה-לציבור",
@@ -351,8 +335,7 @@
    "url": "https://www.srugim.co.il/101019757-משרד-המשפטים-בהודעה-מטרידה-לציבור",
    "time": "Wed, 23 Dec 2026 10:46:56 GMT",
    "ts": 1798022816.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1401668",
@@ -361,8 +344,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1401668",
    "time": "Wed, 23 Dec 2026 10:45:09 GMT",
    "ts": 1798022709.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-s1ztmgtzml",
@@ -371,8 +353,7 @@
    "url": "https://www.ynet.co.il/news/article/s1ztmgtzml",
    "time": "Wed, 23 Dec 2026 12:43:12 +0200",
    "ts": 1798022592.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-haifa-bus-driver-attack-halts-bat-galim-transit",
@@ -381,8 +362,7 @@
    "url": "https://www.i24news.tv/he/news/news/transport/haifa-bus-driver-attack-halts-bat-galim-transit",
    "time": "Wed, 23 Dec 2026 10:42:34 GMT",
    "ts": 1798022554.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1401678",
@@ -391,8 +371,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401678",
    "time": "Wed, 23 Dec 2026 10:41:41 GMT",
    "ts": 1798022501.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-live-news-23-12-26",
@@ -401,8 +380,7 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-23-12-26",
    "time": "Wed, 23 Dec 2026 10:38:04 GMT",
    "ts": 1798022284.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1401681",
@@ -411,8 +389,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401681",
    "time": "Wed, 23 Dec 2026 10:35:33 GMT",
    "ts": 1798022133.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401679",
@@ -421,8 +398,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1401679",
    "time": "Wed, 23 Dec 2026 10:33:18 GMT",
    "ts": 1798021998.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019754-אחרי-כשנתיים-קודמה-של-איילת-שקד-במשרד",
@@ -431,8 +407,7 @@
    "url": "https://www.srugim.co.il/101019754-אחרי-כשנתיים-קודמה-של-איילת-שקד-במשרד",
    "time": "Wed, 23 Dec 2026 10:29:37 GMT",
    "ts": 1798021777.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101019755-צהל-בתקיפה-חריגה-בעומק-לבנון",
@@ -441,8 +416,7 @@
    "url": "https://www.srugim.co.il/101019755-צהל-בתקיפה-חריגה-בעומק-לבנון",
    "time": "Wed, 23 Dec 2026 10:28:33 GMT",
    "ts": 1798021713.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-ryntbmtwxe",
@@ -451,8 +425,7 @@
    "url": "https://www.ynet.co.il/news/article/ryntbmtwxe",
    "time": "Wed, 23 Dec 2026 12:27:36 +0200",
    "ts": 1798021656.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967394",
@@ -461,8 +434,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967394",
    "time": "Wed, 23 Dec 2026 10:27:14 GMT",
    "ts": 1798021634.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1401674",
@@ -471,8 +443,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401674",
    "time": "Wed, 23 Dec 2026 10:25:35 GMT",
    "ts": 1798021535.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-ryxkgmkz7g",
@@ -482,8 +453,7 @@
    "time": "Wed, 23 Dec 2026 12:25:35 +0200",
    "ts": 1798021535.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-bjl8y7kwml",
@@ -492,8 +462,7 @@
    "url": "https://www.ynet.co.il/news/article/bjl8y7kwml",
    "time": "Wed, 23 Dec 2026 12:25:18 +0200",
    "ts": 1798021518.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1401672",
@@ -502,8 +471,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401672",
    "time": "Wed, 23 Dec 2026 10:22:14 GMT",
    "ts": 1798021334.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bkce17y117x",
@@ -513,8 +481,7 @@
    "time": "Wed, 23 Dec 2026 12:20:01 +0200",
    "ts": 1798021201.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "srugim-101019750-איזנקוט-על-ייצור-נשק-כימי-באיראן-יש",
@@ -523,8 +490,7 @@
    "url": "https://www.srugim.co.il/101019750-איזנקוט-על-ייצור-נשק-כימי-באיראן-יש",
    "time": "Wed, 23 Dec 2026 10:16:08 GMT",
    "ts": 1798020968.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1401670",
@@ -533,8 +499,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401670",
    "time": "Wed, 23 Dec 2026 10:15:07 GMT",
    "ts": 1798020907.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rkmu9zyw7l",
@@ -543,8 +508,7 @@
    "url": "https://www.ynet.co.il/news/article/rkmu9zyw7l",
    "time": "Wed, 23 Dec 2026 12:14:54 +0200",
    "ts": 1798020894.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967392",
@@ -553,8 +517,7 @@
    "url": "https://www.walla.co.il/news/israel/383967392",
    "time": "Wed, 23 Dec 2026 10:12:41 GMT",
    "ts": 1798020761.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rju2amkzme",
@@ -564,8 +527,7 @@
    "time": "Wed, 23 Dec 2026 12:12:22 +0200",
    "ts": 1798020742.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "srugim-101019752-איש-חינוך-מביתר-עילית-נעצר-בחשד-למעשים",
@@ -574,8 +536,7 @@
    "url": "https://www.srugim.co.il/101019752-איש-חינוך-מביתר-עילית-נעצר-בחשד-למעשים",
    "time": "Wed, 23 Dec 2026 10:12:12 GMT",
    "ts": 1798020732.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-s15ykp00bxl",
@@ -584,8 +545,7 @@
    "url": "https://www.ynet.co.il/news/article/s15ykp00bxl",
    "time": "Wed, 23 Dec 2026 12:12:02 +0200",
    "ts": 1798020722.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019753-המגיש-הפופולרי-תוקף-את-נתניהו-חושב",
@@ -594,8 +554,7 @@
    "url": "https://www.srugim.co.il/101019753-המגיש-הפופולרי-תוקף-את-נתניהו-חושב",
    "time": "Wed, 23 Dec 2026 10:10:55 GMT",
    "ts": 1798020655.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rkkmxftzxl",
@@ -604,8 +563,7 @@
    "url": "https://www.ynet.co.il/news/article/rkkmxftzxl",
    "time": "Wed, 23 Dec 2026 12:10:15 +0200",
    "ts": 1798020615.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019751-אחרי-שכבשה-את-הרשת-אודיה-פינטו-תככב",
@@ -13699,24 +13657,6 @@
    "time": "Mon, 21 Dec 2026 11:07:49 +0200",
    "ts": 1797844069.0,
    "src": "ynet"
-  },
-  {
-   "id": "maariv-article-1400892",
-   "title": "מלחמת עולם בימין האמריקאי: קללות אנטישמיות והצדעה במועל יד",
-   "text": "המאבק בתוך הימין האמריקאי על גבולותיו האידיאולוגיים והיחס לגורמים קיצוניים ואנטישמיים קיבל בסוף השבוע משנה תוקף, במהלך הכנס השנתי של הארגון השמרני \"טרנינג פוינט USA\" בפיניקס שבאריזונה. כך דווח ב\"וושינגטון פוסט\". בעוד הרפובליקנים מנסים לשקם את הקואליציה שלהם לקראת בחירות 2028 לאחר הפסד קשה בבחירות, התלקח בכנס ויכוח סוער בשאלה מי ראוי להשתייך למחנה. הסערה פרצה לאחר שמיירון גיינס, פודקאסטר ומשפיען רשת, הסתובב בשטח הכנס במשך יום שלם בטרם הורחק מהמקום. במהלך שהותו הטיח גיינס קללות אנטישמיות, השתלח ביהודים והצדיע במועל יד בעת שהצטלם עם מעריץ צעיר, והכול בשידור חי. בהמשך, שלל הארגון את רישומו בשל הפרת קוד ההתנהגות, אך למחרת עלה לבמה המשפיען השמרני אנדרו וילסון, שהוזמן כנואם מרכזי. כאשר אישה בקהל דרשה ממנו לגנות את התבטאויותיו של גיינס, וילסון סירב, שיבח אותו והגיב בקללה שזכתה לתשואות מהקהל. \"אני לא מתכוון לשבת כאן ולגנות אנשים, גם אם הם משתמשים בדברי שטנה\", הצהיר וילסון.  HOLY SH*T: Myron Gaines (Amrou Fudl) goes on an absolutely unhinged rant after being banned from Turning Point USA&rsquo;s AmFest. https://t.co/hX7bzDPbGW &mdash; Awesome Jew (@Awesome_Jew_) December 20, 2026    האירוע הציף את הפיצול העמוק בתנועה השמרנית, המגדירה עצמה בין היתר בהתנגדותה ל\"תרבות הביטול\". מנכ\"לית הארגון, אריקה קירק, פתחה את הכנס בקריאה להתמקד במאבק נגד \"השמאל הרדיקלי, ולא נגד הימין האופוזיציוני\". למרות זאת, במסדרונות הכנס התווכחו צעירים אם יש מקום בקואליציה לדמויות כמו ניק פואנטס, פעיל עליונות לבנה ואנטישמי מוכר, ולתומכיו. פואנטס, שלו 1.3 מיליון עוקבים ברשת X, אף נערך לקיים עצרת מתחרה באזור פיניקס. טראמפ על איזנקוט ונתניהו (צילום :clash report) גם מבקרים חריפים של אנטישמיות בימין הביעו חשש כי ניסיון להחרים גורמים אלה ישיג תוצאה הפוכה. לוק מון, מייסד ארגון פרו-ישראלי, אמר כי \"תרבות הביטול רעילה לחלוטין עבור דור ה־Z, ובמיוחד עבור גברים צעירים\", והוסיף כי פואנטס \"הוכיח שאי אפשר לבטל אותו. כולם ניסו\". צעירים אחרים בכנס טענו כי אין לערוך \"מבחני טוהר\" וכי יש לקבל כל מי שיצביע למועמד המפלגה ב־2028. מנגד, פעילים שמרנים בולטים הזהירו מהנזק הפוליטי. שבתאי קסטנבאום, פרשן בקבוצת \"פראגר יו\", תהה מדוע לחבור לגורמים שרק גורמים להפסדים בבחירות. הפעיל השמרני כריסטופר רופו כתב ברשת X כי \"אין 'מצביעי מיירון גיינס'\", אך ישנם מצביעים רבים שהוא מעורר בהם סלידה, מה שמעניק לשמאל ניצחון קל. גם בתוך \"טרנינג פוינט USA\" עצמה נשמעו קולות זועמים, ומייסד ארגון למאבק באנטישמיות מסר ל\"וושינגטון פוסט\" כי מספר גורמים המקושרים לארגון פנו אליו והביעו תסכול עמוק מההחלטה להכניס את גיינס לכנס מלכתחילה.",
-   "url": "https://www.maariv.co.il/news/world/article-1400892",
-   "time": "Mon, 21 Dec 2026 09:07:36 GMT",
-   "ts": 1797844056.0,
-   "src": "maariv"
-  },
-  {
-   "id": "srugim-101019450-סלט-חזה-עוף-ברוטב-לימון-חרדל-וטחינה",
-   "title": "סלט חזה עוף ברוטב לימון-חרדל וטחינה",
-   "text": "חזה עוף צרוב במחבת וירקות קצוצים. לירקות מוסיפים רוטב לימון-חרדל שמחבר הכול יחד עם טחינה",
-   "url": "https://www.srugim.co.il/101019450-סלט-חזה-עוף-ברוטב-לימון-חרדל-וטחינה",
-   "time": "Mon, 21 Dec 2026 09:07:04 GMT",
-   "ts": 1797844024.0,
-   "src": "srugim"
   }
  ]
 }
