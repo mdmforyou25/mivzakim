@@ -8,7 +8,8 @@
    "time": "Wed, 23 Dec 2026 09:25:00 GMT",
    "ts": 1798016653.6640642,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3880418",
@@ -18,7 +19,8 @@
    "time": "Wed, 23 Dec 2026 09:39:00 GMT",
    "ts": 1798016653.6640418,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3880423",
@@ -28,7 +30,8 @@
    "time": "Wed, 23 Dec 2026 09:56:00 GMT",
    "ts": 1798016653.6640198,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3880436",
@@ -38,7 +41,8 @@
    "time": "Wed, 23 Dec 2026 11:35:00 GMT",
    "ts": 1798016653.6639955,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-3880438",
@@ -48,7 +52,8 @@
    "time": "Wed, 23 Dec 2026 11:45:00 GMT",
    "ts": 1798016653.6639636,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401633",
@@ -57,7 +62,8 @@
    "url": "https://www.maariv.co.il/news/israel/article-1401633",
    "time": "Wed, 23 Dec 2026 09:00:03 GMT",
    "ts": 1798016403.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401631",
@@ -66,7 +72,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1401631",
    "time": "Wed, 23 Dec 2026 08:59:40 GMT",
    "ts": 1798016380.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101019739-נחשפה-רשת-הונאת-ענק-בירושלים",
@@ -75,7 +82,8 @@
    "url": "https://www.srugim.co.il/101019739-נחשפה-רשת-הונאת-ענק-בירושלים",
    "time": "Wed, 23 Dec 2026 08:58:14 GMT",
    "ts": 1798016294.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-rkpn3ztwxx",
@@ -85,7 +93,8 @@
    "time": "Wed, 23 Dec 2026 10:56:45 +0200",
    "ts": 1798016205.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "ynet-r1yqm11f11xg",
@@ -94,7 +103,8 @@
    "url": "https://www.ynet.co.il/news/article/r1yqm11f11xg",
    "time": "Wed, 23 Dec 2026 10:54:25 +0200",
    "ts": 1798016065.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-s1ojcbtb7g",
@@ -104,7 +114,8 @@
    "time": "Wed, 23 Dec 2026 10:52:07 +0200",
    "ts": 1798015927.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401634",
@@ -113,7 +124,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401634",
    "time": "Wed, 23 Dec 2026 08:51:32 GMT",
    "ts": 1798015892.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-sjrk9wk11xl",
@@ -123,7 +135,8 @@
    "time": "Wed, 23 Dec 2026 10:47:17 +0200",
    "ts": 1798015637.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "srugim-101019738-גננת-נעצרה-בחשד-להתעללות-בפעוטות-בבית",
@@ -132,7 +145,8 @@
    "url": "https://www.srugim.co.il/101019738-גננת-נעצרה-בחשד-להתעללות-בפעוטות-בבית",
    "time": "Wed, 23 Dec 2026 08:46:11 GMT",
    "ts": 1798015571.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "i24-fly-larvae-found-in-young-womans-eye-south",
@@ -141,7 +155,8 @@
    "url": "https://www.i24news.tv/he/news/news/health/fly-larvae-found-in-young-womans-eye-south",
    "time": "Wed, 23 Dec 2026 08:45:24 GMT",
    "ts": 1798015524.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "i24-nvidia-chips-found-iranian-drones",
@@ -150,7 +165,8 @@
    "url": "https://www.i24news.tv/he/news/news/nvidia-chips-found-iranian-drones",
    "time": "Wed, 23 Dec 2026 08:39:16 GMT",
    "ts": 1798015156.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "srugim-101019736-דווין-דה-רוק-גונסון-נפרד-בכאב-לך-לנוח",
@@ -159,7 +175,8 @@
    "url": "https://www.srugim.co.il/101019736-דווין-דה-רוק-גונסון-נפרד-בכאב-לך-לנוח",
    "time": "Wed, 23 Dec 2026 08:39:07 GMT",
    "ts": 1798015147.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101019735-ינון-מגל-האירוע-עוד-לא-נגמר",
@@ -168,7 +185,8 @@
    "url": "https://www.srugim.co.il/101019735-ינון-מגל-האירוע-עוד-לא-נגמר",
    "time": "Wed, 23 Dec 2026 08:38:28 GMT",
    "ts": 1798015108.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401623",
@@ -177,7 +195,8 @@
    "url": "https://www.maariv.co.il/news/viral/article-1401623",
    "time": "Wed, 23 Dec 2026 08:37:36 GMT",
    "ts": 1798015056.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401629",
@@ -186,7 +205,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401629",
    "time": "Wed, 23 Dec 2026 08:37:14 GMT",
    "ts": 1798015034.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-bjqui11ybqe",
@@ -196,7 +216,8 @@
    "time": "Wed, 23 Dec 2026 10:36:55 +0200",
    "ts": 1798015015.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401627",
@@ -205,7 +226,8 @@
    "url": "https://www.maariv.co.il/news/military/article-1401627",
    "time": "Wed, 23 Dec 2026 08:33:21 GMT",
    "ts": 1798014801.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401619",
@@ -214,7 +236,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1401619",
    "time": "Wed, 23 Dec 2026 08:31:31 GMT",
    "ts": 1798014691.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401625",
@@ -223,7 +246,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1401625",
    "time": "Wed, 23 Dec 2026 08:29:08 GMT",
    "ts": 1798014548.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383967371",
@@ -232,7 +256,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967371",
    "time": "Wed, 23 Dec 2026 08:27:34 GMT",
    "ts": 1798014454.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401605",
@@ -241,7 +266,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1401605",
    "time": "Wed, 23 Dec 2026 08:21:52 GMT",
    "ts": 1798014112.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-h11cq11yw7g",
@@ -251,7 +277,8 @@
    "time": "Wed, 23 Dec 2026 10:21:07 +0200",
    "ts": 1798014067.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "srugim-101019734-פרוזן-יוגורט-ביתי-בלי-מכונת-גלידה-זה-כל",
@@ -260,7 +287,8 @@
    "url": "https://www.srugim.co.il/101019734-פרוזן-יוגורט-ביתי-בלי-מכונת-גלידה-זה-כל",
    "time": "Wed, 23 Dec 2026 08:20:10 GMT",
    "ts": 1798014010.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101019733-כץ-מגיב-לפגישת-איזנקוט-וטראמפ-כעת-הכל",
@@ -269,7 +297,8 @@
    "url": "https://www.srugim.co.il/101019733-כץ-מגיב-לפגישת-איזנקוט-וטראמפ-כעת-הכל",
    "time": "Wed, 23 Dec 2026 08:19:02 GMT",
    "ts": 1798013942.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101019732-הבכיר-בלשכת-נתניהו-צפוי-להתפטר-מתפקידו",
@@ -278,7 +307,8 @@
    "url": "https://www.srugim.co.il/101019732-הבכיר-בלשכת-נתניהו-צפוי-להתפטר-מתפקידו",
    "time": "Wed, 23 Dec 2026 08:18:53 GMT",
    "ts": 1798013933.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401620",
@@ -287,7 +317,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401620",
    "time": "Wed, 23 Dec 2026 08:18:16 GMT",
    "ts": 1798013896.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-bkbgdlu11mg",
@@ -296,7 +327,8 @@
    "url": "https://www.ynet.co.il/news/article/bkbgdlu11mg",
    "time": "Wed, 23 Dec 2026 10:17:11 +0200",
    "ts": 1798013831.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101019731-שנה-אחרי-החתונה-נועה-קירל-שמה-סוף",
@@ -305,7 +337,8 @@
    "url": "https://www.srugim.co.il/101019731-שנה-אחרי-החתונה-נועה-קירל-שמה-סוף",
    "time": "Wed, 23 Dec 2026 08:11:11 GMT",
    "ts": 1798013471.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401617",
@@ -314,7 +347,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1401617",
    "time": "Wed, 23 Dec 2026 08:10:43 GMT",
    "ts": 1798013443.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383967366",
@@ -323,7 +357,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967366",
    "time": "Wed, 23 Dec 2026 08:09:19 GMT",
    "ts": 1798013359.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-hytxzwfzql",
@@ -332,7 +367,8 @@
    "url": "https://www.ynet.co.il/news/article/hytxzwfzql",
    "time": "Wed, 23 Dec 2026 10:08:35 +0200",
    "ts": 1798013315.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383967365",
@@ -341,7 +377,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967365",
    "time": "Wed, 23 Dec 2026 08:07:30 GMT",
    "ts": 1798013250.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "i24-kindergarten-teacher-arrested-toddler-abuse-beit",
@@ -350,7 +387,8 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/kindergarten-teacher-arrested-toddler-abuse-beit",
    "time": "Wed, 23 Dec 2026 08:06:33 GMT",
    "ts": 1798013193.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "ynet-hjc9egt11ql",
@@ -359,7 +397,8 @@
    "url": "https://www.ynet.co.il/news/article/hjc9egt11ql",
    "time": "Wed, 23 Dec 2026 10:05:44 +0200",
    "ts": 1798013144.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-hkjlj11twme",
@@ -369,7 +408,8 @@
    "time": "Wed, 23 Dec 2026 10:05:19 +0200",
    "ts": 1798013119.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "ynet-hk4axpo11qx",
@@ -379,7 +419,8 @@
    "time": "Wed, 23 Dec 2026 10:02:57 +0200",
    "ts": 1798012977.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "ynet-byfjqek11xg",
@@ -389,7 +430,8 @@
    "time": "Wed, 23 Dec 2026 10:01:19 +0200",
    "ts": 1798012879.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "ynet-skar0etwmx",
@@ -399,7 +441,8 @@
    "time": "Wed, 23 Dec 2026 09:58:48 +0200",
    "ts": 1798012728.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "srugim-101019729-שבוע-אחרי-תקרית-הפגז-בחרמון-גופות",
@@ -408,7 +451,8 @@
    "url": "https://www.srugim.co.il/101019729-שבוע-אחרי-תקרית-הפגז-בחרמון-גופות",
    "time": "Wed, 23 Dec 2026 07:57:44 GMT",
    "ts": 1798012664.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "i24-negev-wild-west-car-stunts-gunfire",
@@ -417,7 +461,8 @@
    "url": "https://www.i24news.tv/he/news/news/local/negev-wild-west-car-stunts-gunfire",
    "time": "Wed, 23 Dec 2026 07:57:37 GMT",
    "ts": 1798012657.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401611",
@@ -426,7 +471,8 @@
    "url": "https://www.maariv.co.il/news/israel/article-1401611",
    "time": "Wed, 23 Dec 2026 07:56:27 GMT",
    "ts": 1798012587.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101019730-12-שנים-אחרי-חנן-בן-ארי-מחזיר-חוב-לציון",
@@ -435,7 +481,8 @@
    "url": "https://www.srugim.co.il/101019730-12-שנים-אחרי-חנן-בן-ארי-מחזיר-חוב-לציון",
    "time": "Wed, 23 Dec 2026 07:53:37 GMT",
    "ts": 1798012417.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401610",
@@ -444,7 +491,8 @@
    "url": "https://www.maariv.co.il/news/health/article-1401610",
    "time": "Wed, 23 Dec 2026 07:53:09 GMT",
    "ts": 1798012389.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "i24-emily-in-paris-season-six-preview",
@@ -453,7 +501,8 @@
    "url": "https://www.i24news.tv/he/news/culture/emily-in-paris-season-six-preview",
    "time": "Wed, 23 Dec 2026 07:52:22 GMT",
    "ts": 1798012342.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401609",
@@ -462,7 +511,8 @@
    "url": "https://www.maariv.co.il/news/law/article-1401609",
    "time": "Wed, 23 Dec 2026 07:51:12 GMT",
    "ts": 1798012272.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401608",
@@ -471,7 +521,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1401608",
    "time": "Wed, 23 Dec 2026 07:50:51 GMT",
    "ts": 1798012251.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383967363",
@@ -480,7 +531,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967363",
    "time": "Wed, 23 Dec 2026 07:49:02 GMT",
    "ts": 1798012142.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101019726-הערכה-בליכוד-כך-היועמשית-חותרת-לסיום",
@@ -489,7 +541,8 @@
    "url": "https://www.srugim.co.il/101019726-הערכה-בליכוד-כך-היועמשית-חותרת-לסיום",
    "time": "Wed, 23 Dec 2026 07:45:55 GMT",
    "ts": 1798011955.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-skpxilybqe",
@@ -499,7 +552,8 @@
    "time": "Wed, 23 Dec 2026 09:45:20 +0200",
    "ts": 1798011920.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "walla-383967361",
@@ -508,7 +562,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967361",
    "time": "Wed, 23 Dec 2026 07:43:52 GMT",
    "ts": 1798011832.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401607",
@@ -517,7 +572,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401607",
    "time": "Wed, 23 Dec 2026 07:43:02 GMT",
    "ts": 1798011782.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401606",
@@ -526,7 +582,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401606",
    "time": "Wed, 23 Dec 2026 07:41:50 GMT",
    "ts": 1798011710.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101019728-דובר-צהל-עדכון-חשוב-לשעות-הקרובות",
@@ -535,7 +592,8 @@
    "url": "https://www.srugim.co.il/101019728-דובר-צהל-עדכון-חשוב-לשעות-הקרובות",
    "time": "Wed, 23 Dec 2026 07:41:33 GMT",
    "ts": 1798011693.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1401601",
@@ -544,7 +602,8 @@
    "url": "https://www.maariv.co.il/news/law/article-1401601",
    "time": "Wed, 23 Dec 2026 07:40:09 GMT",
    "ts": 1798011609.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-bjdcplybql",
@@ -553,7 +612,8 @@
    "url": "https://www.ynet.co.il/news/article/bjdcplybql",
    "time": "Wed, 23 Dec 2026 09:40:00 +0200",
    "ts": 1798011600.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "i24-jerusalem-municipality-fraud-18-suspects-arrested",
