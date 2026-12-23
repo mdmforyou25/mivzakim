@@ -1,14 +1,31 @@
 {
  "items": [
   {
+   "id": "walla-383967486",
+   "title": "זלנסקי שוחח עם האפיפיור על הפסקות האש וחילופי השבויים עם רוסיה",
+   "text": "נשיא אוקראינה וולודימיר זלנסקי הודיע הערב (רביעי) כי שוחח עם האפיפיור ליאו על המתקפות הרוסיות האחרונות, הפסקות האש בתקופת החגים וחילופי השבויים הצפויים בין רוסיה לאוקראינה. זלנסקי ציין כי ההסכמות על חילופי השבויים הושגו בסיוע ארצות הברית, וכי הפסקות האש עשויות לשמש בסיס להרגעה נוספת.",
+   "url": "https://www.walla.co.il/news/breaking-news/383967486",
+   "time": "Wed, 23 Dec 2026 18:52:24 GMT",
+   "ts": 1798051944.0,
+   "src": "walla"
+  },
+  {
+   "id": "srugim-101019831-אילה-חסון-במתקפה-על-רביב-דרוקר",
+   "title": "אילה חסון במתקפה על רביב דרוקר: \"מניפולטיבי וגונב דעת\"",
+   "text": "אילה חסון תקפה את רביב דרוקר בעקבות האופן שבו הציג את דבריה מההפגנה בקפלן, וטענה כי השמיט את הסתייגותה ושילב תיעוד ממקום אחר",
+   "url": "https://www.srugim.co.il/101019831-אילה-חסון-במתקפה-על-רביב-דרוקר",
+   "time": "Wed, 23 Dec 2026 18:48:18 GMT",
+   "ts": 1798051698.0,
+   "src": "srugim"
+  },
+  {
    "id": "walla-383967485",
    "title": "אחרי חודשים של משבר: ההסכמות בין ממשלת איזנקוט לרשויות ביו\"ש",
    "text": "לאחר חודשים של משבר תקציבי ומחאה מצד ראשי הרשויות ביהודה ושומרון, הושגו בימים האחרונים הסכמות בין הנהגת ההתיישבות לגורמים בממשלת גדי איזנקוט בנוגע להסדרת מענקי הביטחון לרשויות.\n\n במשך חודשים נאלצו הרשויות לממן מתקציביהן את הפעלת מוקדי החירום, רכבי הביטחון, מערך הקב\"טים והתשתיות הביטחוניות ביישובים. ביום שני השבוע, על רקע המועד האחרון לאישור התקציבים, החריפו ראשי הרשויות את המאבק. הם הגיעו לירושלים בשיירת אוטובוסים ממוגני ירי, הקימו את \"מאהל הביטחון\" מול משרד ראש הממשלה והודיעו כי לא יעזבו עד להסדרת התקציבים.",
    "url": "https://www.walla.co.il/news/israel/383967485",
    "time": "Wed, 23 Dec 2026 18:46:00 GMT",
    "ts": 1798051560.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-h1y11ucyz7x",
@@ -17,8 +34,16 @@
    "url": "https://www.ynet.co.il/news/article/h1y11ucyz7x",
    "time": "Wed, 23 Dec 2026 20:44:48 +0200",
    "ts": 1798051488.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
+  },
+  {
+   "id": "i24-israel-2027-budget-tax-measures",
+   "title": "הגזרות שבדרך: מס על טיסות, רכבים חשמליים ונטפליקס, וביטול הפטור על הזמנות מחו\"ל",
+   "text": "בצל הגירעון והדרישות להגדלת תקציב הביטחון, באוצר מגבשים התאמות של 30–40 מיליארד ש\"ח לתקציב 2027 • בין הצעדים הנשקלים נמצאים מס על רכבים חשמליים ונטפליקס, מיסוי קרנות השתלמות ושכר דירה, וביטול פטורי מע\"מ על הזמנות מחו\"ל ואילת",
+   "url": "https://www.i24news.tv/he/news/economic/israel-2027-budget-tax-measures",
+   "time": "Wed, 23 Dec 2026 18:44:38 GMT",
+   "ts": 1798051478.0,
+   "src": "i24"
   },
   {
    "id": "walla-383967484",
@@ -27,8 +52,7 @@
    "url": "https://www.walla.co.il/news/israel/383967484",
    "time": "Wed, 23 Dec 2026 18:43:52 GMT",
    "ts": 1798051432.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019828-יצחק-עמית-בתגובה-ראשונה-לאירועים-בהפגנות",
@@ -37,8 +61,7 @@
    "url": "https://www.srugim.co.il/101019828-יצחק-עמית-בתגובה-ראשונה-לאירועים-בהפגנות",
    "time": "Wed, 23 Dec 2026 18:42:51 GMT",
    "ts": 1798051371.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-youth-courts-president-protest-detainees",
@@ -47,8 +70,7 @@
    "url": "https://www.i24news.tv/he/news/news/law/youth-courts-president-protest-detainees",
    "time": "Wed, 23 Dec 2026 18:42:20 GMT",
    "ts": 1798051340.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1401826",
@@ -57,8 +79,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1401826",
    "time": "Wed, 23 Dec 2026 18:41:26 GMT",
    "ts": 1798051286.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hy48nctw7e",
@@ -67,8 +88,7 @@
    "url": "https://www.ynet.co.il/news/article/hy48nctw7e",
    "time": "Wed, 23 Dec 2026 20:39:22 +0200",
    "ts": 1798051162.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967483",
@@ -77,8 +97,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967483",
    "time": "Wed, 23 Dec 2026 18:38:33 GMT",
    "ts": 1798051113.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019830-לאחר-הפגישה-עם-איזנקוט-ארהב-צפויה-לצמצם",
@@ -87,8 +106,7 @@
    "url": "https://www.srugim.co.il/101019830-לאחר-הפגישה-עם-איזנקוט-ארהב-צפויה-לצמצם",
    "time": "Wed, 23 Dec 2026 18:36:47 GMT",
    "ts": 1798051007.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101019829-דיווח-הימין-יודר-מהוועדה-לבחירת-שופטים",
@@ -97,8 +115,7 @@
    "url": "https://www.srugim.co.il/101019829-דיווח-הימין-יודר-מהוועדה-לבחירת-שופטים",
    "time": "Wed, 23 Dec 2026 18:36:02 GMT",
    "ts": 1798050962.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hjzi79kbqe",
@@ -107,8 +124,7 @@
    "url": "https://www.ynet.co.il/news/article/hjzi79kbqe",
    "time": "Wed, 23 Dec 2026 20:33:12 +0200",
    "ts": 1798050792.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967482",
@@ -117,8 +133,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967482",
    "time": "Wed, 23 Dec 2026 18:32:21 GMT",
    "ts": 1798050741.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1401825",
@@ -127,8 +142,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401825",
    "time": "Wed, 23 Dec 2026 18:29:39 GMT",
    "ts": 1798050579.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-judicial-selection-committee-arab-party",
@@ -137,8 +151,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/judicial-selection-committee-arab-party",
    "time": "Wed, 23 Dec 2026 18:28:17 GMT",
    "ts": 1798050497.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101019826-המהלך-שמקדם-יצחק-עמית-בוועדת-החקירה-ל-7",
@@ -147,8 +160,7 @@
    "url": "https://www.srugim.co.il/101019826-המהלך-שמקדם-יצחק-עמית-בוועדת-החקירה-ל-7",
    "time": "Wed, 23 Dec 2026 18:28:11 GMT",
    "ts": 1798050491.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-s1gmg5yzqg",
@@ -157,8 +169,7 @@
    "url": "https://www.ynet.co.il/news/article/s1gmg5yzqg",
    "time": "Wed, 23 Dec 2026 20:26:06 +0200",
    "ts": 1798050366.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967481",
@@ -167,8 +178,7 @@
    "url": "https://www.walla.co.il/news/israel/383967481",
    "time": "Wed, 23 Dec 2026 18:22:47 GMT",
    "ts": 1798050167.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjaty9f11xx",
@@ -178,8 +188,7 @@
    "time": "Wed, 23 Dec 2026 20:21:47 +0200",
    "ts": 1798050107.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383967480",
@@ -188,8 +197,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967480",
    "time": "Wed, 23 Dec 2026 18:15:39 GMT",
    "ts": 1798049739.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-r1iqftfb7e",
@@ -198,8 +206,7 @@
    "url": "https://www.ynet.co.il/news/article/r1iqftfb7e",
    "time": "Wed, 23 Dec 2026 20:12:54 +0200",
    "ts": 1798049574.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-ryrrtyf117l",
@@ -209,8 +216,7 @@
    "time": "Wed, 23 Dec 2026 20:07:23 +0200",
    "ts": 1798049243.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1401815",
@@ -219,8 +225,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401815",
    "time": "Wed, 23 Dec 2026 18:01:07 GMT",
    "ts": 1798048867.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-israel-us-forum-iran-chemical-weapons",
@@ -229,8 +234,7 @@
    "url": "https://www.i24news.tv/he/news/news/diplomacy/israel-us-forum-iran-chemical-weapons",
    "time": "Wed, 23 Dec 2026 18:00:20 GMT",
    "ts": 1798048820.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101019824-הקרע-בין-הליכוד-לחרדים-מי-שבוגד-פעם-אחת",
@@ -239,8 +243,7 @@
    "url": "https://www.srugim.co.il/101019824-הקרע-בין-הליכוד-לחרדים-מי-שבוגד-פעם-אחת",
    "time": "Wed, 23 Dec 2026 17:59:45 GMT",
    "ts": 1798048785.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967479",
@@ -249,8 +252,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967479",
    "time": "Wed, 23 Dec 2026 17:56:09 GMT",
    "ts": 1798048569.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383967456",
@@ -259,8 +261,7 @@
    "url": "https://www.walla.co.il/news/israel/383967456",
    "time": "Wed, 23 Dec 2026 17:54:52 GMT",
    "ts": 1798048492.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjvcptf11me",
@@ -269,8 +270,7 @@
    "url": "https://www.ynet.co.il/news/article/rjvcptf11me",
    "time": "Wed, 23 Dec 2026 19:45:14 +0200",
    "ts": 1798047914.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019823-וואוו-מה-העיניים-שלי-רואות-מומחית-שפת",
@@ -279,8 +279,7 @@
    "url": "https://www.srugim.co.il/101019823-וואוו-מה-העיניים-שלי-רואות-מומחית-שפת",
    "time": "Wed, 23 Dec 2026 17:43:19 GMT",
    "ts": 1798047799.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1401814",
@@ -289,8 +288,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401814",
    "time": "Wed, 23 Dec 2026 17:41:51 GMT",
    "ts": 1798047711.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019822-מבחן-ראשון-ליהדות-התורה-הממשלה-חוזרת",
@@ -299,8 +297,7 @@
    "url": "https://www.srugim.co.il/101019822-מבחן-ראשון-ליהדות-התורה-הממשלה-חוזרת",
    "time": "Wed, 23 Dec 2026 17:40:14 GMT",
    "ts": 1798047614.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967478",
@@ -309,8 +306,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967478",
    "time": "Wed, 23 Dec 2026 17:39:34 GMT",
    "ts": 1798047574.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-b1fjzfywqg",
@@ -319,8 +315,7 @@
    "url": "https://www.ynet.co.il/news/article/b1fjzfywqg",
    "time": "Wed, 23 Dec 2026 19:39:12 +0200",
    "ts": 1798047552.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1401813",
@@ -329,8 +324,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1401813",
    "time": "Wed, 23 Dec 2026 17:38:43 GMT",
    "ts": 1798047523.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bjiofkfz7l",
@@ -339,8 +333,7 @@
    "url": "https://www.ynet.co.il/news/article/bjiofkfz7l",
    "time": "Wed, 23 Dec 2026 19:38:23 +0200",
    "ts": 1798047503.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bykh7okwqe",
@@ -349,8 +342,7 @@
    "url": "https://www.ynet.co.il/news/article/bykh7okwqe",
    "time": "Wed, 23 Dec 2026 19:37:03 +0200",
    "ts": 1798047423.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1401806",
@@ -359,8 +351,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1401806",
    "time": "Wed, 23 Dec 2026 17:36:21 GMT",
    "ts": 1798047381.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401812",
@@ -369,8 +360,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401812",
    "time": "Wed, 23 Dec 2026 17:35:38 GMT",
    "ts": 1798047338.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hkuowdfwql",
@@ -379,8 +369,7 @@
    "url": "https://www.ynet.co.il/news/article/hkuowdfwql",
    "time": "Wed, 23 Dec 2026 19:35:08 +0200",
    "ts": 1798047308.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019821-בליכוד-עולים-למתקפה-נגד-איזנקוט-צריך",
@@ -389,8 +378,7 @@
    "url": "https://www.srugim.co.il/101019821-בליכוד-עולים-למתקפה-נגד-איזנקוט-צריך",
    "time": "Wed, 23 Dec 2026 17:32:01 GMT",
    "ts": 1798047121.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101019820-מפעל-הפיס-בהודעה-מדאיגה-למנויים",
@@ -399,8 +387,7 @@
    "url": "https://www.srugim.co.il/101019820-מפעל-הפיס-בהודעה-מדאיגה-למנויים",
    "time": "Wed, 23 Dec 2026 17:28:53 GMT",
    "ts": 1798046933.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1401810",
@@ -409,8 +396,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401810",
    "time": "Wed, 23 Dec 2026 17:28:47 GMT",
    "ts": 1798046927.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967476",
@@ -419,8 +405,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967476",
    "time": "Wed, 23 Dec 2026 17:27:18 GMT",
    "ts": 1798046838.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1401809",
@@ -429,8 +414,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401809",
    "time": "Wed, 23 Dec 2026 17:27:11 GMT",
    "ts": 1798046831.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401803",
@@ -439,8 +423,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1401803",
    "time": "Wed, 23 Dec 2026 17:26:10 GMT",
    "ts": 1798046770.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401804",
@@ -449,8 +432,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401804",
    "time": "Wed, 23 Dec 2026 17:20:45 GMT",
    "ts": 1798046445.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019819-עזריאלי-מסרבת-לאפשר-את-נאום-נתניהו",
@@ -459,8 +441,7 @@
    "url": "https://www.srugim.co.il/101019819-עזריאלי-מסרבת-לאפשר-את-נאום-נתניהו",
    "time": "Wed, 23 Dec 2026 17:18:44 GMT",
    "ts": 1798046324.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1401805",
@@ -469,8 +450,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1401805",
    "time": "Wed, 23 Dec 2026 17:17:34 GMT",
    "ts": 1798046254.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hkw00lytzqx",
@@ -479,8 +459,7 @@
    "url": "https://www.ynet.co.il/news/article/hkw00lytzqx",
    "time": "Wed, 23 Dec 2026 19:16:44 +0200",
    "ts": 1798046204.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967475",
@@ -489,8 +468,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967475",
    "time": "Wed, 23 Dec 2026 17:16:40 GMT",
    "ts": 1798046200.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019818-ישראל-הזהירה-את-ללבנון-לא-נעמוד-מהצד",
@@ -499,8 +477,7 @@
    "url": "https://www.srugim.co.il/101019818-ישראל-הזהירה-את-ללבנון-לא-נעמוד-מהצד",
    "time": "Wed, 23 Dec 2026 17:15:36 GMT",
    "ts": 1798046136.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967474",
@@ -509,8 +486,7 @@
    "url": "https://www.walla.co.il/news/israel/383967474",
    "time": "Wed, 23 Dec 2026 17:14:49 GMT",
    "ts": 1798046089.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019817-אחרי-8-שנים-העיתונאית-הותיקה-עוזבת-לטובת",
@@ -519,8 +495,7 @@
    "url": "https://www.srugim.co.il/101019817-אחרי-8-שנים-העיתונאית-הותיקה-עוזבת-לטובת",
    "time": "Wed, 23 Dec 2026 17:14:19 GMT",
    "ts": 1798046059.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-eisenkot-biggest-test-trump-tweets",
@@ -529,8 +504,7 @@
    "url": "https://www.i24news.tv/he/news/opinion-and-analysis/eisenkot-biggest-test-trump-tweets",
    "time": "Wed, 23 Dec 2026 17:12:00 GMT",
    "ts": 1798045920.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101019816-החכית-מגוש-איזנקוט-מודה-אין-את-מי-להאשים",
@@ -539,8 +513,7 @@
    "url": "https://www.srugim.co.il/101019816-החכית-מגוש-איזנקוט-מודה-אין-את-מי-להאשים",
    "time": "Wed, 23 Dec 2026 17:04:27 GMT",
    "ts": 1798045467.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967473",
@@ -549,19 +522,17 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967473",
    "time": "Wed, 23 Dec 2026 17:01:36 GMT",
    "ts": 1798045296.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-one542531",
-   "title": "רבע 4, 02:56: ריגה זלי - הפועל י-ם 73:54",
+   "title": "רבע 4, 01:10: ריגה זלי - הפועל י-ם 75:57",
    "text": "מי תצליח לעצור אותה? אחרי שרשמה 19 ניצחונות רצופים בכל המסגרות, הפועל ירושלים רוצה להמשיך בפתיחת העונה החלומית שלה, כשהיא מתארחת בשעה זו אצל ריגה זלי הלטבית במסגרת המחזור ה-11 של היורוקאפ. האדומים מהבירה, שיחסרו היום את קני לופטון ג'וניור עקב סיבות אישיות, מוליכים בבטחה את בית א' במפעל עם מאזן מושלם ויקוו לרשום את ניצחונם ה-20 ברציפות גם בלעדיו.החבורה של סשה אוברדוביץ' מגיעה להתמודדות אחרי שגברה ביום ראשון האחרון 75:82 על מכבי רמת גן וקבעה את פתיחת העונה הטובה בתולדות המועדון בליגת העל עם עשרה ניצחונות בעשרה משחקים. גם ביורוקאפ הירושלמים עדיין לא טעמו את טעמו של הפסד, כשבמחזור הקודם הביסו 79:96 את סאן פאבלו בורגוס הספרדית ורשמו את ניצחונם העשירי במפעל.מנגד, הלטבים מדורגים במקום השביעי בבית עם ארבעה ניצחונות לעומת שישה הפסדים ומגיעים להתמודדות לאחר שני הפסדים רצופים ביורוקאפ, האחרון שבהם בתבוסה 76:48 לאולימפיה לובליאנה. במפגש הקודם בין הקבוצות, שנערך בחודש אוקטובר, הירושלמים לא התקשו במיוחד והביסו את יריבתם 64:100, כשקני לופטון ג'וניור, שכאמור חסר היום, הוביל את המנצחת עם 18 נקודות.רבע ראשון:חמישיית של הפועל ירושלים: ג'ארד הארפר, ג'יילן סמית', דושאן מילטיץ', דייוויד רודי, יובל זוסמן",
    "url": "https://www.ynet.co.il/sport/article/one542531",
    "time": "Wed, 23 Dec 2026 19:00:39 +0200",
    "ts": 1798045239.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1401792",
@@ -570,8 +541,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1401792",
    "time": "Wed, 23 Dec 2026 17:00:23 GMT",
    "ts": 1798045223.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rymspdkbxe",
@@ -580,8 +550,7 @@
    "url": "https://www.ynet.co.il/news/article/rymspdkbxe",
    "time": "Wed, 23 Dec 2026 19:00:17 +0200",
    "ts": 1798045217.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hyswhofzqe",
@@ -590,8 +559,7 @@
    "url": "https://www.ynet.co.il/news/article/hyswhofzqe",
    "time": "Wed, 23 Dec 2026 18:54:29 +0200",
    "ts": 1798044869.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1401799",
@@ -600,8 +568,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401799",
    "time": "Wed, 23 Dec 2026 16:52:57 GMT",
    "ts": 1798044777.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019756-barzel-23-12",
@@ -13690,33 +13657,6 @@
    "time": "Mon, 21 Dec 2026 15:21:19 GMT",
    "ts": 1797866479.0,
    "src": "srugim"
-  },
-  {
-   "id": "srugim-101019497-יום-הולדת-שמח-עשרה-דברים-שלא-ידעתם-על",
-   "title": "יום הולדת שמח: עשרה דברים שלא ידעתם על נשיא צרפת מקרון",
-   "text": "המורה לתיאטרון שהפכה לאשתו, המוסד האקדמי שדחה אותו פעמיים והעסקה בשווי מיליארדי דולרים שניהל לפני שנכנס לפוליטיקה: לרגל יום הולדתו ה-49 של נשיא צרפת עמנואל מקרון - עשרה דברים שאולי לא ידעתם עליו",
-   "url": "https://www.srugim.co.il/101019497-יום-הולדת-שמח-עשרה-דברים-שלא-ידעתם-על",
-   "time": "Mon, 21 Dec 2026 15:19:16 GMT",
-   "ts": 1797866356.0,
-   "src": "srugim"
-  },
-  {
-   "id": "ynet-bjxar3i11ql",
-   "title": "רשות הטבע והגנים: האתר המבוקר ביותר ב-2026 - חוף פלמחים",
-   "text": "רשות הטבע והגנים פרסמה נתוני סיכום לשנת 2026, והכריזה כי הגן הלאומי חוף פלמחים שומר על מעמדו כאתר המבוקר ביותר של הרשות, עם כמעט 1.6 מיליון ביקורים, פי 3.3 ממספר הביקורים באתר שבמקום השני. בהמשך הדירוג נרשמו כמה שינויים מעניינים: גן השלושה (הסחנה) טיפס למקום השני, שמורת הטבע המג'רסה רשמה זינוק של 53% במספר הביקורים ועקפה את הבניאס, ואילו שתיים משמורות הטבע האהובות בצפון – תל דן ונחל שניר – נפלטו מרשימת 15 האתרים המובילים.",
-   "url": "https://www.ynet.co.il/news/article/bjxar3i11ql",
-   "time": "Mon, 21 Dec 2026 17:18:54 +0200",
-   "ts": 1797866334.0,
-   "src": "ynet"
-  },
-  {
-   "id": "maariv-article-1401071",
-   "title": "צה\"ל על הכוונת: פורעים ביו\"ש השחיתו כלי צבאי",
-   "text": "כלי הנדסי צבאי הושחת אתמול (ראשון), על ידי פורעים אלימים במרחב הסמוך לאש קודש שבחטיבת שומרון, כך נמסר מדובר צה\"ל. כוחות משטרה וחוקרי מערך הזיהוי הפלילי של מחוז ש\"י הגיעו לנקודה לטובת איסוף ממצאים, ראיות וכן גביית עדויות לטובת החקירה שהחלה.",
-   "url": "https://www.maariv.co.il/breaking-news/article-1401071",
-   "time": "Mon, 21 Dec 2026 15:17:46 GMT",
-   "ts": 1797866266.0,
-   "src": "maariv"
   }
  ]
 }
