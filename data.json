@@ -6,10 +6,9 @@
    "text": "ענבל הרסון, שמונתה כדי להוביל את תוכנית המפנה ואת הנפקת הרשת, הודיעה על סיום תפקידה בעקבות החלטת קרפור העולמית לעצור את ההנפקה ולהתקדם לעסקת המכירה עם האחים ספיר",
    "url": "https://finance.walla.co.il/item/3880436",
    "time": "Wed, 23 Dec 2026 11:35:00 GMT",
-   "ts": 1798023444.419762,
+   "ts": 1798023767.1502335,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-3880438",
@@ -17,10 +16,9 @@
    "text": "אחרי שהחשש מפיצוח שיטות ההצפנה תרם לטלטלה בשוק הקריפטו בתחילת דצמבר, אנתרופיק פרסמה אמש עבודות מחקר של קלוד שבוחנות כיצד אפשר לשדרג את אבטחת הביטקוין. המטבע זיקאש זינק ביותר מ-20%, וביטקוין חצה את רף 48 אלף הדולר",
    "url": "https://finance.walla.co.il/item/3880438",
    "time": "Wed, 23 Dec 2026 11:45:00 GMT",
-   "ts": 1798023444.4197388,
+   "ts": 1798023767.1502013,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-3880442",
@@ -28,10 +26,27 @@
    "text": "החברה נכנסת לשוק המתנות הפרטי עם כרטיס נטען של Mastercard הניתן להוספה לארנק הדיגיטלי ולמימוש בארץ ובעולם",
    "url": "https://finance.walla.co.il/item/3880442",
    "time": "Wed, 23 Dec 2026 13:02:00 GMT",
-   "ts": 1798023444.4197066,
+   "ts": 1798023767.1501575,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
+  },
+  {
+   "id": "maariv-article-1401691",
+   "title": "חצי שנה אחרי הווידוי ב\"רוקדים עם כוכבים\" - מיה דגן עושה מזה כסף",
+   "text": "השחקנית בת ה־51 דיברה בפריים טיים על תופעה שנשים רבות מתביישות לחשוף. עכשיו היא חוזרת לנושא עם ג'וב מפתיע במיוחד ומסבירה: \"הגיע הזמן שנדבר עליה בפתיחות\".",
+   "url": "https://www.maariv.co.il/breaking-news/article-1401691",
+   "time": "Wed, 23 Dec 2026 11:00:51 GMT",
+   "ts": 1798023651.0,
+   "src": "maariv"
+  },
+  {
+   "id": "ynet-bkuuoxf117e",
+   "title": "ספרד: נחרים את אירוויזיון 2027 בשל השתתפות ישראל",
+   "text": "השידור הציבורי בספרד, ערוץ RTVE, הודיע כי יחרים ולא ישתתף באירוויזיון 2027, כפי שלא השתתף בשנה שעברה, בשל השתתפות ישראל במחאה על הפעולות בעזה ובאיראן.",
+   "url": "https://www.ynet.co.il/news/article/bkuuoxf117e",
+   "time": "Wed, 23 Dec 2026 12:55:53 +0200",
+   "ts": 1798023353.0,
+   "src": "ynet"
   },
   {
    "id": "srugim-101019759-דרמה-בכנסת-חכים-דורשים-לעצור-מיידית-את",
@@ -40,8 +55,16 @@
    "url": "https://www.srugim.co.il/101019759-דרמה-בכנסת-חכים-דורשים-לעצור-מיידית-את",
    "time": "Wed, 23 Dec 2026 10:55:20 GMT",
    "ts": 1798023320.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
+  },
+  {
+   "id": "walla-383967398",
+   "title": "המהנדס לשעבר של ועדת \"יישובי הברון\" שוחרר למעצר בית",
+   "text": "בית משפט השלום בעכו שחרר היום (רביעי) את מנדי שפיגלר בן ה-65 למעצר בית של עשרה ימים, לאחר יממה במעצר. שפיגלר, החשוד בבקשת שוחד, סחיטה באיומים, קשירת קשר לביצוע פשע, מרמה והפרת אמונים, נדרש להפקיד ערובות כספיות ונאסר עליו לצאת מהארץ וליצור קשר עם המעורבים בחקירה למשך 90 יום. מחר יתייצב להמשך חקירתו.",
+   "url": "https://www.walla.co.il/news/breaking-news/383967398",
+   "time": "Wed, 23 Dec 2026 10:55:10 GMT",
+   "ts": 1798023310.0,
+   "src": "walla"
   },
   {
    "id": "maariv-article-1401688",
@@ -50,8 +73,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401688",
    "time": "Wed, 23 Dec 2026 10:55:07 GMT",
    "ts": 1798023307.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401687",
@@ -60,8 +82,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401687",
    "time": "Wed, 23 Dec 2026 10:53:43 GMT",
    "ts": 1798023223.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401686",
@@ -70,8 +91,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401686",
    "time": "Wed, 23 Dec 2026 10:52:34 GMT",
    "ts": 1798023154.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401685",
@@ -80,8 +100,7 @@
    "url": "https://www.maariv.co.il/news/health/article-1401685",
    "time": "Wed, 23 Dec 2026 10:52:08 GMT",
    "ts": 1798023128.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019758-הכתב-המדיני-משבח-את-איזנקוט-מציאות-שכמעט",
@@ -90,8 +109,7 @@
    "url": "https://www.srugim.co.il/101019758-הכתב-המדיני-משבח-את-איזנקוט-מציאות-שכמעט",
    "time": "Wed, 23 Dec 2026 10:49:41 GMT",
    "ts": 1798022981.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1401683",
@@ -100,8 +118,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401683",
    "time": "Wed, 23 Dec 2026 10:48:48 GMT",
    "ts": 1798022928.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019757-משרד-המשפטים-בהודעה-מטרידה-לציבור",
@@ -110,8 +127,7 @@
    "url": "https://www.srugim.co.il/101019757-משרד-המשפטים-בהודעה-מטרידה-לציבור",
    "time": "Wed, 23 Dec 2026 10:46:56 GMT",
    "ts": 1798022816.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1401668",
@@ -120,8 +136,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1401668",
    "time": "Wed, 23 Dec 2026 10:45:09 GMT",
    "ts": 1798022709.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-s1ztmgtzml",
@@ -130,8 +145,7 @@
    "url": "https://www.ynet.co.il/news/article/s1ztmgtzml",
    "time": "Wed, 23 Dec 2026 12:43:12 +0200",
    "ts": 1798022592.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-haifa-bus-driver-attack-halts-bat-galim-transit",
@@ -140,8 +154,7 @@
    "url": "https://www.i24news.tv/he/news/news/transport/haifa-bus-driver-attack-halts-bat-galim-transit",
    "time": "Wed, 23 Dec 2026 10:42:34 GMT",
    "ts": 1798022554.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1401678",
@@ -150,8 +163,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401678",
    "time": "Wed, 23 Dec 2026 10:41:41 GMT",
    "ts": 1798022501.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-live-news-23-12-26",
@@ -160,8 +172,7 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-23-12-26",
    "time": "Wed, 23 Dec 2026 10:38:04 GMT",
    "ts": 1798022284.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1401681",
@@ -170,8 +181,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401681",
    "time": "Wed, 23 Dec 2026 10:35:33 GMT",
    "ts": 1798022133.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401679",
@@ -180,8 +190,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1401679",
    "time": "Wed, 23 Dec 2026 10:33:18 GMT",
    "ts": 1798021998.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019754-אחרי-כשנתיים-קודמה-של-איילת-שקד-במשרד",
@@ -190,8 +199,7 @@
    "url": "https://www.srugim.co.il/101019754-אחרי-כשנתיים-קודמה-של-איילת-שקד-במשרד",
    "time": "Wed, 23 Dec 2026 10:29:37 GMT",
    "ts": 1798021777.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101019755-צהל-בתקיפה-חריגה-בעומק-לבנון",
@@ -200,8 +208,7 @@
    "url": "https://www.srugim.co.il/101019755-צהל-בתקיפה-חריגה-בעומק-לבנון",
    "time": "Wed, 23 Dec 2026 10:28:33 GMT",
    "ts": 1798021713.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-ryntbmtwxe",
@@ -210,8 +217,7 @@
    "url": "https://www.ynet.co.il/news/article/ryntbmtwxe",
    "time": "Wed, 23 Dec 2026 12:27:36 +0200",
    "ts": 1798021656.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967394",
@@ -220,8 +226,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967394",
    "time": "Wed, 23 Dec 2026 10:27:14 GMT",
    "ts": 1798021634.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1401674",
@@ -230,8 +235,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401674",
    "time": "Wed, 23 Dec 2026 10:25:35 GMT",
    "ts": 1798021535.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-ryxkgmkz7g",
@@ -241,8 +245,7 @@
    "time": "Wed, 23 Dec 2026 12:25:35 +0200",
    "ts": 1798021535.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-bjl8y7kwml",
@@ -251,8 +254,7 @@
    "url": "https://www.ynet.co.il/news/article/bjl8y7kwml",
    "time": "Wed, 23 Dec 2026 12:25:18 +0200",
    "ts": 1798021518.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1401672",
@@ -261,8 +263,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401672",
    "time": "Wed, 23 Dec 2026 10:22:14 GMT",
    "ts": 1798021334.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bkce17y117x",
@@ -272,8 +273,7 @@
    "time": "Wed, 23 Dec 2026 12:20:01 +0200",
    "ts": 1798021201.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "srugim-101019750-איזנקוט-על-ייצור-נשק-כימי-באיראן-יש",
@@ -282,8 +282,7 @@
    "url": "https://www.srugim.co.il/101019750-איזנקוט-על-ייצור-נשק-כימי-באיראן-יש",
    "time": "Wed, 23 Dec 2026 10:16:08 GMT",
    "ts": 1798020968.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1401670",
@@ -292,8 +291,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401670",
    "time": "Wed, 23 Dec 2026 10:15:07 GMT",
    "ts": 1798020907.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rkmu9zyw7l",
@@ -302,8 +300,7 @@
    "url": "https://www.ynet.co.il/news/article/rkmu9zyw7l",
    "time": "Wed, 23 Dec 2026 12:14:54 +0200",
    "ts": 1798020894.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967392",
@@ -312,8 +309,7 @@
    "url": "https://www.walla.co.il/news/israel/383967392",
    "time": "Wed, 23 Dec 2026 10:12:41 GMT",
    "ts": 1798020761.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rju2amkzme",
@@ -323,8 +319,7 @@
    "time": "Wed, 23 Dec 2026 12:12:22 +0200",
    "ts": 1798020742.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "srugim-101019752-איש-חינוך-מביתר-עילית-נעצר-בחשד-למעשים",
@@ -333,8 +328,7 @@
    "url": "https://www.srugim.co.il/101019752-איש-חינוך-מביתר-עילית-נעצר-בחשד-למעשים",
    "time": "Wed, 23 Dec 2026 10:12:12 GMT",
    "ts": 1798020732.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-s15ykp00bxl",
@@ -343,8 +337,7 @@
    "url": "https://www.ynet.co.il/news/article/s15ykp00bxl",
    "time": "Wed, 23 Dec 2026 12:12:02 +0200",
    "ts": 1798020722.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019753-המגיש-הפופולרי-תוקף-את-נתניהו-חושב",
@@ -353,8 +346,7 @@
    "url": "https://www.srugim.co.il/101019753-המגיש-הפופולרי-תוקף-את-נתניהו-חושב",
    "time": "Wed, 23 Dec 2026 10:10:55 GMT",
    "ts": 1798020655.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rkkmxftzxl",
@@ -363,8 +355,7 @@
    "url": "https://www.ynet.co.il/news/article/rkkmxftzxl",
    "time": "Wed, 23 Dec 2026 12:10:15 +0200",
    "ts": 1798020615.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019751-אחרי-שכבשה-את-הרשת-אודיה-פינטו-תככב",
@@ -373,8 +364,7 @@
    "url": "https://www.srugim.co.il/101019751-אחרי-שכבשה-את-הרשת-אודיה-פינטו-תככב",
    "time": "Wed, 23 Dec 2026 10:09:48 GMT",
    "ts": 1798020588.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-sk6rogfzxl",
@@ -383,8 +373,7 @@
    "url": "https://www.ynet.co.il/news/article/sk6rogfzxl",
    "time": "Wed, 23 Dec 2026 12:09:33 +0200",
    "ts": 1798020573.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-s1xy9mtbme",
@@ -394,8 +383,7 @@
    "time": "Wed, 23 Dec 2026 12:08:20 +0200",
    "ts": 1798020500.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-byuu7mfb7g",
@@ -404,8 +392,7 @@
    "url": "https://www.ynet.co.il/news/article/byuu7mfb7g",
    "time": "Wed, 23 Dec 2026 12:08:11 +0200",
    "ts": 1798020491.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019749-רביב-דרוקר-בעקיצה-ללשכת-נתניהו-תביעת",
@@ -414,8 +401,7 @@
    "url": "https://www.srugim.co.il/101019749-רביב-דרוקר-בעקיצה-ללשכת-נתניהו-תביעת",
    "time": "Wed, 23 Dec 2026 10:06:47 GMT",
    "ts": 1798020407.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1401667",
@@ -424,8 +410,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401667",
    "time": "Wed, 23 Dec 2026 10:06:11 GMT",
    "ts": 1798020371.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401665",
@@ -434,8 +419,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401665",
    "time": "Wed, 23 Dec 2026 10:03:10 GMT",
    "ts": 1798020190.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967390",
@@ -445,8 +429,7 @@
    "time": "Wed, 23 Dec 2026 10:02:11 GMT",
    "ts": 1798020131.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "maariv-article-1401663",
@@ -455,8 +438,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401663",
    "time": "Wed, 23 Dec 2026 09:59:44 GMT",
    "ts": 1798019984.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967387",
@@ -465,8 +447,7 @@
    "url": "https://www.walla.co.il/sheva/israel/383967387",
    "time": "Wed, 23 Dec 2026 09:59:04 GMT",
    "ts": 1798019944.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1401657",
@@ -475,8 +456,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1401657",
    "time": "Wed, 23 Dec 2026 09:58:36 GMT",
    "ts": 1798019916.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-3880423",
@@ -486,8 +466,7 @@
    "time": "Wed, 23 Dec 2026 09:56:00 GMT",
    "ts": 1798019760.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-ryc600gyzxl",
@@ -497,8 +476,7 @@
    "time": "Wed, 23 Dec 2026 11:54:24 +0200",
    "ts": 1798019664.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "maariv-article-1401659",
@@ -507,8 +485,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401659",
    "time": "Wed, 23 Dec 2026 09:54:16 GMT",
    "ts": 1798019656.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401658",
@@ -517,8 +494,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401658",
    "time": "Wed, 23 Dec 2026 09:52:31 GMT",
    "ts": 1798019551.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-byubfmkbme",
@@ -527,8 +503,7 @@
    "url": "https://www.ynet.co.il/news/article/byubfmkbme",
    "time": "Wed, 23 Dec 2026 11:51:20 +0200",
    "ts": 1798019480.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-educator-arrested-indecent-acts-minor-online",
@@ -537,8 +512,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/educator-arrested-indecent-acts-minor-online",
    "time": "Wed, 23 Dec 2026 09:50:24 GMT",
    "ts": 1798019424.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101019746-הצעד-המסוכן-של-איראן-טראמפ-לא-יודע-על-זה",
@@ -547,8 +521,7 @@
    "url": "https://www.srugim.co.il/101019746-הצעד-המסוכן-של-איראן-טראמפ-לא-יודע-על-זה",
    "time": "Wed, 23 Dec 2026 09:49:55 GMT",
    "ts": 1798019395.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967384",
@@ -557,8 +530,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967384",
    "time": "Wed, 23 Dec 2026 09:49:33 GMT",
    "ts": 1798019373.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1401654",
@@ -567,8 +539,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1401654",
    "time": "Wed, 23 Dec 2026 09:48:42 GMT",
    "ts": 1798019322.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401653",
@@ -588,8 +559,7 @@
    "time": "Wed, 23 Dec 2026 11:47:07 +0200",
    "ts": 1798019227.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "maariv-article-1401656",
@@ -598,8 +568,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401656",
    "time": "Wed, 23 Dec 2026 09:47:05 GMT",
    "ts": 1798019225.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401655",
@@ -608,8 +577,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1401655",
    "time": "Wed, 23 Dec 2026 09:45:36 GMT",
    "ts": 1798019136.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019748-יום-הולדת-שמח-עשרה-דברים-שלא-ידעתם-על",
@@ -13690,33 +13658,6 @@
    "time": "Mon, 21 Dec 2026 08:30:40 GMT",
    "ts": 1797841840.0,
    "src": "walla"
-  },
-  {
-   "id": "srugim-101019445-הקול-שעיצב-דור-שלם-הזמר-האגדי-הלך-לעולמו",
-   "title": "הקול שעיצב דור שלם: הזמר האגדי הלך לעולמו בגיל 92",
-   "text": "עולם המוזיקה נפרד היום מאחת הדמויות המזוהות ביותר עם הפופ האמריקני במאה ה-20: פרנקי ואלי, סולנה המיתולוגי של להקת ארבע העונות הלך לעולמו",
-   "url": "https://www.srugim.co.il/101019445-הקול-שעיצב-דור-שלם-הזמר-האגדי-הלך-לעולמו",
-   "time": "Mon, 21 Dec 2026 08:26:37 GMT",
-   "ts": 1797841597.0,
-   "src": "srugim"
-  },
-  {
-   "id": "ynet-h1umgdubxl",
-   "title": "גופה שרופה של גבר נמצאה במגדל העמק, הנסיבות בבדיקה",
-   "text": "גופה שרופה של גבר נמצאה הבוקר (שני) במגדל העמק. בשלב זה הנסיבות אינן ברורות והן נבדקות. כוחות משטרה הגיעו לזירה ופתחו בחקירה.   פרמדיק מד\"א איתן אשר סיפר: \"קיבלנו דיווח על גבר שנמצא מחוסר הכרה. כשהגענו למקום הובילו אותנו אל הגבר ששכב כשהוא ללא דופק וללא נשימה. ביצענו בדיקות רפואיות לפני שקבענו את מותו במקום\".",
-   "url": "https://www.ynet.co.il/news/article/h1umgdubxl",
-   "time": "Mon, 21 Dec 2026 10:26:19 +0200",
-   "ts": 1797841579.0,
-   "src": "ynet"
-  },
-  {
-   "id": "maariv-article-1400873",
-   "title": "מפכ\"ל המשטרה לשעבר: פנו אלי פעילי המחאה מקפלן - אנחנו בדרך לכאוס חדש באיילון",
-   "text": "רב-ניצב בדימוס משה קראדי, לשעבר מפכ\"ל המשטרה, שוחח עם ברק סרי ועמיחי אתאלי ב-103fm על ההפגנות הסוערות שהתקיימו במוצאי שבת האחרון. הוא התייחס לטענות למימון חיצוני של המחאות ולחשש מפני הסלמת האירועים.  (function(){const e=document.querySelector('iframe[src*=\"103\"]');let t=!1;const n={title:document.title,url:window.location.href,referrer:document.referrer};e&&!t&&\"postMessage\"in window&&(e.onload=function(){e.contentWindow.postMessage(n,\"https://103embed.maariv.co.il\"),t=!0})})();  המפכ\"ל לשעבר קראדי התייחס לתפקוד המשטרה במוצאי שבת האחרון, ואמר: \"אני חושב שהמשטרה הייתה בהערכת חסר לגבי היקף המשתתפים ולגבי עוצמת האלימות. חשוב שהיא תפיק לקחים ובפעם הבאה תשלש את הכוח שלה, תחשוב טוב מה אפשר לעשות שלא עשינו כדי למנוע דברים כאלה\". באשר לטענות בדבר שימוש מופרז בכוח מצד המשטרה, בהשוואה להתנהלותה בהפגנות נגד הממשלה הקודמת, הודה המפכ\"ל לשעבר כי \"המשטרה משתמשת בכוח לפעמים יותר מדי. יש שוטרים שחורגים ועושים פעולות שאסור להם לעשות, ובהם צריך לטפל\". עם זאת, הבהיר: \"השוטרים, אין להם מה לעשות, הם באים במוצ\"ש משום שמחייבים אותם לבוא - כדי לשמור לנו על המדינה ועל החוק\".  קראדי ביקש להבחין בין המפגינים שנכחו במוצאי שבת האחרון. \"הרוב שהיה שם הוא רוב לגיטימי\", אמר, אך גם היו \"קבוצות קיצוניות שהגיעו מצפון השומרון או מכל מיני גופים, וכנגד אלה אני מפעיל כוח הרבה יותר ממה שהפעלתי בפעם הקודמת. אני מכניס אותם מאחורי סורג ובריח, הולך איתם להארכת מעצר ומנסה להכניס אותם לכמה שיותר שנים בכלא\". בהמשך, טען קראדי כי ההפגנות ממומנות על ידי גורמים חיצוניים: \"אפשר להקים במה, מיקרופונים ואנשים בלי שמישהו יממן את זה? ברור שההפגנות ממומנות, גם במהפכה המשטרית הן היו ממומנות. אם הם אמורים להוביל אותנו למלחמת אזרחים, לשומר חומות 2, זה לא לגיטימי\".",
-   "url": "https://www.maariv.co.il/news/politics/article-1400873",
-   "time": "Mon, 21 Dec 2026 08:22:23 GMT",
-   "ts": 1797841343.0,
-   "src": "maariv"
   }
  ]
 }
