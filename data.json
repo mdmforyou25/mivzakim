@@ -7,8 +7,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401815",
    "time": "Wed, 23 Dec 2026 18:01:07 GMT",
    "ts": 1798048867.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019824-הקרע-בין-הליכוד-לחרדים-מי-שבוגד-פעם-אחת",
@@ -17,8 +16,7 @@
    "url": "https://www.srugim.co.il/101019824-הקרע-בין-הליכוד-לחרדים-מי-שבוגד-פעם-אחת",
    "time": "Wed, 23 Dec 2026 17:59:45 GMT",
    "ts": 1798048785.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967479",
@@ -27,8 +25,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967479",
    "time": "Wed, 23 Dec 2026 17:56:09 GMT",
    "ts": 1798048569.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383967456",
@@ -37,8 +34,7 @@
    "url": "https://www.walla.co.il/news/israel/383967456",
    "time": "Wed, 23 Dec 2026 17:54:52 GMT",
    "ts": 1798048492.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjvcptf11me",
@@ -47,8 +43,16 @@
    "url": "https://www.ynet.co.il/news/article/rjvcptf11me",
    "time": "Wed, 23 Dec 2026 19:45:14 +0200",
    "ts": 1798047914.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
+  },
+  {
+   "id": "srugim-101019823-וואוו-מה-העיניים-שלי-רואות-מומחית-שפת",
+   "title": "מומחית שפת הגוף מנתחת את פגישת איזנקוט-טראמפ",
+   "text": "בעקבות הפגישה בין ראש הממשלה גדי איזנקוט לנשיא ארה\"ב דונלד טראמפ, מומחית שפת הגוף, נעה לזרי, מפרקת לגורמים את הדינמיקה מול המצלמות: מי שלט במי? איך זה התבצע מול נתניהו? למה טראמפ החמיא לאיזנקוט? ומה ראש הממשלה חייב לעשות",
+   "url": "https://www.srugim.co.il/101019823-וואוו-מה-העיניים-שלי-רואות-מומחית-שפת",
+   "time": "Wed, 23 Dec 2026 17:43:19 GMT",
+   "ts": 1798047799.0,
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1401814",
@@ -57,8 +61,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401814",
    "time": "Wed, 23 Dec 2026 17:41:51 GMT",
    "ts": 1798047711.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019822-מבחן-ראשון-ליהדות-התורה-הממשלה-חוזרת",
@@ -67,8 +70,7 @@
    "url": "https://www.srugim.co.il/101019822-מבחן-ראשון-ליהדות-התורה-הממשלה-חוזרת",
    "time": "Wed, 23 Dec 2026 17:40:14 GMT",
    "ts": 1798047614.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967478",
@@ -77,8 +79,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967478",
    "time": "Wed, 23 Dec 2026 17:39:34 GMT",
    "ts": 1798047574.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-b1fjzfywqg",
@@ -87,8 +88,7 @@
    "url": "https://www.ynet.co.il/news/article/b1fjzfywqg",
    "time": "Wed, 23 Dec 2026 19:39:12 +0200",
    "ts": 1798047552.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1401813",
@@ -97,8 +97,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1401813",
    "time": "Wed, 23 Dec 2026 17:38:43 GMT",
    "ts": 1798047523.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bjiofkfz7l",
@@ -107,8 +106,7 @@
    "url": "https://www.ynet.co.il/news/article/bjiofkfz7l",
    "time": "Wed, 23 Dec 2026 19:38:23 +0200",
    "ts": 1798047503.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bykh7okwqe",
@@ -117,8 +115,7 @@
    "url": "https://www.ynet.co.il/news/article/bykh7okwqe",
    "time": "Wed, 23 Dec 2026 19:37:03 +0200",
    "ts": 1798047423.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1401806",
@@ -127,8 +124,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1401806",
    "time": "Wed, 23 Dec 2026 17:36:21 GMT",
    "ts": 1798047381.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401812",
@@ -137,8 +133,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401812",
    "time": "Wed, 23 Dec 2026 17:35:38 GMT",
    "ts": 1798047338.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hkuowdfwql",
@@ -147,8 +142,7 @@
    "url": "https://www.ynet.co.il/news/article/hkuowdfwql",
    "time": "Wed, 23 Dec 2026 19:35:08 +0200",
    "ts": 1798047308.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019821-בליכוד-עולים-למתקפה-נגד-איזנקוט-צריך",
@@ -157,8 +151,7 @@
    "url": "https://www.srugim.co.il/101019821-בליכוד-עולים-למתקפה-נגד-איזנקוט-צריך",
    "time": "Wed, 23 Dec 2026 17:32:01 GMT",
    "ts": 1798047121.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101019820-מפעל-הפיס-בהודעה-מדאיגה-למנויים",
@@ -167,8 +160,7 @@
    "url": "https://www.srugim.co.il/101019820-מפעל-הפיס-בהודעה-מדאיגה-למנויים",
    "time": "Wed, 23 Dec 2026 17:28:53 GMT",
    "ts": 1798046933.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1401810",
@@ -177,8 +169,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401810",
    "time": "Wed, 23 Dec 2026 17:28:47 GMT",
    "ts": 1798046927.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967476",
@@ -187,8 +178,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967476",
    "time": "Wed, 23 Dec 2026 17:27:18 GMT",
    "ts": 1798046838.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1401809",
@@ -197,8 +187,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401809",
    "time": "Wed, 23 Dec 2026 17:27:11 GMT",
    "ts": 1798046831.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401803",
@@ -207,8 +196,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1401803",
    "time": "Wed, 23 Dec 2026 17:26:10 GMT",
    "ts": 1798046770.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401804",
@@ -217,8 +205,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401804",
    "time": "Wed, 23 Dec 2026 17:20:45 GMT",
    "ts": 1798046445.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019819-עזריאלי-מסרבת-לאפשר-את-נאום-נתניהו",
@@ -227,8 +214,7 @@
    "url": "https://www.srugim.co.il/101019819-עזריאלי-מסרבת-לאפשר-את-נאום-נתניהו",
    "time": "Wed, 23 Dec 2026 17:18:44 GMT",
    "ts": 1798046324.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1401805",
@@ -237,8 +223,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1401805",
    "time": "Wed, 23 Dec 2026 17:17:34 GMT",
    "ts": 1798046254.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hkw00lytzqx",
@@ -247,8 +232,7 @@
    "url": "https://www.ynet.co.il/news/article/hkw00lytzqx",
    "time": "Wed, 23 Dec 2026 19:16:44 +0200",
    "ts": 1798046204.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967475",
@@ -257,8 +241,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967475",
    "time": "Wed, 23 Dec 2026 17:16:40 GMT",
    "ts": 1798046200.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019818-ישראל-הזהירה-את-ללבנון-לא-נעמוד-מהצד",
@@ -267,8 +250,7 @@
    "url": "https://www.srugim.co.il/101019818-ישראל-הזהירה-את-ללבנון-לא-נעמוד-מהצד",
    "time": "Wed, 23 Dec 2026 17:15:36 GMT",
    "ts": 1798046136.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967474",
@@ -277,8 +259,7 @@
    "url": "https://www.walla.co.il/news/israel/383967474",
    "time": "Wed, 23 Dec 2026 17:14:49 GMT",
    "ts": 1798046089.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019817-אחרי-8-שנים-העיתונאית-הותיקה-עוזבת-לטובת",
@@ -287,8 +268,7 @@
    "url": "https://www.srugim.co.il/101019817-אחרי-8-שנים-העיתונאית-הותיקה-עוזבת-לטובת",
    "time": "Wed, 23 Dec 2026 17:14:19 GMT",
    "ts": 1798046059.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-eisenkot-biggest-test-trump-tweets",
@@ -297,8 +277,7 @@
    "url": "https://www.i24news.tv/he/news/opinion-and-analysis/eisenkot-biggest-test-trump-tweets",
    "time": "Wed, 23 Dec 2026 17:12:00 GMT",
    "ts": 1798045920.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101019816-החכית-מגוש-איזנקוט-מודה-אין-את-מי-להאשים",
@@ -307,8 +286,7 @@
    "url": "https://www.srugim.co.il/101019816-החכית-מגוש-איזנקוט-מודה-אין-את-מי-להאשים",
    "time": "Wed, 23 Dec 2026 17:04:27 GMT",
    "ts": 1798045467.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967473",
@@ -317,19 +295,17 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967473",
    "time": "Wed, 23 Dec 2026 17:01:36 GMT",
    "ts": 1798045296.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-one542531",
-   "title": "מחצית: ריגה זלי - הפועל י-ם 36:36",
+   "title": "רבע 3, 07:31: ריגה זלי - הפועל י-ם 41:40",
    "text": "מי תצליח לעצור אותה? אחרי שרשמה 19 ניצחונות רצופים בכל המסגרות, הפועל ירושלים רוצה להמשיך בפתיחת העונה החלומית שלה, כשהיא מתארחת בשעה זו אצל ריגה זלי הלטבית במסגרת המחזור ה-11 של היורוקאפ. האדומים מהבירה, שיחסרו היום את קני לופטון ג'וניור עקב סיבות אישיות, מוליכים בבטחה את בית א' במפעל עם מאזן מושלם ויקוו לרשום את ניצחונם ה-20 ברציפות גם בלעדיו.החבורה של סשה אוברדוביץ' מגיעה להתמודדות אחרי שגברה ביום ראשון האחרון 75:82 על מכבי רמת גן וקבעה את פתיחת העונה הטובה בתולדות המועדון בליגת העל עם עשרה ניצחונות בעשרה משחקים. גם ביורוקאפ הירושלמים עדיין לא טעמו את טעמו של הפסד, כשבמחזור הקודם הביסו 79:96 את סאן פאבלו בורגוס הספרדית ורשמו את ניצחונם העשירי במפעל.מנגד, הלטבים מדורגים במקום השביעי בבית עם ארבעה ניצחונות לעומת שישה הפסדים ומגיעים להתמודדות לאחר שני הפסדים רצופים ביורוקאפ, האחרון שבהם בתבוסה 76:48 לאולימפיה לובליאנה. במפגש הקודם בין הקבוצות, שנערך בחודש אוקטובר, הירושלמים לא התקשו במיוחד והביסו את יריבתם 64:100, כשקני לופטון ג'וניור, שכאמור חסר היום, הוביל את המנצחת עם 18 נקודות.רבע ראשון:חמישיית של הפועל ירושלים: ג'ארד הארפר, ג'יילן סמית', דושאן מילטיץ', דייוויד רודי, יובל זוסמן",
    "url": "https://www.ynet.co.il/sport/article/one542531",
    "time": "Wed, 23 Dec 2026 19:00:39 +0200",
    "ts": 1798045239.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1401792",
@@ -338,8 +314,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1401792",
    "time": "Wed, 23 Dec 2026 17:00:23 GMT",
    "ts": 1798045223.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rymspdkbxe",
@@ -348,8 +323,7 @@
    "url": "https://www.ynet.co.il/news/article/rymspdkbxe",
    "time": "Wed, 23 Dec 2026 19:00:17 +0200",
    "ts": 1798045217.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hyswhofzqe",
@@ -358,8 +332,7 @@
    "url": "https://www.ynet.co.il/news/article/hyswhofzqe",
    "time": "Wed, 23 Dec 2026 18:54:29 +0200",
    "ts": 1798044869.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1401799",
@@ -368,8 +341,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401799",
    "time": "Wed, 23 Dec 2026 16:52:57 GMT",
    "ts": 1798044777.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019756-barzel-23-12",
@@ -378,8 +350,7 @@
    "url": "https://www.srugim.co.il/101019756-barzel-23-12",
    "time": "Wed, 23 Dec 2026 16:48:23 GMT",
    "ts": 1798044503.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967471",
@@ -388,8 +359,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967471",
    "time": "Wed, 23 Dec 2026 16:47:45 GMT",
    "ts": 1798044465.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hjvfxotzxe",
@@ -398,8 +368,7 @@
    "url": "https://www.ynet.co.il/news/article/hjvfxotzxe",
    "time": "Wed, 23 Dec 2026 18:46:00 +0200",
    "ts": 1798044360.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hkqttdybxl",
@@ -408,8 +377,7 @@
    "url": "https://www.ynet.co.il/news/article/hkqttdybxl",
    "time": "Wed, 23 Dec 2026 18:44:38 +0200",
    "ts": 1798044278.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-ryzfo00fwmg",
@@ -418,8 +386,7 @@
    "url": "https://www.ynet.co.il/news/article/ryzfo00fwmg",
    "time": "Wed, 23 Dec 2026 18:41:36 +0200",
    "ts": 1798044096.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019814-הבכיר-הישראלי-מעריך-זה-המועד-שבו-איזנקוט",
@@ -428,8 +395,7 @@
    "url": "https://www.srugim.co.il/101019814-הבכיר-הישראלי-מעריך-זה-המועד-שבו-איזנקוט",
    "time": "Wed, 23 Dec 2026 16:41:32 GMT",
    "ts": 1798044092.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-tibi-health-committee-chair-appointment-uproar",
@@ -438,8 +404,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/tibi-health-committee-chair-appointment-uproar",
    "time": "Wed, 23 Dec 2026 16:35:39 GMT",
    "ts": 1798043739.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-histadrut-bus-drivers-labor-dispute",
@@ -448,8 +413,7 @@
    "url": "https://www.i24news.tv/he/news/news/transport/histadrut-bus-drivers-labor-dispute",
    "time": "Wed, 23 Dec 2026 16:34:48 GMT",
    "ts": 1798043688.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-sjlhs00tzmx",
@@ -458,8 +422,7 @@
    "url": "https://www.ynet.co.il/news/article/sjlhs00tzmx",
    "time": "Wed, 23 Dec 2026 18:33:48 +0200",
    "ts": 1798043628.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1401798",
@@ -468,8 +431,7 @@
    "url": "https://www.maariv.co.il/news/health/article-1401798",
    "time": "Wed, 23 Dec 2026 16:33:33 GMT",
    "ts": 1798043613.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rykmb00twmx",
@@ -478,8 +440,7 @@
    "url": "https://www.ynet.co.il/news/article/rykmb00twmx",
    "time": "Wed, 23 Dec 2026 18:28:34 +0200",
    "ts": 1798043314.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019813-אטילה-שומפלבי-תוקף-את-הממשלה-שקיפות",
@@ -488,8 +449,7 @@
    "url": "https://www.srugim.co.il/101019813-אטילה-שומפלבי-תוקף-את-הממשלה-שקיפות",
    "time": "Wed, 23 Dec 2026 16:28:11 GMT",
    "ts": 1798043291.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1401795",
@@ -498,8 +458,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401795",
    "time": "Wed, 23 Dec 2026 16:27:34 GMT",
    "ts": 1798043254.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1401794",
@@ -508,8 +467,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401794",
    "time": "Wed, 23 Dec 2026 16:27:28 GMT",
    "ts": 1798043248.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019812-לא-עמדה-בלחץ-טל-אוחנה-הוחלפה-בהצבעה-על",
@@ -518,8 +476,7 @@
    "url": "https://www.srugim.co.il/101019812-לא-עמדה-בלחץ-טל-אוחנה-הוחלפה-בהצבעה-על",
    "time": "Wed, 23 Dec 2026 16:22:29 GMT",
    "ts": 1798042949.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967470",
@@ -528,8 +485,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967470",
    "time": "Wed, 23 Dec 2026 16:22:25 GMT",
    "ts": 1798042945.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383967469",
@@ -538,8 +494,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967469",
    "time": "Wed, 23 Dec 2026 16:20:36 GMT",
    "ts": 1798042836.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-elimelech-stern-iran-spy-sentence",
@@ -548,8 +503,7 @@
    "url": "https://www.i24news.tv/he/news/news/law/elimelech-stern-iran-spy-sentence",
    "time": "Wed, 23 Dec 2026 16:20:16 GMT",
    "ts": 1798042816.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383967468",
@@ -558,8 +512,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967468",
    "time": "Wed, 23 Dec 2026 16:17:37 GMT",
    "ts": 1798042657.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bjpbgoy11xx",
@@ -568,8 +521,7 @@
    "url": "https://www.ynet.co.il/news/article/bjpbgoy11xx",
    "time": "Wed, 23 Dec 2026 18:13:35 +0200",
    "ts": 1798042415.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967467",
@@ -578,8 +530,7 @@
    "url": "https://www.walla.co.il/news/israel/383967467",
    "time": "Wed, 23 Dec 2026 16:10:54 GMT",
    "ts": 1798042254.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rycgk00yzmx",
@@ -588,8 +539,7 @@
    "url": "https://www.ynet.co.il/news/article/rycgk00yzmx",
    "time": "Wed, 23 Dec 2026 18:06:52 +0200",
    "ts": 1798042012.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1401791",
@@ -598,8 +548,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401791",
    "time": "Wed, 23 Dec 2026 16:05:54 GMT",
    "ts": 1798041954.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967466",
@@ -13710,15 +13659,6 @@
    "time": "Mon, 21 Dec 2026 14:46:21 GMT",
    "ts": 1797864381.0,
    "src": "maariv"
-  },
-  {
-   "id": "ynet-s1zje38wqg",
-   "title": "יותר מ-3 שנים אחרי הטבח: החלה הקמת ביהמ\"ש המיוחד, להעמדתם לדין של מחבלי 7/10",
-   "text": "משרד הביטחון וצה\"ל החלו היום (שני) בעבודות להקמת המתחם הביטחוני בעטרות שבירושלים, שבו ייבנה בית המשפט המיוחד להעמדתם לדין של מחבלי טבח 7 באוקטובר, בהתאם להחלטת הממשלה ולחקיקה שאושרה בכנסת. ועדת החוקה הציבה יעד להגשת כתב אישום ראשון נגד מחבלי הנוחבה החוק אושר, משפטי הנוחבה ההיסטוריים יוצאים לדרך | ynet מסביר מה צפוי עכשיו   כלים כבדים של אגף ההנדסה והבינוי במשרד הביטחון החלו בעבודות להקמת בית המשפט, שיכלול מתחמי תביעה ושפיטה, מתחם של שב\"ס, מתחם לנפגעי העבירה, מתחם מעטפת ומתחם בתי המשפט עצמם. במקביל לעבודות ההקמה נמשכת ההיערכות להקמת המערך המשפטי והארגוני: מערך התביעה יקדם את גיבוש כתבי האישום, יחל תהליך גיוס השופטים וכוח האדם הנדרש להפעלת המקום, ותתחיל פעילות מערך נפגעי העבירה מול הנפגעים ובני משפחותיהם. לפי משרד הביטחון, בחודשים האחרונים פעלה מנהלת ההקמה, בשיתוף הגופים הרלוונטיים, לקידום כלל ההיבטים הנדרשים להוצאת הפרויקט לפועל, ובהם אישור התקציב, קידום מכרזי התשתיות, גיוס כוח אדם, גיבוש מודלי העסקה ייחודיים, הצטיידות במערכות טכנולוגיות, הקמת מערך נפגעי העבירה וגיבוש התפיסות המקצועיות להפעלת המתחם. ח\"כ שמחה רוטמן, לשעבר יו\"ר ועדת חוקה, חוק ומשפט בכנסת, אמר בעבר כי על פי המתווה שקודם לשפיטת מחבלי הנוחבה \"יוקם 'בית משפט מומחה' לנושא רצח עם, להבדיל מבית משפט למקרה מיוחד עם סמכות לשפוט עבירות נוספות שבוצעו במסגרת רצח העם\". חוק העמדת מחבלי הנוחבה לדין אושר בכנסת במאי 2026. על פי החוק, יוקם בית משפט צבאי מיוחד בירושלים. כתבי האישום יוגשו נגד יותר מ-400 מחבלים, והמספר הסופי תלוי בהמשך עבודת שב\"כ וצה\"ל ברצועת עזה. המשפטים יחולקו לפי זירות גאוגרפיות - למשל, משפט לזירת בארי, משפט לזירת ניר עוז ומשפט לזירת הטבח במסיבת הנובה.",
-   "url": "https://www.ynet.co.il/news/article/s1zje38wqg",
-   "time": "Mon, 21 Dec 2026 16:44:49 +0200",
-   "ts": 1797864289.0,
-   "src": "ynet"
   }
  ]
 }
