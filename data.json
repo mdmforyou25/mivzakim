@@ -1,14 +1,32 @@
 {
  "items": [
   {
+   "id": "walla-3880567",
+   "title": "עד 200 אלף דולר כדי שתתפטרו מהעבודה ותעשו הסבה מקצועית",
+   "text": "ארגון ללא מטרות רווח מציע מענקים לאנשי מקצוע שיסכימו לעזוב את הקריירה הנוכחית שלהם לטובת תחום בטיחות הבינה המלאכותית. למהלך הוקצו 21 מיליון דולר, ולא, אתם לא חייבים להגיע מעולמות ההייטק",
+   "url": "https://career.walla.co.il/item/3880567",
+   "time": "Thu, 24 Dec 2026 16:49:00 GMT",
+   "ts": 1798120733.2734723,
+   "src": "walla",
+   "cat": "ספורט"
+  },
+  {
+   "id": "srugim-101019937-קוגל-תפוחי-אדמה-קלאסי-לשבת-קריספי-מבחוץ",
+   "title": "קוגל תפוחי אדמה קלאסי לשבת: קריספי מבחוץ ועסיסי בפנים",
+   "text": "מעטפת זהובה וקריספית ומרקם עסיסי בפנים. מתכון פרווה שמתאים גם לארוחת ערב חמה",
+   "url": "https://www.srugim.co.il/101019937-קוגל-תפוחי-אדמה-קלאסי-לשבת-קריספי-מבחוץ",
+   "time": "Thu, 24 Dec 2026 13:55:28 GMT",
+   "ts": 1798120528.0,
+   "src": "srugim"
+  },
+  {
    "id": "srugim-101019934-סערת-שמירת-השבת-משרד-המורשת-בתשובה",
    "title": "סערת שמירת השבת: משרד המורשת בתשובה מתפתלת",
    "text": "משרד המורשת והמועצה לשימור אתרי מורשת בישראל הבהירו כי השתתפות במיזם “שישי־שבת ישראלית” לא תחייב פתיחת אתרים בשבת. ההבהרה נמסרה פחות מיממה לאחר שארגון לביא שיגר מכתב התראה לפני נקיטת הליכים משפטיים, בדרישה לבטל את התנאי שלטענתו מפלה אתרים שומרי שבת",
    "url": "https://www.srugim.co.il/101019934-סערת-שמירת-השבת-משרד-המורשת-בתשובה",
    "time": "Thu, 24 Dec 2026 13:47:23 GMT",
    "ts": 1798120043.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967652",
@@ -17,8 +35,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967652",
    "time": "Thu, 24 Dec 2026 13:46:40 GMT",
    "ts": 1798120000.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hk6bovcb7x",
@@ -27,8 +44,7 @@
    "url": "https://www.ynet.co.il/news/article/hk6bovcb7x",
    "time": "Thu, 24 Dec 2026 15:44:11 +0200",
    "ts": 1798119851.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-byhcjiqbmx",
@@ -37,8 +53,7 @@
    "url": "https://www.ynet.co.il/news/article/byhcjiqbmx",
    "time": "Thu, 24 Dec 2026 15:43:36 +0200",
    "ts": 1798119816.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402121",
@@ -57,8 +72,7 @@
    "url": "https://www.srugim.co.il/101019935-זו-הפשטידה-שתסגור-לכם-את-השבוע-בלי-מאמץ",
    "time": "Thu, 24 Dec 2026 13:41:26 GMT",
    "ts": 1798119686.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rjrsxc9bxg",
@@ -67,8 +81,7 @@
    "url": "https://www.ynet.co.il/news/article/rjrsxc9bxg",
    "time": "Thu, 24 Dec 2026 15:41:11 +0200",
    "ts": 1798119671.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkh6cbcbxe",
@@ -77,8 +90,7 @@
    "url": "https://www.ynet.co.il/news/article/rkh6cbcbxe",
    "time": "Thu, 24 Dec 2026 15:34:43 +0200",
    "ts": 1798119283.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rjrtlf5wqx",
@@ -87,8 +99,7 @@
    "url": "https://www.ynet.co.il/news/article/rjrtlf5wqx",
    "time": "Thu, 24 Dec 2026 15:33:52 +0200",
    "ts": 1798119232.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402115",
@@ -117,8 +128,7 @@
    "url": "https://www.i24news.tv/he/news/news/law/eilat-illegal-villas-fine",
    "time": "Thu, 24 Dec 2026 13:27:15 GMT",
    "ts": 1798118835.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383967650",
@@ -127,8 +137,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967650",
    "time": "Thu, 24 Dec 2026 13:26:13 GMT",
    "ts": 1798118773.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383967649",
@@ -137,8 +146,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967649",
    "time": "Thu, 24 Dec 2026 13:24:54 GMT",
    "ts": 1798118694.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019933-למה-מברכים-את-הילדים-דווקא-כאפרים-ומנשה",
@@ -147,8 +155,7 @@
    "url": "https://www.srugim.co.il/101019933-למה-מברכים-את-הילדים-דווקא-כאפרים-ומנשה",
    "time": "Thu, 24 Dec 2026 13:24:28 GMT",
    "ts": 1798118668.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-byx0jq511me",
@@ -157,8 +164,7 @@
    "url": "https://www.ynet.co.il/news/article/byx0jq511me",
    "time": "Thu, 24 Dec 2026 15:24:01 +0200",
    "ts": 1798118641.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967648",
@@ -168,8 +174,7 @@
    "time": "Thu, 24 Dec 2026 13:23:30 GMT",
    "ts": 1798118610.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "maariv-article-1402109",
@@ -189,8 +194,7 @@
    "time": "Thu, 24 Dec 2026 15:22:41 +0200",
    "ts": 1798118561.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101019932-מזל-טוב-דניאל-ליטמן-בבשורה-משמחת",
@@ -199,8 +203,7 @@
    "url": "https://www.srugim.co.il/101019932-מזל-טוב-דניאל-ליטמן-בבשורה-משמחת",
    "time": "Thu, 24 Dec 2026 13:21:59 GMT",
    "ts": 1798118519.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rk5g6dq11qx",
@@ -210,8 +213,7 @@
    "time": "Thu, 24 Dec 2026 15:20:20 +0200",
    "ts": 1798118420.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383967647",
@@ -220,8 +222,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967647",
    "time": "Thu, 24 Dec 2026 13:20:19 GMT",
    "ts": 1798118419.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-byxth5qwme",
@@ -230,8 +231,7 @@
    "url": "https://www.ynet.co.il/news/article/byxth5qwme",
    "time": "Thu, 24 Dec 2026 15:17:43 +0200",
    "ts": 1798118263.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402103",
@@ -250,8 +250,7 @@
    "url": "https://www.srugim.co.il/101019931-כוכבת-האח-הגדול-חושפת-דרשו-ממני-לא",
    "time": "Thu, 24 Dec 2026 13:15:29 GMT",
    "ts": 1798118129.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rkaan3ybqx",
@@ -260,8 +259,7 @@
    "url": "https://www.ynet.co.il/news/article/rkaan3ybqx",
    "time": "Thu, 24 Dec 2026 15:13:01 +0200",
    "ts": 1798117981.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967646",
@@ -270,8 +268,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967646",
    "time": "Thu, 24 Dec 2026 13:12:01 GMT",
    "ts": 1798117921.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383967644",
@@ -280,8 +277,7 @@
    "url": "https://www.walla.co.il/news/israel/383967644",
    "time": "Thu, 24 Dec 2026 13:08:55 GMT",
    "ts": 1798117735.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383967643",
@@ -290,8 +286,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967643",
    "time": "Thu, 24 Dec 2026 13:08:50 GMT",
    "ts": 1798117730.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-ariel-daycare-abuse-assistant-indictment",
@@ -300,8 +295,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/ariel-daycare-abuse-assistant-indictment",
    "time": "Thu, 24 Dec 2026 13:08:26 GMT",
    "ts": 1798117706.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101019930-השירות-המטאורולוגי-בעדכון-נדיר",
@@ -310,8 +304,7 @@
    "url": "https://www.srugim.co.il/101019930-השירות-המטאורולוגי-בעדכון-נדיר",
    "time": "Thu, 24 Dec 2026 13:08:19 GMT",
    "ts": 1798117699.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967642",
@@ -320,8 +313,7 @@
    "url": "https://www.walla.co.il/news/israel/383967642",
    "time": "Thu, 24 Dec 2026 13:07:03 GMT",
    "ts": 1798117623.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019929-בן-גביר-באולטימטום-ליועמשית-אם-לא-תעשי",
@@ -330,8 +322,7 @@
    "url": "https://www.srugim.co.il/101019929-בן-גביר-באולטימטום-ליועמשית-אם-לא-תעשי",
    "time": "Thu, 24 Dec 2026 13:06:45 GMT",
    "ts": 1798117605.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402107",
@@ -350,8 +341,7 @@
    "url": "https://www.srugim.co.il/101019928-הילדה-הרימה-אבן-בחוף-וגילתה-ממצא-נדיר-בן",
    "time": "Thu, 24 Dec 2026 13:02:11 GMT",
    "ts": 1798117331.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101019927-יעל-שלביה-נפרדת-היינו-באותו-חדר-שלושה",
@@ -360,8 +350,7 @@
    "url": "https://www.srugim.co.il/101019927-יעל-שלביה-נפרדת-היינו-באותו-חדר-שלושה",
    "time": "Thu, 24 Dec 2026 13:00:54 GMT",
    "ts": 1798117254.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bk11wj6u11xl",
@@ -371,8 +360,7 @@
    "time": "Thu, 24 Dec 2026 15:00:23 +0200",
    "ts": 1798117223.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1402097",
@@ -391,8 +379,7 @@
    "url": "https://www.srugim.co.il/101019926-כוכב-ווארט-חושף-לא-שמרתי-נגיעה",
    "time": "Thu, 24 Dec 2026 12:56:58 GMT",
    "ts": 1798117018.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402101",
@@ -421,8 +408,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967637",
    "time": "Thu, 24 Dec 2026 12:54:10 GMT",
    "ts": 1798116850.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402096",
@@ -451,8 +437,7 @@
    "url": "https://www.srugim.co.il/101019924-פחות-מ-2-מיליגרם-אבקה-פתרו-תעלומה-בת-300",
    "time": "Thu, 24 Dec 2026 12:51:00 GMT",
    "ts": 1798116660.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967635",
@@ -462,8 +447,7 @@
    "time": "Thu, 24 Dec 2026 12:50:44 GMT",
    "ts": 1798116644.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "walla-383967634",
@@ -472,8 +456,7 @@
    "url": "https://www.walla.co.il/news/israel/383967634",
    "time": "Thu, 24 Dec 2026 12:50:11 GMT",
    "ts": 1798116611.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-sj0xiy9wxl",
@@ -482,8 +465,7 @@
    "url": "https://www.ynet.co.il/news/article/sj0xiy9wxl",
    "time": "Thu, 24 Dec 2026 14:47:49 +0200",
    "ts": 1798116469.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019923-חשד-לאבולה-בישראל-אדם-שב-מאזור-הגבול-עם",
@@ -492,8 +474,7 @@
    "url": "https://www.srugim.co.il/101019923-חשד-לאבולה-בישראל-אדם-שב-מאזור-הגבול-עם",
    "time": "Thu, 24 Dec 2026 12:45:51 GMT",
    "ts": 1798116351.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101019922-מור-רביעי-חושפת-לא-יכולתי-להרשות-לעצמי",
@@ -502,8 +483,7 @@
    "url": "https://www.srugim.co.il/101019922-מור-רביעי-חושפת-לא-יכולתי-להרשות-לעצמי",
    "time": "Thu, 24 Dec 2026 12:45:40 GMT",
    "ts": 1798116340.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402092",
@@ -522,8 +502,7 @@
    "url": "https://www.ynet.co.il/news/article/hj8kwqc11xe",
    "time": "Thu, 24 Dec 2026 14:41:09 +0200",
    "ts": 1798116069.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-ronael-zerubavel-indictment",
@@ -532,8 +511,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/ronael-zerubavel-indictment",
    "time": "Thu, 24 Dec 2026 12:39:24 GMT",
    "ts": 1798115964.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-rkhncfczxl",
@@ -543,8 +521,7 @@
    "time": "Thu, 24 Dec 2026 14:37:33 +0200",
    "ts": 1798115853.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "walla-383967632",
@@ -553,8 +530,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967632",
    "time": "Thu, 24 Dec 2026 12:36:16 GMT",
    "ts": 1798115776.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-syhinucbxg",
@@ -563,8 +539,7 @@
    "url": "https://www.ynet.co.il/news/article/syhinucbxg",
    "time": "Thu, 24 Dec 2026 14:35:01 +0200",
    "ts": 1798115701.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019920-תכירו-גדוד-זעמן-הצטרף-לחטיבת-הצנחנים",
@@ -573,8 +548,7 @@
    "url": "https://www.srugim.co.il/101019920-תכירו-גדוד-זעמן-הצטרף-לחטיבת-הצנחנים",
    "time": "Thu, 24 Dec 2026 12:31:30 GMT",
    "ts": 1798115490.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967629",
@@ -583,8 +557,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967629",
    "time": "Thu, 24 Dec 2026 12:30:47 GMT",
    "ts": 1798115447.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019919-טלטלה-במסך-העיתונאית-והמגישה-הבכירה",
@@ -593,8 +566,7 @@
    "url": "https://www.srugim.co.il/101019919-טלטלה-במסך-העיתונאית-והמגישה-הבכירה",
    "time": "Thu, 24 Dec 2026 12:29:16 GMT",
    "ts": 1798115356.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rj3j1ccbxg",
@@ -603,8 +575,7 @@
    "url": "https://www.ynet.co.il/news/article/rj3j1ccbxg",
    "time": "Thu, 24 Dec 2026 14:28:59 +0200",
    "ts": 1798115339.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967628",
@@ -13700,24 +13671,6 @@
    "time": "Tue, 22 Dec 2026 10:30:40 GMT",
    "ts": 1797935440.0,
    "src": "walla"
-  },
-  {
-   "id": "srugim-101019627-ראש-הוועדה-לחוק-הגיוס-מתנצלת-יש-לנו-כאבי",
-   "title": "ראש הוועדה לחוק הגיוס מתנצלת: \"יש לנו כאבי בטן\"",
-   "text": "ח\"כ טליה לנקרי, העומדת בראש הוועדה לקידום חוק הגיוס, מודה כי אין ביכולתם לעמוד באופן מלא בהבטחה שניתנה לציבור בנושא גיוס החרדים",
-   "url": "https://www.srugim.co.il/101019627-ראש-הוועדה-לחוק-הגיוס-מתנצלת-יש-לנו-כאבי",
-   "time": "Tue, 22 Dec 2026 10:30:40 GMT",
-   "ts": 1797935440.0,
-   "src": "srugim"
-  },
-  {
-   "id": "maariv-article-1401312",
-   "title": "גל גברעם פרסמה תמונה מדאיגה מהמקלחת: \"לא רצחתי אף אחד\"",
-   "text": "יוצאת \"האח הגדול\", גל גברעם, עוררה בהלה בקרב עוקביה לאחר שפרסמה בסטורי תמונה מהמקלחת, שבה נראו מים אדומים זולגים מרגליה, באופן שעשוי להיראות כמו דם. גברעם מיהרה להרגיע וכתבה בהומור: \"לא רצחתי אף אחד\". בהמשך התברר כי מדובר בצבע שיער שנשטף לאחר שהחליטה לשנות שוב את המראה שלה, הפעם לגוון אדום. גברעם, שהתנסתה בעבר בצבעי בלונד, חום, ורוד וכתום, הציגה באוקטובר האחרון שיער ורוד קצר כמחווה לחודש המודעות לסרטן השד, על רקע התמודדותה של אמה עם המחלה. לאייטם המלא באתר TMI לחצו כאן",
-   "url": "https://www.maariv.co.il/breaking-news/article-1401312",
-   "time": "Tue, 22 Dec 2026 10:28:39 GMT",
-   "ts": 1797935319.0,
-   "src": "maariv"
   }
  ]
 }
