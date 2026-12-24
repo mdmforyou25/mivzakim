@@ -1,14 +1,41 @@
 {
  "items": [
   {
+   "id": "maariv-article-1402275",
+   "title": "גבר בן 29 נפצע בינוני בג'סר א-זרקא",
+   "text": "גבר בן 29 נפצע בינוני בג'סר א-זרקא, והוא סובל מפציעות חודרות. חובשים ופרמדיקים של מד\"א העניקו לו טיפול רפואי ופינו אותו לבית החולים הלל יפה בחדרה.",
+   "url": "https://www.maariv.co.il/breaking-news/article-1402275",
+   "time": "Thu, 24 Dec 2026 20:59:17 GMT",
+   "ts": 1798145957.0,
+   "src": "maariv"
+  },
+  {
+   "id": "maariv-article-1402274",
+   "title": "3 צעירים נפצעו בינוני באירוע אלימות בכעביה טבאש חג'אג'רה",
+   "text": "צעיר בן 18 ו-2 גברים בני כ-20 נפצעו באירוע אלימות בכעביה טבאש חג'אג'רה, והם סובלים מפציעות חודרות. חובשים ופרמדיקים של מד\"א העניקו להם טיפול רפואי ופינו אותם לבתי חולים בחיפה.",
+   "url": "https://www.maariv.co.il/breaking-news/article-1402274",
+   "time": "Thu, 24 Dec 2026 20:58:17 GMT",
+   "ts": 1798145897.0,
+   "src": "maariv"
+  },
+  {
+   "id": "ynet-bkd5nwjz7e",
+   "title": "ערן זהבי התייחס לאירועים בטייבה: \"מקווה שנתעורר לפני שיהיה מאוחר\"",
+   "text": "",
+   "url": "https://www.ynet.co.il/sport/israelisoccer/article/bkd5nwjz7e",
+   "time": "Thu, 24 Dec 2026 22:53:06 +0200",
+   "ts": 1798145586.0,
+   "src": "ynet",
+   "cat": "ספורט"
+  },
+  {
    "id": "ynet-rkfwebizme",
    "title": "דיווח: טורקיה תעביר בשעות הקרובות את מערכות ההגנה האווירית S-400 לאינדונזיה",
    "text": "טורקיה צפויה להעביר את מערכות ההגנה האווירית מדגם S-400, מתוצרת רוסיה, לאינדונזיה בשעות הקרובות. כך אמרו מקורות לסוכנות הידיעות רויטרס, בצעד שתיארו ככזה שיסלול את הדרך לאנקרה לרכוש מטוסי קרב אמריקניים מדגם F-35, כפי שהציב כתנאי נשיא ארצות הברית דונלד טראמפ.",
    "url": "https://www.ynet.co.il/news/article/rkfwebizme",
    "time": "Thu, 24 Dec 2026 22:51:11 +0200",
    "ts": 1798145471.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hj4phxiwxg",
@@ -17,8 +44,7 @@
    "url": "https://www.ynet.co.il/news/article/hj4phxiwxg",
    "time": "Thu, 24 Dec 2026 22:47:25 +0200",
    "ts": 1798145245.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967714",
@@ -27,8 +53,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967714",
    "time": "Thu, 24 Dec 2026 20:42:14 GMT",
    "ts": 1798144934.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402273",
@@ -37,8 +62,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1402273",
    "time": "Thu, 24 Dec 2026 20:39:51 GMT",
    "ts": 1798144791.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967713",
@@ -47,8 +71,7 @@
    "url": "https://www.walla.co.il/news/israel/383967713",
    "time": "Thu, 24 Dec 2026 20:39:46 GMT",
    "ts": 1798144786.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402272",
@@ -57,8 +80,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1402272",
    "time": "Thu, 24 Dec 2026 20:39:26 GMT",
    "ts": 1798144766.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hyo8gzozqg",
@@ -67,8 +89,7 @@
    "url": "https://www.ynet.co.il/news/article/hyo8gzozqg",
    "time": "Thu, 24 Dec 2026 22:38:01 +0200",
    "ts": 1798144681.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402271",
@@ -77,8 +98,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402271",
    "time": "Thu, 24 Dec 2026 20:36:48 GMT",
    "ts": 1798144608.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-h1nefzib7g",
@@ -87,8 +107,7 @@
    "url": "https://www.ynet.co.il/news/article/h1nefzib7g",
    "time": "Thu, 24 Dec 2026 22:36:21 +0200",
    "ts": 1798144581.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-syxd11bsz7x",
@@ -97,8 +116,7 @@
    "url": "https://www.ynet.co.il/news/article/syxd11bsz7x",
    "time": "Thu, 24 Dec 2026 22:34:34 +0200",
    "ts": 1798144474.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sjj120qb7x",
@@ -107,8 +125,7 @@
    "url": "https://www.ynet.co.il/news/article/sjj120qb7x",
    "time": "Thu, 24 Dec 2026 22:33:51 +0200",
    "ts": 1798144431.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-syodj11o11ml",
@@ -117,8 +134,7 @@
    "url": "https://www.ynet.co.il/news/article/syodj11o11ml",
    "time": "Thu, 24 Dec 2026 22:32:41 +0200",
    "ts": 1798144361.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-syhwrgizml",
@@ -127,8 +143,7 @@
    "url": "https://www.ynet.co.il/news/article/syhwrgizml",
    "time": "Thu, 24 Dec 2026 22:32:34 +0200",
    "ts": 1798144354.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967712",
@@ -137,8 +152,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967712",
    "time": "Thu, 24 Dec 2026 20:30:49 GMT",
    "ts": 1798144249.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402260",
@@ -147,8 +161,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1402260",
    "time": "Thu, 24 Dec 2026 20:30:15 GMT",
    "ts": 1798144215.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-kiryat-ata-crash-two-teens-critical",
@@ -157,8 +170,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/kiryat-ata-crash-two-teens-critical",
    "time": "Thu, 24 Dec 2026 20:28:20 GMT",
    "ts": 1798144100.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-byq37jswql",
@@ -167,8 +179,7 @@
    "url": "https://www.ynet.co.il/news/article/byq37jswql",
    "time": "Thu, 24 Dec 2026 22:27:14 +0200",
    "ts": 1798144034.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402267",
@@ -177,8 +188,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402267",
    "time": "Thu, 24 Dec 2026 20:25:07 GMT",
    "ts": 1798143907.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402266",
@@ -187,8 +197,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1402266",
    "time": "Thu, 24 Dec 2026 20:22:53 GMT",
    "ts": 1798143773.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-B1hGybsbXl",
@@ -197,8 +206,7 @@
    "url": "https://www.ynet.co.il/news/article/B1hGybsbXl",
    "time": "Thu, 24 Dec 2026 22:22:44 +0200",
    "ts": 1798143764.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hjut6ljzqx",
@@ -207,8 +215,7 @@
    "url": "https://www.ynet.co.il/news/article/hjut6ljzqx",
    "time": "Thu, 24 Dec 2026 22:18:08 +0200",
    "ts": 1798143488.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-skbftgowml",
@@ -217,8 +224,7 @@
    "url": "https://www.ynet.co.il/news/article/skbftgowml",
    "time": "Thu, 24 Dec 2026 22:15:37 +0200",
    "ts": 1798143337.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402264",
@@ -227,8 +233,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402264",
    "time": "Thu, 24 Dec 2026 20:15:08 GMT",
    "ts": 1798143308.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hyz11hyowme",
@@ -237,8 +242,7 @@
    "url": "https://www.ynet.co.il/news/article/hyz11hyowme",
    "time": "Thu, 24 Dec 2026 22:11:22 +0200",
    "ts": 1798143082.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402263",
@@ -247,8 +251,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1402263",
    "time": "Thu, 24 Dec 2026 20:10:39 GMT",
    "ts": 1798143039.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019974-נתניהו-מגיב-להשוואה-של-ליברמן-עדיף",
@@ -257,8 +260,7 @@
    "url": "https://www.srugim.co.il/101019974-נתניהו-מגיב-להשוואה-של-ליברמן-עדיף",
    "time": "Thu, 24 Dec 2026 20:08:23 GMT",
    "ts": 1798142903.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hkeyjlszme",
@@ -267,8 +269,7 @@
    "url": "https://www.ynet.co.il/news/article/hkeyjlszme",
    "time": "Thu, 24 Dec 2026 22:06:19 +0200",
    "ts": 1798142779.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967709",
@@ -277,8 +278,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967709",
    "time": "Thu, 24 Dec 2026 20:06:03 GMT",
    "ts": 1798142763.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-us-weighs-military-options-against-cuba",
@@ -287,8 +287,7 @@
    "url": "https://www.i24news.tv/he/news/international/us-weighs-military-options-against-cuba",
    "time": "Thu, 24 Dec 2026 20:05:24 GMT",
    "ts": 1798142724.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-bjvz00gobxx",
@@ -297,8 +296,7 @@
    "url": "https://www.ynet.co.il/news/article/bjvz00gobxx",
    "time": "Thu, 24 Dec 2026 22:02:40 +0200",
    "ts": 1798142560.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967708",
@@ -307,8 +305,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967708",
    "time": "Thu, 24 Dec 2026 20:00:12 GMT",
    "ts": 1798142412.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bjyiolowxl",
@@ -317,8 +314,7 @@
    "url": "https://www.ynet.co.il/news/article/bjyiolowxl",
    "time": "Thu, 24 Dec 2026 21:54:45 +0200",
    "ts": 1798142085.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402257",
@@ -327,8 +323,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402257",
    "time": "Thu, 24 Dec 2026 19:53:08 GMT",
    "ts": 1798141988.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-live-news-2026-12-24",
@@ -337,8 +332,7 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-24",
    "time": "Thu, 24 Dec 2026 19:53:01 GMT",
    "ts": 1798141981.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hj8vreozme",
@@ -347,8 +341,7 @@
    "url": "https://www.ynet.co.il/news/article/hj8vreozme",
    "time": "Thu, 24 Dec 2026 21:50:47 +0200",
    "ts": 1798141847.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019973-הכתב-הצבאי-תוקף-את-ליברמן-ההשוואה-אינה",
@@ -357,8 +350,7 @@
    "url": "https://www.srugim.co.il/101019973-הכתב-הצבאי-תוקף-את-ליברמן-ההשוואה-אינה",
    "time": "Thu, 24 Dec 2026 19:48:17 GMT",
    "ts": 1798141697.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402255",
@@ -367,8 +359,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402255",
    "time": "Thu, 24 Dec 2026 19:47:46 GMT",
    "ts": 1798141666.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hykkuxszqg",
@@ -377,8 +368,7 @@
    "url": "https://www.ynet.co.il/news/article/hykkuxszqg",
    "time": "Thu, 24 Dec 2026 21:46:15 +0200",
    "ts": 1798141575.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjufvlswml",
@@ -388,8 +378,7 @@
    "time": "Thu, 24 Dec 2026 21:46:09 +0200",
    "ts": 1798141569.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "walla-383967707",
@@ -398,8 +387,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967707",
    "time": "Thu, 24 Dec 2026 19:41:19 GMT",
    "ts": 1798141279.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019972-ליברמן-בתגובה-ראשונה-לאזהרה-הדרמטית-של",
@@ -408,8 +396,7 @@
    "url": "https://www.srugim.co.il/101019972-ליברמן-בתגובה-ראשונה-לאזהרה-הדרמטית-של",
    "time": "Thu, 24 Dec 2026 19:39:45 GMT",
    "ts": 1798141185.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402251",
@@ -418,8 +405,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402251",
    "time": "Thu, 24 Dec 2026 19:38:52 GMT",
    "ts": 1798141132.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bkigvgibqe",
@@ -428,8 +414,7 @@
    "url": "https://www.ynet.co.il/news/article/bkigvgibqe",
    "time": "Thu, 24 Dec 2026 21:38:50 +0200",
    "ts": 1798141130.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-byyumgj11ql",
@@ -438,8 +423,7 @@
    "url": "https://www.ynet.co.il/news/article/byyumgj11ql",
    "time": "Thu, 24 Dec 2026 21:34:51 +0200",
    "ts": 1798140891.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hktzfljwmg",
@@ -448,8 +432,7 @@
    "url": "https://www.ynet.co.il/news/article/hktzfljwmg",
    "time": "Thu, 24 Dec 2026 21:30:56 +0200",
    "ts": 1798140656.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967705",
@@ -458,8 +441,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967705",
    "time": "Thu, 24 Dec 2026 19:30:00 GMT",
    "ts": 1798140600.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-acquitted-man-charged-again-rape-safed",
@@ -468,8 +450,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/acquitted-man-charged-again-rape-safed",
    "time": "Thu, 24 Dec 2026 19:27:58 GMT",
    "ts": 1798140478.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101019971-בליכוד-זועמים-על-איזנקוט-ממשיך-במכירת",
@@ -478,8 +459,7 @@
    "url": "https://www.srugim.co.il/101019971-בליכוד-זועמים-על-איזנקוט-ממשיך-במכירת",
    "time": "Thu, 24 Dec 2026 19:27:57 GMT",
    "ts": 1798140477.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rydewgjz7l",
@@ -488,8 +468,7 @@
    "url": "https://www.ynet.co.il/news/article/rydewgjz7l",
    "time": "Thu, 24 Dec 2026 21:26:25 +0200",
    "ts": 1798140385.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h1wyxxowxx",
@@ -498,8 +477,7 @@
    "url": "https://www.ynet.co.il/news/article/h1wyxxowxx",
    "time": "Thu, 24 Dec 2026 21:22:30 +0200",
    "ts": 1798140150.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-s11klxjbql",
@@ -508,8 +486,7 @@
    "url": "https://www.ynet.co.il/news/article/s11klxjbql",
    "time": "Thu, 24 Dec 2026 21:21:44 +0200",
    "ts": 1798140104.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h1iw00yi11xe",
@@ -518,8 +495,7 @@
    "url": "https://www.ynet.co.il/news/article/h1iw00yi11xe",
    "time": "Thu, 24 Dec 2026 21:21:27 +0200",
    "ts": 1798140087.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hklw1ejz7e",
@@ -528,8 +504,7 @@
    "url": "https://www.ynet.co.il/news/article/hklw1ejz7e",
    "time": "Thu, 24 Dec 2026 21:16:38 +0200",
    "ts": 1798139798.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402242",
@@ -538,8 +513,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402242",
    "time": "Thu, 24 Dec 2026 19:12:17 GMT",
    "ts": 1798139537.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-jerusalem-baby-born-at-home-revived-by-mda",
@@ -548,8 +522,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/jerusalem-baby-born-at-home-revived-by-mda",
    "time": "Thu, 24 Dec 2026 19:11:30 GMT",
    "ts": 1798139490.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383967703",
@@ -558,8 +531,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967703",
    "time": "Thu, 24 Dec 2026 19:08:03 GMT",
    "ts": 1798139283.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402238",
@@ -568,8 +540,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402238",
    "time": "Thu, 24 Dec 2026 19:07:37 GMT",
    "ts": 1798139257.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bjdh3ysb7x",
@@ -578,8 +549,7 @@
    "url": "https://www.ynet.co.il/news/article/bjdh3ysb7x",
    "time": "Thu, 24 Dec 2026 21:07:20 +0200",
    "ts": 1798139240.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967702",
@@ -588,8 +558,7 @@
    "url": "https://www.walla.co.il/news/israel/383967702",
    "time": "Thu, 24 Dec 2026 19:06:35 GMT",
    "ts": 1798139195.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402237",
@@ -598,8 +567,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402237",
    "time": "Thu, 24 Dec 2026 19:06:29 GMT",
    "ts": 1798139189.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402235",
@@ -13679,33 +13647,6 @@
    "time": "Tue, 22 Dec 2026 16:45:50 GMT",
    "ts": 1797957950.0,
    "src": "srugim"
-  },
-  {
-   "id": "i24-police-commissioner-dani-levy-arab-mayors",
-   "title": "המפכ\"ל: \"נפעל ביד קשה נגד מי שיתקוף אזרחים ערבים, עיתונאים או שוטרים\"",
-   "text": "במהלך דיון עם ראשי הרשויות הערביות, מפכ\"ל המשטרה רנ\"צ דני לוי התייחס לאלימות בהפגנות הימין בשבועות האחרונים שהופנו כלפי אזרחים ערבים ושוטרים • כמו כן הוצגו בפני ראשי הרשויות נתוני העשייה של המשטרה במאבק בפשיעה במגזר הערבי",
-   "url": "https://www.i24news.tv/he/news/news/local/police-commissioner-dani-levy-arab-mayors",
-   "time": "Tue, 22 Dec 2026 16:44:42 GMT",
-   "ts": 1797957882.0,
-   "src": "i24"
-  },
-  {
-   "id": "walla-383967272",
-   "title": "המפכ\"ל לראשי הרשויות הערביות: \"יחד נבלום את האלימות והפשיעה\"",
-   "text": "מפכ\"ל המשטרה דני לוי נפגש היום (שלישי) עם 17 ראשי רשויות ערביות לדיון במאבק בפשיעה. לוי אמר כי בכוונתו להרחיב את תחנות המשטרה בחברה הערבית ולגייס שוטרים נוספים. בהתייחסו למחאות האחרונות, הבהיר כי המשטרה תפעל ביד קשה נגד מי שיתקוף אזרחים ערבים, עיתונאים או שוטרים.",
-   "url": "https://www.walla.co.il/news/breaking-news/383967272",
-   "time": "Tue, 22 Dec 2026 16:43:59 GMT",
-   "ts": 1797957839.0,
-   "src": "walla"
-  },
-  {
-   "id": "maariv-article-1401447",
-   "title": "עוד לפני תוצאות הפגישה עם טראמפ - בוושינגטון כבר מזהים את ההישג של איזנקוט | שלמה שמיר",
-   "text": "הפגישה בין הנשיא טראמפ לראש הממשלה גדי איזנקוט היא חשובה בעצם קיומה. אי אפשר ואסור להתעלם או לזלזל מפגישה בין ראש ממשלת ישראל לנשיא ארה\"ב. מותר ואולי אפילו ראוי ורצוי לציין, שהפגישה לא תניב תוצאות משמעויות ביחסי ארה\"ב וישראל. העובדה, שהפגישה מתקיימת במאר-א-לאגו ולא בחדר הסגלגל בבית הלבן היא הוכחה שהרבה, גם לא מעט, לא יצא מהפגישה. טראמפ אוהב ומעדיף לקיים פגישות עם ראשי מדינות באחוזתו במאר-א-לאגו כי לטעמו, לדעתו ולנוחיותו, שיחה עם ראש מדינה שאיננה מתקיימת בבית הלבן בוושינגטון היא פחות מחייבת, פחות מלחיצה ופחות דחופה ליישם ולקדם, אם בכלל, סיכום או החלטה שהתקבלה בשיחה. מבחינתה של ישראל, במיוחד מבחינתו של ראש הממשלה איזנקוט, קיומה של הפגישה היא אות כבוד, הכרה והערכה מצדו של נשיא ארה\"ב לממשלה החדשה ולעובדת כהונתו של איזנקוט כראשה. \"בחודשים האחרונים, הוא (הנשיא טראמפ) מאוד לא אהב את נתניהו ובשיחות פרטיות התבטא באופן מעליב נגד נתניהו\", מספרים פרשנים ותיקים בוושינגטון. (הוא מאד נהנה מהשינוי בשלטון בישראל ומסילוקו של נתניהו מראשות ממשלה\".  האמת, להערכת פרשנים, שגם אם הפגישה של ראש הממשלה איזנקוט והנשיא טראמפ לא תניב תוצאה משמעותית ומיידית לטובת ישראל, עצם קיומה הוא אירוע מדיני חשוב ומהותי, יותר עבור איזנקוט מאשר לנשיא טראמפ. קיומה, אומרים פרשנים בוושינגטון, היא הכרה אמריקאית שעידן בנימין נתניהו הסתיים. נתניהו איננו יותר גורם, איננו נוכח פעיל והשפעתי בתחום יחסי ישראל וארה\"ב. \"זהו תחום שכולו בשליטת איזנקוט וממשלתו\", אומרים פרשנים בוושינגטון. הבעיה, הפגם בתמונת-המצב המדינית החדשה הזאת, שהנשיא טראמפ בצרות בזירה הפוליטית הפנימית שלו. צרות בהיקף חסר תקדים בתולדות נשיאי ארה\"ב. ההצבעות האחרונות שהתקיימו בקונגרס ובסנאט היו וייזכרו לא רק וסתם ככשלונות צורבים לנשיא טראמפ, אלא כהשפלות, בזיונות ועלבונות שאף נשיא אמריקאי לא חווה. הכוונה כמובן לרוב המוחלט שהקונגרס שלל ופסל את הווטו של הנשיא טראמפ לפרסום חלקים נוספים מתיקי אפשטיין והרוב בסנאט שחסם את חוק תקציב הבטחון השנתי שטראמפ הגיש. לא זכור נשיא בבית הלבן ששני הבתים, הקונגרס והסנאט, התעלמו, ליתר דיוק התעללו, ביוזמות והצעות שהנשיא ביקש את אישורם.  כל זה לא מפחית מחשיבות פגישתו של ראש הממשלה עם הנשיא טראמפ. איזנקוט יצא מעצם קיומה של הפגישה הזאת ברווח, נשכר ומחוזק בישראל ובזירה הבינלאומית. חבל שהביקור הוא כל כך קצר. לא בטוח שאיזנקוט מודע למטרות ויעדים נוספים לביקור של ראש ממשלה ישראלי בארה\"ב. בינואר יתחיל ויפתח עידן חדש בפוליטיקה ובמאזן הכוחות הפנימי באמריקה. השלטון בקונגרס ובסנאט יעבור לידי רוב מוחץ של הדמוקרטים. איזנקוט צריך היה ליזום שיחות עם מנהיגי המפלגה הדמוקרטית. לא בטוח גם שאיזנקוט מודע מספיק לנתק המתמשך בין ישראל לקהילה היהודית הגדולה בארה\"ב, במיוחד בניו יורק. נתניהו כראש ממשלה הזניח באופן מופגן, מוצהר ומעליב את היחסים עם הקהילה וראשיה. ראש הממשלה איזנקוט צריך וחייב לשקם ולחדש יחסים עם הקהילה. זהו תחום חשוב, ששווה וראוי בהחלט לביקור מיוחד של איזנקוט בארה\"ב.",
-   "url": "https://www.maariv.co.il/news/opinions/article-1401447",
-   "time": "Tue, 22 Dec 2026 16:40:27 GMT",
-   "ts": 1797957627.0,
-   "src": "maariv"
   }
  ]
 }
