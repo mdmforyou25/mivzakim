@@ -7,8 +7,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402445",
    "time": "Fri, 25 Dec 2026 18:35:49 GMT",
    "ts": 1798223749.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967792",
@@ -17,8 +16,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967792",
    "time": "Fri, 25 Dec 2026 18:28:47 GMT",
    "ts": 1798223327.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402444",
@@ -27,8 +25,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402444",
    "time": "Fri, 25 Dec 2026 18:25:05 GMT",
    "ts": 1798223105.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hyy7evhbqx",
@@ -38,8 +35,7 @@
    "time": "Fri, 25 Dec 2026 20:20:10 +0200",
    "ts": 1798222810.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-b1xhge3z7e",
@@ -48,8 +44,7 @@
    "url": "https://www.ynet.co.il/news/article/b1xhge3z7e",
    "time": "Fri, 25 Dec 2026 20:18:32 +0200",
    "ts": 1798222712.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402442",
@@ -58,8 +53,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402442",
    "time": "Fri, 25 Dec 2026 18:18:11 GMT",
    "ts": 1798222691.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967791",
@@ -68,8 +62,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967791",
    "time": "Fri, 25 Dec 2026 18:15:35 GMT",
    "ts": 1798222535.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402441",
@@ -78,8 +71,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402441",
    "time": "Fri, 25 Dec 2026 18:15:03 GMT",
    "ts": 1798222503.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402440",
@@ -88,8 +80,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402440",
    "time": "Fri, 25 Dec 2026 18:13:36 GMT",
    "ts": 1798222416.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967790",
@@ -98,8 +89,16 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967790",
    "time": "Fri, 25 Dec 2026 18:13:31 GMT",
    "ts": 1798222411.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
+  },
+  {
+   "id": "i24-police-prepare-for-protests-masked-enforcement",
+   "title": "הכפלת כוחות ואכיפה נגד רעולי פנים: היערכות שיא במשטרה לקראת ההפגנות מחר",
+   "text": "מעל 2,000 שוטרים, כוח ייעודי ברכבת השלום ומיקוד ברעולי פנים החשודים בעבירה • קצינים בכירים במחוז מרכז במתקפה פנימית אחרי ההפגנה בטייבה: \"אובדן משילות, האירוע היה צריך להסתיים עם יותר מ-100 עצורים\"",
+   "url": "https://www.i24news.tv/he/news/news/defense-news/police-prepare-for-protests-masked-enforcement",
+   "time": "Fri, 25 Dec 2026 18:09:12 GMT",
+   "ts": 1798222152.0,
+   "src": "i24"
   },
   {
    "id": "ynet-rylfje3wxx",
@@ -108,8 +107,7 @@
    "url": "https://www.ynet.co.il/news/article/rylfje3wxx",
    "time": "Fri, 25 Dec 2026 20:01:06 +0200",
    "ts": 1798221666.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402436",
@@ -118,8 +116,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402436",
    "time": "Fri, 25 Dec 2026 17:57:44 GMT",
    "ts": 1798221464.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402435",
@@ -128,8 +125,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1402435",
    "time": "Fri, 25 Dec 2026 17:56:20 GMT",
    "ts": 1798221380.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hyfz273wxe",
@@ -139,18 +135,16 @@
    "time": "Fri, 25 Dec 2026 19:54:31 +0200",
    "ts": 1798221271.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-hyj9zznwql",
-   "title": "בעלת בית הקפה שעצבנה את הממשלה בלבנון - והפכה ל\"גיבורה\" של חיזבאללה",
+   "title": "בעלת בית הקפה שעצבנה את ממשלת לבנון - והפכה ל\"גיבורה\" של חיזבאללה",
    "text": "סמאח פארס עיתאני, בעלת בית קפה בביירות בשם \"גליל\" (Galilée), הפכה לשם מדובר בתקשורת בלבנון בימים האחרונים: לפני כמה ימים, במהלך מחאה של תומכי חיזבאללה נגד הממשלה הלבנונית, ובעודה עומדת במרפסת ביתה בסמוך למוקד ההפגנה, הצטרפה עיתאני לקריאות התומכים נגד הנשיא ג'וזף עאון וראש הממשלה נואף סלאם, אותם כינתה \"ציונים\", כשבמקביל קראה \"לפקודתך נסראללה\".  התיעוד של קריאותיה הופץ ברשתות החברתיות, ולאחר שהתברר כי עיתאני היא אישה נוצרייה שנשואה לגבר סוני מביירות, תומכי ארגון הטרור השיעי החלו לנצל את עמדתה כדי לטעון לתמיכת הציבור הלבנוני, על גווניו השונים, בחיזבאללה. עיתאני נלקחה בשני האחרון לחקירה בעקבות התבטאויותיה, אך שוחררה בסופה. בצאתה מהחקירה התקבלה בברכות, וסימנה תנועת \"וי\" לתומכיה. צפו בתיעוד קריאותיה מהמרפסת - ומהיציאה מהחקירה:      אחרי שהופץ בלבנון התיעוד של עיתאני קוראת נגד הממשלה הלבנונית במרפסת ביתה, היא אמרה: \"אני לא מפחדת ואם הייתי מפחדת, לא הייתי מדברת. הגענו לזמן שבו אנחנו לא צריכים לפחד או לשתוק. עלינו להראות את אחדותנו ולעמוד יחד. עכשיו יותר מתמיד, אנחנו צריכים התנגדות\". גם אחרי הסרטון הראשון שלה שהופץ, ואחרי שכבר ידעה שהיא מזומנת לחקירה, עיתאני תועדה שוב קוראת נגד ראש הממשלה נואף סלאם: \"ציוני, ציוני, נואף סלאם ציוני\".  עמדותיה העלו תגובות חלוקות ברשתות החברתיות. חלק קראו להחרים את בית הקפה שלה Galilée, בעוד אחרים קראו לתמוך בה ובעמדותיה. לפי תומכיה, הקמפיין נגדה \"משקף את הסירוב של יוזמיו לקבל דעות שונות, במיוחד כאלה התומכות בחיזבאללה מחוץ למסגרות אזוריות ועדתיות\". בעיתון הלבנוני \"אל-אחבאר\", המזוהה עם חיזבאללה, נטען כי היא \"הצליחה לנפץ סטראוטיפ שמרבים לקדם מתנגדי חיזבאללה - הטענה כי המפגינים בביירות לא מגיעים מהסביבה של העיר, וכי תושבי ביירות אינם מעוניינים בנוכחות (המפגינים - לב\"א) ואינם תומכים בדרישותיהם\". בימים האחרונים תועדה שיירה של מפגינים תומכי חיזבאללה, על אופנועים, \"חולקת כבוד לעיתאני, מול בית הקפה שלה\".  בפוסט שפרסמה בימים האחרונים והופץ ברשת, קראה עיתאני לעם הלבנוני \"להושיט יד זה לזה ולנתב את האנרגיה הקולקטיבית להתמודדות עם כל איום חיצוני\". היא הדגישה את \"הצורך בדיאלוג לאומי\", ויצאה נגד האשמת אחרים בבגידה או הצגה באור שלילי של אלה המחזיקים בדעות שונות. עוד אמרה כי \"הצלת לבנון לא תושג באמצעות פילוג פנימי, אלא באמצעות מאמץ משותף\". את דבריה חתמה במילים: \"יחד, כולנו חזקים יותר. אנחנו לבנון\".   עם שחרורה השבוע בתום חקירתה זכתה לאהדה ומחיאות כפיים מצד תומכיה ואמרה: \"יש לי שיר שאני רוצה לחלוק עם העם הלבנוני: 'אם תחיה - חיה כאדם חופשי, ואם תמות - תמות כמו העצים העומדים'. עמדתי היא עמדת האמת ואני לא אוותר על האמת. בסך הכל הבעתי את דעתי הפוליטית, מבלי לנקוט בשום עלבונות\".  חבר הפרלמנט הלבנוני מטעם חיזבאללה חוסיין אל-חאג' חסן התייחס למקרה של עיתאני, ואמר: \"אנו מצדיעים לסמאח פארס על עמדתה החופשית, הדוגלת בהתנגדות. אנחנו נעים לעבר מדינת משטרה בה החירויות נתונות למתקפה. נגן על כל קול\". הוא גם התייחס לזימונה המהיר לחקירה והביע תקווה כי \"אותה המהירות שהופגנה בפרשת הגברת סמאח פארס הייתה מיושמת גם בעניינים אחרים\". חבר הפרלמנט התייחס לכמה אירועים שלטענתו דורשים חקירה דומה, ביניהם ביקור משלחת של קבוצת לבנונים החיים בחו\"ל בישראל בימים האחרונים, ריאיון שקיים הלבנוני-אמריקני תום חרב, שהיה חלק מאותה המשלחת, לערוץ MTV הלבנוני – בזמן שהיה בתל אביב, ואת האירוע במסגרתו איש התקשורת הלבנוני שארל ג'בור, קיבל כיפה בזמן שידור בערוץ MTV הלבנוני.  גם בערוץ PRESSTV האיראני סיקרו את האהדה כלפי עיתאני מצד תומכי חיזבאללה, ובפרסום בעברית של הערוץ נכתב בימים האחרונים: \"אהדה נרחבת בקרב תומכי חיזבאללה לאישה נוצרייה מלבנון שקראה קריאות תמיכה בחיזבאללה\". בדיווח נטען כי עיתאני \"הפכה תוך פחות מ-24 שעות לאחד הנושאים המדוברים ביותר ברשתות החברתיות בלבנון\".       בשבועות האחרונים נרשמה הסלמה בהפגנות של תומכי חיזבאללה נגד ממשלת לבנון, המבקשת לפרק את הארגון מנשקו וחותרת להעמיד לדין את המעורבים בהברחת נשק גדולה אליו. גם אתמול בלילה יצאו תומכי חיזבאללה להפגין ברחובות ביירות, ורשת \"אל-מיאדין\" המקורבת לארגון השיעי דיווחה כי עימותים פרצו ליד מטה הממשלה בבירה בין פעילים הנמנים עם תומכיו לבין כוחות הביטחון. בסרטונים שהגיעו הלילה מהשטח נראו מפגינים יורים זיקוקים ומבעירים אש. המחאות של אנשי חיזבאללה בשבועות האחרונים עוררו חשש שהמתח העדתי הגובר יידרדר לאלימות בין-עדתית, שתסלים לכדי מלחמת אזרחים. החברה הלבנונית מורכבת מעדות וקהילות מגוונות, וב-1975 פרצה בארץ הארזים מלחמת אזרחים עקובה מדם שנמשכה עד 1990 - גם בזמן הנוכחות הישראלית בדרום המדינה. ביום ראשון השבוע כבר נהרג אדם אחד בסיום העצרת הגדולה ביותר עד כה של חיזבאללה, במרכז ביירות.",
    "url": "https://www.ynet.co.il/news/article/hyj9zznwql",
    "time": "Fri, 25 Dec 2026 19:49:31 +0200",
    "ts": 1798220971.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-s1awox2zmx",
@@ -159,8 +153,7 @@
    "url": "https://www.ynet.co.il/news/article/s1awox2zmx",
    "time": "Fri, 25 Dec 2026 19:48:12 +0200",
    "ts": 1798220892.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967788",
@@ -169,8 +162,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967788",
    "time": "Fri, 25 Dec 2026 17:35:27 GMT",
    "ts": 1798220127.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-suspect-arrested-assaulting-mk-yonatan-shalo",
@@ -179,8 +171,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/suspect-arrested-assaulting-mk-yonatan-shalo",
    "time": "Fri, 25 Dec 2026 17:28:09 GMT",
    "ts": 1798219689.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1402430",
@@ -189,8 +180,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402430",
    "time": "Fri, 25 Dec 2026 17:05:54 GMT",
    "ts": 1798218354.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hywuiy3bxx",
@@ -199,8 +189,7 @@
    "url": "https://www.ynet.co.il/news/article/hywuiy3bxx",
    "time": "Fri, 25 Dec 2026 18:53:48 +0200",
    "ts": 1798217628.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967787",
@@ -209,8 +198,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967787",
    "time": "Fri, 25 Dec 2026 16:53:03 GMT",
    "ts": 1798217583.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383967786",
@@ -220,8 +208,7 @@
    "time": "Fri, 25 Dec 2026 16:20:32 GMT",
    "ts": 1798215632.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "ynet-ry8ocbnb7x",
@@ -230,8 +217,7 @@
    "url": "https://www.ynet.co.il/news/article/ry8ocbnb7x",
    "time": "Fri, 25 Dec 2026 18:07:32 +0200",
    "ts": 1798214852.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkfbk11211mg",
@@ -241,8 +227,7 @@
    "time": "Fri, 25 Dec 2026 17:55:08 +0200",
    "ts": 1798214108.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1402423",
@@ -251,8 +236,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402423",
    "time": "Fri, 25 Dec 2026 15:52:42 GMT",
    "ts": 1798213962.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967785",
@@ -261,8 +245,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967785",
    "time": "Fri, 25 Dec 2026 15:52:08 GMT",
    "ts": 1798213928.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-sky15z3bml",
@@ -271,8 +254,7 @@
    "url": "https://www.ynet.co.il/news/article/sky15z3bml",
    "time": "Fri, 25 Dec 2026 17:23:34 +0200",
    "ts": 1798212214.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402420",
@@ -281,8 +263,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402420",
    "time": "Fri, 25 Dec 2026 15:16:22 GMT",
    "ts": 1798211782.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967784",
@@ -291,8 +272,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967784",
    "time": "Fri, 25 Dec 2026 15:11:03 GMT",
    "ts": 1798211463.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-artc-7ef461f4",
@@ -301,8 +281,7 @@
    "url": "https://www.i24news.tv/he/news/weekend-magazine/artc-7ef461f4",
    "time": "Fri, 25 Dec 2026 15:08:49 GMT",
    "ts": 1798211329.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383967783",
@@ -311,8 +290,7 @@
    "url": "https://www.walla.co.il/news/israel/383967783",
    "time": "Fri, 25 Dec 2026 15:05:03 GMT",
    "ts": 1798211103.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hye5o2twmg",
@@ -322,8 +300,7 @@
    "time": "Fri, 25 Dec 2026 17:00:52 +0200",
    "ts": 1798210852.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-rjcq8jnwmx",
@@ -332,8 +309,7 @@
    "url": "https://www.ynet.co.il/news/article/rjcq8jnwmx",
    "time": "Fri, 25 Dec 2026 16:57:04 +0200",
    "ts": 1798210624.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-israeli-security-official-no-more-large-west-bank",
@@ -342,8 +318,7 @@
    "url": "https://www.i24news.tv/he/general/israeli-security-official-no-more-large-west-bank",
    "time": "Fri, 25 Dec 2026 14:52:12 GMT",
    "ts": 1798210332.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1402415",
@@ -352,8 +327,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1402415",
    "time": "Fri, 25 Dec 2026 14:49:19 GMT",
    "ts": 1798210159.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402414",
@@ -362,8 +336,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402414",
    "time": "Fri, 25 Dec 2026 14:35:27 GMT",
    "ts": 1798209327.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402413",
@@ -372,8 +345,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1402413",
    "time": "Fri, 25 Dec 2026 14:32:55 GMT",
    "ts": 1798209175.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402411",
@@ -382,8 +354,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402411",
    "time": "Fri, 25 Dec 2026 14:28:48 GMT",
    "ts": 1798208928.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967781",
@@ -392,8 +363,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967781",
    "time": "Fri, 25 Dec 2026 14:23:22 GMT",
    "ts": 1798208602.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hyw6qj3z7e",
@@ -402,8 +372,7 @@
    "url": "https://www.ynet.co.il/news/article/hyw6qj3z7e",
    "time": "Fri, 25 Dec 2026 16:22:45 +0200",
    "ts": 1798208565.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1v4jgh11xx",
@@ -412,8 +381,7 @@
    "url": "https://www.ynet.co.il/news/article/r1v4jgh11xx",
    "time": "Fri, 25 Dec 2026 16:22:20 +0200",
    "ts": 1798208540.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402410",
@@ -422,8 +390,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402410",
    "time": "Fri, 25 Dec 2026 14:17:41 GMT",
    "ts": 1798208261.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967780",
@@ -432,8 +399,7 @@
    "url": "https://www.walla.co.il/news/israel/383967780",
    "time": "Fri, 25 Dec 2026 14:13:03 GMT",
    "ts": 1798207983.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-petah-tikva-fans-storm-pitch-state-cup-abandoned",
@@ -442,8 +408,7 @@
    "url": "https://www.i24news.tv/he/news/sport/petah-tikva-fans-storm-pitch-state-cup-abandoned",
    "time": "Fri, 25 Dec 2026 14:12:45 GMT",
    "ts": 1798207965.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-byj4yl3zqe",
@@ -452,8 +417,7 @@
    "url": "https://www.ynet.co.il/news/article/byj4yl3zqe",
    "time": "Fri, 25 Dec 2026 16:12:21 +0200",
    "ts": 1798207941.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1kv8x2zxe",
@@ -462,8 +426,7 @@
    "url": "https://www.ynet.co.il/news/article/r1kv8x2zxe",
    "time": "Fri, 25 Dec 2026 16:05:48 +0200",
    "ts": 1798207548.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402408",
@@ -472,8 +435,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1402408",
    "time": "Fri, 25 Dec 2026 14:04:47 GMT",
    "ts": 1798207487.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967779",
@@ -482,8 +444,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967779",
    "time": "Fri, 25 Dec 2026 14:03:12 GMT",
    "ts": 1798207392.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-S1WXDe3b7l",
@@ -492,8 +453,7 @@
    "url": "https://www.ynet.co.il/news/article/S1WXDe3b7l",
    "time": "Fri, 25 Dec 2026 16:00:56 +0200",
    "ts": 1798207256.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-east-asia-europe-immigration",
@@ -502,8 +462,7 @@
    "url": "https://www.i24news.tv/he/news/weekend-magazine/east-asia-europe-immigration",
    "time": "Fri, 25 Dec 2026 13:58:41 GMT",
    "ts": 1798207121.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-r1xzxxh11mx",
@@ -513,8 +472,7 @@
    "time": "Fri, 25 Dec 2026 15:56:23 +0200",
    "ts": 1798206983.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1402407",
@@ -523,8 +481,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1402407",
    "time": "Fri, 25 Dec 2026 13:52:57 GMT",
    "ts": 1798206777.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402406",
@@ -533,8 +490,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402406",
    "time": "Fri, 25 Dec 2026 13:52:31 GMT",
    "ts": 1798206751.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-live-news-2026-12-25",
@@ -543,8 +499,7 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-25",
    "time": "Fri, 25 Dec 2026 13:51:33 GMT",
    "ts": 1798206693.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1402405",
@@ -553,8 +508,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402405",
    "time": "Fri, 25 Dec 2026 13:47:51 GMT",
    "ts": 1798206471.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967777",
@@ -563,8 +517,7 @@
    "url": "https://www.walla.co.il/news/israel/383967777",
    "time": "Fri, 25 Dec 2026 13:44:30 GMT",
    "ts": 1798206270.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402403",
@@ -573,8 +526,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402403",
    "time": "Fri, 25 Dec 2026 13:41:42 GMT",
    "ts": 1798206102.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402402",
@@ -583,8 +535,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402402",
    "time": "Fri, 25 Dec 2026 13:40:10 GMT",
    "ts": 1798206010.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019996-רגע-לפני-שבת-איזנקוט-במסר-למפגיני-הימין",
@@ -593,8 +544,7 @@
    "url": "https://www.srugim.co.il/101019996-רגע-לפני-שבת-איזנקוט-במסר-למפגיני-הימין",
    "time": "Fri, 25 Dec 2026 13:35:46 GMT",
    "ts": 1798205746.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402401",
@@ -603,8 +553,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1402401",
    "time": "Fri, 25 Dec 2026 13:32:10 GMT",
    "ts": 1798205530.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402400",
@@ -13730,15 +13679,6 @@
    "time": "Wed, 23 Dec 2026 07:56:27 GMT",
    "ts": 1798012587.0,
    "src": "maariv"
-  },
-  {
-   "id": "srugim-101019730-12-שנים-אחרי-חנן-בן-ארי-מחזיר-חוב-לציון",
-   "title": "12 שנים אחרי: חנן בן ארי מחזיר חוב לציון ברוך",
-   "text": "הרבה לפני שהפך לאחד הזמרים המצליחים בישראל, חנן בן ארי קיבל עזרה מפתיעה מציון ברוך, שהאמין בו עוד בתחילת דרכו. עכשיו, 12 שנים אחרי, הזמר מחזיר לו את החוב",
-   "url": "https://www.srugim.co.il/101019730-12-שנים-אחרי-חנן-בן-ארי-מחזיר-חוב-לציון",
-   "time": "Wed, 23 Dec 2026 07:53:37 GMT",
-   "ts": 1798012417.0,
-   "src": "srugim"
   }
  ]
 }
