@@ -1,14 +1,40 @@
 {
  "items": [
   {
+   "id": "maariv-article-1402472",
+   "title": "\"כאתיב חיזבאללה\" מעיראק טוענים - תקפנו בסיס אמריקאי בכווית",
+   "text": "הארגון הפרו-איראני \"כתאב חיזבאללה\" מעיראק טען בערוץ הטלגרם כי תקף ביום חמישי בסיס אמריקאי בכווית.",
+   "url": "https://www.maariv.co.il/breaking-news/article-1402472",
+   "time": "Fri, 25 Dec 2026 20:49:46 GMT",
+   "ts": 1798231786.0,
+   "src": "maariv"
+  },
+  {
+   "id": "maariv-article-1402471",
+   "title": "פינלנד מאשימה: מטוס צבאי רוסי פרץ למרחב האווירי",
+   "text": "מטוס צבאי רוסי חשוד שפרץ למרחב האווירי הפיני מעל מפרץ פינלנד בליל שישי, כך מסר משרד ההגנה של המדינה בהצהרה.",
+   "url": "https://www.maariv.co.il/breaking-news/article-1402471",
+   "time": "Fri, 25 Dec 2026 20:46:55 GMT",
+   "ts": 1798231615.0,
+   "src": "maariv"
+  },
+  {
+   "id": "ynet-rkomfhhz7g",
+   "title": "המיליציה הפרו-איראנית \"כתאיב חיזבאללה\" אישרה שתקפה בכוויית: \"נגד בסיס אמריקני\"",
+   "text": "המיליציה העיראקית הפרו-איראנית \"כתאיב חיזבאללה\" אישרה כי שיגרה כטב\"מים אמש לעבר כוויית, וטענה כי המתקפה כוונה לעבר \"בסיס צבאי אמריקני\". במיליציה טענו כי \"אתמול ביצעו הלוחמים שלנו פעולה שכוונה נגד הבסיס האמריקני בכוויית, תוך שימוש באמצעי לחימה מתאימים. זאת, בתגובה לתוקפנות האמריקנית האחרונה נגד עיראק, שיצאה מאותו בסיס ממש. הפעולה השיגה את יעדיה\".",
+   "url": "https://www.ynet.co.il/news/article/rkomfhhz7g",
+   "time": "Fri, 25 Dec 2026 22:43:51 +0200",
+   "ts": 1798231431.0,
+   "src": "ynet"
+  },
+  {
    "id": "maariv-article-1402469",
    "title": "העיר בישראל שההכנסה הממוצעת לנפש היא 5,456 שקל בלבד: \"רק 18 אחוז בעל תואר אקדמאי\"",
    "text": "נזכיר כי טבריה סבלה מבעיות ניהול, פוליטיקה מקומית סוערת וגירעונות עוד לפני גלי ההתחרדות הגדולים. דוח מבקר המדינה מפברואר 2026 הצביע על ליקויים חמורים במיוחד בהתנהלות העירייה בתחום הארנונה. טבריה דורגה במקום הראשון הלא מכובד במספר תלונות הציבור בתחום הארנונה לכל מאה אלף תושבים, ובמקום השני בשיעור התלונות המוצדקות, רובן בגין פעולות בניגוד לכללי מנהל תקין. שיעור בעלי התואר האקדמי בטבריה עומד על 18% בלבד, ושיעור בעלי ההכנסה מתחת לשכר המינימום - 45%. ההכנסה החודשית הממוצעת לנפש מכל המקורות - 5,456 שקל. לחצו כאן לסקירה של הכלכלן הבכיר שלמה מעוז שמסביר איך מנהל לא מנהל לא תקין הפך את טבריה לעיר אחרת לגמרי",
    "url": "https://www.maariv.co.il/breaking-news/article-1402469",
    "time": "Fri, 25 Dec 2026 20:35:23 GMT",
    "ts": 1798230923.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402468",
@@ -17,8 +43,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402468",
    "time": "Fri, 25 Dec 2026 20:31:51 GMT",
    "ts": 1798230711.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402467",
@@ -27,8 +52,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402467",
    "time": "Fri, 25 Dec 2026 20:28:23 GMT",
    "ts": 1798230503.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402465",
@@ -37,8 +61,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402465",
    "time": "Fri, 25 Dec 2026 20:24:05 GMT",
    "ts": 1798230245.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-h1y3frhw7e",
@@ -47,8 +70,7 @@
    "url": "https://www.ynet.co.il/news/article/h1y3frhw7e",
    "time": "Fri, 25 Dec 2026 22:19:36 +0200",
    "ts": 1798229976.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402463",
@@ -57,8 +79,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402463",
    "time": "Fri, 25 Dec 2026 20:11:56 GMT",
    "ts": 1798229516.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967796",
@@ -67,8 +88,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967796",
    "time": "Fri, 25 Dec 2026 20:09:07 GMT",
    "ts": 1798229347.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402461",
@@ -77,8 +97,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402461",
    "time": "Fri, 25 Dec 2026 20:06:13 GMT",
    "ts": 1798229173.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-s1vf8shwxe",
@@ -88,8 +107,7 @@
    "time": "Fri, 25 Dec 2026 21:50:02 +0200",
    "ts": 1798228202.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-bkcvpfnwxe",
@@ -98,8 +116,7 @@
    "url": "https://www.ynet.co.il/news/article/bkcvpfnwxe",
    "time": "Fri, 25 Dec 2026 21:41:16 +0200",
    "ts": 1798227676.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402456",
@@ -108,8 +125,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402456",
    "time": "Fri, 25 Dec 2026 19:34:18 GMT",
    "ts": 1798227258.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-minister-golan-kaplan-protest-begin-chaos",
@@ -118,8 +134,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/minister-golan-kaplan-protest-begin-chaos",
    "time": "Fri, 25 Dec 2026 19:32:53 GMT",
    "ts": 1798227173.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383967795",
@@ -128,8 +143,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967795",
    "time": "Fri, 25 Dec 2026 19:32:39 GMT",
    "ts": 1798227159.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402454",
@@ -138,8 +152,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402454",
    "time": "Fri, 25 Dec 2026 19:28:26 GMT",
    "ts": 1798226906.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-skewwbh11ml",
@@ -149,8 +162,7 @@
    "time": "Fri, 25 Dec 2026 21:27:28 +0200",
    "ts": 1798226848.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1402453",
@@ -159,8 +171,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402453",
    "time": "Fri, 25 Dec 2026 19:27:20 GMT",
    "ts": 1798226840.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sjayi42z7x",
@@ -169,8 +180,7 @@
    "url": "https://www.ynet.co.il/news/article/sjayi42z7x",
    "time": "Fri, 25 Dec 2026 20:53:15 +0200",
    "ts": 1798224795.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402445",
@@ -179,8 +189,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402445",
    "time": "Fri, 25 Dec 2026 18:35:49 GMT",
    "ts": 1798223749.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967792",
@@ -189,8 +198,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967792",
    "time": "Fri, 25 Dec 2026 18:28:47 GMT",
    "ts": 1798223327.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402444",
@@ -199,8 +207,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402444",
    "time": "Fri, 25 Dec 2026 18:25:05 GMT",
    "ts": 1798223105.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hyy7evhbqx",
@@ -210,8 +217,7 @@
    "time": "Fri, 25 Dec 2026 20:20:10 +0200",
    "ts": 1798222810.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-b1xhge3z7e",
@@ -220,8 +226,7 @@
    "url": "https://www.ynet.co.il/news/article/b1xhge3z7e",
    "time": "Fri, 25 Dec 2026 20:18:32 +0200",
    "ts": 1798222712.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402442",
@@ -230,8 +235,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402442",
    "time": "Fri, 25 Dec 2026 18:18:11 GMT",
    "ts": 1798222691.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967791",
@@ -240,8 +244,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967791",
    "time": "Fri, 25 Dec 2026 18:15:35 GMT",
    "ts": 1798222535.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402441",
@@ -250,8 +253,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402441",
    "time": "Fri, 25 Dec 2026 18:15:03 GMT",
    "ts": 1798222503.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402440",
@@ -260,8 +262,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402440",
    "time": "Fri, 25 Dec 2026 18:13:36 GMT",
    "ts": 1798222416.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967790",
@@ -270,8 +271,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967790",
    "time": "Fri, 25 Dec 2026 18:13:31 GMT",
    "ts": 1798222411.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-police-prepare-for-protests-masked-enforcement",
@@ -280,8 +280,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/police-prepare-for-protests-masked-enforcement",
    "time": "Fri, 25 Dec 2026 18:09:12 GMT",
    "ts": 1798222152.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-rylfje3wxx",
@@ -290,8 +289,7 @@
    "url": "https://www.ynet.co.il/news/article/rylfje3wxx",
    "time": "Fri, 25 Dec 2026 20:01:06 +0200",
    "ts": 1798221666.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402436",
@@ -300,8 +298,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402436",
    "time": "Fri, 25 Dec 2026 17:57:44 GMT",
    "ts": 1798221464.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402435",
@@ -310,8 +307,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1402435",
    "time": "Fri, 25 Dec 2026 17:56:20 GMT",
    "ts": 1798221380.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hyfz273wxe",
@@ -321,8 +317,7 @@
    "time": "Fri, 25 Dec 2026 19:54:31 +0200",
    "ts": 1798221271.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "i24-idf-admits-hamas-rebuilding-rocket-production",
@@ -331,8 +326,7 @@
    "url": "https://www.i24news.tv/he/news/news/diplomacy/idf-admits-hamas-rebuilding-rocket-production",
    "time": "Fri, 25 Dec 2026 17:53:25 GMT",
    "ts": 1798221205.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hyj9zznwql",
@@ -341,8 +335,7 @@
    "url": "https://www.ynet.co.il/news/article/hyj9zznwql",
    "time": "Fri, 25 Dec 2026 19:49:31 +0200",
    "ts": 1798220971.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-s1awox2zmx",
@@ -351,8 +344,7 @@
    "url": "https://www.ynet.co.il/news/article/s1awox2zmx",
    "time": "Fri, 25 Dec 2026 19:48:12 +0200",
    "ts": 1798220892.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967788",
@@ -361,8 +353,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967788",
    "time": "Fri, 25 Dec 2026 17:35:27 GMT",
    "ts": 1798220127.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-eisenkot-trump-meeting-syria-buffer-zone",
@@ -371,8 +362,7 @@
    "url": "https://www.i24news.tv/he/news/news/diplomacy/eisenkot-trump-meeting-syria-buffer-zone",
    "time": "Fri, 25 Dec 2026 17:35:04 GMT",
    "ts": 1798220104.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-suspect-arrested-assaulting-mk-yonatan-shalo",
@@ -381,8 +371,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/suspect-arrested-assaulting-mk-yonatan-shalo",
    "time": "Fri, 25 Dec 2026 17:28:09 GMT",
    "ts": 1798219689.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1402430",
@@ -391,8 +380,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402430",
    "time": "Fri, 25 Dec 2026 17:05:54 GMT",
    "ts": 1798218354.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hywuiy3bxx",
@@ -401,8 +389,7 @@
    "url": "https://www.ynet.co.il/news/article/hywuiy3bxx",
    "time": "Fri, 25 Dec 2026 18:53:48 +0200",
    "ts": 1798217628.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967787",
@@ -411,8 +398,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967787",
    "time": "Fri, 25 Dec 2026 16:53:03 GMT",
    "ts": 1798217583.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383967786",
@@ -422,8 +408,7 @@
    "time": "Fri, 25 Dec 2026 16:20:32 GMT",
    "ts": 1798215632.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "ynet-ry8ocbnb7x",
@@ -432,8 +417,7 @@
    "url": "https://www.ynet.co.il/news/article/ry8ocbnb7x",
    "time": "Fri, 25 Dec 2026 18:07:32 +0200",
    "ts": 1798214852.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkfbk11211mg",
@@ -443,8 +427,7 @@
    "time": "Fri, 25 Dec 2026 17:55:08 +0200",
    "ts": 1798214108.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1402423",
@@ -453,8 +436,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402423",
    "time": "Fri, 25 Dec 2026 15:52:42 GMT",
    "ts": 1798213962.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967785",
@@ -463,8 +445,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967785",
    "time": "Fri, 25 Dec 2026 15:52:08 GMT",
    "ts": 1798213928.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-sky15z3bml",
@@ -473,8 +454,7 @@
    "url": "https://www.ynet.co.il/news/article/sky15z3bml",
    "time": "Fri, 25 Dec 2026 17:23:34 +0200",
    "ts": 1798212214.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402420",
@@ -483,8 +463,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402420",
    "time": "Fri, 25 Dec 2026 15:16:22 GMT",
    "ts": 1798211782.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967784",
@@ -493,8 +472,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967784",
    "time": "Fri, 25 Dec 2026 15:11:03 GMT",
    "ts": 1798211463.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-artc-7ef461f4",
@@ -503,8 +481,7 @@
    "url": "https://www.i24news.tv/he/news/weekend-magazine/artc-7ef461f4",
    "time": "Fri, 25 Dec 2026 15:08:49 GMT",
    "ts": 1798211329.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383967783",
@@ -513,8 +490,7 @@
    "url": "https://www.walla.co.il/news/israel/383967783",
    "time": "Fri, 25 Dec 2026 15:05:03 GMT",
    "ts": 1798211103.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hye5o2twmg",
@@ -524,8 +500,7 @@
    "time": "Fri, 25 Dec 2026 17:00:52 +0200",
    "ts": 1798210852.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-rjcq8jnwmx",
@@ -534,8 +509,7 @@
    "url": "https://www.ynet.co.il/news/article/rjcq8jnwmx",
    "time": "Fri, 25 Dec 2026 16:57:04 +0200",
    "ts": 1798210624.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-israeli-security-official-no-more-large-west-bank",
@@ -544,8 +518,7 @@
    "url": "https://www.i24news.tv/he/general/israeli-security-official-no-more-large-west-bank",
    "time": "Fri, 25 Dec 2026 14:52:12 GMT",
    "ts": 1798210332.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1402415",
@@ -554,8 +527,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1402415",
    "time": "Fri, 25 Dec 2026 14:49:19 GMT",
    "ts": 1798210159.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402414",
@@ -574,8 +546,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1402413",
    "time": "Fri, 25 Dec 2026 14:32:55 GMT",
    "ts": 1798209175.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402411",
@@ -594,8 +565,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967781",
    "time": "Fri, 25 Dec 2026 14:23:22 GMT",
    "ts": 1798208602.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hyw6qj3z7e",
@@ -604,8 +574,7 @@
    "url": "https://www.ynet.co.il/news/article/hyw6qj3z7e",
    "time": "Fri, 25 Dec 2026 16:22:45 +0200",
    "ts": 1798208565.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1v4jgh11xx",
@@ -13708,33 +13677,6 @@
    "url": "https://www.maariv.co.il/news/world/article-1401619",
    "time": "Wed, 23 Dec 2026 08:31:31 GMT",
    "ts": 1798014691.0,
-   "src": "maariv"
-  },
-  {
-   "id": "maariv-article-1401625",
-   "title": "חמישה מטוסי קרב ואפילו לא טייס אחד: בטורקיה טוענים להישג בלעדי",
-   "text": "ענקית הכטב\"מים הטורקית באייקר מסרה אתמול (שלישי) שני מטוסי קרב בלתי מאוישים נוספים מדגם \"באירקטאר קיזילאלמה\" לכוחות הביטחון של טורקיה, ובכך עלה מספר המטוסים מהדגם המקומי בשירות לחמישה, כך הודיעה החברה. המסירה מגיעה כחודש לאחר ששלושת המטוסים הראשונים הועברו, ב-19 בנובמבר. לדברי באייקר, שני המטוסים נכנסו לשירות לאחר שהשלימו בהצלחה את מבחני הקבלה, והייצור והניסויים בפרויקט נמשכים בקצב אינטנסיבי בהתאם לתוכנית. כפי שקרה במסירה הראשונה, החברה לא פירטה אילו זרועות בכוחות הביטחון קלטו את המטוסים.  Bug&uuml;n 2️⃣ KIZILELMA'mız daha g&uuml;venlik g&uuml;&ccedil;lerimizin envanterine katıldı. ✈️🚀🍎 Vatanımızın her karış toprağını ve g&ouml;klerimizi korumak &uuml;zere artık 5️⃣ KIZILELMA'mız g&ouml;rev başında! Ufkumuz, istikametimiz #KIZILELMA 🇹🇷 Today, 2️⃣ more KIZILELMA aircraft joined the inventory of our security forces. ✈️🚀🍎 5️⃣ KIZILELMA aircraft are now on duty to protect every inch of our homeland and our skies! Our horizon, our destination: #KIZILELMA 🇹🇷 &mdash; Sel&ccedil;uk Bayraktar (@Selcuk) December 22, 2026    יו\"ר באייקר, סלצ'וק באירקטאר, ציין את המסירה ברשתות החברתיות וכתב: \"היום הצטרפו עוד שניים ממטוסי הקיזילאלמה שלנו למצאי של כוחות הביטחון שלנו. חמשת מטוסי הקיזילאלמה שלנו נמצאים כעת בתפקיד כדי להגן על כל שעל במולדתנו ובשמינו! האופק שלנו, הכיוון שלנו הוא קיזילאלמה\". ראש רשות התעשיות הביטחוניות של טורקיה, חלוק גורגון, כתב ברשת X כי תפקידן של הטכנולוגיות שפותחו ויוצרו בטורקיה בהגנת שמי המדינה גדל מדי יום. \"אנו גאים להיות המדינה הראשונה והיחידה בעולם שמחזיקה במטוסי קרב בלתי מאוישים במצאי שלה\", הוסיף, והודה לבאייקר ולתעשיות הביטחוניות שתרמו מערכות ותת-מערכות לפרויקט. קיזילאלמה, מטוס הקרב הבלתי מאויש הראשון בפיתוח מקומי בטורקיה, ביצע את טיסת הבכורה שלו ב-14 בדצמבר 2022. ב-29 בנובמבר 2025 פגע המטוס במטרת אוויר מונעת סילון מול חופי מחוז סינופ בצפון טורקיה, באמצעות טיל אוויר-אוויר מדגם \"גוקדוגאן\" לטווח שמעבר לקו הראייה שפיתחה TUBITAK SAGE. המטרה סומנה במכ\"ם AESA מדגם \"מוראד\" של חברת אסלסאן, בפגיעה ראשונה מסוגה למטוס קרב בלתי מאויש.  במהלך 2026 השלים המטוס אבני דרך נוספות, בהן שיגור חימושים מתא החימוש הפנימי, ניסויי טילים על-קוליים וטיסות מבנה אוטונומיות. הוא תוכנן בעיקר למשימות אוויר-אוויר עם כושר תמרון גבוה וחיישנים ברמה של מטוס קרב, וכולל גם יכולות אוויר-קרקע. במשימות אוויר-אוויר הוא מפעיל מכ\"ם \"מוראד 100-A\" או מערכת חיפוש ועקיבה באינפרה-אדום מדגם \"קראט\" להכוונת טילי \"גוקדוגאן\" ו\"בוזדוגאן\", ובמשימות אוויר-קרקע מערכת הכוונה אלקטרו-אופטית מדגם \"טויגון\" להפעלת פצצות מונחות וטילים כגון \"צ'אקיר\" ו-JET-230. במקביל להמשך הפיתוח והניסויים לקראת תפיסת הקרב האווירי העתידית, באייקר שומרת על מעמדה כיצואנית הכטב\"מים הגדולה בעולם. בשנת 2025 הגיע היקף היצוא של החברה לשיא של 2.2 מיליארד דולר, ועד כה חתמה על הסכמי יצוא עם 41 מדינות, בהן 38 עבור \"באירקטאר TB2\" ו-17 עבור \"באירקטאר אקינג'י\".",
-   "url": "https://www.maariv.co.il/news/world/article-1401625",
-   "time": "Wed, 23 Dec 2026 08:29:08 GMT",
-   "ts": 1798014548.0,
-   "src": "maariv"
-  },
-  {
-   "id": "walla-383967371",
-   "title": "שניים נעצרו בחשד להנחת מטעני חבלה בכלי רכב במג'אר",
-   "text": "המשטרה עצרה אתמול (שלישי) שני תושבי מג'אר בשנות ה-30 לחייהם, בחשד למעורבות בשני אירועי פיצוץ כלי רכב בעיר בחודש נובמבר. במהלך המעצרים נתפסו אמצעי לחימה, בהם רימוני רסס. בית משפט השלום בנצרת האריך את מעצרם של החשודים עד היום (רביעי) ועד 28 בדצמבר, בהתאמה. במשטרה צופים מעצרים נוספים.",
-   "url": "https://www.walla.co.il/news/breaking-news/383967371",
-   "time": "Wed, 23 Dec 2026 08:27:34 GMT",
-   "ts": 1798014454.0,
-   "src": "walla"
-  },
-  {
-   "id": "maariv-article-1401605",
-   "title": "אילון מאסק בצרות - הדמוקרטים בדרך להשתלט על בית הנבחרים והסנאט",
-   "text": "אילון מאסק משנה כיוון בוושינגטון. כמעט שלוש שנים לאחר שפירק את מערך הלובינג והמדיניות של חברותיו בבירה האמריקאית, המיליארדר פועל כעת במרץ להקמת זרוע פוליטית חדשה ונרחבת, כך דווח ב\"וושינגטון פוסט\". המהלך מגיע על רקע הניצחונות הסוחפים של המפלגה הדמוקרטית בבחירות האמצע, שהפכו את ההשקעה של מאסק בסך יותר מ־400 מיליון דולר לחסרת תועלת, ולקראת השתלטות הדמוקרטים על בית הנבחרים והסנאט בחודש הבא. בשבועות האחרונים פרסמו החברות טסלה וספייס אקס (SpaceX) לפחות 18 מודעות דרושים לתפקידי מדיניות וקשרי ממשל, בין היתר בוושינגטון ובאוסטין שבטקסס, שם רשמו הדמוקרטים ניצחונות ברמה המדינתית. ספייס אקס לבדה קידמה לפחות תריסר משרות בתחום, הכוללות מאמצי לובינג פדרליים ישירים, ניסוח הצעות חוק ואף הכנת עדויות לשימועים בקונגרס. בנוסף, על פי דיווח ברשת \"פוקס ניוז\", שכרה החברה בחודש שעבר את קבוצת הייעוץ הדו־מפלגתית \"מהלמן קונסלטינג\", המעסיקה לוביסטים בעלי קשרים עמוקים במפלגה הדמוקרטית. טסלה מגבירה פעילות במקביל, טסלה הגבירה את פעילות הלובינג הפדרלית שלה לאחר שפל שנרשם בשנת 2024, ומחפשת יועצי מדיניות בתחומי האנרגיה, הרכבים האוטונומיים ותקציב הביטחון. גם הרשת החברתית X, שבעבר מתח מאסק ביקורת חריפה על קשריה ההדוקים עם הממשל הפדרלי, מחפשת כעת מנהל קשרי ממשל שיבנה יחסים עם בכירים בוושינגטון.  Government paid Twitter millions of dollars to censor info from the public &mdash; Elon Musk (@elonmusk) December 20, 2022    השינוי החד נועד להגן על האימפריה העסקית של מאסק מפני גל חקירות צפוי. במהלך השנה האחרונה הוביל מאסק את המשרד לייעול הממשל, שפירק פונקציות מרכזיות בממשל הפדרלי וצמצם את כוח האדם שלו במאות אלפי עובדים. כעת, עם עליית הדמוקרטים לשליטה בקונגרס, הוא צפוי לעמוד בפני ביקורת חריפה על פעילותו זו, לצד מחלוקות סביב שירות האינטרנט הלווייני סטארלינק, שאלות על אמינותה של ספייס אקס כשותפה ממשלתית והימורים חדשים של חברותיו בתחום הבינה המלאכותית. \"אילון הוא בחור חכם וכנראה מבין שתהיה הרבה מאוד ביקורת מצד הקונגרס החל מהשנה הבאה\", אמר קלייטון סווופ, עמית בכיר במרכז ללימודים אסטרטגיים ובינלאומיים, והוסיף כי הצטלבות הפוליטיקה עם השאלות הללו יוצרת \"סערה מושלמת של ביקורת\". ג'ף האוזר, מנכ\"ל ארגון \"פרויקט הדלת המסתובבת\", סיכם את המהלך ב\"וושינגטון פוסט\": \"זה מראה שברמה מסוימת מאסק מבין שכוח הכבידה הפוליטי עדיין חל עליו\".",
-   "url": "https://www.maariv.co.il/news/world/article-1401605",
-   "time": "Wed, 23 Dec 2026 08:21:52 GMT",
-   "ts": 1798014112.0,
    "src": "maariv"
   }
  ]
