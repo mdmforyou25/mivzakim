@@ -1,14 +1,31 @@
 {
  "items": [
   {
+   "id": "walla-383967757",
+   "title": "ילד בן 9 נפגע בתאונה בזמן שרכב על אופניים - מצבו בינוני",
+   "text": "בן תשע נפגע מרכב בזמן שרכב על אופניים בזכרון יעקב. חובשים ופראמדיקים של מד\"א העניקו לו טיפול רפואי ופינו אותו לבית החולים הלל יפה במצב בינוני עם חבלות בחזה ובבטן.",
+   "url": "https://www.walla.co.il/news/breaking-news/383967757",
+   "time": "Fri, 25 Dec 2026 09:31:31 GMT",
+   "ts": 1798191091.0,
+   "src": "walla"
+  },
+  {
+   "id": "srugim-101019988-כבר-ממחר-ההנחייה-הדרמטית-של-המפכל-להפגנת",
+   "title": "כבר ממחר: ההנחייה הדרמטית של המפכ\"ל להפגנת הימין",
+   "text": "מפכ\"ל המשטרה דני לוי הנחה לקדם אכיפה פלילית נגד מתפרעים רעולי פנים בהפגנות הימין - כבר מההפגנה הקרובה שתתקיים במוצ\"ש בתל אביב",
+   "url": "https://www.srugim.co.il/101019988-כבר-ממחר-ההנחייה-הדרמטית-של-המפכל-להפגנת",
+   "time": "Fri, 25 Dec 2026 09:30:13 GMT",
+   "ts": 1798191013.0,
+   "src": "srugim"
+  },
+  {
    "id": "walla-383967755",
    "title": "אליאב בן ה-12 נדרס למוות כשרכב על קורקינט חשמלי: \"אין מילים לתאר את הכאב\"",
    "text": "אליאב אליקשוילי (אייזנקוט) בן ה-12 נהרג אמש (חמישי) בתאונת הדרכים הקטלנית ברחוב העצמאות בקריית אתא, בעת שרכב על קורקינט חשמלי. הוא יובא היום למנוחות בשעה 13:45 בבית העלמין \"ארץ החיים\" שבצומת אעבלין. במודעת אבל שפרסמה עיריית קריית אתא הביעו ראש העיר, חברי מועצת העיר ועובדי העירייה את תנחומיהם למשפחתו של אליאב על מותו הטראגי. המשפחה תשב שבעה בביתם שבקרית אתא.",
    "url": "https://www.walla.co.il/news/israel/383967755",
    "time": "Fri, 25 Dec 2026 09:28:54 GMT",
    "ts": 1798190934.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402354",
@@ -37,8 +54,7 @@
    "url": "https://www.ynet.co.il/news/article/rjlpnniwxx",
    "time": "Fri, 25 Dec 2026 11:22:48 +0200",
    "ts": 1798190568.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402351",
@@ -57,8 +73,7 @@
    "url": "https://www.ynet.co.il/news/article/s1gw73i11xx",
    "time": "Fri, 25 Dec 2026 11:14:57 +0200",
    "ts": 1798190097.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402348",
@@ -77,8 +92,7 @@
    "url": "https://www.srugim.co.il/101019987-החשד-לאבולה-בישראל-משרד-הבריאות-בעדכון",
    "time": "Fri, 25 Dec 2026 09:08:52 GMT",
    "ts": 1798189732.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402344",
@@ -97,8 +111,7 @@
    "url": "https://www.srugim.co.il/101019986-בכירים-בקואליציה-נגד-איזנקוט-פוגע",
    "time": "Fri, 25 Dec 2026 09:01:20 GMT",
    "ts": 1798189280.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-r1lqnoi11mx",
@@ -108,8 +121,7 @@
    "time": "Fri, 25 Dec 2026 11:00:00 +0200",
    "ts": 1798189200.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383967753",
@@ -118,18 +130,16 @@
    "url": "https://www.walla.co.il/news/israel/383967753",
    "time": "Fri, 25 Dec 2026 08:50:19 GMT",
    "ts": 1798188619.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-kiryat-ata-crash-driver-remand-extended-drugs",
-   "title": "חשד שהיה תחת השפעת סמים: הוארך מעצרו של הנהג בתאונה הקשה בקריית אתא",
+   "title": "אליאב בן ה-12 נהרג בתאונה בקריית אתא; הוארך מעצרו של הנהג, נבדק חשד שהיה תחת השפעת סמים",
    "text": "שני חשודים אחרים, גם הם תושבי הקריות, שוחררו • חמישה נערים פונו לבית החולים כשהם במצב קשה ואנוש • בהמשך נקבע מותו של נער בן 12 • התאונה נחקרת על ידי בוחני התנועה של מרחב אשר",
    "url": "https://www.i24news.tv/he/news/news/criminal/kiryat-ata-crash-driver-remand-extended-drugs",
    "time": "Fri, 25 Dec 2026 08:48:56 GMT",
    "ts": 1798188536.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1402340",
@@ -148,8 +158,7 @@
    "url": "https://www.ynet.co.il/news/article/rk0o3iiwxe",
    "time": "Fri, 25 Dec 2026 10:47:03 +0200",
    "ts": 1798188423.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-s1scnii117e",
@@ -158,8 +167,7 @@
    "url": "https://www.ynet.co.il/news/article/s1scnii117e",
    "time": "Fri, 25 Dec 2026 10:45:26 +0200",
    "ts": 1798188326.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-bank-hapoalim-efficiency-plan-1450-employees",
@@ -168,8 +176,7 @@
    "url": "https://www.i24news.tv/he/news/economic/bank-hapoalim-efficiency-plan-1450-employees",
    "time": "Fri, 25 Dec 2026 08:43:37 GMT",
    "ts": 1798188217.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101019985-כבישים-ורחובות-ייחסמו-רכבים-יגררו-המשטרה",
@@ -178,8 +185,7 @@
    "url": "https://www.srugim.co.il/101019985-כבישים-ורחובות-ייחסמו-רכבים-יגררו-המשטרה",
    "time": "Fri, 25 Dec 2026 08:41:38 GMT",
    "ts": 1798188098.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-r1hu9iowml",
@@ -189,8 +195,7 @@
    "time": "Fri, 25 Dec 2026 10:41:01 +0200",
    "ts": 1798188061.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-bkmvuso11qg",
@@ -199,8 +204,7 @@
    "url": "https://www.ynet.co.il/news/article/bkmvuso11qg",
    "time": "Fri, 25 Dec 2026 10:37:51 +0200",
    "ts": 1798187871.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967752",
@@ -209,8 +213,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967752",
    "time": "Fri, 25 Dec 2026 08:37:00 GMT",
    "ts": 1798187820.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019984-ברוך-דיין-האמת-הרב-יצחק-לבקוביץ-הלך",
@@ -219,8 +222,7 @@
    "url": "https://www.srugim.co.il/101019984-ברוך-דיין-האמת-הרב-יצחק-לבקוביץ-הלך",
    "time": "Fri, 25 Dec 2026 08:34:35 GMT",
    "ts": 1798187675.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-mar-a-lago-withdrawals-eisenkot-netanyahu-policy",
@@ -229,8 +231,7 @@
    "url": "https://www.i24news.tv/he/news/opinion-and-analysis/mar-a-lago-withdrawals-eisenkot-netanyahu-policy",
    "time": "Fri, 25 Dec 2026 08:31:40 GMT",
    "ts": 1798187500.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-bkeqssibxg",
@@ -239,8 +240,7 @@
    "url": "https://www.ynet.co.il/news/article/bkeqssibxg",
    "time": "Fri, 25 Dec 2026 10:29:06 +0200",
    "ts": 1798187346.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967749",
@@ -249,8 +249,7 @@
    "url": "https://www.walla.co.il/news/israel/383967749",
    "time": "Fri, 25 Dec 2026 08:27:46 GMT",
    "ts": 1798187266.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hkrgdso11xl",
@@ -260,8 +259,7 @@
    "time": "Fri, 25 Dec 2026 10:26:31 +0200",
    "ts": 1798187191.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101019983-עמית-סגל-איזנקוט-ניסה-להרגיע-אך-שתי",
@@ -270,8 +268,7 @@
    "url": "https://www.srugim.co.il/101019983-עמית-סגל-איזנקוט-ניסה-להרגיע-אך-שתי",
    "time": "Fri, 25 Dec 2026 08:24:20 GMT",
    "ts": 1798187060.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hklnvoibme",
@@ -280,8 +277,7 @@
    "url": "https://www.ynet.co.il/news/article/hklnvoibme",
    "time": "Fri, 25 Dec 2026 10:23:56 +0200",
    "ts": 1798187036.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019950-יום-הולדת-שמח-עשרה-דברים-שלא-ידעתם-על",
@@ -290,8 +286,7 @@
    "url": "https://www.srugim.co.il/101019950-יום-הולדת-שמח-עשרה-דברים-שלא-ידעתם-על",
    "time": "Fri, 25 Dec 2026 08:20:00 GMT",
    "ts": 1798186800.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-police-chief-orders-action-against-masked-rioters",
@@ -300,8 +295,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/police-chief-orders-action-against-masked-rioters",
    "time": "Fri, 25 Dec 2026 08:19:19 GMT",
    "ts": 1798186759.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101019982-אל-תפספסו-הסגולות-המיוחדות-של-השבת",
@@ -310,8 +304,7 @@
    "url": "https://www.srugim.co.il/101019982-אל-תפספסו-הסגולות-המיוחדות-של-השבת",
    "time": "Fri, 25 Dec 2026 08:15:46 GMT",
    "ts": 1798186546.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402332",
@@ -330,8 +323,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967750",
    "time": "Fri, 25 Dec 2026 08:08:58 GMT",
    "ts": 1798186138.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-smart-glasses-banned-over-privacy-concerns",
@@ -340,8 +332,7 @@
    "url": "https://www.i24news.tv/he/news/science-and-technology/smart-glasses-banned-over-privacy-concerns",
    "time": "Fri, 25 Dec 2026 08:07:59 GMT",
    "ts": 1798186079.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-rkilv5sb7x",
@@ -350,8 +341,7 @@
    "url": "https://www.ynet.co.il/news/article/rkilv5sb7x",
    "time": "Fri, 25 Dec 2026 10:01:18 +0200",
    "ts": 1798185678.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1i2wliw7g",
@@ -361,8 +351,7 @@
    "time": "Fri, 25 Dec 2026 10:00:04 +0200",
    "ts": 1798185604.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1402330",
@@ -381,8 +370,7 @@
    "url": "https://www.srugim.co.il/101019981-רעייתו-של-ליברמן-נזקקה-לסיוע-הישועה",
    "time": "Fri, 25 Dec 2026 07:51:04 GMT",
    "ts": 1798185064.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402329",
@@ -401,8 +389,7 @@
    "url": "https://www.ynet.co.il/news/article/hj4000qi11mg",
    "time": "Fri, 25 Dec 2026 09:46:43 +0200",
    "ts": 1798184803.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402326",
@@ -431,8 +418,7 @@
    "url": "https://www.srugim.co.il/101019980-ערן-זהבי-על-המצב-הפוליטי-אנחנו-צריכים",
    "time": "Fri, 25 Dec 2026 07:38:02 GMT",
    "ts": 1798184282.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402323",
@@ -451,8 +437,7 @@
    "url": "https://www.ynet.co.il/news/article/r1vykcizmg",
    "time": "Fri, 25 Dec 2026 09:28:12 +0200",
    "ts": 1798183692.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967747",
@@ -461,8 +446,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967747",
    "time": "Fri, 25 Dec 2026 07:27:06 GMT",
    "ts": 1798183626.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383967746",
@@ -471,8 +455,7 @@
    "url": "https://www.walla.co.il/news/israel/383967746",
    "time": "Fri, 25 Dec 2026 07:25:02 GMT",
    "ts": 1798183502.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bjoqt5jzqe",
@@ -481,8 +464,7 @@
    "url": "https://www.ynet.co.il/news/article/bjoqt5jzqe",
    "time": "Fri, 25 Dec 2026 09:24:53 +0200",
    "ts": 1798183493.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-artc-7ef461f4",
@@ -491,8 +473,7 @@
    "url": "https://www.i24news.tv/he/news/weekend-magazine/artc-7ef461f4",
    "time": "Fri, 25 Dec 2026 07:18:00 GMT",
    "ts": 1798183080.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1402319",
@@ -511,8 +492,7 @@
    "url": "https://www.ynet.co.il/news/article/ryb00vciwxe",
    "time": "Fri, 25 Dec 2026 09:15:00 +0200",
    "ts": 1798182900.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019952-49-שנים-למותו-עשרה-דברים-שלא-ידעתם-על",
@@ -521,8 +501,7 @@
    "url": "https://www.srugim.co.il/101019952-49-שנים-למותו-עשרה-דברים-שלא-ידעתם-על",
    "time": "Fri, 25 Dec 2026 07:12:00 GMT",
    "ts": 1798182720.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101019979-האב-השכול-על-התיעוד-המקומם-איזנקוט-פרץ",
@@ -531,8 +510,7 @@
    "url": "https://www.srugim.co.il/101019979-האב-השכול-על-התיעוד-המקומם-איזנקוט-פרץ",
    "time": "Fri, 25 Dec 2026 07:11:36 GMT",
    "ts": 1798182696.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402316",
@@ -551,8 +529,7 @@
    "url": "https://www.ynet.co.il/news/article/rkv1hcj117g",
    "time": "Fri, 25 Dec 2026 09:05:41 +0200",
    "ts": 1798182341.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967745",
@@ -561,8 +538,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967745",
    "time": "Fri, 25 Dec 2026 07:05:20 GMT",
    "ts": 1798182320.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-co-pilot-collapses-flight-attendant-helps-captain",
@@ -571,8 +547,7 @@
    "url": "https://www.i24news.tv/he/news/international/usa-canada/co-pilot-collapses-flight-attendant-helps-captain",
    "time": "Fri, 25 Dec 2026 07:04:44 GMT",
    "ts": 1798182284.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-live-news-2026-12-25",
@@ -581,8 +556,7 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-25",
    "time": "Fri, 25 Dec 2026 07:04:28 GMT",
    "ts": 1798182268.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101019978-תסיסה-במפלגת-ישר-צריך-להטיל-עליו-סנקציות",
@@ -591,8 +565,7 @@
    "url": "https://www.srugim.co.il/101019978-תסיסה-במפלגת-ישר-צריך-להטיל-עליו-סנקציות",
    "time": "Fri, 25 Dec 2026 06:55:42 GMT",
    "ts": 1798181742.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967743",
@@ -601,8 +574,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967743",
    "time": "Fri, 25 Dec 2026 06:53:29 GMT",
    "ts": 1798181609.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402313",
@@ -13723,24 +13695,6 @@
    "time": "Wed, 23 Dec 2026 01:46:43 GMT",
    "ts": 1797990403.0,
    "src": "maariv"
-  },
-  {
-   "id": "walla-383967338",
-   "title": "השחקן והבמאי זוכה האוסקר קלינט איסטווד הלך לעולמו בגיל 96",
-   "text": "השחקן והבמאי האמריקני קלינט איסטווד מת בגיל 96, כך דיווח הלילה (רביעי) הניו יורק טיימס, בהסתמך על דוברת המשפחה סוזי ארונס.\n\n איסטווד, זוכה ארבעה פרסי אוסקר, נחשב לאחד מגדולי הקולנוע האמריקני. לאורך קריירה שנמשכה כשבעה עשורים כיכב בין היתר ב\"הטוב, הרע והמכוער\" וב\"הארי המזוהם\", וביים את \"בלתי נסלח\", \"מיליון דולר בייבי\" ו\"גראן טורינו״.",
-   "url": "https://www.walla.co.il/news/breaking-news/383967338",
-   "time": "Wed, 23 Dec 2026 01:46:22 GMT",
-   "ts": 1797990382.0,
-   "src": "walla"
-  },
-  {
-   "id": "ynet-bknipjo117x",
-   "title": "השחקן והבמאי האגדי קלינט איסטווד הלך לעולמו בגיל 96",
-   "text": "השחקן והבמאי האמריקני קלינט איסטווד, מהדמויות הבולטות בהוליווד וזוכה ארבעה פרסי אוסקר, הלך לעולמו בגיל 96 בביתו בכרמל שבקליפורניה. כך דיווח ה\"ניו יורק טיימס\", בהסתמך על אישור מטעם דוברת משפחתו. איסטווד, שהתפרסם בין היתר בזכות תפקידיו בסרטים \"הטוב, הרע והמכוער\" ו\"הארי המזוהם\", ביים כ-40 סרטים לאורך הקריירה שלו, בהם \"בלתי נסלח\" ו\"מיליון דולר בייבי\".",
-   "url": "https://www.ynet.co.il/news/article/bknipjo117x",
-   "time": "Wed, 23 Dec 2026 03:44:13 +0200",
-   "ts": 1797990253.0,
-   "src": "ynet"
   }
  ]
 }
