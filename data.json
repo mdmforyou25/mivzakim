@@ -1,14 +1,31 @@
 {
  "items": [
   {
+   "id": "srugim-101019983-עמית-סגל-איזנקוט-ניסה-להרגיע-אך-שתי",
+   "title": "עמית סגל: איזנקוט ניסה להרגיע, אך שתי מילים הרסו הכל",
+   "text": "הפרשן הבכיר מבקר את ניסיונות ההרגעה של ראש הממשלה מול מחנה הימין, ומצביע על הטעות הצורמת בנאום הממשלה שמזכירה את ההתנתקות",
+   "url": "https://www.srugim.co.il/101019983-עמית-סגל-איזנקוט-ניסה-להרגיע-אך-שתי",
+   "time": "Fri, 25 Dec 2026 08:24:20 GMT",
+   "ts": 1798187060.0,
+   "src": "srugim"
+  },
+  {
+   "id": "ynet-hklnvoibme",
+   "title": "שר החוץ האיראני: האזור זקוק למבנה ביטחוני חדש, כבר החלו דיונים בנושא",
+   "text": "שר החוץ של איראן עבאס עראקצ'י הבהיר כי \"פתיחת מצר הורמוז מחדש מותנית בהפסקת התוקפנות האמריקנית ובסיום המלחמה\". לדבריו, \"איראן הכריזה על תנאיה לסיום המלחמה. אם אמריקה תקבל את התנאים האלה, המלחמה תסתיים. האזור זקוק למבנה ביטחוני חדש, ודיונים אזוריים בנושא כבר החלו\".",
+   "url": "https://www.ynet.co.il/news/article/hklnvoibme",
+   "time": "Fri, 25 Dec 2026 10:23:56 +0200",
+   "ts": 1798187036.0,
+   "src": "ynet"
+  },
+  {
    "id": "srugim-101019950-יום-הולדת-שמח-עשרה-דברים-שלא-ידעתם-על",
    "title": "יום הולדת שמח: עשרה דברים שלא ידעתם על מירי אלוני",
    "text": "מורה הנהיגה ששינה את מסלול חייה, להקת הרוק שבה כיכבה, המעבר המפתיע לגרמניה והמופע שהעלתה לאחר שרגלה נכרתה: לרגל יום הולדתה ה-77 של מירי אלוני, חזרנו לסיפורים המפתיעים, לרגעים הקשים ולתחנות הפחות מוכרות בחייה של אחת הזמרות הגדולות בישראל",
    "url": "https://www.srugim.co.il/101019950-יום-הולדת-שמח-עשרה-דברים-שלא-ידעתם-על",
    "time": "Fri, 25 Dec 2026 08:20:00 GMT",
    "ts": 1798186800.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-police-chief-orders-action-against-masked-rioters",
@@ -17,8 +34,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/police-chief-orders-action-against-masked-rioters",
    "time": "Fri, 25 Dec 2026 08:19:19 GMT",
    "ts": 1798186759.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101019982-אל-תפספסו-הסגולות-המיוחדות-של-השבת",
@@ -27,8 +43,7 @@
    "url": "https://www.srugim.co.il/101019982-אל-תפספסו-הסגולות-המיוחדות-של-השבת",
    "time": "Fri, 25 Dec 2026 08:15:46 GMT",
    "ts": 1798186546.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402332",
@@ -37,8 +52,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1402332",
    "time": "Fri, 25 Dec 2026 08:13:28 GMT",
    "ts": 1798186408.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967750",
@@ -47,8 +61,16 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967750",
    "time": "Fri, 25 Dec 2026 08:08:58 GMT",
    "ts": 1798186138.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
+  },
+  {
+   "id": "i24-smart-glasses-banned-over-privacy-concerns",
+   "title": "חשש מצילום סתר והטרדות: העולם מתחיל לסגור את הדלת למשקפיים החכמים",
+   "text": "מאיסורי כניסה לבתי משפט וקולנוע בבריטניה, דרך חקירה פלילית בצרפת וקנסות מתוכננים בקוריאה - מדינות ברחבי העולם נלחמות במצלמות שמתחבאות במסגרת רגילה  של משקפיים • אתמול רשמה הולנד את התקדים החריף מכולם - איסור מכירה מיידי על הדגמים של מטא",
+   "url": "https://www.i24news.tv/he/news/science-and-technology/smart-glasses-banned-over-privacy-concerns",
+   "time": "Fri, 25 Dec 2026 08:07:59 GMT",
+   "ts": 1798186079.0,
+   "src": "i24"
   },
   {
    "id": "ynet-rkilv5sb7x",
@@ -57,8 +79,7 @@
    "url": "https://www.ynet.co.il/news/article/rkilv5sb7x",
    "time": "Fri, 25 Dec 2026 10:01:18 +0200",
    "ts": 1798185678.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1i2wliw7g",
@@ -68,8 +89,7 @@
    "time": "Fri, 25 Dec 2026 10:00:04 +0200",
    "ts": 1798185604.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1402330",
@@ -78,8 +98,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1402330",
    "time": "Fri, 25 Dec 2026 07:54:24 GMT",
    "ts": 1798185264.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019981-רעייתו-של-ליברמן-נזקקה-לסיוע-הישועה",
@@ -88,8 +107,7 @@
    "url": "https://www.srugim.co.il/101019981-רעייתו-של-ליברמן-נזקקה-לסיוע-הישועה",
    "time": "Fri, 25 Dec 2026 07:51:04 GMT",
    "ts": 1798185064.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402329",
@@ -98,8 +116,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402329",
    "time": "Fri, 25 Dec 2026 07:50:35 GMT",
    "ts": 1798185035.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hj4000qi11mg",
@@ -108,8 +125,7 @@
    "url": "https://www.ynet.co.il/news/article/hj4000qi11mg",
    "time": "Fri, 25 Dec 2026 09:46:43 +0200",
    "ts": 1798184803.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402326",
@@ -118,8 +134,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402326",
    "time": "Fri, 25 Dec 2026 07:46:13 GMT",
    "ts": 1798184773.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402324",
@@ -128,8 +143,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1402324",
    "time": "Fri, 25 Dec 2026 07:46:02 GMT",
    "ts": 1798184762.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019980-ערן-זהבי-על-המצב-הפוליטי-אנחנו-צריכים",
@@ -138,8 +152,7 @@
    "url": "https://www.srugim.co.il/101019980-ערן-זהבי-על-המצב-הפוליטי-אנחנו-צריכים",
    "time": "Fri, 25 Dec 2026 07:38:02 GMT",
    "ts": 1798184282.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402323",
@@ -148,8 +161,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1402323",
    "time": "Fri, 25 Dec 2026 07:37:15 GMT",
    "ts": 1798184235.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-r1vykcizmg",
@@ -158,8 +170,7 @@
    "url": "https://www.ynet.co.il/news/article/r1vykcizmg",
    "time": "Fri, 25 Dec 2026 09:28:12 +0200",
    "ts": 1798183692.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967747",
@@ -168,8 +179,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967747",
    "time": "Fri, 25 Dec 2026 07:27:06 GMT",
    "ts": 1798183626.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383967746",
@@ -178,8 +188,7 @@
    "url": "https://www.walla.co.il/news/israel/383967746",
    "time": "Fri, 25 Dec 2026 07:25:02 GMT",
    "ts": 1798183502.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bjoqt5jzqe",
@@ -188,8 +197,7 @@
    "url": "https://www.ynet.co.il/news/article/bjoqt5jzqe",
    "time": "Fri, 25 Dec 2026 09:24:53 +0200",
    "ts": 1798183493.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-artc-7ef461f4",
@@ -198,8 +206,7 @@
    "url": "https://www.i24news.tv/he/news/weekend-magazine/artc-7ef461f4",
    "time": "Fri, 25 Dec 2026 07:18:00 GMT",
    "ts": 1798183080.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1402319",
@@ -208,8 +215,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402319",
    "time": "Fri, 25 Dec 2026 07:17:25 GMT",
    "ts": 1798183045.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-ryb00vciwxe",
@@ -218,8 +224,7 @@
    "url": "https://www.ynet.co.il/news/article/ryb00vciwxe",
    "time": "Fri, 25 Dec 2026 09:15:00 +0200",
    "ts": 1798182900.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019952-49-שנים-למותו-עשרה-דברים-שלא-ידעתם-על",
@@ -228,8 +233,7 @@
    "url": "https://www.srugim.co.il/101019952-49-שנים-למותו-עשרה-דברים-שלא-ידעתם-על",
    "time": "Fri, 25 Dec 2026 07:12:00 GMT",
    "ts": 1798182720.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101019979-האב-השכול-על-התיעוד-המקומם-איזנקוט-פרץ",
@@ -238,8 +242,7 @@
    "url": "https://www.srugim.co.il/101019979-האב-השכול-על-התיעוד-המקומם-איזנקוט-פרץ",
    "time": "Fri, 25 Dec 2026 07:11:36 GMT",
    "ts": 1798182696.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402316",
@@ -248,8 +251,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402316",
    "time": "Fri, 25 Dec 2026 07:06:14 GMT",
    "ts": 1798182374.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rkv1hcj117g",
@@ -258,8 +260,7 @@
    "url": "https://www.ynet.co.il/news/article/rkv1hcj117g",
    "time": "Fri, 25 Dec 2026 09:05:41 +0200",
    "ts": 1798182341.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967745",
@@ -268,8 +269,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967745",
    "time": "Fri, 25 Dec 2026 07:05:20 GMT",
    "ts": 1798182320.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-co-pilot-collapses-flight-attendant-helps-captain",
@@ -278,8 +278,7 @@
    "url": "https://www.i24news.tv/he/news/international/usa-canada/co-pilot-collapses-flight-attendant-helps-captain",
    "time": "Fri, 25 Dec 2026 07:04:44 GMT",
    "ts": 1798182284.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-live-news-2026-12-25",
@@ -288,8 +287,7 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-25",
    "time": "Fri, 25 Dec 2026 07:04:28 GMT",
    "ts": 1798182268.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101019978-תסיסה-במפלגת-ישר-צריך-להטיל-עליו-סנקציות",
@@ -298,8 +296,7 @@
    "url": "https://www.srugim.co.il/101019978-תסיסה-במפלגת-ישר-צריך-להטיל-עליו-סנקציות",
    "time": "Fri, 25 Dec 2026 06:55:42 GMT",
    "ts": 1798181742.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967743",
@@ -308,8 +305,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967743",
    "time": "Fri, 25 Dec 2026 06:53:29 GMT",
    "ts": 1798181609.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402313",
@@ -318,8 +314,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1402313",
    "time": "Fri, 25 Dec 2026 06:52:25 GMT",
    "ts": 1798181545.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967742",
@@ -328,8 +323,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967742",
    "time": "Fri, 25 Dec 2026 06:49:33 GMT",
    "ts": 1798181373.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-b1bb119j11qg",
@@ -338,8 +332,7 @@
    "url": "https://www.ynet.co.il/news/article/b1bb119j11qg",
    "time": "Fri, 25 Dec 2026 08:47:11 +0200",
    "ts": 1798181231.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402281",
@@ -348,8 +341,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1402281",
    "time": "Fri, 25 Dec 2026 06:44:25 GMT",
    "ts": 1798181065.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402232",
@@ -368,8 +360,7 @@
    "url": "https://www.walla.co.il/news/israel/383967735",
    "time": "Fri, 25 Dec 2026 06:42:48 GMT",
    "ts": 1798180968.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101019977-אסון-כבד-בדרך-לישראל-הסיכוי-קרוב-ל-100",
@@ -378,8 +369,7 @@
    "url": "https://www.srugim.co.il/101019977-אסון-כבד-בדרך-לישראל-הסיכוי-קרוב-ל-100",
    "time": "Fri, 25 Dec 2026 06:42:43 GMT",
    "ts": 1798180963.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402311",
@@ -388,8 +378,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1402311",
    "time": "Fri, 25 Dec 2026 06:42:42 GMT",
    "ts": 1798180962.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-haaravistim-24-12-26",
@@ -398,8 +387,7 @@
    "url": "https://www.i24news.tv/he/news/i24news-shows/haaravistim/haaravistim-24-12-26",
    "time": "Fri, 25 Dec 2026 06:31:58 GMT",
    "ts": 1798180318.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1402309",
@@ -408,8 +396,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1402309",
    "time": "Fri, 25 Dec 2026 06:30:48 GMT",
    "ts": 1798180248.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019976-תחקיר-קשה-ומטלטל-כך-נהרג-סמר-תמיר-נמרודי",
@@ -418,8 +405,7 @@
    "url": "https://www.srugim.co.il/101019976-תחקיר-קשה-ומטלטל-כך-נהרג-סמר-תמיר-נמרודי",
    "time": "Fri, 25 Dec 2026 06:30:01 GMT",
    "ts": 1798180201.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-harry-potter-tv-series-fans-await",
@@ -428,8 +414,7 @@
    "url": "https://www.i24news.tv/he/news/culture/harry-potter-tv-series-fans-await",
    "time": "Fri, 25 Dec 2026 06:30:00 GMT",
    "ts": 1798180200.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-bj2gcyobml",
@@ -438,8 +423,7 @@
    "url": "https://www.ynet.co.il/news/article/bj2gcyobml",
    "time": "Fri, 25 Dec 2026 08:26:08 +0200",
    "ts": 1798179968.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101019975-זמני-כניסת-שבת-ויציאת-שבת-פרשת-ויחי-תשפז",
@@ -448,8 +432,7 @@
    "url": "https://www.srugim.co.il/101019975-זמני-כניסת-שבת-ויציאת-שבת-פרשת-ויחי-תשפז",
    "time": "Fri, 25 Dec 2026 06:23:28 GMT",
    "ts": 1798179808.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402306",
@@ -458,8 +441,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402306",
    "time": "Fri, 25 Dec 2026 06:11:51 GMT",
    "ts": 1798179111.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402305",
@@ -468,8 +450,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402305",
    "time": "Fri, 25 Dec 2026 06:11:50 GMT",
    "ts": 1798179110.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-syfvcuswmg",
@@ -478,8 +459,7 @@
    "url": "https://www.ynet.co.il/news/article/syfvcuswmg",
    "time": "Fri, 25 Dec 2026 08:10:52 +0200",
    "ts": 1798179052.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sjzxvyi11me",
@@ -488,8 +468,7 @@
    "url": "https://www.ynet.co.il/news/article/sjzxvyi11me",
    "time": "Fri, 25 Dec 2026 08:08:16 +0200",
    "ts": 1798178896.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967738",
@@ -498,8 +477,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967738",
    "time": "Fri, 25 Dec 2026 06:06:46 GMT",
    "ts": 1798178806.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-idf-probe-finds-hostage-nimrodi-killed-by-idf-fire",
@@ -508,8 +486,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/idf-probe-finds-hostage-nimrodi-killed-by-idf-fire",
    "time": "Fri, 25 Dec 2026 06:06:37 GMT",
    "ts": 1798178797.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1402277",
@@ -518,8 +495,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1402277",
    "time": "Fri, 25 Dec 2026 06:00:38 GMT",
    "ts": 1798178438.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-close-spam-trend-boosts-sales-fivefold",
@@ -528,8 +504,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/close-spam-trend-boosts-sales-fivefold",
    "time": "Fri, 25 Dec 2026 06:00:00 GMT",
    "ts": 1798178400.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383967737",
@@ -538,8 +513,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967737",
    "time": "Fri, 25 Dec 2026 05:50:13 GMT",
    "ts": 1798177813.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-mediterranean-tsunami-risk-earthquake-warning",
@@ -548,8 +522,7 @@
    "url": "https://www.i24news.tv/he/news/science-and-technology/mediterranean-tsunami-risk-earthquake-warning",
    "time": "Fri, 25 Dec 2026 05:49:59 GMT",
    "ts": 1798177799.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-doctors-relocate-gaza-envelope-rebuild",
@@ -558,8 +531,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/doctors-relocate-gaza-envelope-rebuild",
    "time": "Fri, 25 Dec 2026 05:30:00 GMT",
    "ts": 1798176600.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383967736",
@@ -568,8 +540,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967736",
    "time": "Fri, 25 Dec 2026 05:28:10 GMT",
    "ts": 1798176490.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-trump-threatens-iran-during-santa-claus-call",
@@ -578,8 +549,7 @@
    "url": "https://www.i24news.tv/he/news/international/usa-canada/trump-threatens-iran-during-santa-claus-call",
    "time": "Fri, 25 Dec 2026 05:26:45 GMT",
    "ts": 1798176405.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-syinouiwmg",
@@ -588,8 +558,7 @@
    "url": "https://www.ynet.co.il/news/article/syinouiwmg",
    "time": "Fri, 25 Dec 2026 07:24:43 +0200",
    "ts": 1798176283.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402296",
@@ -598,8 +567,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1402296",
    "time": "Fri, 25 Dec 2026 05:18:55 GMT",
    "ts": 1798175935.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402295",
@@ -13710,33 +13678,6 @@
    "url": "https://www.ynet.co.il/news/article/bjpmod00z7x",
    "time": "Wed, 23 Dec 2026 00:39:28 +0200",
    "ts": 1797979168.0,
-   "src": "ynet"
-  },
-  {
-   "id": "maariv-article-1401539",
-   "title": "לאחר כחצי שעה: הסתיימה פגישת ארבע העיניים של טראמפ ואיזנקוט | שידור חי",
-   "text": "לאחר כחצי שעה - הסתיימה פגישה ב4 עיניים: כעת החלה פגישת הצוותים המצומצמת, ההרכב: רה״מ, ראש הסגל, ראש המלל, מזכצ , יועץ מדיני ושגריר ישראל בארה״ב לחצו כאן לכל העדכונים&gt;&gt;",
-   "url": "https://www.maariv.co.il/breaking-news/article-1401539",
-   "time": "Tue, 22 Dec 2026 22:36:51 GMT",
-   "ts": 1797979011.0,
-   "src": "maariv"
-  },
-  {
-   "id": "ynet-sy0llo0011xx",
-   "title": "טראמפ על הפסקת הסיוע הצבאי לישראל: \"נתניהו הציע זאת בעצמו, נדבר על זה\"",
-   "text": "נשיא ארה\"ב דונלד טראמפ התייחס בפתח פגישתו עם ראש הממשלה גדי איזנקוט במאר-א-לאגו לסוגיית הפסקת הסיוע הצבאי לישראל, ואמר: \"הסכמנו על כך לפני שנה, עוד לפני ראש הממשלה החדש. נתניהו חשב שהסיוע צריך להסתיים, ולמעשה הציע זאת בעצמו. נדבר על זה\". טראמפ הוסיף על איזנקוט: \"הוא נראה לי אדם נחמד. שמעתי שהוא גם קשוח למדי\". כשנשאל על קריאתו של נתניהו להפגין נגד ממשלת איזנקוט, השיב כי לא שמע על כך.",
-   "url": "https://www.ynet.co.il/news/article/sy0llo0011xx",
-   "time": "Wed, 23 Dec 2026 00:15:33 +0200",
-   "ts": 1797977733.0,
-   "src": "ynet"
-  },
-  {
-   "id": "ynet-yokra14999228",
-   "title": "ציונות אינה גזענות",
-   "text": "האתגר תמיד היה כאן. כאשר האבות והאמהות של הציונות ייסדו את תנועת התחייה והשחרור של העם היהודי - הם ידעו שהסכנה של גזענות רובצת לפתחה. כאשר בונים ומטפחים לאומיות, עלולים להיגרר ללאומנות. כאשר עוסקים בהצלה של עם אחד, עלולים להתנשא על שכניו. כאשר מיישבים ארץ, עלולים להידרדר לתחושת אדנות כלפי הילידים האחרים. כאשר מקימים מדינת לאום יהודית במרחב ערבי - עלולות להתפתח בה תופעות מכוערות של שנאת זרים.  זאת הסיבה לכך שהציונות תמיד התעקשה על כך שהלאומיות היהודית תהיה לאומיות נאורה. החזון ההרצליאני היה לשלב בין עשייה חיונית למען העם היהודי לבין מחוייבות מוחלטת להומניזם כלל אנושי. גם ממשיכיו של הרצל שאפו למצוא איזון דומה. המענה של השמאל הציוני לאיום הגזעני היה סוציאליזם. הקמה של מדינת מופת אשר הרעיון המכונן שלה הוא שוויון. לא חוות של בעלי מטעים הרודים באריסים שלהם  - אלא קיבוצים. לא חברה של אדונים ועבדים - אלא חברת עובדים. אתוס סוציאל דמוקרטי אשר מאמין כי כל בני האדם שווים וכי יש לשאוף לאחוות עמים. המענה של הימין הציוני לאיום הגזעני היה ליברליזם.  הקמה של מדינת מופת אשר הרעיון המכונן שלה הוא חירות. קדושת היחיד. לא הפרדה בין גזעית - אלא חיים בצוותא של בני לאומים שונים. חזון ז׳בוטניסקאי של: ״שם ירוה לו משפע ואושר בן ערב, בן נצרת ובני. כי דגלי - דגל טהר ויושר - יטהר שתי גדות ירדני״.    המציאות תמיד היתה יותר מסובכת ופחות אלגנטית. לאורך כל המאה העשרים הסיכסוך בין יהודים וערבים בארץ ישראל ועל ארץ ישראל הניב תופעות קשות של הדרה, נישול, רדיפה ואלימות. אבל מאיר כהנא, אשר הגיע אלינו ברבע האחרון של המאה הקודמת, היה ייבוא זר מאמריקה אשר נותר נטע זר. גם השמאל של תנועת העבודה וגם הימין של מנחם בגין ויצחק שמיר החרימו אותו. קונצנזוס ישראלי וציוני רחב וייחודי דחה על הסף את האידיאולוגיה של העליונות הגזעית מתוך הבנה עמוקה של הסכנה המוסרית הגלומה בזיהום הכהניסטי. כך שהמראות מעוררי החלחלה שאותם ראינו בשבועות האחרונים אינם רק בלתי אנושיים ובלתי מוסריים - הם גם אנטי ציוניים. לא שבנו ארצה ולא בנינו בה בית לאומי כדי שחוליגנים ירדפו כאן אחרי רופאים ערבים ונהגי אוטובוס ערביים ושליחי וולט ערביים. לא הקמנו מדינה יהודית-דמוקרטית כדי שהמון מוסת יצעק שוב ושוב מוות-לערבים. לא ייתכן שבמדינת ישראל יתרחש ציד אדם, יסמנו לא יהודים ויערכו סלקציה בין יהודים לערבים. ההתפרצות הסוחפת של גזענות היא התקפה בוטה ומסוכנת על המסד המוסרי של המפעל הישראלי. ברור לחלוטין מדוע הגזענות הרימה ראש דווקא עכשיו. מפני שבנימין נתניהו העניק לגיטימיות לכהניזם כאשר הפך את איתמר בן גביר לשר בכיר בממשלתו ולדמות לאומית מרכזית. מפני שהטראומה של ה-7 באוקטובר עוררה בישראלים רבים פחדים קמאיים. ומפני שבשנים שחלפו מאז ה-7 באוקטובר, השלטון הקודם הניח לטרור היהודי להשתולל ביהודה ושומרון. תהליכים של השחתה ערכית אשר ביעבעו מתחת לפני הקרקע עלו מעליה עם גיבושה והקמתה של ברית ה-67 של גדי איזנקוט. אבל העבר אינו מעניין. ההסברים הם עניין להיסטוריונים. מה שחשוב כעת הוא לפעול במהירות ובתקיפות כדי למגר את הגזענות בטרם תהפוך לחלק בלתי נפרד מחיינו.  הפעם האחריות היא בראש ובראשונה על הימין. תפקידו של השמאל הוא רק לא להכליל, לא לנצל לרעה תופעות קיצון ולא להטיל ספק בלגטימיות של קפלן החדש הפעם האחריות היא בראש ובראשונה על הימין. תפקידו של השמאל הוא רק לא להכליל, לא לנצל לרעה תופעות קיצון ולא להטיל ספק בלגטימיות של קפלן החדש. אבל המחנה הלאומי נדרש לבדק בית יסודי. יושב ראש האופוזיציה חייב לחזור אל הלאומיות-הליברלית של גיבוריו - הרצל וז׳בוטינסקי. הליכוד של 2027 חייב ללמוד מחדש ולאמץ מחדש את המורשת הנאורה של הליכוד של מנחם בגין. ההמונים היוצאים להפגין את כאבם ולבטא את מחאתם אל מול ממשלת איזנקוט, חייבים להקיא מתוכם את הכהניזם ואת הכהניסטים. בה בשעה שעל המשטרה להעניק הגנה מלאה ובטחון מלא לכל ערבי ולכל ערביה בכל מקום בארץ - על מנהיגי הימין לבער את הרע מקרבם. גם בעידן שבו אנחנו מפולגים כל כך עלינו לשלב ידיים במלחמת החורמה נגד שנאת האחר ורדיפת האחר. הציונות אינה גזענות - ובימים הקרובים חובתה להוכיח זאת.",
-   "url": "https://www.ynet.co.il/news/article/yokra14999228",
-   "time": "Wed, 23 Dec 2026 00:08:00 +0200",
-   "ts": 1797977280.0,
    "src": "ynet"
   }
  ]
