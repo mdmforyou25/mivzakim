@@ -1,14 +1,49 @@
 {
  "items": [
   {
+   "id": "walla-383967791",
+   "title": "גבר נפצע קשה באירוע ירי באום אל פחם",
+   "text": "גבר נפצע הערב (שישי) באורח קשה באירוע ירי באום אל פחם. המשטרה פתחה בחקירת נסיבות האירוע, שזהותו של הנפגע בו טרם ידועה. על פי החשד, הרקע לירי פלילי.",
+   "url": "https://www.walla.co.il/news/breaking-news/383967791",
+   "time": "Fri, 25 Dec 2026 18:15:35 GMT",
+   "ts": 1798222535.0,
+   "src": "walla"
+  },
+  {
+   "id": "maariv-article-1402441",
+   "title": "שני פצועים בני כ-25 בתאונה בין אופנועים בכביש 1, אחד מהם מחוסר הכרה",
+   "text": "תאונת דרכים התרחשה בין שני אופנועים בכביש 1 סמוך למחלף ענבה. חובשים ופראמדיקים של מד\"א מעניקים במקום טיפול רפואי לשני פצועים בני כ-25, אחד מהם במצב קשה ומחוסר הכרה.",
+   "url": "https://www.maariv.co.il/breaking-news/article-1402441",
+   "time": "Fri, 25 Dec 2026 18:15:03 GMT",
+   "ts": 1798222503.0,
+   "src": "maariv"
+  },
+  {
+   "id": "maariv-article-1402440",
+   "title": "2 פצועים קל ובינוני בתאונת דרכים בין אופנוע לקורקינט חשמלי ברמת גן",
+   "text": "רוכב אופנוע בן 71 נפצע בינוני ורוכב קורקינט חשמלי בן 21 נפצע קל בתאונת דרכים ברחוב זאב ז'בוטינסקי ברמת גן. חובשים ופראמדיקים של מד\"א העניקו להם טיפול רפואי ופינו אותם לבית החולים איכילוב.",
+   "url": "https://www.maariv.co.il/breaking-news/article-1402440",
+   "time": "Fri, 25 Dec 2026 18:13:36 GMT",
+   "ts": 1798222416.0,
+   "src": "maariv"
+  },
+  {
+   "id": "walla-383967790",
+   "title": "שלושה חשודים נעצרו בעקבות פיצוץ המשחק בין פ\"ת לראשל\"צ",
+   "text": "המשטרה עצרה הערב (שישי) שלושה חשודים במעורבות באירוע האלימות שהוביל להפסקת משחק הכדורגל בין הפועל ראשון לציון להפועל פתח תקווה. במהלך המשחק עברו אוהדי הפועל פתח תקווה ליציע היריבה, ירדו לכר הדשא והתעמתו עם שחקני קבוצתם, אנשי הסגל והסדרנים. בעקבות האירוע פתחה המשטרה בחקירה, ושלושת החשודים הובאו לחקירה בתחנת המשטרה.",
+   "url": "https://www.walla.co.il/news/breaking-news/383967790",
+   "time": "Fri, 25 Dec 2026 18:13:31 GMT",
+   "ts": 1798222411.0,
+   "src": "walla"
+  },
+  {
    "id": "ynet-rylfje3wxx",
    "title": "כוויית: מגנים את מתקפת הכטב\"מים נגדנו, ששוגרו מעיראק",
    "text": "משרד החוץ הכווייתי גינה את מתקפת הכטב\"מים ששוגרו אמש לעבר המדינה משטח עיראק. \"אנו מגנים את התקיפות על-ידי קבוצות חמושות משטח. התקיפות מהוות הפרה בוטה של ​​ריבונות כוויית והסלמה מסוכנת, המערערת את הביטחון והיציבות באזור. אנו קוראים לממשלת עיראק לנקוט בצעדים הנדרשים כדי לעצור את התקיפות ולמנוע את חזרתן\", נמסר.",
    "url": "https://www.ynet.co.il/news/article/rylfje3wxx",
    "time": "Fri, 25 Dec 2026 20:01:06 +0200",
    "ts": 1798221666.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402436",
@@ -17,8 +52,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402436",
    "time": "Fri, 25 Dec 2026 17:57:44 GMT",
    "ts": 1798221464.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402435",
@@ -27,8 +61,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1402435",
    "time": "Fri, 25 Dec 2026 17:56:20 GMT",
    "ts": 1798221380.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hyfz273wxe",
@@ -38,8 +71,7 @@
    "time": "Fri, 25 Dec 2026 19:54:31 +0200",
    "ts": 1798221271.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-hyj9zznwql",
@@ -48,8 +80,7 @@
    "url": "https://www.ynet.co.il/news/article/hyj9zznwql",
    "time": "Fri, 25 Dec 2026 19:49:31 +0200",
    "ts": 1798220971.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-s1awox2zmx",
@@ -58,8 +89,7 @@
    "url": "https://www.ynet.co.il/news/article/s1awox2zmx",
    "time": "Fri, 25 Dec 2026 19:48:12 +0200",
    "ts": 1798220892.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967788",
@@ -68,8 +98,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967788",
    "time": "Fri, 25 Dec 2026 17:35:27 GMT",
    "ts": 1798220127.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-suspect-arrested-assaulting-mk-yonatan-shalo",
@@ -78,8 +107,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/suspect-arrested-assaulting-mk-yonatan-shalo",
    "time": "Fri, 25 Dec 2026 17:28:09 GMT",
    "ts": 1798219689.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1402430",
@@ -88,8 +116,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402430",
    "time": "Fri, 25 Dec 2026 17:05:54 GMT",
    "ts": 1798218354.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hywuiy3bxx",
@@ -98,8 +125,7 @@
    "url": "https://www.ynet.co.il/news/article/hywuiy3bxx",
    "time": "Fri, 25 Dec 2026 18:53:48 +0200",
    "ts": 1798217628.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967787",
@@ -108,8 +134,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967787",
    "time": "Fri, 25 Dec 2026 16:53:03 GMT",
    "ts": 1798217583.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383967786",
@@ -119,8 +144,7 @@
    "time": "Fri, 25 Dec 2026 16:20:32 GMT",
    "ts": 1798215632.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "ynet-ry8ocbnb7x",
@@ -129,8 +153,7 @@
    "url": "https://www.ynet.co.il/news/article/ry8ocbnb7x",
    "time": "Fri, 25 Dec 2026 18:07:32 +0200",
    "ts": 1798214852.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkfbk11211mg",
@@ -140,8 +163,7 @@
    "time": "Fri, 25 Dec 2026 17:55:08 +0200",
    "ts": 1798214108.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1402423",
@@ -150,8 +172,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402423",
    "time": "Fri, 25 Dec 2026 15:52:42 GMT",
    "ts": 1798213962.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967785",
@@ -160,8 +181,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967785",
    "time": "Fri, 25 Dec 2026 15:52:08 GMT",
    "ts": 1798213928.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-sky15z3bml",
@@ -170,8 +190,7 @@
    "url": "https://www.ynet.co.il/news/article/sky15z3bml",
    "time": "Fri, 25 Dec 2026 17:23:34 +0200",
    "ts": 1798212214.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402420",
@@ -180,8 +199,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402420",
    "time": "Fri, 25 Dec 2026 15:16:22 GMT",
    "ts": 1798211782.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967784",
@@ -190,8 +208,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967784",
    "time": "Fri, 25 Dec 2026 15:11:03 GMT",
    "ts": 1798211463.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-artc-7ef461f4",
@@ -200,8 +217,7 @@
    "url": "https://www.i24news.tv/he/news/weekend-magazine/artc-7ef461f4",
    "time": "Fri, 25 Dec 2026 15:08:49 GMT",
    "ts": 1798211329.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383967783",
@@ -210,8 +226,7 @@
    "url": "https://www.walla.co.il/news/israel/383967783",
    "time": "Fri, 25 Dec 2026 15:05:03 GMT",
    "ts": 1798211103.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hye5o2twmg",
@@ -221,8 +236,7 @@
    "time": "Fri, 25 Dec 2026 17:00:52 +0200",
    "ts": 1798210852.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-rjcq8jnwmx",
@@ -231,8 +245,7 @@
    "url": "https://www.ynet.co.il/news/article/rjcq8jnwmx",
    "time": "Fri, 25 Dec 2026 16:57:04 +0200",
    "ts": 1798210624.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-israeli-security-official-no-more-large-west-bank",
@@ -241,8 +254,7 @@
    "url": "https://www.i24news.tv/he/general/israeli-security-official-no-more-large-west-bank",
    "time": "Fri, 25 Dec 2026 14:52:12 GMT",
    "ts": 1798210332.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1402415",
@@ -251,8 +263,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1402415",
    "time": "Fri, 25 Dec 2026 14:49:19 GMT",
    "ts": 1798210159.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402414",
@@ -261,8 +272,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402414",
    "time": "Fri, 25 Dec 2026 14:35:27 GMT",
    "ts": 1798209327.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402413",
@@ -271,8 +281,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1402413",
    "time": "Fri, 25 Dec 2026 14:32:55 GMT",
    "ts": 1798209175.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402411",
@@ -281,8 +290,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402411",
    "time": "Fri, 25 Dec 2026 14:28:48 GMT",
    "ts": 1798208928.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967781",
@@ -291,8 +299,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967781",
    "time": "Fri, 25 Dec 2026 14:23:22 GMT",
    "ts": 1798208602.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hyw6qj3z7e",
@@ -301,8 +308,7 @@
    "url": "https://www.ynet.co.il/news/article/hyw6qj3z7e",
    "time": "Fri, 25 Dec 2026 16:22:45 +0200",
    "ts": 1798208565.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1v4jgh11xx",
@@ -311,8 +317,7 @@
    "url": "https://www.ynet.co.il/news/article/r1v4jgh11xx",
    "time": "Fri, 25 Dec 2026 16:22:20 +0200",
    "ts": 1798208540.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402410",
@@ -321,8 +326,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402410",
    "time": "Fri, 25 Dec 2026 14:17:41 GMT",
    "ts": 1798208261.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967780",
@@ -331,8 +335,7 @@
    "url": "https://www.walla.co.il/news/israel/383967780",
    "time": "Fri, 25 Dec 2026 14:13:03 GMT",
    "ts": 1798207983.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-petah-tikva-fans-storm-pitch-state-cup-abandoned",
@@ -341,8 +344,7 @@
    "url": "https://www.i24news.tv/he/news/sport/petah-tikva-fans-storm-pitch-state-cup-abandoned",
    "time": "Fri, 25 Dec 2026 14:12:45 GMT",
    "ts": 1798207965.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-byj4yl3zqe",
@@ -351,8 +353,7 @@
    "url": "https://www.ynet.co.il/news/article/byj4yl3zqe",
    "time": "Fri, 25 Dec 2026 16:12:21 +0200",
    "ts": 1798207941.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1kv8x2zxe",
@@ -361,8 +362,7 @@
    "url": "https://www.ynet.co.il/news/article/r1kv8x2zxe",
    "time": "Fri, 25 Dec 2026 16:05:48 +0200",
    "ts": 1798207548.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402408",
@@ -371,8 +371,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1402408",
    "time": "Fri, 25 Dec 2026 14:04:47 GMT",
    "ts": 1798207487.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967779",
@@ -381,8 +380,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967779",
    "time": "Fri, 25 Dec 2026 14:03:12 GMT",
    "ts": 1798207392.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-S1WXDe3b7l",
@@ -391,8 +389,7 @@
    "url": "https://www.ynet.co.il/news/article/S1WXDe3b7l",
    "time": "Fri, 25 Dec 2026 16:00:56 +0200",
    "ts": 1798207256.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-east-asia-europe-immigration",
@@ -401,8 +398,7 @@
    "url": "https://www.i24news.tv/he/news/weekend-magazine/east-asia-europe-immigration",
    "time": "Fri, 25 Dec 2026 13:58:41 GMT",
    "ts": 1798207121.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-r1xzxxh11mx",
@@ -412,8 +408,7 @@
    "time": "Fri, 25 Dec 2026 15:56:23 +0200",
    "ts": 1798206983.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1402407",
@@ -422,8 +417,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1402407",
    "time": "Fri, 25 Dec 2026 13:52:57 GMT",
    "ts": 1798206777.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402406",
@@ -432,8 +426,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402406",
    "time": "Fri, 25 Dec 2026 13:52:31 GMT",
    "ts": 1798206751.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-live-news-2026-12-25",
@@ -442,8 +435,7 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-25",
    "time": "Fri, 25 Dec 2026 13:51:33 GMT",
    "ts": 1798206693.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1402405",
@@ -452,8 +444,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402405",
    "time": "Fri, 25 Dec 2026 13:47:51 GMT",
    "ts": 1798206471.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967777",
@@ -462,8 +453,7 @@
    "url": "https://www.walla.co.il/news/israel/383967777",
    "time": "Fri, 25 Dec 2026 13:44:30 GMT",
    "ts": 1798206270.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402403",
@@ -472,8 +462,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402403",
    "time": "Fri, 25 Dec 2026 13:41:42 GMT",
    "ts": 1798206102.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402402",
@@ -482,8 +471,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402402",
    "time": "Fri, 25 Dec 2026 13:40:10 GMT",
    "ts": 1798206010.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101019996-רגע-לפני-שבת-איזנקוט-במסר-למפגיני-הימין",
@@ -492,8 +480,7 @@
    "url": "https://www.srugim.co.il/101019996-רגע-לפני-שבת-איזנקוט-במסר-למפגיני-הימין",
    "time": "Fri, 25 Dec 2026 13:35:46 GMT",
    "ts": 1798205746.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402401",
@@ -502,8 +489,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1402401",
    "time": "Fri, 25 Dec 2026 13:32:10 GMT",
    "ts": 1798205530.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402400",
@@ -512,8 +498,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402400",
    "time": "Fri, 25 Dec 2026 13:30:44 GMT",
    "ts": 1798205444.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-skvcaj311xe",
@@ -522,8 +507,7 @@
    "url": "https://www.ynet.co.il/news/article/skvcaj311xe",
    "time": "Fri, 25 Dec 2026 15:24:31 +0200",
    "ts": 1798205071.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-man-20-questioned-by-shin-bet-threat-senior",
@@ -532,8 +516,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/man-20-questioned-by-shin-bet-threat-senior",
    "time": "Fri, 25 Dec 2026 13:21:12 GMT",
    "ts": 1798204872.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-rywdhjnwql",
@@ -542,8 +525,7 @@
    "url": "https://www.ynet.co.il/news/article/rywdhjnwql",
    "time": "Fri, 25 Dec 2026 15:17:49 +0200",
    "ts": 1798204669.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-soroka-doctor-arrested-poisoning-wife",
@@ -552,8 +534,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/soroka-doctor-arrested-poisoning-wife",
    "time": "Fri, 25 Dec 2026 13:13:57 GMT",
    "ts": 1798204437.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101019995-השבכ-עצר-תושב-יוש-בחשד-שתכנן-לפגוע",
@@ -562,8 +543,7 @@
    "url": "https://www.srugim.co.il/101019995-השבכ-עצר-תושב-יוש-בחשד-שתכנן-לפגוע",
    "time": "Fri, 25 Dec 2026 13:08:39 GMT",
    "ts": 1798204119.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967775",
@@ -572,8 +552,7 @@
    "url": "https://www.walla.co.il/news/israel/383967775",
    "time": "Fri, 25 Dec 2026 13:08:33 GMT",
    "ts": 1798204113.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bjzwokhzmg",
@@ -583,8 +562,7 @@
    "time": "Fri, 25 Dec 2026 14:59:46 +0200",
    "ts": 1798203586.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-sjewu1hbqx",
@@ -593,8 +571,7 @@
    "url": "https://www.ynet.co.il/news/article/sjewu1hbqx",
    "time": "Fri, 25 Dec 2026 14:59:02 +0200",
    "ts": 1798203542.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-russian-missile-enters-finland-airspace",
@@ -603,8 +580,7 @@
    "url": "https://www.i24news.tv/he/news/international/europe/russian-missile-enters-finland-airspace",
    "time": "Fri, 25 Dec 2026 12:58:37 GMT",
    "ts": 1798203517.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383967773",
@@ -13702,43 +13678,6 @@
    "time": "Wed, 23 Dec 2026 07:45:55 GMT",
    "ts": 1798011955.0,
    "src": "srugim"
-  },
-  {
-   "id": "ynet-skpxilybqe",
-   "title": "מכרז שנוי במחלוקת: עיריית אריאל תשלם 810 אלף ש'",
-   "text": "עיריית אריאל המשיכה לקבל שירותי גינון מקבלן שזכה במכרז אף שהצעתו לא עמדה בדרישת הניסיון המחייבת, ולא כינסה את ועדת המכרזים לקבלת החלטה מחודשת. השופט אריאל ברגנר מבית המשפט לעניינים מקומיים בעיר קבע לאחרונה כי חברה מתחרה הייתה אמורה לזכות בעבודה, ופסק לה בסוף הליך ארוך פיצוי של כ-656 אלף שקל בתוספת מע\"מ בגין אובדן רווחים. את המכרז לאספקת שירותי גינון פרסמה עיריית אריאל ב-2016. הופיעו בו דרישות ניסיון סותרות – מקלה ומחמירה, ולאחר שנבחר קבלן זוכה, פנתה המפסידה המתחרה לבית המשפט. תחילה בוטל המכרז, אך בהמשך בוטל הצו שניתן בהסכמת הצדדים בערעור, תוך שהובהר כי דרישת הניסיון המחמירה היא המחייבת.   הצעת הזוכה לא עמדה בדרישה זו. למרות זאת, לאחר התייעצות משפטית החליטה העירייה שאין צורך בכינוס נוסף של ועדת המכרזים, וההתקשרות עמו נמשכה. המתחרה, שפניותיה לא הובילו לדיון מחודש, הגישה ב-2018 תביעה בסך כ-2.03 מיליון שקל. לאחר כמה סבבי דיון וערעור נקבע שהעירייה הפרה את חובת תום הלב. בהמשך נפסקו לחברה המפסידה פיצויים, אך בעקבות ערעור נוסף הוחזר התיק מהמחוזי כדי לבחון ולנמק אם היא אכן הייתה זוכה במכרז, ולכן זכאית לרווחים שהייתה מפיקה ממנו. העירייה טענה שגם החברה המתחרה לא עמדה בתנאי הניסיון, משום שהתאגדה רק בפברואר 2013. לדבריה הצעתה הייתה היקרה ביותר באחזקה החודשית, ושבכל מקרה ניתן היה לבטל את המכרז, לפצל את העבודות או שלא לבחור בה. אלא שהמסמכים הראו כי החברה תחזקה כ-334 דונם בפתח תקווה בשנים 2013–2015, ניסיון שעומד בדרישות המכרז, לצד ניקוד נוסף שקיבלה בגין עבודות בראשון לציון וברמת גן. לגבי טענת המחיר, נמצא שהאחזקה החודשית הייתה רק אחד משלושה רכיבים. בעבודות השיקום וההקמה הייתה הצעת החברה הזולה ביותר, ולאחר פסילת הצעת הזוכה היא קיבלה 69.94 מתוך 75 הנקודות האפשריות ברכיבי המחיר. בשקלול הכולל דורגה ראשונה מבין ההצעות הכשרות. העירייה לא הציגה תחשיב נגדי. השופט דחה גם את האפשרות התיאורטית לביטול המכרז או פיצול העבודות: בפועל העירייה קיבלה את מלוא השירותים מהקבלן במשך חמש שנים, ומימשה את כל האופציות. הוא הדגיש שהיא לא יכולה להסתמך על הימנעותה מכינוס הוועדה כדי לטעון שההתקשרות עם המתחרה לא הבשילה.   בחישוב הנזק התקבלה בעיקרה עדות מנהל החברה, מהנדס חקלאות שהציג תמחור ואסמכתאות. לאחר ניכוי עלות הערבות הבנקאית הועמד הרווח החודשי הצפוי על 16,067 שקל. עם זאת, השופט קבע שבמסגרת חובתה להקטין את הנזק, החברה הייתה יכולה לקבל עבודות אחרות ולחזור לחיי עסקים רגילים בתום שנתיים. לכן נפסקו לה 385,608 שקל בגין אובדן רווחים מהשירותים השוטפים ועוד 270,960 שקל עבור עבודות שיקום והקמה, בהתבסס על הזמנות שבוצעו בפועל. לסכום הכולל יתווסף מע\"מ. העירייה חויבה גם בהוצאות משפט ושכר טרחת עו\"ד עבור ההליך כולו בסך 30 אלף שקל בתוספת מע\"מ. בחישוב הכולל מדובר בסכום של כ-810 אלף שקל. • לקריאת פסק הדין המלא – לחצו כאן • הכתבה בשיתוף אתר המשפט הישראלי פסקדין • שמות באי כוח הצדדים לא צוינו בפסק הדין • עו\"ד יצחק וכטל עוסק במשפט מסחרי • הכותב לא ייצג בתיק • בהכנת הכתבה לקח חלק צוות העורכים של אתר פסקדין • ynet הוא שותף באתר פסקדין",
-   "url": "https://www.ynet.co.il/economy/article/skpxilybqe",
-   "time": "Wed, 23 Dec 2026 09:45:20 +0200",
-   "ts": 1798011920.0,
-   "src": "ynet",
-   "cat": "כלכלה"
-  },
-  {
-   "id": "walla-383967361",
-   "title": "חשד להונאת ארנונה בכ-5 מיליון שקל בירושלים: 18 נעצרו, בהם עובדי עירייה",
-   "text": "המשטרה עצרה הבוקר (רביעי) 18 תושבי מזרח ירושלים, בהם שלושה עובדי עירייה בהווה ובעבר ועורכת דין, בחשד למעורבות ברשת הונאה שפעלה משנת 2024. לפי החשד, המעורבים אישרו מאות בקשות כוזבות להנחות בארנונה באמצעות מסמכים מזויפים, וגרמו לנזק של כ-5 מיליון שקלים לקופת העירייה. במהלך המעצרים נתפסו חמישה רכבי יוקרה, שני אופנועים ועשרות אלפי שקלים במזומן. החשודים נחקרים בחשד לעבירות מרמה, זיוף, שוחד והפרת אמונים.",
-   "url": "https://www.walla.co.il/news/breaking-news/383967361",
-   "time": "Wed, 23 Dec 2026 07:43:52 GMT",
-   "ts": 1798011832.0,
-   "src": "walla"
-  },
-  {
-   "id": "maariv-article-1401607",
-   "title": "רייטינג: אחרי 27 ימים - שרון גל שחזר את ההישג של איילה חסון",
-   "text": "רייטינג: ערוץ 14 רשם ערב מוצלח במיוחד מול מתחריו, כשהצליח לגבור על רשת 13 בכל ארבע רצועות השידור ואף להקדים את קשת 12 בשעות שלפני המהדורה המרכזית. קשת 12 מצדה שמרה על ההובלה ביתר רצועות הערב, עם \"הכוכב הבא לאירוויזיון\" בראש טבלת הרייטינג. התחרות הצמודה ביותר נרשמה ברצועת המהדורות המוקדמות, שם שרון גל בערוץ 14 הגיע ל-8.5% רייטינג, לעומת 8.4% לעופר חדד בקשת 12. באופן מעניין, שתי התוכניות רשמו מספר זהה של צופים - 227 אלף. זו גם הפעם הראשונה לאחר 27 ימים שערוץ 14 מצליח לעקוף ברייטינג את ערוץ 12 מאז איילה חסון. רביב דרוקר עם \"אזור בחירה\" ברשת 13 הסתפק ב-4.8% וב-165 אלף צופים, ואילו \"הכוורת\" בכאן 11 רשמה 2.1% ו-57 אלף צופים. לתמונת הרייטינג המלאה לחצו כאן",
-   "url": "https://www.maariv.co.il/breaking-news/article-1401607",
-   "time": "Wed, 23 Dec 2026 07:43:02 GMT",
-   "ts": 1798011782.0,
-   "src": "maariv"
-  },
-  {
-   "id": "maariv-article-1401606",
-   "title": "עוקץ הארנונה בירושלים: 18 עצורים בחשד להונאה ב-5 מיליון שקל",
-   "text": "פרשת הונאה רחבת היקף בעיריית ירושלים נחשפה הבוקר (רביעי), עם מעצרם של 18 חשודים, תושבי מזרח ירושלים, בהם שלושה עובדי עירייה בהווה ובעבר, בני משפחותיהם, עורכת דין ותושבים שעל פי החשד נהנו מהנחות בלתי חוקיות בתשלומי הארנונה. על פי הערכות ראשוניות במשטרה, הנזק שנגרם לקופת העירייה נאמד בכחמישה מיליון שקל.",
-   "url": "https://www.maariv.co.il/breaking-news/article-1401606",
-   "time": "Wed, 23 Dec 2026 07:41:50 GMT",
-   "ts": 1798011710.0,
-   "src": "maariv"
   }
  ]
 }
