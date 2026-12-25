@@ -1,14 +1,31 @@
 {
  "items": [
   {
+   "id": "walla-383967736",
+   "title": "צעיר נפצע בינוני לאחר שרכבו התנגש במעקה בטיחות בנתיבי איילון",
+   "text": "צעיר, כבן 20, נפצע בתאונת דרכים לאחר שרכבו התנגש במעקה בטיחות בנתיבי איילון. חובשים ופראמדיקים של מד\"א העניקו לו טיפול רפואי ופינו אותו לבית החולים וולפסון כשהוא במצב בינוני עם חבלה רב מערכתית.",
+   "url": "https://www.walla.co.il/news/breaking-news/383967736",
+   "time": "Fri, 25 Dec 2026 05:28:10 GMT",
+   "ts": 1798176490.0,
+   "src": "walla"
+  },
+  {
+   "id": "ynet-syinouiwmg",
+   "title": "אוקראינה: 4 פצועים במתקפה רוסית באזור העיר זפוריז'יה",
+   "text": "ארבעה בני אדם נפצעו במתקפת כטב\"מים, ארטילריה וטילים רוסית על אזור העיר זפוריז'יה שבדרום-מזרח אוקראינה במהלך 24 השעות האחרונות. כך הודיעו הרשויות המקומיות.",
+   "url": "https://www.ynet.co.il/news/article/syinouiwmg",
+   "time": "Fri, 25 Dec 2026 07:24:43 +0200",
+   "ts": 1798176283.0,
+   "src": "ynet"
+  },
+  {
    "id": "maariv-article-1402296",
    "title": "האדמירל הטורקי לועג לישראל: \"לא מצליחים להוריד את איראן\"",
    "text": "האדמירל הטורקי במילואים, ג'ם גורדניז, טען כי עוצמתו של חיל האוויר הישראלי אינה מספיקה כדי להכניע את איראן, והשתמש בעימות בין השתיים כדוגמה לחשיבותן של מערכות טילים ואמצעים אסימטריים על פני מטוסי קרב מתקדמים. דבריו של גורדניז פורסמו ברשתות החברתיות. לדברי גורדניז, \"חיל האוויר של ישראל חזק מאוד, אבל הם לא מצליחים להוריד את איראן על הברכיים\". הוא קשר את הדברים לוויכוח הפנימי בטורקיה סביב מטוסי הקרב המתקדמים, ואמר כי ישנם גורמים במדינתו התוהים: \"מטוסי ה-F-35 לא מגיעים, אין לנו מטוס מדור חמישי, מה נעשה?\". בתגובה לטענות אלה ציין: \"בבקשה, לאיראן אין מטוסים בכלל, אבל הם ממש לא נותנים לישראל להרים ציפור באוויר\".  בכיר חיל הים הטורקי לשעבר אף התייחס לאירוע ביטחוני שאירע לאחרונה, וטען כי \"לפני כמה ימים שוב בוצע ירי לעבר כווית, ומערכות הפטריוט שם לא הצליחו לעשות דבר\". על בסיס דוגמאות אלה סיכם גורדניז את תפיסתו האסטרטגית, והסביר כי \"אם במקום מטוסים יש לך מערכות טילים ואמצעים אסימטריים אחרים, אפשר להביס את הצד השני באופן אסטרטגי או להבטיח את ביטחונך\". הוא הוסיף כי תופעה דומה ניכרת גם בזירה נוספת: \"ראינו זאת באיראן ואנו רואים זאת באוקראינה. לאוקראינה אין צי ימי, אבל היא משיגה שליטה ימית מלאה בים השחור. איך זה קורה?\". בסיום דבריו מתח גורדניז ביקורת חריפה על גורמים בטורקיה ועל העמדות המובעות סביב פרויקט KAAN ומטוסי ה-F-35. \"לכן אסור להקשיב להזיות האטלנטיות אצלנו\", אמר, והוסיף: \"הם כמעט עומדים לחגוג את המחשבה שנוותר על KAAN בגלל שנקבל F-35. אי אפשר להאמין\". גורדניז, המוכר בטורקיה כאחד מאדריכלי דוקטרינת \"המולדת הכחולה\" הימית, נחשב לפרשן ביטחוני בולט במדינה. דבריו נאמרו על רקע המאמץ הטורקי לשמר עליונות אווירית, לאחר שארצות הברית הדיחה את אנקרה מתוכנית מטוסי הקרב F-35 בשנת 2019 בעקבות רכישת מערכת ההגנה האווירית הרוסית S-400. מאז מקדמת טורקיה את פיתוח מטוס הקרב המקומי מדור חמישי, KAAN, שביצע את טיסת הבכורה שלו בפברואר 2024 ונועד להפחית את תלותה של המדינה ברכש ביטחוני מערבי.",
    "url": "https://www.maariv.co.il/news/world/article-1402296",
    "time": "Fri, 25 Dec 2026 05:18:55 GMT",
    "ts": 1798175935.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402295",
@@ -17,8 +34,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402295",
    "time": "Fri, 25 Dec 2026 05:16:37 GMT",
    "ts": 1798175797.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402294",
@@ -27,8 +43,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402294",
    "time": "Fri, 25 Dec 2026 05:15:29 GMT",
    "ts": 1798175729.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402293",
@@ -37,8 +52,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402293",
    "time": "Fri, 25 Dec 2026 05:14:03 GMT",
    "ts": 1798175643.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hy9yrfkb7l",
@@ -48,8 +62,7 @@
    "time": "Fri, 25 Dec 2026 07:12:40 +0200",
    "ts": 1798175560.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1402292",
@@ -58,8 +71,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402292",
    "time": "Fri, 25 Dec 2026 05:12:01 GMT",
    "ts": 1798175521.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402291",
@@ -68,8 +80,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402291",
    "time": "Fri, 25 Dec 2026 05:10:37 GMT",
    "ts": 1798175437.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402290",
@@ -78,8 +89,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402290",
    "time": "Fri, 25 Dec 2026 05:09:26 GMT",
    "ts": 1798175366.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rkba29czql",
@@ -89,8 +99,7 @@
    "time": "Fri, 25 Dec 2026 07:06:05 +0200",
    "ts": 1798175165.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-yokra14998646",
@@ -100,8 +109,7 @@
    "time": "Fri, 25 Dec 2026 07:03:32 +0200",
    "ts": 1798175012.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-s1mmhp9wxe",
@@ -111,8 +119,7 @@
    "time": "Fri, 25 Dec 2026 07:01:12 +0200",
    "ts": 1798174872.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-bj49att11qg",
@@ -122,8 +129,7 @@
    "time": "Fri, 25 Dec 2026 07:00:06 +0200",
    "ts": 1798174806.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "i24-missile-ship-yemen-rare-look",
@@ -132,8 +138,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/missile-ship-yemen-rare-look",
    "time": "Fri, 25 Dec 2026 05:00:00 GMT",
    "ts": 1798174800.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383967734",
@@ -142,8 +147,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967734",
    "time": "Fri, 25 Dec 2026 04:52:55 GMT",
    "ts": 1798174375.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-yokra14998841",
@@ -152,8 +156,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14998841",
    "time": "Fri, 25 Dec 2026 06:31:07 +0200",
    "ts": 1798173067.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-b111zmzj11xe",
@@ -163,8 +166,7 @@
    "time": "Fri, 25 Dec 2026 06:30:00 +0200",
    "ts": 1798173000.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-byxicrjbmg",
@@ -174,8 +176,7 @@
    "time": "Fri, 25 Dec 2026 06:30:00 +0200",
    "ts": 1798173000.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-sym93bswml",
@@ -185,8 +186,7 @@
    "time": "Fri, 25 Dec 2026 06:30:00 +0200",
    "ts": 1798173000.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-bkl4zuo117l",
@@ -196,8 +196,7 @@
    "time": "Fri, 25 Dec 2026 06:30:00 +0200",
    "ts": 1798173000.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-hkadiiowql",
@@ -207,8 +206,7 @@
    "time": "Fri, 25 Dec 2026 06:30:00 +0200",
    "ts": 1798173000.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-sksnppjbmx",
@@ -217,8 +215,7 @@
    "url": "https://www.ynet.co.il/news/article/sksnppjbmx",
    "time": "Fri, 25 Dec 2026 06:14:00 +0200",
    "ts": 1798172040.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402280",
@@ -227,8 +224,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1402280",
    "time": "Fri, 25 Dec 2026 04:00:38 GMT",
    "ts": 1798171238.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402262",
@@ -237,8 +233,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1402262",
    "time": "Fri, 25 Dec 2026 04:00:38 GMT",
    "ts": 1798171238.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402258",
@@ -247,8 +242,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1402258",
    "time": "Fri, 25 Dec 2026 04:00:38 GMT",
    "ts": 1798171238.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402256",
@@ -257,8 +251,7 @@
    "url": "https://www.maariv.co.il/news/weather/article-1402256",
    "time": "Fri, 25 Dec 2026 04:00:38 GMT",
    "ts": 1798171238.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402254",
@@ -267,8 +260,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1402254",
    "time": "Fri, 25 Dec 2026 04:00:38 GMT",
    "ts": 1798171238.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402247",
@@ -277,8 +269,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1402247",
    "time": "Fri, 25 Dec 2026 04:00:38 GMT",
    "ts": 1798171238.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402246",
@@ -287,8 +278,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1402246",
    "time": "Fri, 25 Dec 2026 04:00:38 GMT",
    "ts": 1798171238.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402239",
@@ -297,8 +287,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1402239",
    "time": "Fri, 25 Dec 2026 04:00:38 GMT",
    "ts": 1798171238.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402229",
@@ -307,8 +296,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1402229",
    "time": "Fri, 25 Dec 2026 04:00:38 GMT",
    "ts": 1798171238.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402209",
@@ -317,8 +305,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1402209",
    "time": "Fri, 25 Dec 2026 04:00:38 GMT",
    "ts": 1798171238.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-heat-eases-weekend-storms-snow-hermon",
@@ -327,8 +314,7 @@
    "url": "https://www.i24news.tv/he/news/weather/heat-eases-weekend-storms-snow-hermon",
    "time": "Fri, 25 Dec 2026 04:00:00 GMT",
    "ts": 1798171200.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-bydcabrbxl",
@@ -338,8 +324,7 @@
    "time": "Fri, 25 Dec 2026 06:00:00 +0200",
    "ts": 1798171200.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-sjldwxbb7l",
@@ -349,8 +334,7 @@
    "time": "Fri, 25 Dec 2026 06:00:00 +0200",
    "ts": 1798171200.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-bjni2vte7g",
@@ -360,8 +344,7 @@
    "time": "Fri, 25 Dec 2026 06:00:00 +0200",
    "ts": 1798171200.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-b1ap5iteql",
@@ -382,8 +365,7 @@
    "time": "Fri, 25 Dec 2026 06:00:00 +0200",
    "ts": 1798171200.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-ry41emhzqg",
@@ -393,8 +375,7 @@
    "time": "Fri, 25 Dec 2026 06:00:00 +0200",
    "ts": 1798171200.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-sjunmgtbml",
@@ -404,8 +385,7 @@
    "time": "Fri, 25 Dec 2026 06:00:00 +0200",
    "ts": 1798171200.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-sk94zzrw7l",
@@ -415,8 +395,7 @@
    "time": "Fri, 25 Dec 2026 06:00:00 +0200",
    "ts": 1798171200.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-bj00z5e6lqg",
@@ -426,8 +405,7 @@
    "time": "Fri, 25 Dec 2026 06:00:00 +0200",
    "ts": 1798171200.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-rjvkvhplxe",
@@ -437,8 +415,7 @@
    "time": "Fri, 25 Dec 2026 06:00:00 +0200",
    "ts": 1798171200.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-bjv0g811wmg",
@@ -448,8 +425,7 @@
    "time": "Fri, 25 Dec 2026 06:00:00 +0200",
    "ts": 1798171200.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-s111g6xszqg",
@@ -459,8 +435,7 @@
    "time": "Fri, 25 Dec 2026 06:00:00 +0200",
    "ts": 1798171200.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-hkgunzb11xg",
@@ -470,8 +445,7 @@
    "time": "Fri, 25 Dec 2026 06:00:00 +0200",
    "ts": 1798171200.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-r1hqgeb11xx",
@@ -481,8 +455,7 @@
    "time": "Fri, 25 Dec 2026 06:00:00 +0200",
    "ts": 1798171200.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-rjcu6kez7e",
@@ -492,8 +465,7 @@
    "time": "Fri, 25 Dec 2026 06:00:00 +0200",
    "ts": 1798171200.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-s1dkawwzmg",
@@ -503,8 +475,7 @@
    "time": "Fri, 25 Dec 2026 06:00:00 +0200",
    "ts": 1798171200.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-bkxflxxwql",
@@ -514,8 +485,7 @@
    "time": "Fri, 25 Dec 2026 06:00:00 +0200",
    "ts": 1798171200.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-ryohg7rb7x",
@@ -525,8 +495,7 @@
    "time": "Fri, 25 Dec 2026 06:00:00 +0200",
    "ts": 1798171200.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-r1mrtm11zxg",
@@ -536,8 +505,7 @@
    "time": "Fri, 25 Dec 2026 06:00:00 +0200",
    "ts": 1798171200.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-byrzq61117x",
@@ -547,8 +515,7 @@
    "time": "Fri, 25 Dec 2026 06:00:00 +0200",
    "ts": 1798171200.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-h1l6lmsbml",
@@ -558,8 +525,7 @@
    "time": "Fri, 25 Dec 2026 06:00:00 +0200",
    "ts": 1798171200.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-bkbwotjwml",
@@ -569,8 +535,7 @@
    "time": "Fri, 25 Dec 2026 06:00:00 +0200",
    "ts": 1798171200.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-r1ugchbzmg",
@@ -580,8 +545,7 @@
    "time": "Fri, 25 Dec 2026 06:00:00 +0200",
    "ts": 1798171200.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-r1tgjrkwmg",
@@ -591,8 +555,7 @@
    "time": "Fri, 25 Dec 2026 06:00:00 +0200",
    "ts": 1798171200.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-rymjxakzml",
@@ -602,8 +565,7 @@
    "time": "Fri, 25 Dec 2026 06:00:00 +0200",
    "ts": 1798171200.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-hjinqq1111qx",
@@ -613,8 +575,7 @@
    "time": "Fri, 25 Dec 2026 06:00:00 +0200",
    "ts": 1798171200.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-sjfnfzrbql",
@@ -624,8 +585,7 @@
    "time": "Fri, 25 Dec 2026 06:00:00 +0200",
    "ts": 1798171200.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-hyodmf5z7e",
@@ -634,8 +594,7 @@
    "url": "https://www.ynet.co.il/news/article/hyodmf5z7e",
    "time": "Fri, 25 Dec 2026 05:51:00 +0200",
    "ts": 1798170660.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-ndvb0y6li",
@@ -13723,24 +13682,6 @@
    "time": "Tue, 22 Dec 2026 19:49:06 GMT",
    "ts": 1797968946.0,
    "src": "srugim"
-  },
-  {
-   "id": "maariv-article-1401508",
-   "title": "מרדכי דוד הפעיל קולות מואזין מחוץ לביתו של יעקב אשר",
-   "text": "יעקב הרשקוביץ: מרדכי דוד הפעיל קולות מואזין מחוץ לביתו של יעקב אשר צילום: הילל בן אור צפו 🎥 https://t.co/d6zF15B3HK &mdash; חדשות הסקופים (@Haskupim) December 22, 2026",
-   "url": "https://www.maariv.co.il/breaking-news/article-1401508",
-   "time": "Tue, 22 Dec 2026 19:49:04 GMT",
-   "ts": 1797968944.0,
-   "src": "maariv"
-  },
-  {
-   "id": "i24-rabid-badger-found-lower-galilee-six-exposed",
-   "title": "גירית נגועה בכלבת נמצאה ביישוב בגליל התחתון, שישה אנשים נחשפו | אלה ההנחיות לציבור",
-   "text": "משרד הבריאות מעדכן כי השישה באו במגע עם החיה ביישוב אלון הגליל והופנו לקבלת טיפול רפואי • מי שבא במגע עם הגירית מתבקש לפנות ללשכת הבריאות בעפולה",
-   "url": "https://www.i24news.tv/he/news/news/health/rabid-badger-found-lower-galilee-six-exposed",
-   "time": "Tue, 22 Dec 2026 19:48:20 GMT",
-   "ts": 1797968900.0,
-   "src": "i24"
   }
  ]
 }
