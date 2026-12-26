@@ -7,7 +7,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967878",
    "time": "Sat, 26 Dec 2026 19:42:39 GMT",
    "ts": 1798314159.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-syi00swtwme",
@@ -17,7 +18,8 @@
    "time": "Sat, 26 Dec 2026 21:41:01 +0200",
    "ts": 1798314061.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "walla-383967877",
@@ -26,7 +28,8 @@
    "url": "https://www.walla.co.il/news/israel/383967877",
    "time": "Sat, 26 Dec 2026 19:38:44 GMT",
    "ts": 1798313924.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-bkw00v9azqx",
@@ -35,7 +38,8 @@
    "url": "https://www.ynet.co.il/news/article/bkw00v9azqx",
    "time": "Sat, 26 Dec 2026 21:38:40 +0200",
    "ts": 1798313920.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1402685",
@@ -44,7 +48,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402685",
    "time": "Sat, 26 Dec 2026 19:37:42 GMT",
    "ts": 1798313862.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "i24-right-wing-protest-resumes-tel-aviv-tonight",
@@ -53,7 +58,8 @@
    "url": "https://www.i24news.tv/he/news/news/local/right-wing-protest-resumes-tel-aviv-tonight",
    "time": "Sat, 26 Dec 2026 19:37:03 GMT",
    "ts": 1798313823.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "ynet-one542807",
@@ -63,7 +69,8 @@
    "time": "Sat, 26 Dec 2026 21:33:26 +0200",
    "ts": 1798313606.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "ynet-skqdlc6zqg",
@@ -72,7 +79,8 @@
    "url": "https://www.ynet.co.il/news/article/skqdlc6zqg",
    "time": "Sat, 26 Dec 2026 21:32:50 +0200",
    "ts": 1798313570.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101020011-תקיפה-חריגה-בלבנון-צהל-תקף-בכיר",
@@ -81,7 +89,8 @@
    "url": "https://www.srugim.co.il/101020011-תקיפה-חריגה-בלבנון-צהל-תקף-בכיר",
    "time": "Sat, 26 Dec 2026 19:30:01 GMT",
    "ts": 1798313401.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-hyi00n9tzxx",
@@ -90,7 +99,8 @@
    "url": "https://www.ynet.co.il/news/article/hyi00n9tzxx",
    "time": "Sat, 26 Dec 2026 21:29:20 +0200",
    "ts": 1798313360.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "i24-live-news-2026-12-02",
@@ -99,7 +109,8 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-02",
    "time": "Sat, 26 Dec 2026 19:29:04 GMT",
    "ts": 1798313344.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "maariv-article-1402683",
@@ -108,7 +119,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402683",
    "time": "Sat, 26 Dec 2026 19:28:29 GMT",
    "ts": 1798313309.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-ryczs5pbmg",
@@ -117,7 +129,8 @@
    "url": "https://www.ynet.co.il/news/article/ryczs5pbmg",
    "time": "Sat, 26 Dec 2026 21:27:54 +0200",
    "ts": 1798313274.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383967876",
@@ -126,7 +139,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967876",
    "time": "Sat, 26 Dec 2026 19:27:45 GMT",
    "ts": 1798313265.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1402682",
@@ -135,7 +149,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402682",
    "time": "Sat, 26 Dec 2026 19:26:40 GMT",
    "ts": 1798313200.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1402681",
@@ -144,7 +159,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402681",
    "time": "Sat, 26 Dec 2026 19:23:35 GMT",
    "ts": 1798313015.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-b18twc6zqx",
@@ -153,7 +169,8 @@
    "url": "https://www.ynet.co.il/news/article/b18twc6zqx",
    "time": "Sat, 26 Dec 2026 21:14:20 +0200",
    "ts": 1798312460.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101020010-מאות-מפגינים-ירדו-לחסום-את-איילון-הכביש",
@@ -162,7 +179,8 @@
    "url": "https://www.srugim.co.il/101020010-מאות-מפגינים-ירדו-לחסום-את-איילון-הכביש",
    "time": "Sat, 26 Dec 2026 19:13:57 GMT",
    "ts": 1798312437.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1402677",
@@ -171,7 +189,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402677",
    "time": "Sat, 26 Dec 2026 19:13:54 GMT",
    "ts": 1798312434.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1402676",
@@ -180,7 +199,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402676",
    "time": "Sat, 26 Dec 2026 19:13:46 GMT",
    "ts": 1798312426.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-sjkh119abql",
@@ -189,7 +209,8 @@
    "url": "https://www.ynet.co.il/news/article/sjkh119abql",
    "time": "Sat, 26 Dec 2026 21:12:57 +0200",
    "ts": 1798312377.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "i24-haifa-taxi-driver-tear-gas-attack",
@@ -198,7 +219,8 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/haifa-taxi-driver-tear-gas-attack",
    "time": "Sat, 26 Dec 2026 19:10:36 GMT",
    "ts": 1798312236.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "ynet-b1ucectzxg",
@@ -207,7 +229,8 @@
    "url": "https://www.ynet.co.il/news/article/b1ucectzxg",
    "time": "Sat, 26 Dec 2026 21:10:32 +0200",
    "ts": 1798312232.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-bjw4gcazmg",
@@ -216,7 +239,8 @@
    "url": "https://www.ynet.co.il/news/article/bjw4gcazmg",
    "time": "Sat, 26 Dec 2026 21:08:11 +0200",
    "ts": 1798312091.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1402674",
@@ -225,7 +249,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402674",
    "time": "Sat, 26 Dec 2026 19:06:12 GMT",
    "ts": 1798311972.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-hjrzj5az7e",
@@ -234,7 +259,8 @@
    "url": "https://www.ynet.co.il/news/article/hjrzj5az7e",
    "time": "Sat, 26 Dec 2026 21:03:02 +0200",
    "ts": 1798311782.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-b1ndaktzqg",
@@ -243,7 +269,8 @@
    "url": "https://www.ynet.co.il/news/article/b1ndaktzqg",
    "time": "Sat, 26 Dec 2026 21:00:29 +0200",
    "ts": 1798311629.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101020009-אחרי-65-שנה-רוברט-חזר-לשם-משפחתו-היהודי",
@@ -252,7 +279,8 @@
    "url": "https://www.srugim.co.il/101020009-אחרי-65-שנה-רוברט-חזר-לשם-משפחתו-היהודי",
    "time": "Sat, 26 Dec 2026 18:58:59 GMT",
    "ts": 1798311539.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-hjfp3k611me",
@@ -261,7 +289,8 @@
    "url": "https://www.ynet.co.il/news/article/hjfp3k611me",
    "time": "Sat, 26 Dec 2026 20:54:49 +0200",
    "ts": 1798311289.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383967873",
@@ -270,7 +299,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967873",
    "time": "Sat, 26 Dec 2026 18:54:26 GMT",
    "ts": 1798311266.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1402668",
@@ -279,7 +309,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402668",
    "time": "Sat, 26 Dec 2026 18:54:22 GMT",
    "ts": 1798311262.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383967872",
@@ -288,7 +319,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967872",
    "time": "Sat, 26 Dec 2026 18:53:04 GMT",
    "ts": 1798311184.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1402667",
@@ -297,7 +329,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402667",
    "time": "Sat, 26 Dec 2026 18:51:23 GMT",
    "ts": 1798311083.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1402666",
@@ -306,7 +339,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402666",
    "time": "Sat, 26 Dec 2026 18:46:59 GMT",
    "ts": 1798310819.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383967871",
@@ -315,7 +349,8 @@
    "url": "https://www.walla.co.il/news/israel/383967871",
    "time": "Sat, 26 Dec 2026 18:46:38 GMT",
    "ts": 1798310798.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-sjc11sypbxl",
@@ -324,7 +359,8 @@
    "url": "https://www.ynet.co.il/news/article/sjc11sypbxl",
    "time": "Sat, 26 Dec 2026 20:45:54 +0200",
    "ts": 1798310754.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-s1fi5tp11qx",
@@ -333,7 +369,8 @@
    "url": "https://www.ynet.co.il/news/article/s1fi5tp11qx",
    "time": "Sat, 26 Dec 2026 20:44:14 +0200",
    "ts": 1798310654.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "i24-western-wall-rabbi-family-attacked-pepper-spray",
@@ -342,7 +379,8 @@
    "url": "https://www.i24news.tv/he/news/news/local/western-wall-rabbi-family-attacked-pepper-spray",
    "time": "Sat, 26 Dec 2026 18:33:22 GMT",
    "ts": 1798310002.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "srugim-101020008-מוצש-שלישי-בקפלן-אלפי-אנשים-כבר-בצומת",
@@ -351,7 +389,8 @@
    "url": "https://www.srugim.co.il/101020008-מוצש-שלישי-בקפלן-אלפי-אנשים-כבר-בצומת",
    "time": "Sat, 26 Dec 2026 18:31:54 GMT",
    "ts": 1798309914.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-h1nrdytbqg",
@@ -360,7 +399,8 @@
    "url": "https://www.ynet.co.il/news/article/h1nrdytbqg",
    "time": "Sat, 26 Dec 2026 20:31:42 +0200",
    "ts": 1798309902.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383967870",
@@ -369,7 +409,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967870",
    "time": "Sat, 26 Dec 2026 18:26:48 GMT",
    "ts": 1798309608.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-sk2yshww7g",
@@ -378,7 +419,8 @@
    "url": "https://www.ynet.co.il/news/article/sk2yshww7g",
    "time": "Sat, 26 Dec 2026 20:25:07 +0200",
    "ts": 1798309507.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-hkskmha117l",
@@ -387,7 +429,8 @@
    "url": "https://www.ynet.co.il/news/article/hkskmha117l",
    "time": "Sat, 26 Dec 2026 20:23:20 +0200",
    "ts": 1798309400.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "i24-shabak-arrest-eisenkot-threat",
@@ -396,7 +439,8 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/shabak-arrest-eisenkot-threat",
    "time": "Sat, 26 Dec 2026 18:17:49 GMT",
    "ts": 1798309069.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "ynet-b1mkd00pzqx",
@@ -405,7 +449,8 @@
    "url": "https://www.ynet.co.il/news/article/b1mkd00pzqx",
    "time": "Sat, 26 Dec 2026 20:13:55 +0200",
    "ts": 1798308835.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-hjqu7ktb7l",
@@ -414,7 +459,8 @@
    "url": "https://www.ynet.co.il/news/article/hjqu7ktb7l",
    "time": "Sat, 26 Dec 2026 20:13:51 +0200",
    "ts": 1798308831.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383967868",
@@ -423,7 +469,8 @@
    "url": "https://www.walla.co.il/news/israel/383967868",
    "time": "Sat, 26 Dec 2026 18:12:09 GMT",
    "ts": 1798308729.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1402654",
@@ -432,7 +479,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402654",
    "time": "Sat, 26 Dec 2026 18:07:27 GMT",
    "ts": 1798308447.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1402650",
@@ -441,7 +489,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402650",
    "time": "Sat, 26 Dec 2026 18:04:47 GMT",
    "ts": 1798308287.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-h1yjxt611mg",
@@ -450,7 +499,8 @@
    "url": "https://www.ynet.co.il/news/article/h1yjxt611mg",
    "time": "Sat, 26 Dec 2026 20:01:12 +0200",
    "ts": 1798308072.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-s13bxt6w7l",
@@ -459,7 +509,8 @@
    "url": "https://www.ynet.co.il/news/article/s13bxt6w7l",
    "time": "Sat, 26 Dec 2026 19:59:48 +0200",
    "ts": 1798307988.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1402647",
@@ -468,7 +519,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402647",
    "time": "Sat, 26 Dec 2026 17:59:32 GMT",
    "ts": 1798307972.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383967866",
@@ -477,7 +529,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967866",
    "time": "Sat, 26 Dec 2026 17:58:13 GMT",
    "ts": 1798307893.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-s1h5copbmx",
@@ -486,7 +539,8 @@
    "url": "https://www.ynet.co.il/news/article/s1h5copbmx",
    "time": "Sat, 26 Dec 2026 19:58:12 +0200",
    "ts": 1798307892.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1402643",
@@ -495,7 +549,8 @@
    "url": "https://www.maariv.co.il/news/military/article-1402643",
    "time": "Sat, 26 Dec 2026 17:54:00 GMT",
    "ts": 1798307640.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "i24-jordi-lopez-wrongful-arrest-crash-new-york",
@@ -504,7 +559,8 @@
    "url": "https://www.i24news.tv/he/news/international/usa-canada/jordi-lopez-wrongful-arrest-crash-new-york",
    "time": "Sat, 26 Dec 2026 17:51:09 GMT",
    "ts": 1798307469.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "ynet-sy00ladt11ql",
@@ -513,7 +569,8 @@
    "url": "https://www.ynet.co.il/news/article/sy00ladt11ql",
    "time": "Sat, 26 Dec 2026 19:50:23 +0200",
    "ts": 1798307423.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383967865",
@@ -522,7 +579,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967865",
    "time": "Sat, 26 Dec 2026 17:48:39 GMT",
    "ts": 1798307319.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101020007-צהל-ושבכ-הודיעו-על-תקיפה-בעזה-זה-היעד",
@@ -531,7 +589,8 @@
    "url": "https://www.srugim.co.il/101020007-צהל-ושבכ-הודיעו-על-תקיפה-בעזה-זה-היעד",
    "time": "Sat, 26 Dec 2026 17:45:15 GMT",
    "ts": 1798307115.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383967864",
@@ -540,7 +599,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967864",
    "time": "Sat, 26 Dec 2026 17:44:05 GMT",
    "ts": 1798307045.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-hjmksutzql",
