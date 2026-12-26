@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "id": "srugim-101020019-יונתן-שלו-בהלם-מעולם-לא-העליתי-בדעתי",
+   "title": "יונתן שלו בהלם: \"מעולם לא העליתי בדעתי\"",
+   "text": "יונתן שלו חושף כי הוא ובני משפחתו נתונים לדבריו לאיומים על חייהם, משתף במכתב שכתב סבו שנפל בהגנה על המדינה ומבהיר: \"אני לא מפחד מכם\"",
+   "url": "https://www.srugim.co.il/101020019-יונתן-שלו-בהלם-מעולם-לא-העליתי-בדעתי",
+   "time": "Sat, 26 Dec 2026 21:32:28 GMT",
+   "ts": 1798320748.0,
+   "src": "srugim"
+  },
+  {
    "id": "maariv-article-1402711",
    "title": "אירוע האלימות במשחק של הפועל פתח תקווה: הוארך מעצרם של שני חשודים",
    "text": "בית משפט השלום בראשון לציון האריך לפני זמן קצר את מעצרם של אחד מאוהדי הפועל פתח תקווה בשלושה ימים ועד ליום שני. כמו גם הוארך מעצרו עובד המזנון שסייע לחשודים כך לטענת המשטרה, להיכנס לשטחי המגרש לאחר שפתח להם את שער 2 המוביל אל כר הדשא. אוהד נוסף של הפועל פתח תקווה שנעצר, שוחרר למעצר בית בתנאים מגבילים, לרבות הרחקה מהמגרשים ל 90 יום.",
@@ -17,8 +26,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967891",
    "time": "Sat, 26 Dec 2026 21:30:02 GMT",
    "ts": 1798320602.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-right-wing-protest-resumes-tel-aviv-tonight",
@@ -27,8 +35,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/right-wing-protest-resumes-tel-aviv-tonight",
    "time": "Sat, 26 Dec 2026 21:29:50 GMT",
    "ts": 1798320590.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1402710",
@@ -57,8 +64,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967890",
    "time": "Sat, 26 Dec 2026 21:12:40 GMT",
    "ts": 1798319560.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hyviastwme",
@@ -67,8 +73,7 @@
    "url": "https://www.ynet.co.il/news/article/hyviastwme",
    "time": "Sat, 26 Dec 2026 23:12:30 +0200",
    "ts": 1798319550.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-b1wijst11xe",
@@ -77,8 +82,7 @@
    "url": "https://www.ynet.co.il/news/article/b1wijst11xe",
    "time": "Sat, 26 Dec 2026 23:05:07 +0200",
    "ts": 1798319107.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bkbjfotz7l",
@@ -87,8 +91,7 @@
    "url": "https://www.ynet.co.il/news/article/bkbjfotz7l",
    "time": "Sat, 26 Dec 2026 23:03:40 +0200",
    "ts": 1798319020.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sjnmsotw7x",
@@ -97,8 +100,7 @@
    "url": "https://www.ynet.co.il/news/article/sjnmsotw7x",
    "time": "Sat, 26 Dec 2026 23:02:53 +0200",
    "ts": 1798318973.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-b1mw00ipwml",
@@ -107,8 +109,7 @@
    "url": "https://www.ynet.co.il/news/article/b1mw00ipwml",
    "time": "Sat, 26 Dec 2026 23:00:38 +0200",
    "ts": 1798318838.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402705",
@@ -127,8 +128,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/idf-targets-hezbollah-chief-of-staff-lebanon",
    "time": "Sat, 26 Dec 2026 20:51:01 GMT",
    "ts": 1798318261.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-sy917st11mx",
@@ -137,8 +137,7 @@
    "url": "https://www.ynet.co.il/news/article/sy917st11mx",
    "time": "Sat, 26 Dec 2026 22:51:00 +0200",
    "ts": 1798318260.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967886",
@@ -147,8 +146,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967886",
    "time": "Sat, 26 Dec 2026 20:44:38 GMT",
    "ts": 1798317878.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020018-חיסול-רמטכל-חיזבאללה-בלי-תגובה-הישג-של",
@@ -157,8 +155,7 @@
    "url": "https://www.srugim.co.il/101020018-חיסול-רמטכל-חיזבאללה-בלי-תגובה-הישג-של",
    "time": "Sat, 26 Dec 2026 20:43:47 GMT",
    "ts": 1798317827.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-syi00swtwme",
@@ -168,8 +165,7 @@
    "time": "Sat, 26 Dec 2026 22:43:04 +0200",
    "ts": 1798317784.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1402704",
@@ -180,6 +176,15 @@
    "ts": 1798317718.0,
    "src": "maariv",
    "audio": 1
+  },
+  {
+   "id": "i24-holiday-season-2026-world-photos",
+   "title": "סנטה גלש בסנפלינג, הגיש טירמיסו על החוף והסתובב בין שדים: כך חגגו את חג המולד ברחבי העולם",
+   "text": "מהאורות המנצנצים של לונדון, רומא והוותיקן, דרך חגיגות החג בגואטמלה וצ'כיה ועד חוף בונדי באוסטרליה: הצצה לחגיגות דצמבר 2026 סביב העולם",
+   "url": "https://www.i24news.tv/he/news/international/holiday-season-2026-world-photos",
+   "time": "Sat, 26 Dec 2026 20:41:08 GMT",
+   "ts": 1798317668.0,
+   "src": "i24"
   },
   {
    "id": "maariv-article-1402703",
@@ -208,8 +213,7 @@
    "url": "https://www.ynet.co.il/news/article/syimxj6z7e",
    "time": "Sat, 26 Dec 2026 22:38:29 +0200",
    "ts": 1798317509.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020017-בן-גביר-בנתיבי-איילון-יש-לי-שתי-בקשות",
@@ -218,8 +222,7 @@
    "url": "https://www.srugim.co.il/101020017-בן-גביר-בנתיבי-איילון-יש-לי-שתי-בקשות",
    "time": "Sat, 26 Dec 2026 20:35:28 GMT",
    "ts": 1798317328.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402701",
@@ -238,8 +241,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967884",
    "time": "Sat, 26 Dec 2026 20:28:55 GMT",
    "ts": 1798316935.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hjbvkst11qg",
@@ -248,8 +250,7 @@
    "url": "https://www.ynet.co.il/news/article/hjbvkst11qg",
    "time": "Sat, 26 Dec 2026 22:27:11 +0200",
    "ts": 1798316831.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hjpimsabmx",
@@ -258,8 +259,7 @@
    "url": "https://www.ynet.co.il/news/article/hjpimsabmx",
    "time": "Sat, 26 Dec 2026 22:25:35 +0200",
    "ts": 1798316735.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020016-האלימות-במגזר-הערבי-בן-20-נרצח-בדקירות",
@@ -268,8 +268,7 @@
    "url": "https://www.srugim.co.il/101020016-האלימות-במגזר-הערבי-בן-20-נרצח-בדקירות",
    "time": "Sat, 26 Dec 2026 20:24:45 GMT",
    "ts": 1798316685.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402698",
@@ -298,8 +297,7 @@
    "url": "https://www.srugim.co.il/101020015-פרטים-נוספים-על-חיסול-רמטכל-חיזבאללה",
    "time": "Sat, 26 Dec 2026 20:10:13 GMT",
    "ts": 1798315813.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rjnvtqtzqg",
@@ -308,8 +306,7 @@
    "url": "https://www.ynet.co.il/news/article/rjnvtqtzqg",
    "time": "Sat, 26 Dec 2026 22:09:17 +0200",
    "ts": 1798315757.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020014-דרמה-בגביע-המדינה-באר-שבע-הודחה-ביתר",
@@ -318,8 +315,7 @@
    "url": "https://www.srugim.co.il/101020014-דרמה-בגביע-המדינה-באר-שבע-הודחה-ביתר",
    "time": "Sat, 26 Dec 2026 20:08:26 GMT",
    "ts": 1798315706.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967882",
@@ -328,8 +324,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967882",
    "time": "Sat, 26 Dec 2026 20:07:05 GMT",
    "ts": 1798315625.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402691",
@@ -348,8 +343,7 @@
    "url": "https://www.ynet.co.il/news/article/rksqac6z7x",
    "time": "Sat, 26 Dec 2026 22:04:11 +0200",
    "ts": 1798315451.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020013-יוסי-דגן-בהפגנת-הימין-לעולם-לא-נוותר-על",
@@ -358,8 +352,7 @@
    "url": "https://www.srugim.co.il/101020013-יוסי-דגן-בהפגנת-הימין-לעולם-לא-נוותר-על",
    "time": "Sat, 26 Dec 2026 20:04:10 GMT",
    "ts": 1798315450.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402690",
@@ -378,8 +371,7 @@
    "url": "https://www.ynet.co.il/news/article/rjh11aca11xe",
    "time": "Sat, 26 Dec 2026 22:01:38 +0200",
    "ts": 1798315298.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hkfx29a117e",
@@ -388,8 +380,7 @@
    "url": "https://www.ynet.co.il/news/article/hkfx29a117e",
    "time": "Sat, 26 Dec 2026 21:58:48 +0200",
    "ts": 1798315128.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-live-news-2026-12-02",
@@ -398,8 +389,7 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-02",
    "time": "Sat, 26 Dec 2026 19:56:44 GMT",
    "ts": 1798315004.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383967881",
@@ -408,8 +398,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967881",
    "time": "Sat, 26 Dec 2026 19:55:05 GMT",
    "ts": 1798314905.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rkiq9q611xx",
@@ -418,8 +407,7 @@
    "url": "https://www.ynet.co.il/news/article/rkiq9q611xx",
    "time": "Sat, 26 Dec 2026 21:54:24 +0200",
    "ts": 1798314864.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967880",
@@ -428,8 +416,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967880",
    "time": "Sat, 26 Dec 2026 19:46:55 GMT",
    "ts": 1798314415.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-syzxu9tb7e",
@@ -438,8 +425,7 @@
    "url": "https://www.ynet.co.il/news/article/syzxu9tb7e",
    "time": "Sat, 26 Dec 2026 21:45:36 +0200",
    "ts": 1798314336.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-haifa-taxi-driver-tear-gas-attack",
@@ -448,8 +434,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/haifa-taxi-driver-tear-gas-attack",
    "time": "Sat, 26 Dec 2026 19:45:27 GMT",
    "ts": 1798314327.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020012-שלטים-בהפגנה-אין-לנו-את-עמי-אשד-יאיר",
@@ -458,8 +443,7 @@
    "url": "https://www.srugim.co.il/101020012-שלטים-בהפגנה-אין-לנו-את-עמי-אשד-יאיר",
    "time": "Sat, 26 Dec 2026 19:45:04 GMT",
    "ts": 1798314304.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967878",
@@ -468,8 +452,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967878",
    "time": "Sat, 26 Dec 2026 19:42:39 GMT",
    "ts": 1798314159.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-skknhq6zql",
@@ -478,8 +461,7 @@
    "url": "https://www.ynet.co.il/news/article/skknhq6zql",
    "time": "Sat, 26 Dec 2026 21:39:34 +0200",
    "ts": 1798313974.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967877",
@@ -488,8 +470,7 @@
    "url": "https://www.walla.co.il/news/israel/383967877",
    "time": "Sat, 26 Dec 2026 19:38:44 GMT",
    "ts": 1798313924.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bkw00v9azqx",
@@ -498,8 +479,7 @@
    "url": "https://www.ynet.co.il/news/article/bkw00v9azqx",
    "time": "Sat, 26 Dec 2026 21:38:40 +0200",
    "ts": 1798313920.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402685",
@@ -519,8 +499,7 @@
    "time": "Sat, 26 Dec 2026 21:33:26 +0200",
    "ts": 1798313606.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-skqdlc6zqg",
@@ -529,8 +508,7 @@
    "url": "https://www.ynet.co.il/news/article/skqdlc6zqg",
    "time": "Sat, 26 Dec 2026 21:32:50 +0200",
    "ts": 1798313570.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020011-תקיפה-חריגה-בלבנון-צהל-תקף-בכיר",
@@ -539,8 +517,7 @@
    "url": "https://www.srugim.co.il/101020011-תקיפה-חריגה-בלבנון-צהל-תקף-בכיר",
    "time": "Sat, 26 Dec 2026 19:30:01 GMT",
    "ts": 1798313401.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hyi00n9tzxx",
@@ -549,8 +526,7 @@
    "url": "https://www.ynet.co.il/news/article/hyi00n9tzxx",
    "time": "Sat, 26 Dec 2026 21:29:20 +0200",
    "ts": 1798313360.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402683",
@@ -569,8 +545,7 @@
    "url": "https://www.ynet.co.il/news/article/ryczs5pbmg",
    "time": "Sat, 26 Dec 2026 21:27:54 +0200",
    "ts": 1798313274.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967876",
@@ -579,8 +554,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967876",
    "time": "Sat, 26 Dec 2026 19:27:45 GMT",
    "ts": 1798313265.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402682",
@@ -13680,24 +13654,6 @@
    "time": "Wed, 23 Dec 2026 16:28:11 GMT",
    "ts": 1798043291.0,
    "src": "srugim"
-  },
-  {
-   "id": "maariv-article-1401795",
-   "title": "רגע לפני ההצבעה על מינוי אחמד טיבי לוועדת הבריאות: ח\"כית ממפלגת \"ישר!\" עזבה את החדר",
-   "text": "רגע לפני ההצבעה על בחירתו של ח\"כ אחמד טיבי לתפקיד יו\"ר ועדת הבריאות, חברת הכנסת טל אוחנה (\"ישר!\") יצאה מההצבעה והוחלפה על ידי ענבר גיטי הרוש. היא זכתה למחיאות כפיים. יו\"ר סיעת עוצמה יהודית, חה\"כ יצחק קרויזר: \"אני רוצה לחזק את חה\"כ טל אוחנה שלא יכלה להצביע בעד ולעמוד בגועל הנפש הזה. הלוואי ולכולכם יהיה את האומץ לצאת מההצבעה על המינוי הביזיוני הזה שיירשם על שמכם\".",
-   "url": "https://www.maariv.co.il/breaking-news/article-1401795",
-   "time": "Wed, 23 Dec 2026 16:27:34 GMT",
-   "ts": 1798043254.0,
-   "src": "maariv"
-  },
-  {
-   "id": "maariv-article-1401794",
-   "title": "גבר בן 28 נפצע והובא למרפאה מקומית בנגב, מצבו קשה",
-   "text": "גבר בן 28 נפצע והובא למרפאה מקומית בערערה בנגב. חובשים ופרמדיקים של מד\"א העניקו לו טיפול רפואי ופינו אותו לבי\"ח סורוקה במצב קשה, כשהוא בהכרה וסובל מפציעות חודרות. חובש מד\"א אמיר אלהואשלה סיפר: \"ראינו את הגבר כשהוא בהכרה מלאה וסובל מפציעות חודרות קשות בגופו. הענקנו לו טיפול רפואי מציל חיים ופינינו אותו בניידת טיפול נמרץ של מד\"א לבית החולים כשמצבו קשה.\"",
-   "url": "https://www.maariv.co.il/breaking-news/article-1401794",
-   "time": "Wed, 23 Dec 2026 16:27:28 GMT",
-   "ts": 1798043248.0,
-   "src": "maariv"
   }
  ]
 }
