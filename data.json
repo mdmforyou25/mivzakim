@@ -1,14 +1,31 @@
 {
  "items": [
   {
+   "id": "maariv-article-1402592",
+   "title": "סכסוך בין משפחות בדרום: ילד בן 3 וגבר בן כ-60 נפצעו בירי",
+   "text": "שבת מדממת בדרום: ילד בן 3 נפצע בינוני וגבר בן כ-60 נפצע אנוש מירי בערערה בנגב. על פי החשד הראשוני, הרקע לאירוע הוא סכסוך פלילי בין משפחות. עם קבלת הדיווח הוזעקו למקום שוטרי תחנת ערוער, שפתחו בחקירה והחלו באיסוף ממצאים וראיות בזירה, לצד ביצוע סריקות נרחבות לאיתור החשודים במעורבות באירוע. שני הפצועים פונו לבית החולים סורוקה, פעולות החייאה בוצעו בגבר שנפצע אנוש. חובש בכיר במד\"א אחמד אבו סעלוק וחובשי מד\"א ואייל אבו גאמע ועבד אבו גאמע סיפרו: \"ראינו את הפצוע כשהוא מחוסר הכרה וסובל מפציעות חודרות קשות בגופו. הענקנו לו טיפול רפואי מציל חיים שכלל פעולות החייאה ממושכות ופינינו אותו בניידת טיפול נמרץ של מד\"א לבית החולים כשמצבו קריטי ואנחנו נלחמים על חייו\".",
+   "url": "https://www.maariv.co.il/news/law/article-1402592",
+   "time": "Sat, 26 Dec 2026 14:29:02 GMT",
+   "ts": 1798295342.0,
+   "src": "maariv"
+  },
+  {
+   "id": "walla-383967833",
+   "title": "תקיפה נוספת בחיפה: נהג מונית ערבי נפצע מגז מדמיע",
+   "text": "נהג מונית ערבי הותקף הלילה (שבת) בגז מדמיע באזור הדתי הסמוך לרחוב מיכאל שבשכונת הדר הכרמל בחיפה. הוא נפגע באורח קל וטופל בבית החולים כרמל בעיר.\n\n שוטרים שהגיעו לבית החולים גבו מהנהג עדות ראשונית, שלדברי גורם במשטרה לא העלתה חשד כי התקיפה בוצעה על רקע לאומני. עם זאת, במרכז מוסאוא לזכויות האזרחים הערבים, המלווה את הנהג, סבורים אחרת. הבוקר זומן הנהג לתחנת המשטרה, והוא צפוי למסור היום עדות נוספת.",
+   "url": "https://www.walla.co.il/news/israel/383967833",
+   "time": "Sat, 26 Dec 2026 14:28:52 GMT",
+   "ts": 1798295332.0,
+   "src": "walla"
+  },
+  {
    "id": "maariv-article-1402588",
    "title": "רוכב טרקטורון בן כ-20 במצב בינוני לאחר שנפצע במהלך רכיבה בכביש 91 בסמוך לגדות",
    "text": "רוכב טרקטורון בן כ-20 במצב בינוני עם חבלת ראש ופצוע קל נפצעו במהלך רכיבה בכביש 91 בסמוך לגדות. צוותי מגן דוד אדום העניקו לפצועים טיפול רפואי במקום ופינו אותם לבית החולים זיו בצפת.",
    "url": "https://www.maariv.co.il/breaking-news/article-1402588",
    "time": "Sat, 26 Dec 2026 14:14:03 GMT",
    "ts": 1798294443.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402587",
@@ -17,8 +34,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402587",
    "time": "Sat, 26 Dec 2026 14:12:58 GMT",
    "ts": 1798294378.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sj4scrabqx",
@@ -27,8 +43,7 @@
    "url": "https://www.ynet.co.il/news/article/sj4scrabqx",
    "time": "Sat, 26 Dec 2026 16:11:51 +0200",
    "ts": 1798294311.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-b1fevsabme",
@@ -37,8 +52,7 @@
    "url": "https://www.ynet.co.il/news/article/b1fevsabme",
    "time": "Sat, 26 Dec 2026 16:11:45 +0200",
    "ts": 1798294305.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967831",
@@ -47,8 +61,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967831",
    "time": "Sat, 26 Dec 2026 14:10:41 GMT",
    "ts": 1798294241.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bj3lwstz7x",
@@ -57,8 +70,7 @@
    "url": "https://www.ynet.co.il/news/article/bj3lwstz7x",
    "time": "Sat, 26 Dec 2026 16:04:17 +0200",
    "ts": 1798293857.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967830",
@@ -67,8 +79,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967830",
    "time": "Sat, 26 Dec 2026 13:56:41 GMT",
    "ts": 1798293401.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402586",
@@ -77,8 +88,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402586",
    "time": "Sat, 26 Dec 2026 13:55:36 GMT",
    "ts": 1798293336.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967829",
@@ -87,8 +97,7 @@
    "url": "https://www.walla.co.il/news/israel/383967829",
    "time": "Sat, 26 Dec 2026 13:53:46 GMT",
    "ts": 1798293226.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-deputy-minister-gun-reform-public-safety",
@@ -97,8 +106,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/deputy-minister-gun-reform-public-safety",
    "time": "Sat, 26 Dec 2026 13:48:38 GMT",
    "ts": 1798292918.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-live-news-2026-12-02",
@@ -107,8 +115,7 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-02",
    "time": "Sat, 26 Dec 2026 13:46:11 GMT",
    "ts": 1798292771.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1402583",
@@ -117,8 +124,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402583",
    "time": "Sat, 26 Dec 2026 13:45:17 GMT",
    "ts": 1798292717.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967828",
@@ -127,8 +133,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967828",
    "time": "Sat, 26 Dec 2026 13:43:06 GMT",
    "ts": 1798292586.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-richest-countries-wealth-measurement",
@@ -137,8 +142,7 @@
    "url": "https://www.i24news.tv/he/news/weekend-magazine/richest-countries-wealth-measurement",
    "time": "Sat, 26 Dec 2026 13:40:43 GMT",
    "ts": 1798292443.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-doron-shefer-speaks-faith-illness-basketball",
@@ -147,18 +151,16 @@
    "url": "https://www.i24news.tv/he/news/i24news-shows/cabinet-shishi/doron-shefer-speaks-faith-illness-basketball",
    "time": "Sat, 26 Dec 2026 13:40:34 GMT",
    "ts": 1798292434.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hkskmha117l",
-   "title": "תוך שעה, באותו יישוב בנגב: בן 3 נפצע מירי, גבר במצב אנוש",
+   "title": "תוך שעה, באותו יישוב בנגב: בן 4 נפצע מירי, גבר במצב אנוש",
    "text": "ילד כבן 3 נפצע בערערה בנגב, ככל הנראה מפגיעת רסיס ירי. הוא פונה לבית החולים סורוקה בבאר שבע, כשמצבו מוגדר בינוני.  הדיווח על פציעתו של הילד התקבל בשעה 15:05 במוקד מד\"א במרחב נגב. חובשים ופרמדיקים של מד\"א העניקו לילד טיפול רפואי ופינו אותו לסורוקה במצב בינוני, עם פציעות חודרות.",
    "url": "https://www.ynet.co.il/news/article/hkskmha117l",
    "time": "Sat, 26 Dec 2026 15:39:27 +0200",
    "ts": 1798292367.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967827",
@@ -167,8 +169,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967827",
    "time": "Sat, 26 Dec 2026 13:37:16 GMT",
    "ts": 1798292236.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-child-injured-shooting-arara-negev",
@@ -177,8 +178,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/child-injured-shooting-arara-negev",
    "time": "Sat, 26 Dec 2026 13:35:19 GMT",
    "ts": 1798292119.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-s1uvzbpwmx",
@@ -187,8 +187,7 @@
    "url": "https://www.ynet.co.il/news/article/s1uvzbpwmx",
    "time": "Sat, 26 Dec 2026 15:30:25 +0200",
    "ts": 1798291825.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402579",
@@ -197,8 +196,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402579",
    "time": "Sat, 26 Dec 2026 13:22:29 GMT",
    "ts": 1798291349.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-s1tt3vt11xx",
@@ -207,8 +205,7 @@
    "url": "https://www.ynet.co.il/news/article/s1tt3vt11xx",
    "time": "Sat, 26 Dec 2026 15:12:44 +0200",
    "ts": 1798290764.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402578",
@@ -217,8 +214,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402578",
    "time": "Sat, 26 Dec 2026 13:11:17 GMT",
    "ts": 1798290677.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-ryr3sv6wxx",
@@ -227,8 +223,7 @@
    "url": "https://www.ynet.co.il/news/article/ryr3sv6wxx",
    "time": "Sat, 26 Dec 2026 15:08:33 +0200",
    "ts": 1798290513.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkez004tzxg",
@@ -237,8 +232,7 @@
    "url": "https://www.ynet.co.il/news/article/rkez004tzxg",
    "time": "Sat, 26 Dec 2026 15:00:08 +0200",
    "ts": 1798290008.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-syf8wxazqg",
@@ -247,8 +241,7 @@
    "url": "https://www.ynet.co.il/news/article/syf8wxazqg",
    "time": "Sat, 26 Dec 2026 14:47:31 +0200",
    "ts": 1798289251.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402576",
@@ -257,8 +250,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402576",
    "time": "Sat, 26 Dec 2026 12:46:22 GMT",
    "ts": 1798289182.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402574",
@@ -267,8 +259,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402574",
    "time": "Sat, 26 Dec 2026 12:42:15 GMT",
    "ts": 1798288935.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402572",
@@ -277,8 +268,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1402572",
    "time": "Sat, 26 Dec 2026 12:33:27 GMT",
    "ts": 1798288407.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402573",
@@ -287,8 +277,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402573",
    "time": "Sat, 26 Dec 2026 12:30:12 GMT",
    "ts": 1798288212.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rk4ik4pwme",
@@ -298,8 +287,7 @@
    "time": "Sat, 26 Dec 2026 14:23:39 +0200",
    "ts": 1798287819.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1402571",
@@ -308,8 +296,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402571",
    "time": "Sat, 26 Dec 2026 12:21:59 GMT",
    "ts": 1798287719.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-r11u5qawmg",
@@ -318,8 +305,7 @@
    "url": "https://www.ynet.co.il/news/article/r11u5qawmg",
    "time": "Sat, 26 Dec 2026 14:21:54 +0200",
    "ts": 1798287714.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967825",
@@ -328,8 +314,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967825",
    "time": "Sat, 26 Dec 2026 12:16:22 GMT",
    "ts": 1798287382.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402569",
@@ -338,8 +323,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1402569",
    "time": "Sat, 26 Dec 2026 12:16:00 GMT",
    "ts": 1798287360.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-s1l9tlfzxe",
@@ -348,8 +332,7 @@
    "url": "https://www.ynet.co.il/news/article/s1l9tlfzxe",
    "time": "Sat, 26 Dec 2026 14:12:00 +0200",
    "ts": 1798287120.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402566",
@@ -358,8 +341,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1402566",
    "time": "Sat, 26 Dec 2026 12:11:34 GMT",
    "ts": 1798287094.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402567",
@@ -368,8 +350,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402567",
    "time": "Sat, 26 Dec 2026 12:03:58 GMT",
    "ts": 1798286638.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-police-double-forces-tel-aviv-right-wing-protest",
@@ -378,8 +359,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/police-double-forces-tel-aviv-right-wing-protest",
    "time": "Sat, 26 Dec 2026 12:03:44 GMT",
    "ts": 1798286624.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-sk6rnxpb7l",
@@ -388,8 +368,7 @@
    "url": "https://www.ynet.co.il/news/article/sk6rnxpb7l",
    "time": "Sat, 26 Dec 2026 14:02:42 +0200",
    "ts": 1798286562.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402560",
@@ -398,8 +377,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1402560",
    "time": "Sat, 26 Dec 2026 11:46:17 GMT",
    "ts": 1798285577.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402564",
@@ -408,8 +386,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402564",
    "time": "Sat, 26 Dec 2026 11:41:18 GMT",
    "ts": 1798285278.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402563",
@@ -418,8 +395,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402563",
    "time": "Sat, 26 Dec 2026 11:39:56 GMT",
    "ts": 1798285196.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sy9vb7pbmg",
@@ -428,8 +404,7 @@
    "url": "https://www.ynet.co.il/news/article/sy9vb7pbmg",
    "time": "Sat, 26 Dec 2026 13:32:38 +0200",
    "ts": 1798284758.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rjphagp11qe",
@@ -438,8 +413,7 @@
    "url": "https://www.ynet.co.il/news/article/rjphagp11qe",
    "time": "Sat, 26 Dec 2026 13:21:09 +0200",
    "ts": 1798284069.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402557",
@@ -448,8 +422,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402557",
    "time": "Sat, 26 Dec 2026 11:18:43 GMT",
    "ts": 1798283923.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967824",
@@ -459,8 +432,7 @@
    "time": "Sat, 26 Dec 2026 11:16:01 GMT",
    "ts": 1798283761.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "maariv-article-1402556",
@@ -469,8 +441,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402556",
    "time": "Sat, 26 Dec 2026 11:15:55 GMT",
    "ts": 1798283755.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402554",
@@ -479,8 +450,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1402554",
    "time": "Sat, 26 Dec 2026 11:13:31 GMT",
    "ts": 1798283611.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402552",
@@ -489,8 +459,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1402552",
    "time": "Sat, 26 Dec 2026 10:59:12 GMT",
    "ts": 1798282752.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402551",
@@ -499,8 +468,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1402551",
    "time": "Sat, 26 Dec 2026 10:51:03 GMT",
    "ts": 1798282263.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402550",
@@ -509,8 +477,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402550",
    "time": "Sat, 26 Dec 2026 10:46:31 GMT",
    "ts": 1798281991.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967821",
@@ -519,8 +486,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967821",
    "time": "Sat, 26 Dec 2026 10:38:35 GMT",
    "ts": 1798281515.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-skadpz6zxg",
@@ -529,8 +495,7 @@
    "url": "https://www.ynet.co.il/news/article/skadpz6zxg",
    "time": "Sat, 26 Dec 2026 12:33:48 +0200",
    "ts": 1798281228.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402548",
@@ -539,8 +504,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1402548",
    "time": "Sat, 26 Dec 2026 10:32:47 GMT",
    "ts": 1798281167.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402547",
@@ -549,8 +513,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402547",
    "time": "Sat, 26 Dec 2026 10:29:34 GMT",
    "ts": 1798280974.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402539",
@@ -559,8 +522,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1402539",
    "time": "Sat, 26 Dec 2026 10:15:45 GMT",
    "ts": 1798280145.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402544",
@@ -569,8 +531,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1402544",
    "time": "Sat, 26 Dec 2026 10:12:16 GMT",
    "ts": 1798279936.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402543",
@@ -579,8 +540,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402543",
    "time": "Sat, 26 Dec 2026 10:06:20 GMT",
    "ts": 1798279580.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402541",
@@ -589,8 +549,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402541",
    "time": "Sat, 26 Dec 2026 10:04:18 GMT",
    "ts": 1798279458.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402540",
@@ -599,8 +558,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402540",
    "time": "Sat, 26 Dec 2026 09:58:21 GMT",
    "ts": 1798279101.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sy8nqw6zxl",
@@ -13696,24 +13654,6 @@
    "url": "https://www.maariv.co.il/news/politics/article-1401720",
    "time": "Wed, 23 Dec 2026 12:22:26 GMT",
    "ts": 1798028546.0,
-   "src": "maariv"
-  },
-  {
-   "id": "ynet-sk7snntzmx",
-   "title": "לשכת רה\"מ: עם נחיתתו איזנקוט ייפגש עם שר הביטחון בקריה",
-   "text": "לשכת רה\"מ עדכנה כי מיד לאחר נחיתתו של ראש הממשלה גדי איזנקוט מביקורו בארה\"ב, הוא יגיע לקריה לפגישת עבודה עם שר הביטחון אביגדור ליברמן ויערוך סדרת פגישות נוספות.",
-   "url": "https://www.ynet.co.il/news/article/sk7snntzmx",
-   "time": "Wed, 23 Dec 2026 14:21:46 +0200",
-   "ts": 1798028506.0,
-   "src": "ynet"
-  },
-  {
-   "id": "maariv-article-1401717",
-   "title": "הדלת נתקעה, אז הוא קפץ מהחלון - ביטוח לאומי ישלם לו לכל החיים",
-   "text": "סוכן ביטוח עצמאי מדרום הארץ, שנפצע לאחר שקפץ מחלון הקומה הראשונה בבניין שבו נמצא משרדו בעקבות תקלה בדלת היציאה, הוכר על ידי המוסד לביטוח לאומי כנפגע תאונת עבודה. לאחר שערר על שיעור הנכות שנקבע לו, הוא צפוי לקבל קצבה חודשית של כ-3,000 שקל, שעשויה להצטבר במרוצת השנים למאות אלפי שקלים, כך לפי עורכת הדין המייצגת אותו. ננעל - וקפץ מהחלון המקרה החריג אירע בסוף דצמבר 2023, כאשר ע', אז בן 48, הגיע ביום שבת לעבוד במשרדו. כשביקש לעזוב את המקום, גילה כי דלת היציאה מהבניין תקועה וכי אין באפשרותו לצאת דרכה. ע' החליט לצאת דרך אחד החלונות בקומה הראשונה, אלא שבמהלך היציאה נחת בצורה לא טובה על רגלו השמאלית ונפצע בכמה מקומות בגופו. בין היתר, הוא סבל משבר בעצם העקב השמאלית, מחבלות בכף הרגל ובקרסול ומשבר בבסיס עמוד השדרה, ללא פגיעה בחוט השדרה. במשך חודשים ארוכים לאחר התאונה המשיך לסבול מכאבים וממגבלות תנועה, ובהמשך פיתח גם הפרעת הסתגלות המלווה בחרדה. למרות פציעתו, הצליח ע' לשוב לעבודתו כסוכן ביטוח, אך בהיקף חלקי בלבד, והכנסותיו פחתו באופן ניכר. הגיע למשרד בשבת וזומן לחקירה בביטוח הלאומי בעקבות התאונה הגיש ע', באמצעות עו\"ד יוליה חזוט, תביעה למוסד לביטוח לאומי בבקשה להכיר בפציעתו כתאונת עבודה. אלא שהנסיבות החריגות של התאונה והעובדה שהתרחשה ביום שבת עוררו שאלות בנוגע לזכאותו.  ע' זומן לחקירה, ועורכת דינו נדרשה להוכיח כי הגיע למשרדו באותו יום לצורכי עבודה. בסופו של דבר הכיר הביטוח הלאומי באירוע כתאונת עבודה ושילם לע' דמי פגיעה במשך כשלושה חודשים. בהמשך שולמו לו גמלאות בגין נכות זמנית מעבודה בסכום כולל של יותר מ-17 אלף שקל. בינואר 2025 קבעה ועדה רפואית של הביטוח הלאומי כי בעקבות התאונה נותרה לע' נכות רפואית קבועה בשיעור של 14.27%. בעקבות ההחלטה קיבל מענק חד-פעמי בסך כ-59 אלף שקל. ההבדל בין מענק של 59 אלף שקל לקצבה לכל החיים ע' החליט לערור על ההחלטה. לטענת עורכת דינו, שיעור הנכות שנקבע לו לא שיקף את חומרת הפגיעה בכף רגלו ובקרסולו. בדיון בוועדה הרפואית לעררים נטען כי ע' סובל ממגבלה ניכרת בתנועות הקרסול וכף רגל שמאל, המקשה עליו ללכת, לעמוד במשך זמן ממושך ולעלות ולרדת במדרגות. במסגרת הערר הוצגה גם חוות דעת של מומחה לאורתופדיה שבדק אותו. חברי הוועדה אומנם לא אימצו את חוות הדעת במלואה, אך קיבלו את הערר בנוגע לשיעור הנכות הרפואית. הוועדה קבעה לע' נכויות בגין פגיעותיו הגופניות והנפשיות, והעלתה את שיעור נכותו הרפואית המשוקללת ל-23% לצמיתות. להחלטה משמעות כלכלית ניכרת. על פי כללי הביטוח הלאומי, נפגע עבודה שנקבעה לו נכות לצמיתות בשיעור של 9% עד 19.99% זכאי למענק חד-פעמי, ואילו מי שנקבעה לו נכות לצמיתות בשיעור של 20% ומעלה זכאי לקצבה חודשית. ביטוח לאומי לדברי עו\"ד חזוט, בעקבות ההחלטה החדשה צפוי ע' לקבל קצבה חודשית קבועה של כ-3,000 שקל לשארית חייו, סכום שעשוי להצטבר לאורך השנים למאות אלפי שקלים.",
-   "url": "https://www.maariv.co.il/news/law/article-1401717",
-   "time": "Wed, 23 Dec 2026 12:19:40 GMT",
-   "ts": 1798028380.0,
    "src": "maariv"
   }
  ]
