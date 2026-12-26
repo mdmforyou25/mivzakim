@@ -1,14 +1,22 @@
 {
  "items": [
   {
+   "id": "ynet-H1tEmpTbml",
+   "title": "צה\"ל: התקבל דיווח על ירי בסמוך למוצב בדרום סוריה, כוחות סורקים באזור",
+   "text": "דובר צה\"ל מסר כי התקבל דיווח ראשוני על שמיעת ירי בסמוך למוצב צבאי בדרום סוריה. כוחות צה\"ל עורכים סריקות במרחב, והפרטים בבדיקה.",
+   "url": "https://www.ynet.co.il/news/article/H1tEmpTbml",
+   "time": "Sun, 27 Dec 2026 00:44:01 +0200",
+   "ts": 1798325041.0,
+   "src": "ynet"
+  },
+  {
    "id": "walla-383967895",
-   "title": "דיווח על ירי סמוך למוצב צה\"ל בדרום סוריה",
-   "text": "צה\"ל הודיע הלילה (ראשון) כי התקבל דיווח על שמיעת ירי סמוך למוצב צבאי בדרום סוריה. כוחות צה\"ל עורכים סריקות במרחב, והפרטים בבדיקה.",
+   "title": "צה\"ל תגבר כוחות בגבול סוריה בעקבות דיווחים על ירי",
+   "text": "צה\"ל תגבר הלילה (ראשון) כוחות ביבשה ובאוויר במרחב הגבול עם סוריה, לאחר שהתקבלו מספר דיווחים על שמיעת ירי, בהם בסמוך למוצב צה\"ל בדרום סוריה. הכוחות עורכים סריקות במרחב ועדכון הועבר ליישובים סמוכי הגדר. גורם ביטחוני מסר כי בשלב זה אין הנחיות חדשות לציבור, וכי לאורך הלילה יתקיימו הערכות מצב.",
    "url": "https://www.walla.co.il/news/breaking-news/383967895",
    "time": "Sat, 26 Dec 2026 22:42:45 GMT",
    "ts": 1798324965.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402721",
@@ -17,8 +25,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402721",
    "time": "Sat, 26 Dec 2026 22:41:51 GMT",
    "ts": 1798324911.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hkab116abqx",
@@ -27,8 +34,7 @@
    "url": "https://www.ynet.co.il/news/article/hkab116abqx",
    "time": "Sun, 27 Dec 2026 00:38:29 +0200",
    "ts": 1798324709.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra15002731",
@@ -37,8 +43,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra15002731",
    "time": "Sun, 27 Dec 2026 00:32:48 +0200",
    "ts": 1798324368.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-s10zga6bqx",
@@ -47,8 +52,7 @@
    "url": "https://www.ynet.co.il/news/article/s10zga6bqx",
    "time": "Sun, 27 Dec 2026 00:32:10 +0200",
    "ts": 1798324330.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra15002687",
@@ -57,8 +61,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra15002687",
    "time": "Sun, 27 Dec 2026 00:30:54 +0200",
    "ts": 1798324254.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra15002517",
@@ -67,8 +70,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra15002517",
    "time": "Sun, 27 Dec 2026 00:28:53 +0200",
    "ts": 1798324133.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020022-67-פצועים-בהפגנת-הימין-בתל-אביב-בהם-16",
@@ -77,8 +79,7 @@
    "url": "https://www.srugim.co.il/101020022-67-פצועים-בהפגנת-הימין-בתל-אביב-בהם-16",
    "time": "Sat, 26 Dec 2026 22:26:22 GMT",
    "ts": 1798323982.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-b1tqantwmx",
@@ -87,8 +88,7 @@
    "url": "https://www.ynet.co.il/news/article/b1tqantwmx",
    "time": "Sun, 27 Dec 2026 00:18:53 +0200",
    "ts": 1798323533.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjzok2tz7l",
@@ -97,8 +97,7 @@
    "url": "https://www.ynet.co.il/news/article/bjzok2tz7l",
    "time": "Sun, 27 Dec 2026 00:04:37 +0200",
    "ts": 1798322677.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402717",
@@ -107,8 +106,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402717",
    "time": "Sat, 26 Dec 2026 22:03:52 GMT",
    "ts": 1798322632.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967636",
@@ -118,8 +116,7 @@
    "time": "Sat, 26 Dec 2026 22:00:00 GMT",
    "ts": 1798322400.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "ynet-yokra15002205",
@@ -129,8 +126,7 @@
    "time": "Sun, 27 Dec 2026 00:00:00 +0200",
    "ts": 1798322400.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-yokra15002211",
@@ -140,8 +136,7 @@
    "time": "Sun, 27 Dec 2026 00:00:00 +0200",
    "ts": 1798322400.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-yokra15002324",
@@ -151,8 +146,7 @@
    "time": "Sun, 27 Dec 2026 00:00:00 +0200",
    "ts": 1798322400.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-hk3bh36z7g",
@@ -161,8 +155,7 @@
    "url": "https://www.ynet.co.il/news/article/hk3bh36z7g",
    "time": "Sat, 26 Dec 2026 23:55:31 +0200",
    "ts": 1798322131.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020023-ראש-השד-העתיק-שהוסתר-במזוודה-לדובאי",
@@ -171,8 +164,7 @@
    "url": "https://www.srugim.co.il/101020023-ראש-השד-העתיק-שהוסתר-במזוודה-לדובאי",
    "time": "Sat, 26 Dec 2026 21:53:13 GMT",
    "ts": 1798321993.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967893",
@@ -181,8 +173,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967893",
    "time": "Sat, 26 Dec 2026 21:50:18 GMT",
    "ts": 1798321818.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-live-news-2026-12-02",
@@ -191,8 +182,7 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-02",
    "time": "Sat, 26 Dec 2026 21:47:59 GMT",
    "ts": 1798321679.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1402715",
@@ -201,8 +191,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402715",
    "time": "Sat, 26 Dec 2026 21:47:45 GMT",
    "ts": 1798321665.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rkucsnazmx",
@@ -211,8 +200,7 @@
    "url": "https://www.ynet.co.il/news/article/rkucsnazmx",
    "time": "Sat, 26 Dec 2026 23:47:44 +0200",
    "ts": 1798321664.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-b1rxr3a117e",
@@ -221,8 +209,7 @@
    "url": "https://www.ynet.co.il/news/article/b1rxr3a117e",
    "time": "Sat, 26 Dec 2026 23:46:36 +0200",
    "ts": 1798321596.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-byhsg3ab7l",
@@ -231,8 +218,7 @@
    "url": "https://www.ynet.co.il/news/article/byhsg3ab7l",
    "time": "Sat, 26 Dec 2026 23:43:41 +0200",
    "ts": 1798321421.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402714",
@@ -241,8 +227,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402714",
    "time": "Sat, 26 Dec 2026 21:43:25 GMT",
    "ts": 1798321405.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020021-הילדה-שכמעט-זרקה-אוצר-בן-700-אלף-שנה-לים",
@@ -251,8 +236,7 @@
    "url": "https://www.srugim.co.il/101020021-הילדה-שכמעט-זרקה-אוצר-בן-700-אלף-שנה-לים",
    "time": "Sat, 26 Dec 2026 21:41:17 GMT",
    "ts": 1798321277.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-by1v6o611qg",
@@ -261,8 +245,7 @@
    "url": "https://www.ynet.co.il/news/article/by1v6o611qg",
    "time": "Sat, 26 Dec 2026 23:40:15 +0200",
    "ts": 1798321215.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-right-wing-protest-resumes-tel-aviv-tonight",
@@ -271,8 +254,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/right-wing-protest-resumes-tel-aviv-tonight",
    "time": "Sat, 26 Dec 2026 21:38:29 GMT",
    "ts": 1798321109.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1402712",
@@ -281,8 +263,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402712",
    "time": "Sat, 26 Dec 2026 21:38:02 GMT",
    "ts": 1798321082.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020020-אחרי-18-שנה-אלמנתו-של-יוני-נתנאל-התארסה",
@@ -291,8 +272,7 @@
    "url": "https://www.srugim.co.il/101020020-אחרי-18-שנה-אלמנתו-של-יוני-נתנאל-התארסה",
    "time": "Sat, 26 Dec 2026 21:33:09 GMT",
    "ts": 1798320789.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020019-יונתן-שלו-בהלם-מעולם-לא-העליתי-בדעתי",
@@ -301,8 +281,7 @@
    "url": "https://www.srugim.co.il/101020019-יונתן-שלו-בהלם-מעולם-לא-העליתי-בדעתי",
    "time": "Sat, 26 Dec 2026 21:32:28 GMT",
    "ts": 1798320748.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402711",
@@ -311,8 +290,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402711",
    "time": "Sat, 26 Dec 2026 21:31:12 GMT",
    "ts": 1798320672.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967891",
@@ -321,8 +299,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967891",
    "time": "Sat, 26 Dec 2026 21:30:02 GMT",
    "ts": 1798320602.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402710",
@@ -331,8 +308,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1402710",
    "time": "Sat, 26 Dec 2026 21:24:45 GMT",
    "ts": 1798320285.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402708",
@@ -341,8 +317,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1402708",
    "time": "Sat, 26 Dec 2026 21:17:53 GMT",
    "ts": 1798319873.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967890",
@@ -351,8 +326,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967890",
    "time": "Sat, 26 Dec 2026 21:12:40 GMT",
    "ts": 1798319560.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hyviastwme",
@@ -361,8 +335,7 @@
    "url": "https://www.ynet.co.il/news/article/hyviastwme",
    "time": "Sat, 26 Dec 2026 23:12:30 +0200",
    "ts": 1798319550.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-b1wijst11xe",
@@ -371,8 +344,7 @@
    "url": "https://www.ynet.co.il/news/article/b1wijst11xe",
    "time": "Sat, 26 Dec 2026 23:05:07 +0200",
    "ts": 1798319107.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bkbjfotz7l",
@@ -381,8 +353,7 @@
    "url": "https://www.ynet.co.il/news/article/bkbjfotz7l",
    "time": "Sat, 26 Dec 2026 23:03:40 +0200",
    "ts": 1798319020.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sjnmsotw7x",
@@ -391,8 +362,7 @@
    "url": "https://www.ynet.co.il/news/article/sjnmsotw7x",
    "time": "Sat, 26 Dec 2026 23:02:53 +0200",
    "ts": 1798318973.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-b1mw00ipwml",
@@ -401,8 +371,7 @@
    "url": "https://www.ynet.co.il/news/article/b1mw00ipwml",
    "time": "Sat, 26 Dec 2026 23:00:38 +0200",
    "ts": 1798318838.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402705",
@@ -411,8 +380,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402705",
    "time": "Sat, 26 Dec 2026 20:58:16 GMT",
    "ts": 1798318696.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-idf-targets-hezbollah-chief-of-staff-lebanon",
@@ -421,8 +389,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/idf-targets-hezbollah-chief-of-staff-lebanon",
    "time": "Sat, 26 Dec 2026 20:51:01 GMT",
    "ts": 1798318261.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-sy917st11mx",
@@ -431,8 +398,7 @@
    "url": "https://www.ynet.co.il/news/article/sy917st11mx",
    "time": "Sat, 26 Dec 2026 22:51:00 +0200",
    "ts": 1798318260.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967886",
@@ -441,8 +407,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967886",
    "time": "Sat, 26 Dec 2026 20:44:38 GMT",
    "ts": 1798317878.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020018-חיסול-רמטכל-חיזבאללה-בלי-תגובה-הישג-של",
@@ -451,8 +416,7 @@
    "url": "https://www.srugim.co.il/101020018-חיסול-רמטכל-חיזבאללה-בלי-תגובה-הישג-של",
    "time": "Sat, 26 Dec 2026 20:43:47 GMT",
    "ts": 1798317827.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-syi00swtwme",
@@ -462,8 +426,7 @@
    "time": "Sat, 26 Dec 2026 22:43:04 +0200",
    "ts": 1798317784.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1402704",
@@ -472,8 +435,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402704",
    "time": "Sat, 26 Dec 2026 20:41:58 GMT",
    "ts": 1798317718.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-holiday-season-2026-world-photos",
@@ -482,8 +444,7 @@
    "url": "https://www.i24news.tv/he/news/international/holiday-season-2026-world-photos",
    "time": "Sat, 26 Dec 2026 20:41:08 GMT",
    "ts": 1798317668.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1402703",
@@ -492,8 +453,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1402703",
    "time": "Sat, 26 Dec 2026 20:40:16 GMT",
    "ts": 1798317616.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402702",
@@ -502,8 +462,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402702",
    "time": "Sat, 26 Dec 2026 20:38:35 GMT",
    "ts": 1798317515.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-syimxj6z7e",
@@ -512,8 +471,7 @@
    "url": "https://www.ynet.co.il/news/article/syimxj6z7e",
    "time": "Sat, 26 Dec 2026 22:38:29 +0200",
    "ts": 1798317509.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020017-בן-גביר-בנתיבי-איילון-יש-לי-שתי-בקשות",
@@ -522,8 +480,7 @@
    "url": "https://www.srugim.co.il/101020017-בן-גביר-בנתיבי-איילון-יש-לי-שתי-בקשות",
    "time": "Sat, 26 Dec 2026 20:35:28 GMT",
    "ts": 1798317328.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402701",
@@ -532,8 +489,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402701",
    "time": "Sat, 26 Dec 2026 20:31:17 GMT",
    "ts": 1798317077.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967884",
@@ -542,8 +498,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967884",
    "time": "Sat, 26 Dec 2026 20:28:55 GMT",
    "ts": 1798316935.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hjbvkst11qg",
@@ -552,8 +507,7 @@
    "url": "https://www.ynet.co.il/news/article/hjbvkst11qg",
    "time": "Sat, 26 Dec 2026 22:27:11 +0200",
    "ts": 1798316831.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hjpimsabmx",
@@ -562,8 +516,7 @@
    "url": "https://www.ynet.co.il/news/article/hjpimsabmx",
    "time": "Sat, 26 Dec 2026 22:25:35 +0200",
    "ts": 1798316735.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020016-האלימות-במגזר-הערבי-בן-20-נרצח-בדקירות",
@@ -572,8 +525,7 @@
    "url": "https://www.srugim.co.il/101020016-האלימות-במגזר-הערבי-בן-20-נרצח-בדקירות",
    "time": "Sat, 26 Dec 2026 20:24:45 GMT",
    "ts": 1798316685.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402698",
@@ -582,8 +534,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1402698",
    "time": "Sat, 26 Dec 2026 20:23:42 GMT",
    "ts": 1798316622.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402697",
@@ -592,8 +543,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402697",
    "time": "Sat, 26 Dec 2026 20:19:18 GMT",
    "ts": 1798316358.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020015-פרטים-נוספים-על-חיסול-רמטכל-חיזבאללה",
@@ -602,8 +552,7 @@
    "url": "https://www.srugim.co.il/101020015-פרטים-נוספים-על-חיסול-רמטכל-חיזבאללה",
    "time": "Sat, 26 Dec 2026 20:10:13 GMT",
    "ts": 1798315813.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rjnvtqtzqg",
@@ -13691,15 +13640,6 @@
    "url": "https://www.maariv.co.il/news/military/article-1401803",
    "time": "Wed, 23 Dec 2026 17:26:10 GMT",
    "ts": 1798046770.0,
-   "src": "maariv"
-  },
-  {
-   "id": "maariv-article-1401804",
-   "title": "סערת הגרסאות בין עזריאלי לראפיד: הסיבה שנתניהו לא יוכל לנאום במרפסת",
-   "text": "סערת נאום המרפסת: יו\"ר האופוזיציה בנימין נתניהו צפוי לנאום בשבת הקרובה במהלך הפגנת הימין באזור קפלן. את הנאום הוא צפוי לשאת ממרפסת חברת ההייטק ראפיד. הדבר עורר סערה, כשבעזריאלי מתנגדים לכך, וטוענים שזאת הפרה של הסכם השכירות.  מנכ\"ל החברה אריק שטילמן הציג היום (רביעי), הוא הציג את התייחסותו לעניין. \"לאורך השנים, כשהיו הפגנות בקפלן ופנו אלינו פעמים רבות, מגורמים שונים ומכל קצוות הקשת, בבקשה להשתמש במרפסת, הסכמנו כמעט תמיד (אם היו מקרים שבהם סירבנו, זה היה רק כי זה לא התאפשר), ומעולם לא בדקנו מי נואם, מה הוא אומר, או את מי זה מחזק\", כתב.   הגיע הזמן לשתות כוס מים קרים. קוראים לזה דמוקרטיה. לאורך השנים, כשהיו הפגנות בקפלן ופנו אלינו פעמים רבות, מגורמים שונים ומכל קצוות הקשת, בבקשה להשתמש במרפסת, הסכמנו כמעט תמיד (אם היו מקרים שבהם סירבנו, זה היה רק כי זה לא התאפשר), ומעולם לא בדקנו מי נואם, מה הוא אומר, או את מי זה מחזק. המשרדים שלנו ממוקמים במקום שהפך ללב של השיח הציבורי בישראל, ובחרנו לשמש בו אכסניה פתוחה להשמעת קולות, לכל מי שמבקש להביע את עמדתו, תהיה אשר תהיה. כך אנחנו רואים את תרומתנו לחיזוק הדמוקרטיה. גם הפעם הסכמנו ופעלנו לפי אותה מדיניות. קבוצת עזריאלי הותירה את ההחלטה לשיקול דעתי כמנכ״ל ראפיד. לאחר שהודענו על החלטתנו החיובית, עזריאלי שינתה את עמדתה. דמוקרטיה היא לא רק לאפשר למי שאנחנו מסכימים איתו להשמיע את קולו. ממליץ לכל הצדדים לזכור שיש לנו רק מדינה יהודית אחת, והגיע הזמן לקצת יותר סובלנות ולהרבה יותר אחדות. שבוע טוב. &mdash; Arik Shtilman (@ashtilman) December 23, 2026    עוד הוסיף: :המשרדים שלנו ממוקמים במקום שהפך ללב של השיח הציבורי בישראל, ובחרנו לשמש בו אכסניה פתוחה להשמעת קולות, לכל מי שמבקש להביע את עמדתו, תהיה אשר תהיה. כך אנחנו רואים את תרומתנו לחיזוק הדמוקרטיה. גם הפעם הסכמנו ופעלנו לפי אותה מדיניות\".  המשטרה בהפגנת הימין בקפלן (צילום :דוברות המשטרה) לסיום, הבהיר כי למרות הדברים, בעזריאלי לא מאפשרים לקיים את החלטתו: \"קבוצת עזריאלי הותירה את ההחלטה לשיקול דעתי כמנכ״ל ראפיד. לאחר שהודענו על החלטתנו החיובית, עזריאלי שינתה את עמדתה. דמוקרטיה היא לא רק לאפשר למי שאנחנו מסכימים איתו להשמיע את קולו. ממליץ לכל הצדדים לזכור שיש לנו רק מדינה יהודית אחת, והגיע הזמן לקצת יותר סובלנות ולהרבה יותר אחדות\".",
-   "url": "https://www.maariv.co.il/news/politics/article-1401804",
-   "time": "Wed, 23 Dec 2026 17:20:45 GMT",
-   "ts": 1798046445.0,
    "src": "maariv"
   }
  ]
