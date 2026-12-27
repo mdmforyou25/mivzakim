@@ -1,14 +1,31 @@
 {
  "items": [
   {
+   "id": "walla-383967939",
+   "title": "אישום נגד תושב באר שבע: אנס בת 15 תוך ניצול רצונה להשיג סמים",
+   "text": "פרקליטות המדינה הגישה לאחרונה כתב אישום נגד עלא עבד אל קאדר, בן 49 מבאר שבע, בגין שתי עבירות אינוס והדחת קטין לסם. לפי כתב האישום, הנאשם ניצל את רצונה של קטינה בת 15 להשיג סמים, וביצע בה שני מעשי אינוס בניגוד לרצונה במהלך מפגש בקניון בעיר. הפרקליטות ביקשה לעצור אותו עד תום ההליכים המשפטיים נגדו.",
+   "url": "https://www.walla.co.il/news/breaking-news/383967939",
+   "time": "Sun, 27 Dec 2026 08:17:59 GMT",
+   "ts": 1798359479.0,
+   "src": "walla"
+  },
+  {
+   "id": "maariv-article-1402810",
+   "title": "מפגין בן 19 נפגע קשה בעינו מרימון הלם ועבר ניתוח: חשש לראייתו",
+   "text": "צעיר בן 19 נפצע באורח קשה בעינו במהלך המהומות שפרצו אתמול בלילה (בין שבת לראשון) בהפגנות הימין בצומת קפלן בתל אביב, לאחר שנפגע בפניו מרימון הלם. הצעיר פונה לבית החולים איכילוב, שם אובחנה פגיעה קשה מאוד בעינו ונקבע כי נשקפת סכנה ממשית לראייתו בעין שנפגעה. הוא עבר ניתוח בידי צוות בית החולים ונכון לעכשיו נותר באשפוז.",
+   "url": "https://www.maariv.co.il/news/politics/article-1402810",
+   "time": "Sun, 27 Dec 2026 08:17:10 GMT",
+   "ts": 1798359430.0,
+   "src": "maariv"
+  },
+  {
    "id": "maariv-article-1402807",
    "title": "בהמשך להודעת הפינוי של דובר צה\"ל: דיווח על תקיפה בג'בשית שבלבנון",
    "text": "בהמשך להודעת דובר צה\"ל על פינוי באזור,  צה\"ל תוקף כעת בעיירה ג'בשית שבדרום המדינה.",
    "url": "https://www.maariv.co.il/breaking-news/article-1402807",
    "time": "Sun, 27 Dec 2026 08:09:49 GMT",
    "ts": 1798358989.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020047-החכית-מגוש-איזנקוט-חושפת-נתניהו-התקשר",
@@ -17,8 +34,7 @@
    "url": "https://www.srugim.co.il/101020047-החכית-מגוש-איזנקוט-חושפת-נתניהו-התקשר",
    "time": "Sun, 27 Dec 2026 08:09:03 GMT",
    "ts": 1798358943.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967938",
@@ -27,8 +43,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967938",
    "time": "Sun, 27 Dec 2026 08:07:58 GMT",
    "ts": 1798358878.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383967937",
@@ -37,8 +52,7 @@
    "url": "https://www.walla.co.il/sheva/israel/383967937",
    "time": "Sun, 27 Dec 2026 08:06:05 GMT",
    "ts": 1798358765.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402805",
@@ -47,8 +61,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1402805",
    "time": "Sun, 27 Dec 2026 08:04:34 GMT",
    "ts": 1798358674.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967936",
@@ -57,8 +70,7 @@
    "url": "https://www.walla.co.il/news/israel/383967936",
    "time": "Sun, 27 Dec 2026 08:03:35 GMT",
    "ts": 1798358615.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-s1pd00j6b7e",
@@ -68,8 +80,7 @@
    "time": "Sun, 27 Dec 2026 10:00:32 +0200",
    "ts": 1798358432.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1402800",
@@ -78,8 +89,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1402800",
    "time": "Sun, 27 Dec 2026 07:58:26 GMT",
    "ts": 1798358306.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hk6dw8t11mx",
@@ -88,8 +98,7 @@
    "url": "https://www.ynet.co.il/news/article/hk6dw8t11mx",
    "time": "Sun, 27 Dec 2026 09:58:15 +0200",
    "ts": 1798358295.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020048-פציעה-קשה-בהפגנה-מנסים-להציל-את-העין",
@@ -98,8 +107,7 @@
    "url": "https://www.srugim.co.il/101020048-פציעה-קשה-בהפגנה-מנסים-להציל-את-העין",
    "time": "Sun, 27 Dec 2026 07:57:17 GMT",
    "ts": 1798358237.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402799",
@@ -108,8 +116,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402799",
    "time": "Sun, 27 Dec 2026 07:56:56 GMT",
    "ts": 1798358216.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hjwegrab7l",
@@ -118,8 +125,7 @@
    "url": "https://www.ynet.co.il/news/article/hjwegrab7l",
    "time": "Sun, 27 Dec 2026 09:56:28 +0200",
    "ts": 1798358188.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402794",
@@ -128,8 +134,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1402794",
    "time": "Sun, 27 Dec 2026 07:56:05 GMT",
    "ts": 1798358165.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402798",
@@ -138,8 +143,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1402798",
    "time": "Sun, 27 Dec 2026 07:55:58 GMT",
    "ts": 1798358158.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020046-איזנקוט-מאיים-על-המפגינים-ננקוט-ביד-קשה",
@@ -148,8 +152,7 @@
    "url": "https://www.srugim.co.il/101020046-איזנקוט-מאיים-על-המפגינים-ננקוט-ביד-קשה",
    "time": "Sun, 27 Dec 2026 07:47:26 GMT",
    "ts": 1798357646.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-byouqnaz7e",
@@ -158,8 +161,7 @@
    "url": "https://www.ynet.co.il/news/article/byouqnaz7e",
    "time": "Sun, 27 Dec 2026 09:45:42 +0200",
    "ts": 1798357542.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bytiebczxg",
@@ -168,8 +170,7 @@
    "url": "https://www.ynet.co.il/news/article/bytiebczxg",
    "time": "Sun, 27 Dec 2026 09:44:27 +0200",
    "ts": 1798357467.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020045-דיווח-זה-הסכום-שנתניהו-הורשה-למשוך",
@@ -178,8 +179,7 @@
    "url": "https://www.srugim.co.il/101020045-דיווח-זה-הסכום-שנתניהו-הורשה-למשוך",
    "time": "Sun, 27 Dec 2026 07:44:04 GMT",
    "ts": 1798357444.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402792",
@@ -188,8 +188,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1402792",
    "time": "Sun, 27 Dec 2026 07:43:57 GMT",
    "ts": 1798357437.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-banana-blood-pressure",
@@ -198,8 +197,7 @@
    "url": "https://www.i24news.tv/he/news/news/health/banana-blood-pressure",
    "time": "Sun, 27 Dec 2026 07:41:35 GMT",
    "ts": 1798357295.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383967934",
@@ -208,8 +206,7 @@
    "url": "https://www.walla.co.il/news/israel/383967934",
    "time": "Sun, 27 Dec 2026 07:41:00 GMT",
    "ts": 1798357260.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-return-to-civil-war-history-and-its-price",
@@ -218,8 +215,7 @@
    "url": "https://www.i24news.tv/he/news/opinion-and-analysis/return-to-civil-war-history-and-its-price",
    "time": "Sun, 27 Dec 2026 07:40:14 GMT",
    "ts": 1798357214.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hk301sabxe",
@@ -228,8 +224,7 @@
    "url": "https://www.ynet.co.il/news/article/hk301sabxe",
    "time": "Sun, 27 Dec 2026 09:39:08 +0200",
    "ts": 1798357148.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sy3654cb7g",
@@ -239,8 +234,7 @@
    "time": "Sun, 27 Dec 2026 09:35:54 +0200",
    "ts": 1798356954.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-bywghv0z7e",
@@ -249,8 +243,7 @@
    "url": "https://www.ynet.co.il/news/article/bywghv0z7e",
    "time": "Sun, 27 Dec 2026 09:34:48 +0200",
    "ts": 1798356888.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020043-מתכון-ממכר-וטעים-לקינוח-הדובאי-שוקולד",
@@ -259,8 +252,7 @@
    "url": "https://www.srugim.co.il/101020043-מתכון-ממכר-וטעים-לקינוח-הדובאי-שוקולד",
    "time": "Sun, 27 Dec 2026 07:33:53 GMT",
    "ts": 1798356833.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402789",
@@ -269,8 +261,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1402789",
    "time": "Sun, 27 Dec 2026 07:33:26 GMT",
    "ts": 1798356806.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402790",
@@ -279,8 +270,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402790",
    "time": "Sun, 27 Dec 2026 07:32:56 GMT",
    "ts": 1798356776.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967933",
@@ -289,8 +279,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967933",
    "time": "Sun, 27 Dec 2026 07:31:38 GMT",
    "ts": 1798356698.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjplp4r11qg",
@@ -300,8 +289,7 @@
    "time": "Sun, 27 Dec 2026 09:28:58 +0200",
    "ts": 1798356538.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "srugim-101020042-לפתיחת-שבוע-מתוק-עוגת-קפה-אספרסו-ושוקולד",
@@ -310,8 +298,7 @@
    "url": "https://www.srugim.co.il/101020042-לפתיחת-שבוע-מתוק-עוגת-קפה-אספרסו-ושוקולד",
    "time": "Sun, 27 Dec 2026 07:28:55 GMT",
    "ts": 1798356535.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402788",
@@ -320,8 +307,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402788",
    "time": "Sun, 27 Dec 2026 07:28:09 GMT",
    "ts": 1798356489.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402786",
@@ -330,8 +316,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402786",
    "time": "Sun, 27 Dec 2026 07:24:05 GMT",
    "ts": 1798356245.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967931",
@@ -340,8 +325,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967931",
    "time": "Sun, 27 Dec 2026 07:23:32 GMT",
    "ts": 1798356212.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402785",
@@ -350,8 +334,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1402785",
    "time": "Sun, 27 Dec 2026 07:23:26 GMT",
    "ts": 1798356206.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967930",
@@ -360,8 +343,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967930",
    "time": "Sun, 27 Dec 2026 07:20:23 GMT",
    "ts": 1798356023.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402783",
@@ -370,8 +352,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1402783",
    "time": "Sun, 27 Dec 2026 07:19:34 GMT",
    "ts": 1798355974.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402782",
@@ -380,8 +361,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402782",
    "time": "Sun, 27 Dec 2026 07:18:50 GMT",
    "ts": 1798355930.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967928",
@@ -390,8 +370,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967928",
    "time": "Sun, 27 Dec 2026 07:18:20 GMT",
    "ts": 1798355900.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-b1avoe011qe",
@@ -400,8 +379,7 @@
    "url": "https://www.ynet.co.il/news/article/b1avoe011qe",
    "time": "Sun, 27 Dec 2026 09:17:58 +0200",
    "ts": 1798355878.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402779",
@@ -410,8 +388,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1402779",
    "time": "Sun, 27 Dec 2026 07:17:14 GMT",
    "ts": 1798355834.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1zrr4awml",
@@ -420,8 +397,7 @@
    "url": "https://www.ynet.co.il/news/article/b1zrr4awml",
    "time": "Sun, 27 Dec 2026 09:17:14 +0200",
    "ts": 1798355834.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-popular-baby-names-2026",
@@ -430,8 +406,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/popular-baby-names-2026",
    "time": "Sun, 27 Dec 2026 07:16:59 GMT",
    "ts": 1798355819.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383967927",
@@ -440,8 +415,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967927",
    "time": "Sun, 27 Dec 2026 07:16:43 GMT",
    "ts": 1798355803.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bjnrfer11me",
@@ -450,8 +424,7 @@
    "url": "https://www.ynet.co.il/news/article/bjnrfer11me",
    "time": "Sun, 27 Dec 2026 09:16:02 +0200",
    "ts": 1798355762.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967926",
@@ -460,8 +433,7 @@
    "url": "https://www.walla.co.il/news/israel/383967926",
    "time": "Sun, 27 Dec 2026 07:15:19 GMT",
    "ts": 1798355719.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402778",
@@ -470,8 +442,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1402778",
    "time": "Sun, 27 Dec 2026 07:14:26 GMT",
    "ts": 1798355666.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402780",
@@ -480,8 +451,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402780",
    "time": "Sun, 27 Dec 2026 07:14:06 GMT",
    "ts": 1798355646.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967925",
@@ -490,8 +460,7 @@
    "url": "https://www.walla.co.il/news/israel/383967925",
    "time": "Sun, 27 Dec 2026 07:12:49 GMT",
    "ts": 1798355569.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020040-אהוד-ברק-מנהל-את-איזנקוט-אין-ספור",
@@ -500,8 +469,7 @@
    "url": "https://www.srugim.co.il/101020040-אהוד-ברק-מנהל-את-איזנקוט-אין-ספור",
    "time": "Sun, 27 Dec 2026 07:08:02 GMT",
    "ts": 1798355282.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hkrpinrzml",
@@ -510,8 +478,7 @@
    "url": "https://www.ynet.co.il/news/article/hkrpinrzml",
    "time": "Sun, 27 Dec 2026 09:05:45 +0200",
    "ts": 1798355145.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402775",
@@ -520,8 +487,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1402775",
    "time": "Sun, 27 Dec 2026 07:05:33 GMT",
    "ts": 1798355133.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-syb9vea11ml",
@@ -530,8 +496,7 @@
    "url": "https://www.ynet.co.il/news/article/syb9vea11ml",
    "time": "Sun, 27 Dec 2026 09:03:48 +0200",
    "ts": 1798355028.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402777",
@@ -540,8 +505,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402777",
    "time": "Sun, 27 Dec 2026 07:01:23 GMT",
    "ts": 1798354883.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402761",
@@ -550,8 +514,7 @@
    "url": "https://www.maariv.co.il/news/health/article-1402761",
    "time": "Sun, 27 Dec 2026 07:00:38 GMT",
    "ts": 1798354838.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-first-indictment-protester-attacked-police-officer",
@@ -560,8 +523,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/first-indictment-protester-attacked-police-officer",
    "time": "Sun, 27 Dec 2026 07:00:12 GMT",
    "ts": 1798354812.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-skpz4ecwxe",
@@ -571,18 +533,16 @@
    "time": "Sun, 27 Dec 2026 09:00:08 +0200",
    "ts": 1798354808.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1402776",
-   "title": "צה\"ל בהודעת פינוי חריגה בלבנון: \"להתרחק 300 מטרים לפחות\"",
+   "title": "דיווחים על תקיפות צה\"ל בלבנון לאחר אזהרת פינוי לתושבים",
    "text": "צה\"ל פרסם היום (ראשון) הודעת פינוי חריגה לתושבי הכפר נבי שית שבמזרח לבנון, לקראת פעולה נגד מתקני חיזבאללה באזור. דוברת צה\"ל בערבית, סא\"ל אלה ואויה, פרסמה אזהרה דחופה לתושבי הכפר, שבה נמסר כי \"המשך פעולותיו של ארגון הטרור חיזבאללה מאלצות את צה״ל לפעול ולתקוף תשתיות צבאיות של ארגון הטרור חיזבאללה\".  #عاجل ‼️ إنذار عاجل إلى سكان لبنان وتحديدًا إلى سكان قرية النبي شيت 🔸بسبب استمرار أنشطة حزب الله الإرهابي، يضطرّ جيش الدفاع إلى التحرّك واستهداف بنى تحتية عسكرية تابعة للمنظمة الإرهابية. 🔸إلى كلّ من يتواجد في المبنى المحدّد باللون الأحمر على الخريطة المرفقة وفي المباني المجاورة له، أنتم تتواجدون بالقرب من منشآت تابعة لحزب الله، والتي سيعمل جيش الدفاع ضدّها في المدى الزمني القريب. 🔸من أجل سلامتكم وسلامة أبناء عائلاتكم، يدعوكم جيش الدفاع إلى إخلاء المبنى والمباني المجاورة له فورًا والابتعاد عنه لمسافة لا تقلّ عن 300 متر. &mdash; Lieutenant Colonel Ella Waweya | إيلا واوية (@CaptainElla1) December 27, 2026    בהודעה פנה צה\"ל לתושבים המתגוררים בסמוך למתקנים המיועדים לתקיפה: \"לכל מי שנמצא בבניין המסומן באדום במפה המצורפת ובמבנים הסמוכים לו: אתם נמצאים בסמוך למתקני חיזבאללה שצה״ל עומד לפעול נגדם\". עוד נמסר בהודעה: \"למען שלומכם ושלום בני משפחתכם, צה״ל קורא לכם לפנות מייד את המבנה ואת אלו הסמוכים לו ולהתרחק ממנו למרחק של 300 מטרים לפחות\".",
    "url": "https://www.maariv.co.il/news/military/article-1402776",
    "time": "Sun, 27 Dec 2026 06:59:50 GMT",
    "ts": 1798354790.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020039-ילד-אחד-מדריסת-הילדים-בקרית-אתא-עדיין",
@@ -591,8 +551,7 @@
    "url": "https://www.srugim.co.il/101020039-ילד-אחד-מדריסת-הילדים-בקרית-אתא-עדיין",
    "time": "Sun, 27 Dec 2026 06:59:45 GMT",
    "ts": 1798354785.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020038-כתב-אישום-ראשון-נגד-מפגין-במחאת-הימין",
@@ -601,8 +560,7 @@
    "url": "https://www.srugim.co.il/101020038-כתב-אישום-ראשון-נגד-מפגין-במחאת-הימין",
    "time": "Sun, 27 Dec 2026 06:58:44 GMT",
    "ts": 1798354724.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402763",
@@ -13683,25 +13641,6 @@
    "ts": 1798089123.0,
    "src": "ynet",
    "cat": "כלכלה"
-  },
-  {
-   "id": "ynet-hjupox9b7x",
-   "title": "\"ניצחון חשוב בתקופה קשה\": השחקנים התלכדו סביב קטש, אך עתידו עדיין בספק",
-   "text": "מכבי ת\"א יכולה לנשום קצת לרווחה. הצהובים השיגו אתמול (רביעי) ניצחון קריטי בבלגרד, 94:103 על אנאדולו אפס, שעצר את המומנטום השלילי ביורוליג והעניק מעט שקט למערכת לקראת שבוע משמעותי במיוחד. המשחק בבלגרד התנהל בצל ההחלטה הדרמטית להוציא את רומן סורקין מהסגל, מהלך שיצר טלטלה במועדון, אך גם איחד את חדר ההלבשה. השחקנים הבינו את חשיבות המשחק והתגבשו סביב עודד קטש במטרה להוציא את הקבוצה מהתקופה הקשה.   עם זאת, בהנהלה יודעים שעדיין מוקדם להכריז על סיומו של המשבר. גורלו של קטש טרם הוכרע, והאפשרות שמאמן אחר יעמוד על הקווים כבר בפתיחת 2027 לא ירדה מהפרק. מי שניצל את החיסרון בקו הקדמי הוא שיין האנטר. המתאזרח, שנרשם לאחרונה לסגל הקבוצה ביורוליג במטרה לעבות את הרוטציה על רקע האכזבה מיכולתו של ארמנדו בייקוט ובמקביל לחיפושים אחר מחליף לאיפה לונדברג, ערך את הופעת הבכורה שלו במפעל וקיבל 10 דקות על הפרקט. \"זה ניצחון מאוד חשוב עבורנו אחרי תקופה לא קלה\", סיכם קטש בסיום. \"גילינו הרבה מאוד אופי. היו לנו כמה רגעים שאפילו הרגשנו שעוד מעט זה הולך להתפקשש, אבל באמת גילינו אופי. אני שמח עבור השחקנים ונקווה שזה ייתן לנו ביטחון להמשך\".   בשבת (18:15) תחזור מכבי להיכל מנורה מבטחים אחרי יותר מחודש של היעדרות בשל מופעי חנוכה, כשתארח את עירוני נס ציונה במסגרת ליגת העל. ביום שלישי כבר מחכה לה הדרבי התל-אביבי ביורוליג, אחרי שניצחה במפגש הקודם בין השתיים. למשחק בשבת מגיעים הצהובים אחרי ההפסד להפועל העמק (97:90 בתום שתי הארכות), שהוריד אותם למאזן 4:5 בליגת העל. עד כמה חריגה העונה של מכבי? היא רשמה עד כה חמישה ניצחונות בלבד בליגה, בדיוק כמו ביורוליג (14:5), ומוצאת את עצמה נאבקת על המיקום בטבלה עם יריבתה בשבת, שמחזיקה במאזן 5:5.",
-   "url": "https://www.ynet.co.il/sport/israelibasketball/article/hjupox9b7x",
-   "time": "Thu, 24 Dec 2026 07:11:25 +0200",
-   "ts": 1798089085.0,
-   "src": "ynet",
-   "cat": "ספורט"
-  },
-  {
-   "id": "maariv-article-1401884",
-   "title": "\"על סף פריצה\": היישוב בגוש דן שבו הדירות עולות כחצי מבתל אביב",
-   "text": "המועצה המקומית אזור מעוררת עניין בשוק הנדל\"ן, בין היתר בזכות מיקומה האסטרטגי בלב אזור הביקוש של גוש דן, בסמיכות לתל אביב, חולון ובת ים. היישוב נמצא בפתחו של גל תנופה נדל\"ני, עם תוכניות להקמת כ-5,600 דירות חדשות בחמישה מתחמים שונים. במועצה המקומית אזור יש כיום כ-3,948 דירות למגורים. לכתבה המלאה של ענבל עור על ההתפתחות הנדל\"נית ביישוב אזור הסמוך לתל אביב לחצו כאן&gt;&gt;&gt;",
-   "url": "https://www.maariv.co.il/breaking-news/article-1401884",
-   "time": "Thu, 24 Dec 2026 05:10:59 GMT",
-   "ts": 1798089059.0,
-   "src": "maariv"
   }
  ]
 }
