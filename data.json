@@ -1,14 +1,31 @@
 {
  "items": [
   {
+   "id": "srugim-101020042-לפתיחת-שבוע-מתוק-עוגת-קפה-אספרסו-ושוקולד",
+   "title": "לפתיחת שבוע מתוק: עוגת קפה אספרסו ושוקולד עסיסית",
+   "text": "מתכון לעוגה בחושה עשירה עם שוט אספרסו חם בבלילה, עם גנאש מוקה מבריק מעל",
+   "url": "https://www.srugim.co.il/101020042-לפתיחת-שבוע-מתוק-עוגת-קפה-אספרסו-ושוקולד",
+   "time": "Sun, 27 Dec 2026 07:28:55 GMT",
+   "ts": 1798356535.0,
+   "src": "srugim"
+  },
+  {
+   "id": "maariv-article-1402788",
+   "title": "רה\"מ איזנקוט ושר הביטחון ליברמן: \"משבחים את צה\"ל והשב\"כ על הסיכולים\"",
+   "text": "בהודעה משותפת לראש הממשלה גדי איזנקוט ולשר הביטחון אביגדור ליברמן, כתבו השניים: \"ראש הממשלה ושר הביטחון משבחים את צה״ל ואת השב״כ על הסיכולים המוצלחים ביממה החולפת של רמטכ״ל חיזבאללה, בילאל אבו עיסא, ושל ראש מטה הגדה של חמאס בעזה, שכיב עויוי. מדינת ישראל תפעל בעוצמה ובנחישות נגד כל אויב המתכוון לפגוע באזרחי ישראל ובביטחונה\".",
+   "url": "https://www.maariv.co.il/breaking-news/article-1402788",
+   "time": "Sun, 27 Dec 2026 07:28:09 GMT",
+   "ts": 1798356489.0,
+   "src": "maariv"
+  },
+  {
    "id": "maariv-article-1402786",
    "title": "תאונת הדרכים בקריית אתא בשבוע שעבר: נער במצב אנוש ונער במצב קשה",
    "text": "מדוברות רמב\"ם נמסר עדכון מתאונת הדרכים בקריית אתא בשבוע שעבר: אחד מהילדים שנפגעו בתאונה שוחרר לביתו. בבית החולים \"רות\" לילדים ברמב\"ם מאושפזים עדיין 3 ילדים מהתאונה: ילד שמוגדר אנוש, מורדם ומונשם בטיפול נמרץ ילדים, ילד שמוגדר קשה אך יציב, גם הוא מורדם ומונשם בטיפול נמרץ ילדים. ילד נוסף שמוגדר עתה קל מאושפז במחלקת ילדים. בנוסף - אתמול בערב הועבר לרמב\"ם ילד בן תשע שנורה באירוע אלימות בכפר כנא. הוא מאושפז בטיפול נמרץ ילדים במצב קשה, מורדם ומונשם.",
    "url": "https://www.maariv.co.il/breaking-news/article-1402786",
    "time": "Sun, 27 Dec 2026 07:24:05 GMT",
    "ts": 1798356245.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967931",
@@ -17,8 +34,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967931",
    "time": "Sun, 27 Dec 2026 07:23:32 GMT",
    "ts": 1798356212.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402785",
@@ -27,8 +43,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1402785",
    "time": "Sun, 27 Dec 2026 07:23:26 GMT",
    "ts": 1798356206.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967930",
@@ -37,8 +52,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967930",
    "time": "Sun, 27 Dec 2026 07:20:23 GMT",
    "ts": 1798356023.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402783",
@@ -47,8 +61,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1402783",
    "time": "Sun, 27 Dec 2026 07:19:34 GMT",
    "ts": 1798355974.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402782",
@@ -57,8 +70,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402782",
    "time": "Sun, 27 Dec 2026 07:18:50 GMT",
    "ts": 1798355930.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967928",
@@ -67,8 +79,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967928",
    "time": "Sun, 27 Dec 2026 07:18:20 GMT",
    "ts": 1798355900.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-b1avoe011qe",
@@ -77,8 +88,7 @@
    "url": "https://www.ynet.co.il/news/article/b1avoe011qe",
    "time": "Sun, 27 Dec 2026 09:17:58 +0200",
    "ts": 1798355878.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402779",
@@ -87,8 +97,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1402779",
    "time": "Sun, 27 Dec 2026 07:17:14 GMT",
    "ts": 1798355834.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1zrr4awml",
@@ -97,8 +106,7 @@
    "url": "https://www.ynet.co.il/news/article/b1zrr4awml",
    "time": "Sun, 27 Dec 2026 09:17:14 +0200",
    "ts": 1798355834.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967927",
@@ -107,8 +115,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967927",
    "time": "Sun, 27 Dec 2026 07:16:43 GMT",
    "ts": 1798355803.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bjnrfer11me",
@@ -117,8 +124,7 @@
    "url": "https://www.ynet.co.il/news/article/bjnrfer11me",
    "time": "Sun, 27 Dec 2026 09:16:02 +0200",
    "ts": 1798355762.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967926",
@@ -127,8 +133,7 @@
    "url": "https://www.walla.co.il/news/israel/383967926",
    "time": "Sun, 27 Dec 2026 07:15:19 GMT",
    "ts": 1798355719.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402778",
@@ -137,8 +142,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1402778",
    "time": "Sun, 27 Dec 2026 07:14:26 GMT",
    "ts": 1798355666.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402780",
@@ -147,8 +151,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402780",
    "time": "Sun, 27 Dec 2026 07:14:06 GMT",
    "ts": 1798355646.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967925",
@@ -157,8 +160,7 @@
    "url": "https://www.walla.co.il/news/israel/383967925",
    "time": "Sun, 27 Dec 2026 07:12:49 GMT",
    "ts": 1798355569.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020040-אהוד-ברק-מנהל-את-איזנקוט-אין-ספור",
@@ -167,8 +169,7 @@
    "url": "https://www.srugim.co.il/101020040-אהוד-ברק-מנהל-את-איזנקוט-אין-ספור",
    "time": "Sun, 27 Dec 2026 07:08:02 GMT",
    "ts": 1798355282.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hkrpinrzml",
@@ -177,8 +178,7 @@
    "url": "https://www.ynet.co.il/news/article/hkrpinrzml",
    "time": "Sun, 27 Dec 2026 09:05:45 +0200",
    "ts": 1798355145.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402775",
@@ -187,8 +187,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1402775",
    "time": "Sun, 27 Dec 2026 07:05:33 GMT",
    "ts": 1798355133.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-syb9vea11ml",
@@ -197,8 +196,7 @@
    "url": "https://www.ynet.co.il/news/article/syb9vea11ml",
    "time": "Sun, 27 Dec 2026 09:03:48 +0200",
    "ts": 1798355028.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402777",
@@ -207,8 +205,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402777",
    "time": "Sun, 27 Dec 2026 07:01:23 GMT",
    "ts": 1798354883.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402761",
@@ -217,8 +214,7 @@
    "url": "https://www.maariv.co.il/news/health/article-1402761",
    "time": "Sun, 27 Dec 2026 07:00:38 GMT",
    "ts": 1798354838.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-first-indictment-protester-attacked-police-officer",
@@ -227,8 +223,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/first-indictment-protester-attacked-police-officer",
    "time": "Sun, 27 Dec 2026 07:00:12 GMT",
    "ts": 1798354812.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-skpz4ecwxe",
@@ -238,8 +233,7 @@
    "time": "Sun, 27 Dec 2026 09:00:08 +0200",
    "ts": 1798354808.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1402776",
@@ -248,8 +242,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1402776",
    "time": "Sun, 27 Dec 2026 06:59:50 GMT",
    "ts": 1798354790.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020039-ילד-אחד-מדריסת-הילדים-בקרית-אתא-עדיין",
@@ -258,8 +251,7 @@
    "url": "https://www.srugim.co.il/101020039-ילד-אחד-מדריסת-הילדים-בקרית-אתא-עדיין",
    "time": "Sun, 27 Dec 2026 06:59:45 GMT",
    "ts": 1798354785.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020038-כתב-אישום-ראשון-נגד-מפגין-במחאת-הימין",
@@ -268,8 +260,7 @@
    "url": "https://www.srugim.co.il/101020038-כתב-אישום-ראשון-נגד-מפגין-במחאת-הימין",
    "time": "Sun, 27 Dec 2026 06:58:44 GMT",
    "ts": 1798354724.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402763",
@@ -278,8 +269,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1402763",
    "time": "Sun, 27 Dec 2026 06:57:07 GMT",
    "ts": 1798354627.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bkhgi4aw7g",
@@ -288,8 +278,7 @@
    "url": "https://www.ynet.co.il/news/article/bkhgi4aw7g",
    "time": "Sun, 27 Dec 2026 08:56:46 +0200",
    "ts": 1798354606.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020037-רוטמן-תוקף-את-יהדות-התורה-תהיו-שותפים",
@@ -298,8 +287,7 @@
    "url": "https://www.srugim.co.il/101020037-רוטמן-תוקף-את-יהדות-התורה-תהיו-שותפים",
    "time": "Sun, 27 Dec 2026 06:50:40 GMT",
    "ts": 1798354240.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402770",
@@ -308,8 +296,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402770",
    "time": "Sun, 27 Dec 2026 06:49:35 GMT",
    "ts": 1798354175.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402768",
@@ -318,8 +305,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1402768",
    "time": "Sun, 27 Dec 2026 06:47:52 GMT",
    "ts": 1798354072.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402769",
@@ -328,8 +314,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402769",
    "time": "Sun, 27 Dec 2026 06:46:43 GMT",
    "ts": 1798354003.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sy11ji70z7e",
@@ -338,8 +323,7 @@
    "url": "https://www.ynet.co.il/news/article/sy11ji70z7e",
    "time": "Sun, 27 Dec 2026 08:46:13 +0200",
    "ts": 1798353973.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020036-ברוך-דיין-האמת-אימו-של-אלון-דוידי-נפטרה",
@@ -348,8 +332,7 @@
    "url": "https://www.srugim.co.il/101020036-ברוך-דיין-האמת-אימו-של-אלון-דוידי-נפטרה",
    "time": "Sun, 27 Dec 2026 06:45:38 GMT",
    "ts": 1798353938.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967921",
@@ -358,8 +341,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967921",
    "time": "Sun, 27 Dec 2026 06:42:36 GMT",
    "ts": 1798353756.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020034-רציתי-לשנוא-את-הארי-פוטר-החדש-לא-הצלחתי",
@@ -368,8 +350,7 @@
    "url": "https://www.srugim.co.il/101020034-רציתי-לשנוא-את-הארי-פוטר-החדש-לא-הצלחתי",
    "time": "Sun, 27 Dec 2026 06:41:35 GMT",
    "ts": 1798353695.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bj3xdxr11ql",
@@ -378,8 +359,7 @@
    "url": "https://www.ynet.co.il/news/article/bj3xdxr11ql",
    "time": "Sun, 27 Dec 2026 08:39:58 +0200",
    "ts": 1798353598.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402765",
@@ -388,8 +368,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1402765",
    "time": "Sun, 27 Dec 2026 06:34:43 GMT",
    "ts": 1798353283.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402762",
@@ -398,8 +377,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1402762",
    "time": "Sun, 27 Dec 2026 06:34:41 GMT",
    "ts": 1798353281.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020035-דילול-כוחות-ביוש-במערכת-הביטחון-מזהירים",
@@ -408,8 +386,7 @@
    "url": "https://www.srugim.co.il/101020035-דילול-כוחות-ביוש-במערכת-הביטחון-מזהירים",
    "time": "Sun, 27 Dec 2026 06:34:02 GMT",
    "ts": 1798353242.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-unifil-failed-to-stop-hezbollah-buildup",
@@ -418,8 +395,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/unifil-failed-to-stop-hezbollah-buildup",
    "time": "Sun, 27 Dec 2026 06:30:00 GMT",
    "ts": 1798353000.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1402764",
@@ -428,18 +404,16 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402764",
    "time": "Sun, 27 Dec 2026 06:29:37 GMT",
    "ts": 1798352977.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hkge3qrwql",
-   "title": "חשד לרצח: גבר נורה למוות בירושלים",
+   "title": "חשד לרצח: צעיר נורה למוות בירושלים",
    "text": "גבר כבן 30 נורה הבוקר (ראשון) למוות בשדרות נווה יעקב בסמוך לשכונת בית חנינא בירושלים. צוות מד\"א שהגיע לזירה קבע את מותו של הגבר. כוחות משטרה שהגיעו למקום סגרו את הזירה והחלו באיסוף ממצאים.    הדיווח במוקד מד\"א על האירוע התקבל בשעה 07:51 בבוקר. הפראמדיק דוד תורגמן וחובש רפואת חירום מיחידת האופנועים של מד\"א דוד לוי, סיפרו: \"כשהגענו למקום ראינו את הגבר שוכב כשהוא מחוסר הכרה ללא דופק וללא נשימה עם פציעה חודרת בגופו. ביצענו בדיקות רפואיות, הפציעה שלו הייתה קשה ונאלצנו לקבוע את מותו במקום\".",
    "url": "https://www.ynet.co.il/news/article/hkge3qrwql",
    "time": "Sun, 27 Dec 2026 08:21:26 +0200",
    "ts": 1798352486.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-bank-hapoalim-ceo-pledges-no-layoffs",
@@ -448,8 +422,7 @@
    "url": "https://www.i24news.tv/he/news/economic/bank-hapoalim-ceo-pledges-no-layoffs",
    "time": "Sun, 27 Dec 2026 06:18:40 GMT",
    "ts": 1798352320.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1402760",
@@ -458,8 +431,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402760",
    "time": "Sun, 27 Dec 2026 06:14:26 GMT",
    "ts": 1798352066.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-jerusalem-suspected-murder-man-found-stabbed",
@@ -468,8 +440,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/jerusalem-suspected-murder-man-found-stabbed",
    "time": "Sun, 27 Dec 2026 06:14:11 GMT",
    "ts": 1798352051.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-ByOPhQR117l",
@@ -478,8 +449,7 @@
    "url": "https://www.ynet.co.il/news/article/ByOPhQR117l",
    "time": "Sun, 27 Dec 2026 08:12:47 +0200",
    "ts": 1798351967.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402759",
@@ -488,8 +458,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1402759",
    "time": "Sun, 27 Dec 2026 06:12:41 GMT",
    "ts": 1798351961.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967918",
@@ -498,8 +467,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967918",
    "time": "Sun, 27 Dec 2026 06:10:17 GMT",
    "ts": 1798351817.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383967917",
@@ -508,8 +476,7 @@
    "url": "https://www.walla.co.il/news/israel/383967917",
    "time": "Sun, 27 Dec 2026 06:10:02 GMT",
    "ts": 1798351802.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-sj7i5xr11xl",
@@ -518,8 +485,7 @@
    "url": "https://www.ynet.co.il/news/article/sj7i5xr11xl",
    "time": "Sun, 27 Dec 2026 08:06:13 +0200",
    "ts": 1798351573.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402757",
@@ -528,8 +494,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1402757",
    "time": "Sun, 27 Dec 2026 06:05:35 GMT",
    "ts": 1798351535.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402756",
@@ -538,8 +503,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402756",
    "time": "Sun, 27 Dec 2026 06:05:04 GMT",
    "ts": 1798351504.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020033-להגביר-ערנות-מחשש-לאירועים-מתפרצים",
@@ -548,8 +512,7 @@
    "url": "https://www.srugim.co.il/101020033-להגביר-ערנות-מחשש-לאירועים-מתפרצים",
    "time": "Sun, 27 Dec 2026 06:04:41 GMT",
    "ts": 1798351481.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hyyo2zcw7l",
@@ -558,8 +521,7 @@
    "url": "https://www.ynet.co.il/news/article/hyyo2zcw7l",
    "time": "Sun, 27 Dec 2026 08:03:51 +0200",
    "ts": 1798351431.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402746",
@@ -568,8 +530,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1402746",
    "time": "Sun, 27 Dec 2026 06:03:36 GMT",
    "ts": 1798351416.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967915",
@@ -578,8 +539,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967915",
    "time": "Sun, 27 Dec 2026 06:01:50 GMT",
    "ts": 1798351310.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-mother-recounts-night-son-accidentally-shot-dead",
@@ -588,8 +548,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/mother-recounts-night-son-accidentally-shot-dead",
    "time": "Sun, 27 Dec 2026 06:00:00 GMT",
    "ts": 1798351200.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1402752",
@@ -598,8 +557,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1402752",
    "time": "Sun, 27 Dec 2026 05:55:34 GMT",
    "ts": 1798350934.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402754",
@@ -13687,24 +13645,6 @@
    "time": "Thu, 24 Dec 2026 04:00:00 GMT",
    "ts": 1798084800.0,
    "src": "i24"
-  },
-  {
-   "id": "walla-383967514",
-   "title": "181 אלף ילדים מקבלים קצבת נכות - 1,369 רופאים ירדו מהארץ בתוך שלוש שנים",
-   "text": "מספר הילדים המקבלים גמלת ילד נכה בישראל זינק בתוך 15 שנה פי 6.5, מספר הרופאים שעזבו את ישראל כמעט הוכפל בתוך עשור, וכמעט שליש מהנשאלים בסקר של משרד הבריאות דיווחו כי ויתרו על טיפול רפואי בשל זמני ההמתנה הארוכים. כך עולה מדוח מצב המדינה לשנת 2026 של מרכז טאוב שמתפרסם הבוקר (חמישי), המציג תמונת מצב מדאיגה של מערכות הבריאות והרווחה בישראל, לצד גידול משמעותי בהוצאות המדינה על קצבאות ובמספר הצעירים היוצאים מהחברה החרדית ופונים לקבלת סיוע.",
-   "url": "https://www.walla.co.il/news/israel/383967514",
-   "time": "Thu, 24 Dec 2026 04:00:00 GMT",
-   "ts": 1798084800.0,
-   "src": "walla"
-  },
-  {
-   "id": "walla-383967522",
-   "title": "הטמפרטורות ממשיכות לטפס - מתי יחזור החורף? | התחזית",
-   "text": "מזג האוויר החם שמלווה אותנו בימים האחרונים יימשך גם היום (חמישי), עם עלייה נוספת בטמפרטורות שיהיו גבוהות מהרגיל לעונה בכל אזורי הארץ. במהלך היום יהיה מעונן חלקית עד מעונן בעננות בגובה רב ובינוני, ובצפון הארץ ובהרים יוסיפו לנשב רוחות מזרחיות חזקות. במהלך הלילה יהיה בהיר עד מעונן חלקית.",
-   "url": "https://www.walla.co.il/news/israel/383967522",
-   "time": "Thu, 24 Dec 2026 03:52:57 GMT",
-   "ts": 1798084377.0,
-   "src": "walla"
   }
  ]
 }
