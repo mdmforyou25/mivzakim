@@ -1,14 +1,40 @@
 {
  "items": [
   {
+   "id": "walla-383968075",
+   "title": "אוקראינה: הרוג ושישה פצועים בתקיפות כטב\"מים רוסיות בקייב",
+   "text": "אדם אחד נהרג ושישה נוספים נפצעו היום (ראשון), בהם אחד באורח קשה, בתקיפות כטב\"מים רוסיות בקייב, בירת אוקראינה. ראש העיר ויטלי קליצ'קו מסר כי התקיפות פגעו בבנייני מגורים, בבית פרטי ובתחנת דלק באזורים משני צידי נהר הדנייפר.",
+   "url": "https://www.walla.co.il/news/breaking-news/383968075",
+   "time": "Sun, 27 Dec 2026 18:32:35 GMT",
+   "ts": 1798396355.0,
+   "src": "walla"
+  },
+  {
+   "id": "srugim-101020141-אירוע-בטחוני-בבנימין",
+   "title": "אירוע בטחוני בבנימין",
+   "text": "במהלך פעילות מבצעית ממוקדת של לוחמי יחידה 636 זיהה הכוח מחבל שיידה בקבוק תבערה לעבר היישוב – וניטרל אותו בירי. אין נפגעים לכוחותינו",
+   "url": "https://www.srugim.co.il/101020141-אירוע-בטחוני-בבנימין",
+   "time": "Sun, 27 Dec 2026 18:32:29 GMT",
+   "ts": 1798396349.0,
+   "src": "srugim"
+  },
+  {
+   "id": "walla-383968074",
+   "title": "צה\"ל ניטרל מחבל שזרק בקבוק תבערה לעבר כוכב יעקב",
+   "text": "לוחמי יחידה 636 זיהו מחבל שזרק בקבוק תבערה לעבר היישוב כוכב יעקב שבבנימין, ירו לעברו וניטרלו אותו - כך מסר הערב (ראשון) דובר צה\"ל. אין נפגעים בקרב הכוחות.",
+   "url": "https://www.walla.co.il/news/breaking-news/383968074",
+   "time": "Sun, 27 Dec 2026 18:31:36 GMT",
+   "ts": 1798396296.0,
+   "src": "walla"
+  },
+  {
    "id": "i24-deri-criticizes-netanyahu-private-talks",
    "title": "דרעי נגד נתניהו בשיחות סגורות: \"הוא במצוקה אישית, ברגע שיזוז - הימין חוזר לשלטון\"",
    "text": "יו\"ר ש\"ס מותח ביקורת על ראש הממשלה לשעבר בשיחות סגורות על רקע המחאה: \"אנחנו גוש ימין, לא צריכים לצאת להפגנות כדי להוכיח למישהו משהו\" • דרעי סיפר גם על שיחה עם נתניהו, שבה הזהיר אותו מפני הסלמת האלימות: \"זה ייגמר בדם\"",
    "url": "https://www.i24news.tv/he/news/news/politics/deri-criticizes-netanyahu-private-talks",
    "time": "Sun, 27 Dec 2026 18:29:57 GMT",
    "ts": 1798396197.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-rjfh8rrb7x",
@@ -17,18 +43,16 @@
    "url": "https://www.ynet.co.il/news/article/rjfh8rrb7x",
    "time": "Sun, 27 Dec 2026 20:26:49 +0200",
    "ts": 1798396009.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020140-טראמפ-תוהה-על-איראן-על-מה-בדיוק-הם",
    "title": "טראמפ תוהה על איראן: \"על מה בדיוק הם מדברים?\"",
-   "text": "",
+   "text": "נשיא ארה\"ב דונלד טראמפ פרסם ציוץ בו טען כי \"איראן אומרת שפעילותה הגרעינית היא 'חזקה יותר מבעבר'\", אך תהה: \"על מה בדיוק הם מדברים?\"",
    "url": "https://www.srugim.co.il/101020140-טראמפ-תוהה-על-איראן-על-מה-בדיוק-הם",
    "time": "Sun, 27 Dec 2026 18:26:42 GMT",
    "ts": 1798396002.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bkrzjocbql",
@@ -38,8 +62,7 @@
    "time": "Sun, 27 Dec 2026 20:25:24 +0200",
    "ts": 1798395924.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-hkab5pr11xx",
@@ -48,8 +71,7 @@
    "url": "https://www.ynet.co.il/news/article/hkab5pr11xx",
    "time": "Sun, 27 Dec 2026 20:20:01 +0200",
    "ts": 1798395601.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020139-דרעי-נגד-נתניהו-ברגע-שהוא-זז-מהדרך-הימין",
@@ -58,8 +80,7 @@
    "url": "https://www.srugim.co.il/101020139-דרעי-נגד-נתניהו-ברגע-שהוא-זז-מהדרך-הימין",
    "time": "Sun, 27 Dec 2026 18:19:47 GMT",
    "ts": 1798395587.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-syria-proposes-forces-lebanon-against-hezbollah",
@@ -68,8 +89,7 @@
    "url": "https://www.i24news.tv/he/news/international/middle-east/syria-proposes-forces-lebanon-against-hezbollah",
    "time": "Sun, 27 Dec 2026 18:19:28 GMT",
    "ts": 1798395568.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383968073",
@@ -78,8 +98,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968073",
    "time": "Sun, 27 Dec 2026 18:17:19 GMT",
    "ts": 1798395439.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bkzwbcrz7x",
@@ -89,8 +108,7 @@
    "time": "Sun, 27 Dec 2026 20:17:12 +0200",
    "ts": 1798395432.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "srugim-101020138-בצהל-מעריכים-זו-תהיה-תגובת-חיזבאללה",
@@ -99,8 +117,7 @@
    "url": "https://www.srugim.co.il/101020138-בצהל-מעריכים-זו-תהיה-תגובת-חיזבאללה",
    "time": "Sun, 27 Dec 2026 18:16:48 GMT",
    "ts": 1798395408.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-s1ze22rzml",
@@ -109,8 +126,7 @@
    "url": "https://www.ynet.co.il/news/article/s1ze22rzml",
    "time": "Sun, 27 Dec 2026 20:13:40 +0200",
    "ts": 1798395220.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020137-דיווח-זה-התפקיד-שיעקב-אשר-רוצה",
@@ -119,8 +135,7 @@
    "url": "https://www.srugim.co.il/101020137-דיווח-זה-התפקיד-שיעקב-אשר-רוצה",
    "time": "Sun, 27 Dec 2026 18:13:28 GMT",
    "ts": 1798395208.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403026",
@@ -129,8 +144,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403026",
    "time": "Sun, 27 Dec 2026 18:12:33 GMT",
    "ts": 1798395153.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-lebanon-assassination-us-green-light-eisenkot",
@@ -139,8 +153,7 @@
    "url": "https://www.i24news.tv/he/news/news/diplomacy/lebanon-assassination-us-green-light-eisenkot",
    "time": "Sun, 27 Dec 2026 18:12:20 GMT",
    "ts": 1798395140.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383968072",
@@ -149,8 +162,7 @@
    "url": "https://www.walla.co.il/news/israel/383968072",
    "time": "Sun, 27 Dec 2026 18:12:00 GMT",
    "ts": 1798395120.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-s1k3x0a11xl",
@@ -159,8 +171,7 @@
    "url": "https://www.ynet.co.il/news/article/s1k3x0a11xl",
    "time": "Sun, 27 Dec 2026 20:08:33 +0200",
    "ts": 1798394913.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020136-המכתב-הסודי-של-ארהב-לאיראן-תוך-ימים",
@@ -169,8 +180,7 @@
    "url": "https://www.srugim.co.il/101020136-המכתב-הסודי-של-ארהב-לאיראן-תוך-ימים",
    "time": "Sun, 27 Dec 2026 18:07:20 GMT",
    "ts": 1798394840.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-h176jpcwme",
@@ -179,8 +189,7 @@
    "url": "https://www.ynet.co.il/news/article/h176jpcwme",
    "time": "Sun, 27 Dec 2026 20:01:33 +0200",
    "ts": 1798394493.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020129-כשרות-בלי-חותמת-כך-כבש-הארי-פוטר-את",
@@ -189,8 +198,7 @@
    "url": "https://www.srugim.co.il/101020129-כשרות-בלי-חותמת-כך-כבש-הארי-פוטר-את",
    "time": "Sun, 27 Dec 2026 18:01:00 GMT",
    "ts": 1798394460.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968070",
@@ -199,8 +207,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968070",
    "time": "Sun, 27 Dec 2026 17:59:23 GMT",
    "ts": 1798394363.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020135-הרב-אליהו-טוען-השוחט-שמת-בארגנטינה-ספג",
@@ -209,8 +216,7 @@
    "url": "https://www.srugim.co.il/101020135-הרב-אליהו-טוען-השוחט-שמת-בארגנטינה-ספג",
    "time": "Sun, 27 Dec 2026 17:59:07 GMT",
    "ts": 1798394347.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403021",
@@ -219,8 +225,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403021",
    "time": "Sun, 27 Dec 2026 17:56:24 GMT",
    "ts": 1798394184.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020133-יאיר-גולן-ועודד-פורר-חושפים-כך-נאבק",
@@ -229,8 +234,7 @@
    "url": "https://www.srugim.co.il/101020133-יאיר-גולן-ועודד-פורר-חושפים-כך-נאבק",
    "time": "Sun, 27 Dec 2026 17:44:33 GMT",
    "ts": 1798393473.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020134-הרב-ניר-בן-ארצי-מזהיר-תברחו-מהר-יהיה-שם",
@@ -239,8 +243,7 @@
    "url": "https://www.srugim.co.il/101020134-הרב-ניר-בן-ארצי-מזהיר-תברחו-מהר-יהיה-שם",
    "time": "Sun, 27 Dec 2026 17:44:04 GMT",
    "ts": 1798393444.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403009",
@@ -249,8 +252,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1403009",
    "time": "Sun, 27 Dec 2026 17:36:30 GMT",
    "ts": 1798392990.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1lyjarzxl",
@@ -259,8 +261,7 @@
    "url": "https://www.ynet.co.il/news/article/b1lyjarzxl",
    "time": "Sun, 27 Dec 2026 19:33:51 +0200",
    "ts": 1798392831.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjrshi0zqg",
@@ -270,8 +271,7 @@
    "time": "Sun, 27 Dec 2026 19:33:50 +0200",
    "ts": 1798392830.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-byqjqtczme",
@@ -280,8 +280,7 @@
    "url": "https://www.ynet.co.il/news/article/byqjqtczme",
    "time": "Sun, 27 Dec 2026 19:30:49 +0200",
    "ts": 1798392649.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020132-ארז-איסקוב-מתחזק-לא-עשיתי-את-זה-מגיל-13",
@@ -290,8 +289,7 @@
    "url": "https://www.srugim.co.il/101020132-ארז-איסקוב-מתחזק-לא-עשיתי-את-זה-מגיל-13",
    "time": "Sun, 27 Dec 2026 17:29:52 GMT",
    "ts": 1798392592.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968066",
@@ -300,8 +298,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968066",
    "time": "Sun, 27 Dec 2026 17:28:13 GMT",
    "ts": 1798392493.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-b15mqt0wxl",
@@ -310,8 +307,7 @@
    "url": "https://www.ynet.co.il/news/article/b15mqt0wxl",
    "time": "Sun, 27 Dec 2026 19:27:45 +0200",
    "ts": 1798392465.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403008",
@@ -320,8 +316,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1403008",
    "time": "Sun, 27 Dec 2026 17:27:40 GMT",
    "ts": 1798392460.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403011",
@@ -330,8 +325,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403011",
    "time": "Sun, 27 Dec 2026 17:27:37 GMT",
    "ts": 1798392457.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968065",
@@ -340,8 +334,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968065",
    "time": "Sun, 27 Dec 2026 17:26:36 GMT",
    "ts": 1798392396.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-s1betprb7x",
@@ -350,8 +343,7 @@
    "url": "https://www.ynet.co.il/news/article/s1betprb7x",
    "time": "Sun, 27 Dec 2026 19:23:08 +0200",
    "ts": 1798392188.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-hezbollah-chief-of-staff-assassination-details",
@@ -360,8 +352,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/hezbollah-chief-of-staff-assassination-details",
    "time": "Sun, 27 Dec 2026 17:22:45 GMT",
    "ts": 1798392165.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020131-התפתחות-בחקירת-מותו-של-רוצח-מוחמד-אבו",
@@ -370,8 +361,7 @@
    "url": "https://www.srugim.co.il/101020131-התפתחות-בחקירת-מותו-של-רוצח-מוחמד-אבו",
    "time": "Sun, 27 Dec 2026 17:16:53 GMT",
    "ts": 1798391813.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968062",
@@ -380,8 +370,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968062",
    "time": "Sun, 27 Dec 2026 17:16:22 GMT",
    "ts": 1798391782.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403007",
@@ -390,8 +379,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1403007",
    "time": "Sun, 27 Dec 2026 17:15:18 GMT",
    "ts": 1798391718.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-daniel-hagari-named-national-spokesperson",
@@ -400,8 +388,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/daniel-hagari-named-national-spokesperson",
    "time": "Sun, 27 Dec 2026 17:13:43 GMT",
    "ts": 1798391623.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-b1e102awxx",
@@ -410,8 +397,7 @@
    "url": "https://www.ynet.co.il/news/article/b1e102awxx",
    "time": "Sun, 27 Dec 2026 19:11:20 +0200",
    "ts": 1798391480.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403006",
@@ -420,8 +406,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1403006",
    "time": "Sun, 27 Dec 2026 17:11:04 GMT",
    "ts": 1798391464.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403003",
@@ -430,8 +415,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403003",
    "time": "Sun, 27 Dec 2026 17:10:35 GMT",
    "ts": 1798391435.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-police-arrest-two-suspects-modiin-illit-bus-driver",
@@ -440,8 +424,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/police-arrest-two-suspects-modiin-illit-bus-driver",
    "time": "Sun, 27 Dec 2026 17:10:32 GMT",
    "ts": 1798391432.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020130-פרקליט-המדינה-לשעבר-על-משפט-נתניהו-כאילו",
@@ -450,8 +433,7 @@
    "url": "https://www.srugim.co.il/101020130-פרקליט-המדינה-לשעבר-על-משפט-נתניהו-כאילו",
    "time": "Sun, 27 Dec 2026 17:08:22 GMT",
    "ts": 1798391302.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hjf54ar117l",
@@ -460,8 +442,7 @@
    "url": "https://www.ynet.co.il/news/article/hjf54ar117l",
    "time": "Sun, 27 Dec 2026 19:05:35 +0200",
    "ts": 1798391135.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-s1iu76rbqe",
@@ -470,8 +451,7 @@
    "url": "https://www.ynet.co.il/news/article/s1iu76rbqe",
    "time": "Sun, 27 Dec 2026 19:03:57 +0200",
    "ts": 1798391037.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968060",
@@ -480,8 +460,7 @@
    "url": "https://www.walla.co.il/news/israel/383968060",
    "time": "Sun, 27 Dec 2026 17:02:50 GMT",
    "ts": 1798390970.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403002",
@@ -490,8 +469,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403002",
    "time": "Sun, 27 Dec 2026 16:58:12 GMT",
    "ts": 1798390692.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-SyeuQTC11Xx",
@@ -500,8 +478,7 @@
    "url": "https://www.ynet.co.il/news/article/SyeuQTC11Xx",
    "time": "Sun, 27 Dec 2026 18:57:12 +0200",
    "ts": 1798390632.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020044-אחרי-שעלתה-למסך-עשרה-דברים-שלא-ידעתם-על",
@@ -510,8 +487,7 @@
    "url": "https://www.srugim.co.il/101020044-אחרי-שעלתה-למסך-עשרה-דברים-שלא-ידעתם-על",
    "time": "Sun, 27 Dec 2026 16:57:00 GMT",
    "ts": 1798390620.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968058",
@@ -520,8 +496,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968058",
    "time": "Sun, 27 Dec 2026 16:56:43 GMT",
    "ts": 1798390603.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020128-עוד-מקורב-איזנקוט-ממנה-את-דניאל-הגרי",
@@ -530,8 +505,7 @@
    "url": "https://www.srugim.co.il/101020128-עוד-מקורב-איזנקוט-ממנה-את-דניאל-הגרי",
    "time": "Sun, 27 Dec 2026 16:56:11 GMT",
    "ts": 1798390571.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020126-אחרי-מות-השוחט-ההנחיה-הדרמטית-של-הרב",
@@ -540,8 +514,7 @@
    "url": "https://www.srugim.co.il/101020126-אחרי-מות-השוחט-ההנחיה-הדרמטית-של-הרב",
    "time": "Sun, 27 Dec 2026 16:55:14 GMT",
    "ts": 1798390514.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020127-ביטוח-לאומי-בבשורה-ענקית-אלפי-שקלים-ישר",
@@ -550,8 +523,7 @@
    "url": "https://www.srugim.co.il/101020127-ביטוח-לאומי-בבשורה-ענקית-אלפי-שקלים-ישר",
    "time": "Sun, 27 Dec 2026 16:54:33 GMT",
    "ts": 1798390473.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-r1lll60bql",
@@ -560,8 +532,7 @@
    "url": "https://www.ynet.co.il/news/article/r1lll60bql",
    "time": "Sun, 27 Dec 2026 18:48:18 +0200",
    "ts": 1798390098.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hykn1a0bmg",
@@ -570,8 +541,7 @@
    "url": "https://www.ynet.co.il/news/article/hykn1a0bmg",
    "time": "Sun, 27 Dec 2026 18:43:54 +0200",
    "ts": 1798389834.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968056",
@@ -580,8 +550,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968056",
    "time": "Sun, 27 Dec 2026 16:43:31 GMT",
    "ts": 1798389811.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968055",
@@ -590,8 +559,7 @@
    "url": "https://www.walla.co.il/news/israel/383968055",
    "time": "Sun, 27 Dec 2026 16:42:51 GMT",
    "ts": 1798389771.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hjbct3czmg",
@@ -600,8 +568,7 @@
    "url": "https://www.ynet.co.il/news/article/hjbct3czmg",
    "time": "Sun, 27 Dec 2026 18:37:19 +0200",
    "ts": 1798389439.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h1jhscrwqg",
@@ -13663,33 +13630,6 @@
    "url": "https://www.ynet.co.il/news/article/BJzaI2cWXe",
    "time": "Thu, 24 Dec 2026 17:14:01 +0200",
    "ts": 1798125241.0,
-   "src": "ynet"
-  },
-  {
-   "id": "walla-383967672",
-   "title": "איזנקוט הזמין את נתניהו לפגישת עדכון בעקבות ביקורו בארה\"ב",
-   "text": "ראש הממשלה גדי איזנקוט הזמין היום (חמישי) את יו\"ר האופוזיציה בנימין נתניהו לפגישת עדכון בעקבות ביקורו בארצות הברית ופגישתו עם הנשיא דונלד טראמפ. הפגישה תתקיים מחר.",
-   "url": "https://www.walla.co.il/news/breaking-news/383967672",
-   "time": "Thu, 24 Dec 2026 15:13:56 GMT",
-   "ts": 1798125236.0,
-   "src": "walla"
-  },
-  {
-   "id": "ynet-ryfvb2511ml",
-   "title": "דיווח: \"רחפן ישראלי התפוצץ בדרום לבנון\"",
-   "text": "בלבנון דיווחו כי רחפן ישראלי ממולכד התפוצץ באזור העיירה מיפדון בדרום המדינה. לא דווח על נפגעים.",
-   "url": "https://www.ynet.co.il/news/article/ryfvb2511ml",
-   "time": "Thu, 24 Dec 2026 17:09:02 +0200",
-   "ts": 1798124942.0,
-   "src": "ynet"
-  },
-  {
-   "id": "ynet-rkvwv3cwqg",
-   "title": "הרמטכ\"ל: \"אנחנו עדים לגל מכוער של אלימות כלפי מיעוטים, אין לזה מקום\"",
-   "text": "הרמטכ\"ל אייל זמיר אמר מפגש עם חניכי מכינות קדם-צבאיות כי \"בתקופה האחרונה אנחנו עדים לגל מדאיג ומכוער של אלימות, של שנאה והסתה בחברה הישראלית כלפי מיעוטים שאינם יהודים - אני רוצה לומר לכם וכולנו חייבים להגיד באופן חד וברור שאין לזה מקום - לא ברחובות ובטח שלא במדים\". זמיר השתתף בכנס המכינות וקק\"ל בירושלים, שהתקיים בסימן 60 שנה למלחמת ששת הימים ואתגרי החברה הישראלית. בכנס נכחו מפקדים נוספים, ראשי קק\"ל, ראשי וחניכי המכינות הקדם-צבאיות, ואנשי ציבור. \"בצה\"ל יש גדס\"ר בדואי, משרתים דרוזים וצ'רקסים. מי שמרים יד על חף מפשע בשל דתו או מוצאו לא מגן על המדינה\", הוסיף.",
-   "url": "https://www.ynet.co.il/news/article/rkvwv3cwqg",
-   "time": "Thu, 24 Dec 2026 17:06:48 +0200",
-   "ts": 1798124808.0,
    "src": "ynet"
   }
  ]
