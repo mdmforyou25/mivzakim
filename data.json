@@ -7,7 +7,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402777",
    "time": "Sun, 27 Dec 2026 07:01:23 GMT",
    "ts": 1798354883.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1402761",
@@ -16,7 +17,8 @@
    "url": "https://www.maariv.co.il/news/health/article-1402761",
    "time": "Sun, 27 Dec 2026 07:00:38 GMT",
    "ts": 1798354838.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-skpz4ecwxe",
@@ -26,7 +28,8 @@
    "time": "Sun, 27 Dec 2026 09:00:08 +0200",
    "ts": 1798354808.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "maariv-article-1402776",
@@ -35,7 +38,8 @@
    "url": "https://www.maariv.co.il/news/military/article-1402776",
    "time": "Sun, 27 Dec 2026 06:59:50 GMT",
    "ts": 1798354790.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101020038-כתב-אישום-ראשון-נגד-מפגין-במחאת-הימין",
@@ -44,7 +48,8 @@
    "url": "https://www.srugim.co.il/101020038-כתב-אישום-ראשון-נגד-מפגין-במחאת-הימין",
    "time": "Sun, 27 Dec 2026 06:58:44 GMT",
    "ts": 1798354724.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1402763",
@@ -53,7 +58,8 @@
    "url": "https://www.maariv.co.il/news/law/article-1402763",
    "time": "Sun, 27 Dec 2026 06:57:07 GMT",
    "ts": 1798354627.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101020037-רוטמן-תוקף-את-יהדות-התורה-תהיו-שותפים",
@@ -62,7 +68,8 @@
    "url": "https://www.srugim.co.il/101020037-רוטמן-תוקף-את-יהדות-התורה-תהיו-שותפים",
    "time": "Sun, 27 Dec 2026 06:50:40 GMT",
    "ts": 1798354240.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1402770",
@@ -71,7 +78,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402770",
    "time": "Sun, 27 Dec 2026 06:49:35 GMT",
    "ts": 1798354175.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1402768",
@@ -80,7 +88,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1402768",
    "time": "Sun, 27 Dec 2026 06:47:52 GMT",
    "ts": 1798354072.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1402769",
@@ -89,7 +98,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402769",
    "time": "Sun, 27 Dec 2026 06:46:43 GMT",
    "ts": 1798354003.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-sy11ji70z7e",
@@ -98,7 +108,8 @@
    "url": "https://www.ynet.co.il/news/article/sy11ji70z7e",
    "time": "Sun, 27 Dec 2026 08:46:13 +0200",
    "ts": 1798353973.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101020036-ברוך-דיין-האמת-אימו-של-אלון-דוידי-נפטרה",
@@ -107,7 +118,8 @@
    "url": "https://www.srugim.co.il/101020036-ברוך-דיין-האמת-אימו-של-אלון-דוידי-נפטרה",
    "time": "Sun, 27 Dec 2026 06:45:38 GMT",
    "ts": 1798353938.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383967921",
@@ -116,7 +128,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967921",
    "time": "Sun, 27 Dec 2026 06:42:36 GMT",
    "ts": 1798353756.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101020034-רציתי-לשנוא-את-הארי-פוטר-החדש-לא-הצלחתי",
@@ -125,7 +138,8 @@
    "url": "https://www.srugim.co.il/101020034-רציתי-לשנוא-את-הארי-פוטר-החדש-לא-הצלחתי",
    "time": "Sun, 27 Dec 2026 06:41:35 GMT",
    "ts": 1798353695.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-bj3xdxr11ql",
@@ -134,7 +148,8 @@
    "url": "https://www.ynet.co.il/news/article/bj3xdxr11ql",
    "time": "Sun, 27 Dec 2026 08:39:58 +0200",
    "ts": 1798353598.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1402765",
@@ -143,7 +158,8 @@
    "url": "https://www.maariv.co.il/news/military/article-1402765",
    "time": "Sun, 27 Dec 2026 06:34:43 GMT",
    "ts": 1798353283.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1402762",
@@ -152,7 +168,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1402762",
    "time": "Sun, 27 Dec 2026 06:34:41 GMT",
    "ts": 1798353281.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101020035-דילול-כוחות-ביוש-במערכת-הביטחון-מזהירים",
@@ -161,7 +178,8 @@
    "url": "https://www.srugim.co.il/101020035-דילול-כוחות-ביוש-במערכת-הביטחון-מזהירים",
    "time": "Sun, 27 Dec 2026 06:34:02 GMT",
    "ts": 1798353242.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "i24-unifil-failed-to-stop-hezbollah-buildup",
@@ -170,7 +188,8 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/unifil-failed-to-stop-hezbollah-buildup",
    "time": "Sun, 27 Dec 2026 06:30:00 GMT",
    "ts": 1798353000.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "maariv-article-1402764",
@@ -179,7 +198,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402764",
    "time": "Sun, 27 Dec 2026 06:29:37 GMT",
    "ts": 1798352977.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-hkge3qrwql",
@@ -188,7 +208,8 @@
    "url": "https://www.ynet.co.il/news/article/hkge3qrwql",
    "time": "Sun, 27 Dec 2026 08:21:26 +0200",
    "ts": 1798352486.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "i24-bank-hapoalim-ceo-pledges-no-layoffs",
@@ -197,7 +218,8 @@
    "url": "https://www.i24news.tv/he/news/economic/bank-hapoalim-ceo-pledges-no-layoffs",
    "time": "Sun, 27 Dec 2026 06:18:40 GMT",
    "ts": 1798352320.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "maariv-article-1402760",
@@ -206,7 +228,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402760",
    "time": "Sun, 27 Dec 2026 06:14:26 GMT",
    "ts": 1798352066.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "i24-jerusalem-suspected-murder-man-found-stabbed",
@@ -215,7 +238,8 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/jerusalem-suspected-murder-man-found-stabbed",
    "time": "Sun, 27 Dec 2026 06:14:11 GMT",
    "ts": 1798352051.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "ynet-ByOPhQR117l",
@@ -224,7 +248,8 @@
    "url": "https://www.ynet.co.il/news/article/ByOPhQR117l",
    "time": "Sun, 27 Dec 2026 08:12:47 +0200",
    "ts": 1798351967.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1402759",
@@ -233,7 +258,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1402759",
    "time": "Sun, 27 Dec 2026 06:12:41 GMT",
    "ts": 1798351961.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383967918",
@@ -242,7 +268,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967918",
    "time": "Sun, 27 Dec 2026 06:10:17 GMT",
    "ts": 1798351817.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "walla-383967917",
@@ -251,7 +278,8 @@
    "url": "https://www.walla.co.il/news/israel/383967917",
    "time": "Sun, 27 Dec 2026 06:10:02 GMT",
    "ts": 1798351802.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-sj7i5xr11xl",
@@ -260,7 +288,8 @@
    "url": "https://www.ynet.co.il/news/article/sj7i5xr11xl",
    "time": "Sun, 27 Dec 2026 08:06:13 +0200",
    "ts": 1798351573.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1402757",
@@ -269,7 +298,8 @@
    "url": "https://www.maariv.co.il/news/law/article-1402757",
    "time": "Sun, 27 Dec 2026 06:05:35 GMT",
    "ts": 1798351535.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1402756",
@@ -278,7 +308,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402756",
    "time": "Sun, 27 Dec 2026 06:05:04 GMT",
    "ts": 1798351504.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101020033-להגביר-ערנות-מחשש-לאירועים-מתפרצים",
@@ -287,7 +318,8 @@
    "url": "https://www.srugim.co.il/101020033-להגביר-ערנות-מחשש-לאירועים-מתפרצים",
    "time": "Sun, 27 Dec 2026 06:04:41 GMT",
    "ts": 1798351481.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-hyyo2zcw7l",
@@ -296,7 +328,8 @@
    "url": "https://www.ynet.co.il/news/article/hyyo2zcw7l",
    "time": "Sun, 27 Dec 2026 08:03:51 +0200",
    "ts": 1798351431.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1402746",
@@ -305,7 +338,8 @@
    "url": "https://www.maariv.co.il/news/israel/article-1402746",
    "time": "Sun, 27 Dec 2026 06:03:36 GMT",
    "ts": 1798351416.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383967915",
@@ -314,7 +348,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967915",
    "time": "Sun, 27 Dec 2026 06:01:50 GMT",
    "ts": 1798351310.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "i24-mother-recounts-night-son-accidentally-shot-dead",
@@ -323,7 +358,8 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/mother-recounts-night-son-accidentally-shot-dead",
    "time": "Sun, 27 Dec 2026 06:00:00 GMT",
    "ts": 1798351200.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "maariv-article-1402752",
@@ -332,7 +368,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1402752",
    "time": "Sun, 27 Dec 2026 05:55:34 GMT",
    "ts": 1798350934.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1402754",
@@ -341,7 +378,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1402754",
    "time": "Sun, 27 Dec 2026 05:54:33 GMT",
    "ts": 1798350873.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1402753",
@@ -350,7 +388,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1402753",
    "time": "Sun, 27 Dec 2026 05:52:34 GMT",
    "ts": 1798350754.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383967914",
@@ -359,7 +398,8 @@
    "url": "https://www.walla.co.il/news/israel/383967914",
    "time": "Sun, 27 Dec 2026 05:51:46 GMT",
    "ts": 1798350706.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101020032-פרופ-משה-כהן-אליה-מפתיע-הוא-הפחדן-הגדול",
@@ -368,7 +408,8 @@
    "url": "https://www.srugim.co.il/101020032-פרופ-משה-כהן-אליה-מפתיע-הוא-הפחדן-הגדול",
    "time": "Sun, 27 Dec 2026 05:49:06 GMT",
    "ts": 1798350546.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-r1m00jxrzmg",
@@ -377,7 +418,8 @@
    "url": "https://www.ynet.co.il/news/article/r1m00jxrzmg",
    "time": "Sun, 27 Dec 2026 07:48:41 +0200",
    "ts": 1798350521.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-sjepqxcz7g",
@@ -386,7 +428,8 @@
    "url": "https://www.ynet.co.il/news/article/sjepqxcz7g",
    "time": "Sun, 27 Dec 2026 07:45:11 +0200",
    "ts": 1798350311.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-one542842",
@@ -396,7 +439,8 @@
    "time": "Sun, 27 Dec 2026 07:40:07 +0200",
    "ts": 1798350007.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "i24-deni-avdija-admits-personal-issues-after-portland",
@@ -405,7 +449,8 @@
    "url": "https://www.i24news.tv/he/news/sport/deni-avdija-admits-personal-issues-after-portland",
    "time": "Sun, 27 Dec 2026 05:39:29 GMT",
    "ts": 1798349969.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "walla-383967912",
@@ -414,7 +459,8 @@
    "url": "https://www.walla.co.il/news/israel/383967912",
    "time": "Sun, 27 Dec 2026 05:37:50 GMT",
    "ts": 1798349870.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-r1u87sabxg",
@@ -424,7 +470,8 @@
    "time": "Sun, 27 Dec 2026 07:36:22 +0200",
    "ts": 1798349782.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "srugim-101020031-אחרי-הירי-בסוריה-האזהרה-החריפה-של-ראש",
@@ -433,7 +480,8 @@
    "url": "https://www.srugim.co.il/101020031-אחרי-הירי-בסוריה-האזהרה-החריפה-של-ראש",
    "time": "Sun, 27 Dec 2026 05:33:09 GMT",
    "ts": 1798349589.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1402749",
@@ -442,7 +490,8 @@
    "url": "https://www.maariv.co.il/news/health/article-1402749",
    "time": "Sun, 27 Dec 2026 05:32:20 GMT",
    "ts": 1798349540.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-hk4ozxrzmg",
@@ -451,7 +500,8 @@
    "url": "https://www.ynet.co.il/news/article/hk4ozxrzmg",
    "time": "Sun, 27 Dec 2026 07:32:02 +0200",
    "ts": 1798349522.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101020030-אלישע-מדן-לציבור-החרדי-אנחנו-רוצים-אתכם",
@@ -460,7 +510,8 @@
    "url": "https://www.srugim.co.il/101020030-אלישע-מדן-לציבור-החרדי-אנחנו-רוצים-אתכם",
    "time": "Sun, 27 Dec 2026 05:32:01 GMT",
    "ts": 1798349521.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1402748",
@@ -469,7 +520,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402748",
    "time": "Sun, 27 Dec 2026 05:31:47 GMT",
    "ts": 1798349507.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383967911",
@@ -478,7 +530,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967911",
    "time": "Sun, 27 Dec 2026 05:31:28 GMT",
    "ts": 1798349488.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1402745",
@@ -487,7 +540,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402745",
    "time": "Sun, 27 Dec 2026 05:28:00 GMT",
    "ts": 1798349280.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1402744",
@@ -496,7 +550,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1402744",
    "time": "Sun, 27 Dec 2026 05:26:08 GMT",
    "ts": 1798349168.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1402742",
@@ -505,7 +560,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402742",
    "time": "Sun, 27 Dec 2026 05:24:28 GMT",
    "ts": 1798349068.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-skk8jxazql",
@@ -514,7 +570,8 @@
    "url": "https://www.ynet.co.il/news/article/skk8jxazql",
    "time": "Sun, 27 Dec 2026 07:22:18 +0200",
    "ts": 1798348938.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-yokra15002211",
@@ -524,7 +581,8 @@
    "time": "Sun, 27 Dec 2026 07:16:58 +0200",
    "ts": 1798348618.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "ynet-bkwo2zaz7l",
@@ -533,7 +591,8 @@
    "url": "https://www.ynet.co.il/news/article/bkwo2zaz7l",
    "time": "Sun, 27 Dec 2026 07:16:49 +0200",
    "ts": 1798348609.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-0wutc7ex5",
@@ -543,7 +602,8 @@
    "time": "Sun, 27 Dec 2026 07:15:48 +0200",
    "ts": 1798348548.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "ynet-yokra15002205",
