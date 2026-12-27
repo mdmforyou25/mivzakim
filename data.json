@@ -1,14 +1,31 @@
 {
  "items": [
   {
+   "id": "maariv-article-1402807",
+   "title": "בהמשך להודעת הפינוי של דובר צה\"ל: דיווח על תקיפה בג'בשית שבלבנון",
+   "text": "בהמשך להודעת דובר צה\"ל על פינוי באזור,  צה\"ל תוקף כעת בעיירה ג'בשית שבדרום המדינה.",
+   "url": "https://www.maariv.co.il/breaking-news/article-1402807",
+   "time": "Sun, 27 Dec 2026 08:09:49 GMT",
+   "ts": 1798358989.0,
+   "src": "maariv"
+  },
+  {
+   "id": "srugim-101020047-החכית-מגוש-איזנקוט-חושפת-נתניהו-התקשר",
+   "title": "הח\"כית מגוש איזנקוט חושפת: \"נתניהו התקשר והיא ניתקה לו מיד\"",
+   "text": "ח\"כ טל אוחנה (ישר!) מספרת בריאיון לחדשות 12 על ההפגנות הסוערות מחוץ לביתה, הניסיון להגן על בתה הקטנה והשיחה המפתיעה של נתניהו לאמה לפני כניסת השבת – ומבהירה לאיזנקוט: \"לא אישבר, ויהי מה\"",
+   "url": "https://www.srugim.co.il/101020047-החכית-מגוש-איזנקוט-חושפת-נתניהו-התקשר",
+   "time": "Sun, 27 Dec 2026 08:09:03 GMT",
+   "ts": 1798358943.0,
+   "src": "srugim"
+  },
+  {
    "id": "walla-383967938",
    "title": "שרת התיירות מירב בן ארי: \"מנסור עבאס יכול להיות שר בממשלה\"",
    "text": "שרת התיירות מירב בן ארי אמרה היום (ראשון) בריאיון ל-103fm כי יו\"ר רע\"ם מנסור עבאס ראוי לכהן כשר בממשלה, אך הבהירה כי היא מבינה את החלטת ראש הממשלה גדי איזנקוט להמתין עם צירוף מפלגתו לקואליציה. בן ארי התייחסה גם לאלימות במחאות הימין בתל אביב והביעה חשש מההסלמה.",
    "url": "https://www.walla.co.il/news/breaking-news/383967938",
    "time": "Sun, 27 Dec 2026 08:07:58 GMT",
    "ts": 1798358878.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383967937",
@@ -17,8 +34,7 @@
    "url": "https://www.walla.co.il/sheva/israel/383967937",
    "time": "Sun, 27 Dec 2026 08:06:05 GMT",
    "ts": 1798358765.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402805",
@@ -27,8 +43,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1402805",
    "time": "Sun, 27 Dec 2026 08:04:34 GMT",
    "ts": 1798358674.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967936",
@@ -37,8 +52,7 @@
    "url": "https://www.walla.co.il/news/israel/383967936",
    "time": "Sun, 27 Dec 2026 08:03:35 GMT",
    "ts": 1798358615.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-s1pd00j6b7e",
@@ -48,8 +62,7 @@
    "time": "Sun, 27 Dec 2026 10:00:32 +0200",
    "ts": 1798358432.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1402800",
@@ -58,8 +71,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1402800",
    "time": "Sun, 27 Dec 2026 07:58:26 GMT",
    "ts": 1798358306.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hk6dw8t11mx",
@@ -68,8 +80,7 @@
    "url": "https://www.ynet.co.il/news/article/hk6dw8t11mx",
    "time": "Sun, 27 Dec 2026 09:58:15 +0200",
    "ts": 1798358295.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020048-פציעה-קשה-בהפגנה-מנסים-להציל-את-העין",
@@ -78,8 +89,7 @@
    "url": "https://www.srugim.co.il/101020048-פציעה-קשה-בהפגנה-מנסים-להציל-את-העין",
    "time": "Sun, 27 Dec 2026 07:57:17 GMT",
    "ts": 1798358237.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402799",
@@ -88,8 +98,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402799",
    "time": "Sun, 27 Dec 2026 07:56:56 GMT",
    "ts": 1798358216.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hjwegrab7l",
@@ -98,8 +107,7 @@
    "url": "https://www.ynet.co.il/news/article/hjwegrab7l",
    "time": "Sun, 27 Dec 2026 09:56:28 +0200",
    "ts": 1798358188.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402794",
@@ -108,8 +116,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1402794",
    "time": "Sun, 27 Dec 2026 07:56:05 GMT",
    "ts": 1798358165.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402798",
@@ -118,8 +125,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1402798",
    "time": "Sun, 27 Dec 2026 07:55:58 GMT",
    "ts": 1798358158.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020046-איזנקוט-מאיים-על-המפגינים-ננקוט-ביד-קשה",
@@ -128,8 +134,7 @@
    "url": "https://www.srugim.co.il/101020046-איזנקוט-מאיים-על-המפגינים-ננקוט-ביד-קשה",
    "time": "Sun, 27 Dec 2026 07:47:26 GMT",
    "ts": 1798357646.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-byouqnaz7e",
@@ -138,8 +143,7 @@
    "url": "https://www.ynet.co.il/news/article/byouqnaz7e",
    "time": "Sun, 27 Dec 2026 09:45:42 +0200",
    "ts": 1798357542.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bytiebczxg",
@@ -148,8 +152,7 @@
    "url": "https://www.ynet.co.il/news/article/bytiebczxg",
    "time": "Sun, 27 Dec 2026 09:44:27 +0200",
    "ts": 1798357467.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020045-דיווח-זה-הסכום-שנתניהו-הורשה-למשוך",
@@ -158,8 +161,7 @@
    "url": "https://www.srugim.co.il/101020045-דיווח-זה-הסכום-שנתניהו-הורשה-למשוך",
    "time": "Sun, 27 Dec 2026 07:44:04 GMT",
    "ts": 1798357444.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402792",
@@ -168,8 +170,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1402792",
    "time": "Sun, 27 Dec 2026 07:43:57 GMT",
    "ts": 1798357437.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-banana-blood-pressure",
@@ -178,8 +179,7 @@
    "url": "https://www.i24news.tv/he/news/news/health/banana-blood-pressure",
    "time": "Sun, 27 Dec 2026 07:41:35 GMT",
    "ts": 1798357295.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383967934",
@@ -188,8 +188,7 @@
    "url": "https://www.walla.co.il/news/israel/383967934",
    "time": "Sun, 27 Dec 2026 07:41:00 GMT",
    "ts": 1798357260.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-return-to-civil-war-history-and-its-price",
@@ -198,8 +197,7 @@
    "url": "https://www.i24news.tv/he/news/opinion-and-analysis/return-to-civil-war-history-and-its-price",
    "time": "Sun, 27 Dec 2026 07:40:14 GMT",
    "ts": 1798357214.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hk301sabxe",
@@ -208,8 +206,7 @@
    "url": "https://www.ynet.co.il/news/article/hk301sabxe",
    "time": "Sun, 27 Dec 2026 09:39:08 +0200",
    "ts": 1798357148.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sy3654cb7g",
@@ -219,8 +216,7 @@
    "time": "Sun, 27 Dec 2026 09:35:54 +0200",
    "ts": 1798356954.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-bywghv0z7e",
@@ -229,8 +225,7 @@
    "url": "https://www.ynet.co.il/news/article/bywghv0z7e",
    "time": "Sun, 27 Dec 2026 09:34:48 +0200",
    "ts": 1798356888.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020043-מתכון-ממכר-וטעים-לקינוח-הדובאי-שוקולד",
@@ -239,8 +234,7 @@
    "url": "https://www.srugim.co.il/101020043-מתכון-ממכר-וטעים-לקינוח-הדובאי-שוקולד",
    "time": "Sun, 27 Dec 2026 07:33:53 GMT",
    "ts": 1798356833.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402789",
@@ -249,8 +243,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1402789",
    "time": "Sun, 27 Dec 2026 07:33:26 GMT",
    "ts": 1798356806.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402790",
@@ -259,8 +252,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402790",
    "time": "Sun, 27 Dec 2026 07:32:56 GMT",
    "ts": 1798356776.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967933",
@@ -269,8 +261,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967933",
    "time": "Sun, 27 Dec 2026 07:31:38 GMT",
    "ts": 1798356698.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjplp4r11qg",
@@ -280,8 +271,7 @@
    "time": "Sun, 27 Dec 2026 09:28:58 +0200",
    "ts": 1798356538.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "srugim-101020042-לפתיחת-שבוע-מתוק-עוגת-קפה-אספרסו-ושוקולד",
@@ -290,8 +280,7 @@
    "url": "https://www.srugim.co.il/101020042-לפתיחת-שבוע-מתוק-עוגת-קפה-אספרסו-ושוקולד",
    "time": "Sun, 27 Dec 2026 07:28:55 GMT",
    "ts": 1798356535.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402788",
@@ -300,8 +289,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402788",
    "time": "Sun, 27 Dec 2026 07:28:09 GMT",
    "ts": 1798356489.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402786",
@@ -310,8 +298,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402786",
    "time": "Sun, 27 Dec 2026 07:24:05 GMT",
    "ts": 1798356245.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967931",
@@ -320,8 +307,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967931",
    "time": "Sun, 27 Dec 2026 07:23:32 GMT",
    "ts": 1798356212.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402785",
@@ -330,8 +316,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1402785",
    "time": "Sun, 27 Dec 2026 07:23:26 GMT",
    "ts": 1798356206.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967930",
@@ -340,8 +325,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967930",
    "time": "Sun, 27 Dec 2026 07:20:23 GMT",
    "ts": 1798356023.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402783",
@@ -350,8 +334,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1402783",
    "time": "Sun, 27 Dec 2026 07:19:34 GMT",
    "ts": 1798355974.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402782",
@@ -360,8 +343,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402782",
    "time": "Sun, 27 Dec 2026 07:18:50 GMT",
    "ts": 1798355930.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967928",
@@ -370,8 +352,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967928",
    "time": "Sun, 27 Dec 2026 07:18:20 GMT",
    "ts": 1798355900.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-b1avoe011qe",
@@ -380,8 +361,7 @@
    "url": "https://www.ynet.co.il/news/article/b1avoe011qe",
    "time": "Sun, 27 Dec 2026 09:17:58 +0200",
    "ts": 1798355878.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402779",
@@ -390,8 +370,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1402779",
    "time": "Sun, 27 Dec 2026 07:17:14 GMT",
    "ts": 1798355834.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1zrr4awml",
@@ -400,8 +379,7 @@
    "url": "https://www.ynet.co.il/news/article/b1zrr4awml",
    "time": "Sun, 27 Dec 2026 09:17:14 +0200",
    "ts": 1798355834.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-popular-baby-names-2026",
@@ -410,8 +388,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/popular-baby-names-2026",
    "time": "Sun, 27 Dec 2026 07:16:59 GMT",
    "ts": 1798355819.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383967927",
@@ -420,8 +397,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967927",
    "time": "Sun, 27 Dec 2026 07:16:43 GMT",
    "ts": 1798355803.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bjnrfer11me",
@@ -430,8 +406,7 @@
    "url": "https://www.ynet.co.il/news/article/bjnrfer11me",
    "time": "Sun, 27 Dec 2026 09:16:02 +0200",
    "ts": 1798355762.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967926",
@@ -440,8 +415,7 @@
    "url": "https://www.walla.co.il/news/israel/383967926",
    "time": "Sun, 27 Dec 2026 07:15:19 GMT",
    "ts": 1798355719.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402778",
@@ -450,8 +424,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1402778",
    "time": "Sun, 27 Dec 2026 07:14:26 GMT",
    "ts": 1798355666.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402780",
@@ -460,8 +433,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402780",
    "time": "Sun, 27 Dec 2026 07:14:06 GMT",
    "ts": 1798355646.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967925",
@@ -470,8 +442,7 @@
    "url": "https://www.walla.co.il/news/israel/383967925",
    "time": "Sun, 27 Dec 2026 07:12:49 GMT",
    "ts": 1798355569.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020040-אהוד-ברק-מנהל-את-איזנקוט-אין-ספור",
@@ -480,8 +451,7 @@
    "url": "https://www.srugim.co.il/101020040-אהוד-ברק-מנהל-את-איזנקוט-אין-ספור",
    "time": "Sun, 27 Dec 2026 07:08:02 GMT",
    "ts": 1798355282.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hkrpinrzml",
@@ -490,8 +460,7 @@
    "url": "https://www.ynet.co.il/news/article/hkrpinrzml",
    "time": "Sun, 27 Dec 2026 09:05:45 +0200",
    "ts": 1798355145.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402775",
@@ -500,8 +469,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1402775",
    "time": "Sun, 27 Dec 2026 07:05:33 GMT",
    "ts": 1798355133.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-syb9vea11ml",
@@ -510,8 +478,7 @@
    "url": "https://www.ynet.co.il/news/article/syb9vea11ml",
    "time": "Sun, 27 Dec 2026 09:03:48 +0200",
    "ts": 1798355028.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402777",
@@ -520,8 +487,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402777",
    "time": "Sun, 27 Dec 2026 07:01:23 GMT",
    "ts": 1798354883.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402761",
@@ -530,8 +496,7 @@
    "url": "https://www.maariv.co.il/news/health/article-1402761",
    "time": "Sun, 27 Dec 2026 07:00:38 GMT",
    "ts": 1798354838.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-first-indictment-protester-attacked-police-officer",
@@ -540,8 +505,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/first-indictment-protester-attacked-police-officer",
    "time": "Sun, 27 Dec 2026 07:00:12 GMT",
    "ts": 1798354812.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-skpz4ecwxe",
@@ -551,8 +515,7 @@
    "time": "Sun, 27 Dec 2026 09:00:08 +0200",
    "ts": 1798354808.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1402776",
@@ -561,8 +524,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1402776",
    "time": "Sun, 27 Dec 2026 06:59:50 GMT",
    "ts": 1798354790.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020039-ילד-אחד-מדריסת-הילדים-בקרית-אתא-עדיין",
@@ -571,8 +533,7 @@
    "url": "https://www.srugim.co.il/101020039-ילד-אחד-מדריסת-הילדים-בקרית-אתא-עדיין",
    "time": "Sun, 27 Dec 2026 06:59:45 GMT",
    "ts": 1798354785.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020038-כתב-אישום-ראשון-נגד-מפגין-במחאת-הימין",
@@ -581,8 +542,7 @@
    "url": "https://www.srugim.co.il/101020038-כתב-אישום-ראשון-נגד-מפגין-במחאת-הימין",
    "time": "Sun, 27 Dec 2026 06:58:44 GMT",
    "ts": 1798354724.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402763",
@@ -591,8 +551,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1402763",
    "time": "Sun, 27 Dec 2026 06:57:07 GMT",
    "ts": 1798354627.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bkhgi4aw7g",
@@ -601,8 +560,7 @@
    "url": "https://www.ynet.co.il/news/article/bkhgi4aw7g",
    "time": "Sun, 27 Dec 2026 08:56:46 +0200",
    "ts": 1798354606.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020037-רוטמן-תוקף-את-יהדות-התורה-תהיו-שותפים",
@@ -13683,25 +13641,6 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1401884",
    "time": "Thu, 24 Dec 2026 05:10:59 GMT",
    "ts": 1798089059.0,
-   "src": "maariv"
-  },
-  {
-   "id": "ynet-rj1b4lkw7e",
-   "title": "פעם היה שווה עשרות מיליארדים: הסיפור מאחורי הקריסה של \"הטורף מוול סטריט\"",
-   "text": "המשקיע האקטיביסט, שזכה לכינוי \"הפושט התאגידי\", קארל אייקון, נלחץ עכשיו בעצמו לפינה. מי שהטיל אימה על חברות אמריקניות במשך עשרות שנים, ובנה הון של 25 מיליארד דולר מקניית נתחים בחברות והפיכת האסטרטגיה שלהן על הראש, רשם בשנים האחרונות הפסדים כבדים בעצמו, ועכשיו, בגיל 90 הוא שווה פחות ממיליארד דולר ונלחם להינצל מקריסה.  השיטה של אייקן מאז שנות ה-80 הייתה כזאת: לקנות נתח גדול בחברה שנסחרת לדעתו בזול, ואז ללחוץ באגרסיביות על ההנהלה והדירקטוריון, פיטורי מנכ\"לים, מכירת חטיבות, קיצוצים, חלוקת דיבידנדים ורכישה עצמית של מניות, כדי להקפיץ את ערך המניה. בין היעדים המפורסמים שלו לאורך השנים: TWA, טקסקו, RJR Nabisco, ובשנים מאוחרות יותר אפל, eBay, Herbalife ונטפליקס, שעליה הרוויח מאות מיליונים.   את האימפריה הוא ריכז ב–Icahn Enterprises, חברת אחזקות ציבורית שנסחרת בנאסד\"ק, עם עסקי אנרגיה, רכב ונדל\"ן. בשיאו הונו הוערך בכ-26 מיליארד דולר, והוא היה מעשרת האנשים העשירים בארה\"ב. השבוע הורידה מודי'ס את דירוג החוב של Icahn Enterprises עמוק יותר לתוך טריטוריית ה\"זבל\", והטילה ספק ביכולתה לפרוע אג\"ח ב-1.4 מיליארד דולר שמגיעות לפירעון במאי. מחזיקי אג\"ח גדולים, ובהם בלאקרוק, פידליטי וקפיטל גרופ, שכרו עורכי דין, מחשש שהחברה לא תוכל להחזיר הלוואות של כ-4 מיליארד דולר. איך אייקן הפסיד כל כך הרבה כסף דווקא בשוק מניות שרץ למעלה, מבלבל משקיעים עד היום. ההימורים המפסידים שלו התחילו כשחזה קריסת שוק קטסטרופלית, \"מרחץ דמים\" במילותיו. אבל המניות שברו שיאים שוב ושוב, והוא הפסיד מיליארדים שנה אחרי שנה. גם האקטיביזם שלו, אותו כלי נשק שהפך אותו לאגדה, התחיל לקרטע. ב–2020 רשם הפסד של 1.6 מיליארד דולר על הרץ, שאליה נכנס ב–2014 עם מושבים בדירקטוריון ודחיפה לשינויים אסטרטגיים. גם ההשקעות שלו אחרי 2020, ובהן Bausch Health, אילומינה ו–International Flavors & Fragrances, ספגו הפסדים כבדים. והימור שלו שמחירי האנרגיה יירדו עלה לו ביותר מ–500 מיליון דולר רק ברבעון האחרון, כשהמחירים נשארו גבוהים. מניית החברה נפלה ב-39% ביומיים ואז הגיע הדוח שהפך את הסדק לקרע. במאי 2023 הטיל ספק נייט אנדרסון, מייסד Hindenburg Research, בבריאותה הפיננסית של Icahn Enterprises, והאשים אותה במבנה כלכלי \"דמוי פונזי\": מכירת מניות חדשות כדי לממן את תשלומי הדיבידנד. אנדרסון ציין גם שאייקן לווה מיליארדים כנגד מניותיו, והסתכן במכירות כפויות אם המניה תיפול. מניית החברה נפלה 20% ביום פרסום הדוח, ועוד 19% למחרת. אייקן כינה אותו \"מטעה ואינטרסנטי\", אבל המניה המשיכה ליפול. עד 2024 הוא כבר קיצץ את הדיבידנד פעמיים, ועסק בארגון מחדש של הלוואות אישיות שגובו במניה. רשות ניירות הערך האמריקנית קנסה אותו ואת החברה ב-2 מיליון דולר ביחד, על שלא דיווחו כראוי על ההלוואות. מאז הוא שיעבד את רוב מניותיו כבטוחה. ל-Icahn Enterprises יש היום פחות ממיליארד דולר במזומן, מול הלוואות של כ-4 מיליארד דולר. אייקן שכר עורך דין המתמחה בארגון מחדש של חובות, והציע לקנות בחזרה עד 300 מיליון דולר מהחוב שלו בהנחות חדות, מהלך שהלחיץ את מחזיקי האג\"ח, שמתכוננים להיאבק על כספם. והשבוע הגיעה גם מכה משפחתית: בנו ויורשו המיועד, ברט אייקן, התפטר, כדי לפנות לאינטרסים אחרים, ובהם קרן רווחת בעלי החיים שלו.",
-   "url": "https://www.ynet.co.il/economy/article/rj1b4lkw7e",
-   "time": "Thu, 24 Dec 2026 07:09:41 +0200",
-   "ts": 1798088981.0,
-   "src": "ynet",
-   "cat": "כלכלה"
-  },
-  {
-   "id": "maariv-article-1401881",
-   "title": "אחרי 27 שנות מעקב אחר איראן, איזנקוט מזהה שינוי מדאיג: \"לוקח החלטות קיצוניות\"",
-   "text": "פגישתו של ראש הממשלה גדי איזנקוט עם נשיא ארצות הברית דונלד טראמפ עסקה בהרחבת המאבק הכלכלי והביטחוני נגד טהרן, לצד הניסיון הישראלי לבסס ערבויות ביטחוניות אמריקאיות ארוכות טווח. על פי דיווח שפורסם הערב (רביעי) באתר האמירותי \"ארם ניוז\", מקורות דיפלומטיים במחלקת המדינה האמריקאית חשפו כי איזנקוט הציג בפגישה דרישות להכללת רשתות האספקה הצבאיות של משמרות המהפכה בראש סדר העדיפויות של התיאום הביטחוני בין המדינות, ולא להסתפק בלחץ האמריקאי הקיים בתחום הגרעין ויצוא הנפט. לכתבה המלאה של אלי לאון על הפגישה בין דונלד טראמפ לגדי איזנקוט והדרישות הצבאיות לחצו כאן&gt;&gt;&gt;",
-   "url": "https://www.maariv.co.il/breaking-news/article-1401881",
-   "time": "Thu, 24 Dec 2026 05:08:51 GMT",
-   "ts": 1798088931.0,
    "src": "maariv"
   }
  ]
