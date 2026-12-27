@@ -1,14 +1,22 @@
 {
  "items": [
   {
+   "id": "walla-383968103",
+   "title": "סעודיה: כטב\"ם ששיגרו החות'ים לעבר ריאד יורט",
+   "text": "הקואליציה בהובלת סעודיה הודיעה היום (שני) כי יירטה והשמידה כטב\"ם ששיגרו החות'ים לעבר אזור הבירה ריאד.",
+   "url": "https://www.walla.co.il/news/breaking-news/383968103",
+   "time": "Sun, 27 Dec 2026 22:55:03 GMT",
+   "ts": 1798412103.0,
+   "src": "walla"
+  },
+  {
    "id": "ynet-sycl4e1mmg",
    "title": "נשיא לבנון ציטט מרכז מחקר ישראלי - ועורר זעם | צפו",
    "text": "בימים האחרונים נשאל נשיא לבנון ג'וזף עאון בנוגע להדלפות המצביעות על התערבות ישראלית במקרה שחיזבאללה ישתלט על מוסדות המדינה. הוא השיב: \"תראו מה אמר מכון עלמא אתמול. זו התשובה\". מדובר במרכז \"עלמא\" הישראלי לחקר אתגרי הביטחון בצפון. במכון לא נשארו אדישים, והגיבו לעאון. הסרטון במהרה נהיה ויראלי ברשתות, וברחבי לבנון הופץ תחת הכותרת \"מכון עלמא מודה לעאון\".    כאוס בשדה התעופה של ביירות: התיעודים - והאיום החדש של חיזבאללה במענה לתשובתו של עאון, מנהלת ומייסדת מרכז עלמא סא\"ל במיל' שרית זהבי, אמרה: \"תודה רבה לך הנשיא. בעשור האחרון, מכון עלמא השקיע מאמצים רבים כדי לספק מידע אמין, נגיש, ועדכני על האתגרים הביטחוניים העומדים בפני ישראל בגבול הצפוני. חשפנו את השקרים והפשעים שמבצע חיזבאללה, ואנחנו מאמינים שאנחנו (ישראל) ולבנונים חולקים מטרה משותפת, ארגון הטרור הוא איום על שנינו. נראה שאנחנו עושים משהו נכון\". התייחסותו של נשיא לבנוני לגוף מחקר ישראלי, היא צעד אמיץ - בפרט בימים אלה. בהפגנות של תומכי חיזבאללה נגד הרשויות הלבנוניות, המוחים מאשימים את הרשויות המקומיות בשיתוף פעולה עם ישראל וארצות הברית, ומכנים את עאון וראש הממשלה נואף סלאם \"ציונים\". המוחים מפנים אצבע מאשימה כלפי הנשיא וראש הממשלה על ניהול המשא ומתן הישיר מול ישראל, שלפי תומכי חיזבאללה לא נתן כלום ללבנון. כשזו הרוח הנושבת ברחובות ביירות, דבריו של עאון מעניקים רוח גבית למתנגדיו, שבמילא מאשימים אותו בשיתוף פעולה עם ישראל.  דוגמה לכך היא שאחרי התקיפות היום באזור א-נבי שית שבמזרח לבנון, בעל בית שהותקף העביר בשידור מסר לנשיא: \"בבתים האלה שהו שלוש נשים וחמש ילדות. לא היו שם טילים, שום דבר. אבל אתה לא גבר. אתה מסתתר מאחורי מכון 'עלמא' הישראלי\".    באחד הפרסומים הלבנוניים נכתב על דבריה של זהבי: \"מכון עלמא הישראלי מודה לנשיא עאון, במקרה נוסף של ניצול ישראלי של הזירה הפנימית הלבנונית. המכון מסר 'תודה לך, הנשיא עאון' והביע את גאוותו במידע שהוא מפרסם. ההתייחסות של הנשיא הפכה לחומר אותו מנצל המכון הישראלי למטרות תקשורתיות\" . בעיתון אל-אחבאר, המזוהה עם חיזבאללה, פורסם גם כן הסרטון של מכון עלמא: \"בהקלטה ששודרה בפלטפורמות שלו, מכון עלמא הישראלי הביע את תודתו לנשיא הלבנוני, כאשר דוברת מטעם המכון ציינה כי קיימת הלימה במטרות של המכון ושל הנשיאות הלבנונית\". לא ברור בדיוק על איזה פרסום של מרכז עלמא דיבר עאון. המכון פרסם לאחרונה כמה מאמרים, בהם ניתוח של דפוס התקיפות של צה\"ל בלבנון, ניתוח דפוס המחאה והאופציה. אך ייתכן שהתייחס לפרסומים השוטפים של המכון.",
    "url": "https://www.ynet.co.il/news/article/sycl4e1mmg",
    "time": "Mon, 28 Dec 2026 00:49:07 +0200",
    "ts": 1798411747.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-syd2i11gmx",
@@ -17,8 +25,7 @@
    "url": "https://www.ynet.co.il/news/article/syd2i11gmx",
    "time": "Mon, 28 Dec 2026 00:46:14 +0200",
    "ts": 1798411574.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sksm9x1mxl",
@@ -27,8 +34,7 @@
    "url": "https://www.ynet.co.il/news/article/sksm9x1mxl",
    "time": "Mon, 28 Dec 2026 00:42:35 +0200",
    "ts": 1798411355.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-b1s8nzjm7g",
@@ -37,8 +43,7 @@
    "url": "https://www.ynet.co.il/news/article/b1s8nzjm7g",
    "time": "Mon, 28 Dec 2026 00:38:59 +0200",
    "ts": 1798411139.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-b1bme00bme",
@@ -47,8 +52,7 @@
    "url": "https://www.ynet.co.il/news/article/b1bme00bme",
    "time": "Mon, 28 Dec 2026 00:30:11 +0200",
    "ts": 1798410611.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra15003174",
@@ -58,8 +62,7 @@
    "time": "Mon, 28 Dec 2026 00:00:00 +0200",
    "ts": 1798408800.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-by0oklkgme",
@@ -68,8 +71,7 @@
    "url": "https://www.ynet.co.il/news/article/by0oklkgme",
    "time": "Sun, 27 Dec 2026 23:57:48 +0200",
    "ts": 1798408668.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hyh6s11kzqx",
@@ -78,8 +80,7 @@
    "url": "https://www.ynet.co.il/news/article/hyh6s11kzqx",
    "time": "Sun, 27 Dec 2026 23:43:32 +0200",
    "ts": 1798407812.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968099",
@@ -88,8 +89,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968099",
    "time": "Sun, 27 Dec 2026 21:40:57 GMT",
    "ts": 1798407657.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rj6fgbygqg",
@@ -98,8 +98,7 @@
    "url": "https://www.ynet.co.il/news/article/rj6fgbygqg",
    "time": "Sun, 27 Dec 2026 23:22:26 +0200",
    "ts": 1798406546.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968098",
@@ -108,8 +107,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968098",
    "time": "Sun, 27 Dec 2026 21:19:40 GMT",
    "ts": 1798406380.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-police-reveal-iranian-involvement-in-protest",
@@ -118,8 +116,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/police-reveal-iranian-involvement-in-protest",
    "time": "Sun, 27 Dec 2026 21:14:12 GMT",
    "ts": 1798406052.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-sy91ylyzml",
@@ -128,8 +125,7 @@
    "url": "https://www.ynet.co.il/news/article/sy91ylyzml",
    "time": "Sun, 27 Dec 2026 23:09:33 +0200",
    "ts": 1798405773.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403068",
@@ -138,8 +134,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1403068",
    "time": "Sun, 27 Dec 2026 21:09:02 GMT",
    "ts": 1798405742.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bkocu2awmg",
@@ -148,8 +143,7 @@
    "url": "https://www.ynet.co.il/news/article/bkocu2awmg",
    "time": "Sun, 27 Dec 2026 23:06:09 +0200",
    "ts": 1798405569.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hjnz6lkzql",
@@ -158,8 +152,7 @@
    "url": "https://www.ynet.co.il/news/article/hjnz6lkzql",
    "time": "Sun, 27 Dec 2026 23:04:38 +0200",
    "ts": 1798405478.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020149-איזנקוט-הנחה-להקים-צוות-נגד-אלימות-והסתה",
@@ -168,8 +161,7 @@
    "url": "https://www.srugim.co.il/101020149-איזנקוט-הנחה-להקים-צוות-נגד-אלימות-והסתה",
    "time": "Sun, 27 Dec 2026 21:01:28 GMT",
    "ts": 1798405288.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rjksjljmmx",
@@ -178,8 +170,7 @@
    "url": "https://www.ynet.co.il/news/article/rjksjljmmx",
    "time": "Sun, 27 Dec 2026 22:59:46 +0200",
    "ts": 1798405186.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968095",
@@ -188,8 +179,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968095",
    "time": "Sun, 27 Dec 2026 20:57:57 GMT",
    "ts": 1798405077.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020148-טראמפ-ביקשתי-מאיזנקוט-לנרמל-את-היחסים-עם",
@@ -198,8 +188,7 @@
    "url": "https://www.srugim.co.il/101020148-טראמפ-ביקשתי-מאיזנקוט-לנרמל-את-היחסים-עם",
    "time": "Sun, 27 Dec 2026 20:52:40 GMT",
    "ts": 1798404760.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403067",
@@ -208,8 +197,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403067",
    "time": "Sun, 27 Dec 2026 20:48:39 GMT",
    "ts": 1798404519.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sk8byl1gmx",
@@ -218,8 +206,7 @@
    "url": "https://www.ynet.co.il/news/article/sk8byl1gmx",
    "time": "Sun, 27 Dec 2026 22:47:53 +0200",
    "ts": 1798404473.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403066",
@@ -228,8 +215,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403066",
    "time": "Sun, 27 Dec 2026 20:47:01 GMT",
    "ts": 1798404421.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968093",
@@ -238,8 +224,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968093",
    "time": "Sun, 27 Dec 2026 20:46:23 GMT",
    "ts": 1798404383.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403060",
@@ -248,8 +233,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403060",
    "time": "Sun, 27 Dec 2026 20:44:14 GMT",
    "ts": 1798404254.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968092",
@@ -258,8 +242,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968092",
    "time": "Sun, 27 Dec 2026 20:40:56 GMT",
    "ts": 1798404056.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968091",
@@ -268,8 +251,7 @@
    "url": "https://www.walla.co.il/news/israel/383968091",
    "time": "Sun, 27 Dec 2026 20:40:36 GMT",
    "ts": 1798404036.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403063",
@@ -278,8 +260,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403063",
    "time": "Sun, 27 Dec 2026 20:38:15 GMT",
    "ts": 1798403895.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968090",
@@ -288,8 +269,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968090",
    "time": "Sun, 27 Dec 2026 20:36:07 GMT",
    "ts": 1798403767.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403061",
@@ -298,8 +278,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403061",
    "time": "Sun, 27 Dec 2026 20:34:48 GMT",
    "ts": 1798403688.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hydg4l1fmx",
@@ -309,8 +288,7 @@
    "time": "Sun, 27 Dec 2026 22:34:32 +0200",
    "ts": 1798403672.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383968089",
@@ -319,8 +297,7 @@
    "url": "https://www.walla.co.il/news/israel/383968089",
    "time": "Sun, 27 Dec 2026 20:32:53 GMT",
    "ts": 1798403573.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-byyyfe1gqx",
@@ -329,8 +306,7 @@
    "url": "https://www.ynet.co.il/news/article/byyyfe1gqx",
    "time": "Sun, 27 Dec 2026 22:18:05 +0200",
    "ts": 1798402685.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1io11eyzxl",
@@ -339,8 +315,7 @@
    "url": "https://www.ynet.co.il/news/article/r1io11eyzxl",
    "time": "Sun, 27 Dec 2026 22:15:04 +0200",
    "ts": 1798402504.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1xele1mxl",
@@ -349,8 +324,7 @@
    "url": "https://www.ynet.co.il/news/article/r1xele1mxl",
    "time": "Sun, 27 Dec 2026 22:10:19 +0200",
    "ts": 1798402219.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968088",
@@ -359,8 +333,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968088",
    "time": "Sun, 27 Dec 2026 20:09:40 GMT",
    "ts": 1798402180.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-one542868",
@@ -370,8 +343,7 @@
    "time": "Sun, 27 Dec 2026 22:06:22 +0200",
    "ts": 1798401982.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-bkrzjocbql",
@@ -381,8 +353,7 @@
    "time": "Sun, 27 Dec 2026 22:02:51 +0200",
    "ts": 1798401771.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1403052",
@@ -391,8 +362,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403052",
    "time": "Sun, 27 Dec 2026 20:00:52 GMT",
    "ts": 1798401652.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-gaza-border-council-builds-basic-fence-budget",
@@ -401,8 +371,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/gaza-border-council-builds-basic-fence-budget",
    "time": "Sun, 27 Dec 2026 20:00:27 GMT",
    "ts": 1798401627.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-tel-aviv-clashes-hapoel-maccabi-fans-derby",
@@ -411,8 +380,7 @@
    "url": "https://www.i24news.tv/he/news/sport/tel-aviv-clashes-hapoel-maccabi-fans-derby",
    "time": "Sun, 27 Dec 2026 20:00:13 GMT",
    "ts": 1798401613.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-ryvt6jkz7e",
@@ -421,8 +389,7 @@
    "url": "https://www.ynet.co.il/news/article/ryvt6jkz7e",
    "time": "Sun, 27 Dec 2026 22:00:13 +0200",
    "ts": 1798401613.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968087",
@@ -431,8 +398,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968087",
    "time": "Sun, 27 Dec 2026 19:59:17 GMT",
    "ts": 1798401557.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020147-גולן-על-האלימות-בהפגנות-מה-שמטריד-זה-מה",
@@ -441,8 +407,7 @@
    "url": "https://www.srugim.co.il/101020147-גולן-על-האלימות-בהפגנות-מה-שמטריד-זה-מה",
    "time": "Sun, 27 Dec 2026 19:54:51 GMT",
    "ts": 1798401291.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hjyffc0wxl",
@@ -451,8 +416,7 @@
    "url": "https://www.ynet.co.il/news/article/hjyffc0wxl",
    "time": "Sun, 27 Dec 2026 21:53:01 +0200",
    "ts": 1798401181.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-ryih51yg7e",
@@ -461,8 +425,7 @@
    "url": "https://www.ynet.co.il/news/article/ryih51yg7e",
    "time": "Sun, 27 Dec 2026 21:46:01 +0200",
    "ts": 1798400761.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968085",
@@ -471,8 +434,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968085",
    "time": "Sun, 27 Dec 2026 19:45:47 GMT",
    "ts": 1798400747.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020146-קראו-לחילוץ-בלב-ים-המצילים-נדהמו-ממה",
@@ -481,8 +443,7 @@
    "url": "https://www.srugim.co.il/101020146-קראו-לחילוץ-בלב-ים-המצילים-נדהמו-ממה",
    "time": "Sun, 27 Dec 2026 19:44:23 GMT",
    "ts": 1798400663.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403050",
@@ -491,8 +452,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403050",
    "time": "Sun, 27 Dec 2026 19:43:15 GMT",
    "ts": 1798400595.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bk7sly1fxe",
@@ -501,8 +461,7 @@
    "url": "https://www.ynet.co.il/news/article/bk7sly1fxe",
    "time": "Sun, 27 Dec 2026 21:29:21 +0200",
    "ts": 1798399761.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-byxgqyygxx",
@@ -511,8 +470,7 @@
    "url": "https://www.ynet.co.il/news/article/byxgqyygxx",
    "time": "Sun, 27 Dec 2026 21:29:00 +0200",
    "ts": 1798399740.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hjzj6oc11mg",
@@ -521,8 +479,7 @@
    "url": "https://www.ynet.co.il/news/article/hjzj6oc11mg",
    "time": "Sun, 27 Dec 2026 21:27:24 +0200",
    "ts": 1798399644.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968080",
@@ -531,8 +488,7 @@
    "url": "https://www.walla.co.il/news/israel/383968080",
    "time": "Sun, 27 Dec 2026 19:26:11 GMT",
    "ts": 1798399571.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968082",
@@ -541,8 +497,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968082",
    "time": "Sun, 27 Dec 2026 19:26:10 GMT",
    "ts": 1798399570.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-stones-thrown-at-buses-modiin-illit",
@@ -551,8 +506,7 @@
    "url": "https://www.i24news.tv/he/news/news/transport/stones-thrown-at-buses-modiin-illit",
    "time": "Sun, 27 Dec 2026 19:25:31 GMT",
    "ts": 1798399531.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hjdzhjyzxl",
@@ -561,8 +515,7 @@
    "url": "https://www.ynet.co.il/news/article/hjdzhjyzxl",
    "time": "Sun, 27 Dec 2026 21:25:19 +0200",
    "ts": 1798399519.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hyeog1jmmx",
@@ -571,8 +524,7 @@
    "url": "https://www.ynet.co.il/news/article/hyeog1jmmx",
    "time": "Sun, 27 Dec 2026 21:11:41 +0200",
    "ts": 1798398701.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403041",
@@ -581,8 +533,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403041",
    "time": "Sun, 27 Dec 2026 19:11:19 GMT",
    "ts": 1798398679.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968079",
@@ -591,8 +542,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968079",
    "time": "Sun, 27 Dec 2026 19:05:37 GMT",
    "ts": 1798398337.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020145-מכשול-חדש-לאיזנקוט-זו-הדרישה-של-יהדות",
@@ -601,8 +551,7 @@
    "url": "https://www.srugim.co.il/101020145-מכשול-חדש-לאיזנקוט-זו-הדרישה-של-יהדות",
    "time": "Sun, 27 Dec 2026 19:04:53 GMT",
    "ts": 1798398293.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403044",
@@ -13680,15 +13629,6 @@
    "time": "Thu, 24 Dec 2026 19:35:37 +0200",
    "ts": 1798133737.0,
    "src": "ynet"
-  },
-  {
-   "id": "srugim-101019964-מיכאל-שמש-בהלם-מממשלת-איזנקוט-כך-זה-אמור",
-   "title": "מיכאל שמש בהלם מממשלת איזנקוט: \"כך זה אמור להיראות?\"",
-   "text": "הפרשן הפוליטי מיכאל שמש מתח ביקורת נגד ההודעות הציבוריות משרי הממשלה על פיטורי עובדי ציבור: \"האם כל שר יכול להודיע בתקשורת על פיטורי בכיר בשירות המדינה, לפי ראות עיניו? והאם כך אמור להיראות שינוי לטובה?\"",
-   "url": "https://www.srugim.co.il/101019964-מיכאל-שמש-בהלם-מממשלת-איזנקוט-כך-זה-אמור",
-   "time": "Thu, 24 Dec 2026 17:33:11 GMT",
-   "ts": 1798133591.0,
-   "src": "srugim"
   }
  ]
 }
