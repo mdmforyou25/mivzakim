@@ -1,14 +1,32 @@
 {
  "items": [
   {
+   "id": "walla-3880776",
+   "title": "המנכ\"ל, המתכנת ומחלקת השיווק הם אותו אדם: עידן חברות היחיד",
+   "text": "מהפכת ה-AI מאפשרת ליזמים להקים ולנהל עסקים שבעבר דרשו צוות עובדים שלם. בסין כבר מעניקים תמריצים לחברות המופעלות בידי אדם אחד, ונתונים חדשים חושפים כיצד המודל העסקי הזה עשוי לשנות את שוק העבודה",
+   "url": "https://career.walla.co.il/item/3880776",
+   "time": "Sun, 27 Dec 2026 15:15:00 GMT",
+   "ts": 1798375272.8876328,
+   "src": "walla",
+   "cat": "ספורט"
+  },
+  {
+   "id": "walla-383968005",
+   "title": "עבירות מין בחמש סוהרות: 8 שנות מאסר נגזרו על המחבל מחמוד עטאללה המרצה מאסר עולם",
+   "text": "בית המשפט המחוזי נוף הגליל-נצרת הטיל על מחמוד עטאללה, אסיר ביטחוני המרצה עונש מאסר עולם וביצע עבירות מין בחמש סוהרות, 8 שנות מאסר בפועל. הוא ירצה אותן במצטבר לכל עונש מאסר אחר שהוא מרצה, ובנוסף חויב בתשלום פיצוי לכל אחת מנפגעות העבירה בסכומים של עשרות אלפי שקלים. הוא הודה בעבירות של מעשה מגונה בכוח ומעשים מגונים, במסגרת הסדר טיעון.",
+   "url": "https://www.walla.co.il/news/israel/383968005",
+   "time": "Sun, 27 Dec 2026 12:35:45 GMT",
+   "ts": 1798374945.0,
+   "src": "walla"
+  },
+  {
    "id": "srugim-101020081-הרב-טאו-על-איזנקוט-הכניס-את-היטלר-לתוך",
    "title": "הרב טאו על איזנקוט: הכניס את היטלר לתוך הממשלה",
    "text": "נשיא ישיבת הר המור, הרב צבי טאו באמירות חסרות תקדים בחריפותן נגד ממשלת איזנקוט שנסמכת על 19 הח\"כים הערבים: \"אלה מיליון חמאסניקים, להכניס אותם לתוך השלטון, לתוך המלכות. זה נקרא להכניס את היטלר בתוך המלכות של עם ישראל\"",
    "url": "https://www.srugim.co.il/101020081-הרב-טאו-על-איזנקוט-הכניס-את-היטלר-לתוך",
    "time": "Sun, 27 Dec 2026 12:33:38 GMT",
    "ts": 1798374818.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bkyv5oabxg",
@@ -17,8 +35,7 @@
    "url": "https://www.ynet.co.il/news/article/bkyv5oabxg",
    "time": "Sun, 27 Dec 2026 14:32:38 +0200",
    "ts": 1798374758.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402909",
@@ -27,8 +44,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1402909",
    "time": "Sun, 27 Dec 2026 12:30:32 GMT",
    "ts": 1798374632.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020086-גיא-מרוז-בתגובה-למתקפה-הקשה-נגדו-אני-לא",
@@ -37,8 +53,7 @@
    "url": "https://www.srugim.co.il/101020086-גיא-מרוז-בתגובה-למתקפה-הקשה-נגדו-אני-לא",
    "time": "Sun, 27 Dec 2026 12:29:20 GMT",
    "ts": 1798374560.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-government-approves-extended-reserve-duty",
@@ -47,8 +62,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/government-approves-extended-reserve-duty",
    "time": "Sun, 27 Dec 2026 12:26:56 GMT",
    "ts": 1798374416.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383968003",
@@ -57,8 +71,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968003",
    "time": "Sun, 27 Dec 2026 12:25:50 GMT",
    "ts": 1798374350.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-sj4gfyawxx",
@@ -68,8 +81,16 @@
    "time": "Sun, 27 Dec 2026 14:25:21 +0200",
    "ts": 1798374321.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
+  },
+  {
+   "id": "i24-hapoel-petah-tikva-fans-banned",
+   "title": "הפועל פתח תקוה שללה מנויים של עשרה אוהדים שהיו מעורבים בהתפרעות בגביע",
+   "text": "לפי המועדון, נחסמה בפניהם רכישת כרטיסים ומנויים בעתיד והוא ינקוט נגדם הליכים משפטיים • בשיחה עם השחקנים והצוות המקצועי, בהשתתפות הנהלת המועדון ונציגות של שישה אוהדים, נאמר: \"אנחנו מוקיעים את אותם אנשים משורותינו\"",
+   "url": "https://www.i24news.tv/he/news/sport/hapoel-petah-tikva-fans-banned",
+   "time": "Sun, 27 Dec 2026 12:24:17 GMT",
+   "ts": 1798374257.0,
+   "src": "i24"
   },
   {
    "id": "ynet-s1qp9u0bxg",
@@ -78,8 +99,7 @@
    "url": "https://www.ynet.co.il/news/article/s1qp9u0bxg",
    "time": "Sun, 27 Dec 2026 14:20:51 +0200",
    "ts": 1798374051.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-b1kj00dab7l",
@@ -88,8 +108,7 @@
    "url": "https://www.ynet.co.il/news/article/b1kj00dab7l",
    "time": "Sun, 27 Dec 2026 14:20:40 +0200",
    "ts": 1798374040.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402910",
@@ -98,8 +117,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402910",
    "time": "Sun, 27 Dec 2026 12:15:08 GMT",
    "ts": 1798373708.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020084-גדי-איזנקוט-מתפוצץ-על-ממשלתו-פעם-אחרונה",
@@ -108,8 +126,7 @@
    "url": "https://www.srugim.co.il/101020084-גדי-איזנקוט-מתפוצץ-על-ממשלתו-פעם-אחרונה",
    "time": "Sun, 27 Dec 2026 12:14:57 GMT",
    "ts": 1798373697.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020085-רמי-קלינשטיין-קיבל-הודעה-מפתיעה-מבתו-כך",
@@ -118,8 +135,7 @@
    "url": "https://www.srugim.co.il/101020085-רמי-קלינשטיין-קיבל-הודעה-מפתיעה-מבתו-כך",
    "time": "Sun, 27 Dec 2026 12:12:48 GMT",
    "ts": 1798373568.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402906",
@@ -128,8 +144,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1402906",
    "time": "Sun, 27 Dec 2026 12:11:30 GMT",
    "ts": 1798373490.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-s111nj7c11mx",
@@ -138,8 +153,7 @@
    "url": "https://www.ynet.co.il/news/article/s111nj7c11mx",
    "time": "Sun, 27 Dec 2026 14:07:48 +0200",
    "ts": 1798373268.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967999",
@@ -148,8 +162,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967999",
    "time": "Sun, 27 Dec 2026 12:07:40 GMT",
    "ts": 1798373260.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-b1kfio0wxg",
@@ -158,8 +171,7 @@
    "url": "https://www.ynet.co.il/news/article/b1kfio0wxg",
    "time": "Sun, 27 Dec 2026 14:07:15 +0200",
    "ts": 1798373235.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjudod0zxe",
@@ -169,8 +181,7 @@
    "time": "Sun, 27 Dec 2026 14:07:14 +0200",
    "ts": 1798373234.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "srugim-101020083-פרשת-הסרסור-בסוהרות-זה-העונש-שנגזר-על",
@@ -179,8 +190,7 @@
    "url": "https://www.srugim.co.il/101020083-פרשת-הסרסור-בסוהרות-זה-העונש-שנגזר-על",
    "time": "Sun, 27 Dec 2026 12:06:47 GMT",
    "ts": 1798373207.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383967998",
@@ -189,18 +199,16 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967998",
    "time": "Sun, 27 Dec 2026 12:05:37 GMT",
    "ts": 1798373137.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-mahmoud-atallah-gilboa-prison-sentence",
-   "title": "8 שנות מאסר לאסיר הביטחוני שפגע מינית בחמש סוהרות בשירות חובה בכלא גלבוע",
+   "title": "פרשת הסרסור בסוהרות: 8 שנות מאסר לאסיר הביטחוני שפגע מינית בחמש סוהרות בשירות חובה בכלא גלבוע",
    "text": "האסיר הביטחוני, המרצה מאסר עולם ועוד 15 שנות מאסר בגין רצח, הורשע בפגיעה מינית בחמש סוהרות בשירות חובה בכלא גלבוע • בית המשפט קבע כי ניצל את מעמדו וקשריו בשב\"ס כדי לבצע את המעשים • במסגרת הפרשה הורשעו גם מפקד הכלא לשעבר וקצין המודיעין לשעבר",
    "url": "https://www.i24news.tv/he/news/news/law/mahmoud-atallah-gilboa-prison-sentence",
    "time": "Sun, 27 Dec 2026 12:04:16 GMT",
    "ts": 1798373056.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383967997",
@@ -210,8 +218,7 @@
    "time": "Sun, 27 Dec 2026 12:04:08 GMT",
    "ts": 1798373048.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "maariv-article-1402904",
@@ -220,8 +227,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402904",
    "time": "Sun, 27 Dec 2026 12:02:02 GMT",
    "ts": 1798372922.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-r100zeua11mg",
@@ -231,8 +237,7 @@
    "time": "Sun, 27 Dec 2026 14:00:29 +0200",
    "ts": 1798372829.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-hy2hhpaw7l",
@@ -241,8 +246,7 @@
    "url": "https://www.ynet.co.il/news/article/hy2hhpaw7l",
    "time": "Sun, 27 Dec 2026 13:57:40 +0200",
    "ts": 1798372660.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402902",
@@ -251,8 +255,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1402902",
    "time": "Sun, 27 Dec 2026 11:56:40 GMT",
    "ts": 1798372600.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hjzgooawxl",
@@ -261,8 +264,7 @@
    "url": "https://www.ynet.co.il/news/article/hjzgooawxl",
    "time": "Sun, 27 Dec 2026 13:56:29 +0200",
    "ts": 1798372589.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020082-שופטת-העליון-בהחלטה-דרמטית-סכנה-ברורה",
@@ -271,8 +273,7 @@
    "url": "https://www.srugim.co.il/101020082-שופטת-העליון-בהחלטה-דרמטית-סכנה-ברורה",
    "time": "Sun, 27 Dec 2026 11:55:47 GMT",
    "ts": 1798372547.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402901",
@@ -281,8 +282,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1402901",
    "time": "Sun, 27 Dec 2026 11:53:47 GMT",
    "ts": 1798372427.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-suspected-russian-attack-gps-spoofing-british",
@@ -291,8 +291,7 @@
    "url": "https://www.i24news.tv/he/news/international/europe/suspected-russian-attack-gps-spoofing-british",
    "time": "Sun, 27 Dec 2026 11:53:20 GMT",
    "ts": 1798372400.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1402900",
@@ -301,8 +300,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1402900",
    "time": "Sun, 27 Dec 2026 11:52:58 GMT",
    "ts": 1798372378.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hy8pnuazml",
@@ -311,8 +309,7 @@
    "url": "https://www.ynet.co.il/news/article/hy8pnuazml",
    "time": "Sun, 27 Dec 2026 13:48:59 +0200",
    "ts": 1798372139.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967994",
@@ -321,8 +318,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967994",
    "time": "Sun, 27 Dec 2026 11:48:27 GMT",
    "ts": 1798372107.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383967993",
@@ -331,8 +327,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967993",
    "time": "Sun, 27 Dec 2026 11:46:56 GMT",
    "ts": 1798372016.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402899",
@@ -341,8 +336,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402899",
    "time": "Sun, 27 Dec 2026 11:46:15 GMT",
    "ts": 1798371975.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402897",
@@ -351,8 +345,7 @@
    "url": "https://www.maariv.co.il/news/health/article-1402897",
    "time": "Sun, 27 Dec 2026 11:44:00 GMT",
    "ts": 1798371840.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020080-מבוכה-לאיזנקוט-התרגיל-הפוליטי-שמכינה-לו",
@@ -361,8 +354,7 @@
    "url": "https://www.srugim.co.il/101020080-מבוכה-לאיזנקוט-התרגיל-הפוליטי-שמכינה-לו",
    "time": "Sun, 27 Dec 2026 11:39:07 GMT",
    "ts": 1798371547.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-ry118h00011xl",
@@ -371,8 +363,7 @@
    "url": "https://www.ynet.co.il/news/article/ry118h00011xl",
    "time": "Sun, 27 Dec 2026 13:37:01 +0200",
    "ts": 1798371421.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-yair-golan-police-appointments",
@@ -381,8 +372,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/yair-golan-police-appointments",
    "time": "Sun, 27 Dec 2026 11:34:57 GMT",
    "ts": 1798371297.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-supreme-court-rejects-hebrew-university-student",
@@ -391,8 +381,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/supreme-court-rejects-hebrew-university-student",
    "time": "Sun, 27 Dec 2026 11:34:24 GMT",
    "ts": 1798371264.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1402895",
@@ -401,8 +390,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1402895",
    "time": "Sun, 27 Dec 2026 11:31:44 GMT",
    "ts": 1798371104.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402893",
@@ -411,8 +399,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402893",
    "time": "Sun, 27 Dec 2026 11:29:12 GMT",
    "ts": 1798370952.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402888",
@@ -421,8 +408,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1402888",
    "time": "Sun, 27 Dec 2026 11:29:04 GMT",
    "ts": 1798370944.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402891",
@@ -431,8 +417,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402891",
    "time": "Sun, 27 Dec 2026 11:27:34 GMT",
    "ts": 1798370854.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-r1ib4dcbqe",
@@ -441,8 +426,7 @@
    "url": "https://www.ynet.co.il/news/article/r1ib4dcbqe",
    "time": "Sun, 27 Dec 2026 13:26:14 +0200",
    "ts": 1798370774.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020078-טלי-גוטליב-בקריאה-לראש-הממשלה-אתה-חייב",
@@ -451,8 +435,7 @@
    "url": "https://www.srugim.co.il/101020078-טלי-גוטליב-בקריאה-לראש-הממשלה-אתה-חייב",
    "time": "Sun, 27 Dec 2026 11:24:32 GMT",
    "ts": 1798370672.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-b1oieorbxl",
@@ -461,8 +444,7 @@
    "url": "https://www.ynet.co.il/news/article/b1oieorbxl",
    "time": "Sun, 27 Dec 2026 13:22:20 +0200",
    "ts": 1798370540.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rjiksv0bqx",
@@ -471,8 +453,7 @@
    "url": "https://www.ynet.co.il/news/article/rjiksv0bqx",
    "time": "Sun, 27 Dec 2026 13:20:15 +0200",
    "ts": 1798370415.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hyiy7uczqe",
@@ -481,8 +462,7 @@
    "url": "https://www.ynet.co.il/news/article/hyiy7uczqe",
    "time": "Sun, 27 Dec 2026 13:19:31 +0200",
    "ts": 1798370371.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sja2for11mg",
@@ -491,8 +471,7 @@
    "url": "https://www.ynet.co.il/news/article/sja2for11mg",
    "time": "Sun, 27 Dec 2026 13:16:12 +0200",
    "ts": 1798370172.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402887",
@@ -501,8 +480,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402887",
    "time": "Sun, 27 Dec 2026 11:16:03 GMT",
    "ts": 1798370163.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967988",
@@ -511,8 +489,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967988",
    "time": "Sun, 27 Dec 2026 11:15:53 GMT",
    "ts": 1798370153.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bycc11htw7x",
@@ -522,8 +499,7 @@
    "time": "Sun, 27 Dec 2026 13:15:12 +0200",
    "ts": 1798370112.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-rkxnlprbqg",
@@ -532,8 +508,7 @@
    "url": "https://www.ynet.co.il/news/article/rkxnlprbqg",
    "time": "Sun, 27 Dec 2026 13:14:59 +0200",
    "ts": 1798370099.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402884",
@@ -542,8 +517,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1402884",
    "time": "Sun, 27 Dec 2026 11:14:22 GMT",
    "ts": 1798370062.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402883",
@@ -552,8 +526,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1402883",
    "time": "Sun, 27 Dec 2026 11:13:40 GMT",
    "ts": 1798370020.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-histadrut-bus-drivers-violence-survey",
@@ -562,8 +535,7 @@
    "url": "https://www.i24news.tv/he/news/news/transport/histadrut-bus-drivers-violence-survey",
    "time": "Sun, 27 Dec 2026 11:13:31 GMT",
    "ts": 1798370011.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-sjjyeo0z7g",
@@ -572,8 +544,7 @@
    "url": "https://www.ynet.co.il/news/article/sjjyeo0z7g",
    "time": "Sun, 27 Dec 2026 13:12:51 +0200",
    "ts": 1798369971.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967987",
@@ -582,8 +553,7 @@
    "url": "https://www.walla.co.il/sheva/israel/383967987",
    "time": "Sun, 27 Dec 2026 11:11:44 GMT",
    "ts": 1798369904.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383967985",
@@ -592,8 +562,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967985",
    "time": "Sun, 27 Dec 2026 11:10:52 GMT",
    "ts": 1798369852.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020077-כמו-בקונדיטוריה-עוגיות-פיסטוק-ושוקולד",
@@ -602,8 +571,7 @@
    "url": "https://www.srugim.co.il/101020077-כמו-בקונדיטוריה-עוגיות-פיסטוק-ושוקולד",
    "time": "Sun, 27 Dec 2026 11:10:18 GMT",
    "ts": 1798369818.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402882",
@@ -13668,33 +13636,6 @@
    "time": "Thu, 24 Dec 2026 10:23:49 GMT",
    "ts": 1798107829.0,
    "src": "srugim"
-  },
-  {
-   "id": "walla-383967597",
-   "title": "טורקיה הודיעה: החל תהליך ההיפרדות ממערכות ההגנה האווירית הרוסיות",
-   "text": "משרד ההגנה של טורקיה הודיע היום (חמישי) רשמית כי החל בתהליך להוצאת מערכות ההגנה האווירית הרוסיות מסוג S-400 מבעלות המדינה, במטרה להסיר את המכשולים לרכישת מטוסי קרב מסוג F-35 מארצות הברית.",
-   "url": "https://www.walla.co.il/news/breaking-news/383967597",
-   "time": "Thu, 24 Dec 2026 10:23:20 GMT",
-   "ts": 1798107800.0,
-   "src": "walla"
-  },
-  {
-   "id": "ynet-ry4yw009b7l",
-   "title": "\"ערבי מסריח, אתה צריך למות\": נהג מונית שהסיע רופאים הותקף ביו\"ש",
-   "text": "תייסיר סקאפי, נהג מונית ממזרח ירושלים, שמסיע לבתי החולים אנשי צוות רפואי הותקף הבוקר באלימות על ידי כמה פורעים יהודים ליד ההתנחלות עלי - שהכו אותו, קיללו אותו וניפצו את חלונות רכבו. לדברי הנהג, זמן קצר לאחר התקרית הגיעה למקום מכונית ובה כמה רעולי פנים, שהחלו לתקוף אותו באמצעות אלות ואבנים, תוך שהם צועקים לעברו: \"ערבי מסריח\" ו\"מוות לערבים\". לטענתו, הוא התקשר למשטרה שהגיעה רק כעבור יותר מחצי שעה.",
-   "url": "https://www.ynet.co.il/news/article/ry4yw009b7l",
-   "time": "Thu, 24 Dec 2026 12:23:10 +0200",
-   "ts": 1798107790.0,
-   "src": "ynet"
-  },
-  {
-   "id": "ynet-skd00x005117e",
-   "title": "שרת התקשורת פנתה לרשות השנייה לבחינת גילויי הסתה בערוצי השידור",
-   "text": "שרת התקשורת אפרת רייטן פנתה ליו\"ר מועצת הרשות השנייה מרדכי מרדכי, בבקשה לבחינה של גילויי הסתה בערוצי השידור. הפנייה נשלחה בעקבות פניות ומכתבי התראה של ארגונים אזרחיים על הפרות לכאורה של חוק הרשות השנייה, בהן קריאות הסתה וגזענות כלפי נבחרי ציבור ואוכלוסיות שונות. השרה ביקשה מהרשות לפעול בהתאם לסמכויותיה, לאכוף את החוק ככל שתתגלה הפרה ולעדכן אותה בצעדים שננקטו. \"בתקופה האחרונה ניכרת עלייה חמורה ומדאיגה בגילויי הסתה ובשיח קיצוני בערוצי הטלוויזיה השונים. מגמה זו מעוררת חשש ממשי באשר להשפעתה על השיח הציבורי ועל שלום הציבור\", נכתב.",
-   "url": "https://www.ynet.co.il/news/article/skd00x005117e",
-   "time": "Thu, 24 Dec 2026 12:18:32 +0200",
-   "ts": 1798107512.0,
-   "src": "ynet"
   }
  ]
 }
