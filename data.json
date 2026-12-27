@@ -1,14 +1,31 @@
 {
  "items": [
   {
+   "id": "ynet-hykn1a0bmg",
+   "title": "מ\"מ ראש מח\"ש: לתעדף תלונות מפגינים על אלימות שוטרים - על פני תיקים אחרים",
+   "text": "ממלא מקום ראש מח\"ש רונן יצחק הנחה את המחלקה לתת עדיפות לבדיקת תלונות המפגינים על אלימות שוטרים, ושימוש שלא כדין באמצעים לפיזור הפגנות - על פני הטיפול בתיקים אחרים. כך נודע ל-ynet, ברקע תיעודים ותלונות רבות שהגישו מפגינים נגד הממשלה.",
+   "url": "https://www.ynet.co.il/news/article/hykn1a0bmg",
+   "time": "Sun, 27 Dec 2026 18:43:54 +0200",
+   "ts": 1798389834.0,
+   "src": "ynet"
+  },
+  {
+   "id": "walla-383968056",
+   "title": "דיווח: רחפן נפץ תקף מחנה של ארגון אופוזיציה כורדי איראני בעיראק",
+   "text": "רחפן שנשא חומר נפץ תקף היום (ראשון) מחנה של ארגון אופוזיציה כורדי איראני מצפון-מערב לארביל שבעיראק, כך מסרו שני מקורות ביטחוניים לסוכנות הידיעות רויטרס.",
+   "url": "https://www.walla.co.il/news/breaking-news/383968056",
+   "time": "Sun, 27 Dec 2026 16:43:31 GMT",
+   "ts": 1798389811.0,
+   "src": "walla"
+  },
+  {
    "id": "walla-383968055",
    "title": "ג'בארין דורש לפתוח בחקירה פלילית נגד הרב טאו: \"הגיע הזמן למעשים, לא רק לגינויים\"",
    "text": "יו\"ר הרשימה המשותפת, פרופ' יוסף ג'בארין, קורא ליועצת המשפטית לממשלה להורות על פתיחת חקירה פלילית נגד הרב צבי טאו, בעקבות דבריו שבהם השווה את הציבור הערבי להיטלר ולנאצים. ג'בארין טוען כי מדובר בהסתה לגזענות ודורש גם לפעול להדחתו של טאו מתפקידו.\n\n בציוץ שפרסם כתב ג'בארין כי \"לכנות את הציבור הערבי כולו 'היטלר' ו'נאצים' זו לא רק הסתה גזענית מסוכנת, אלא חציית קו אדום\". לדבריו, השוואה כזו \"מכשירה את הקרקע לאלימות ולרצח\".",
    "url": "https://www.walla.co.il/news/israel/383968055",
    "time": "Sun, 27 Dec 2026 16:42:51 GMT",
    "ts": 1798389771.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hjbct3czmg",
@@ -17,8 +34,7 @@
    "url": "https://www.ynet.co.il/news/article/hjbct3czmg",
    "time": "Sun, 27 Dec 2026 18:37:19 +0200",
    "ts": 1798389439.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h1jhscrwqg",
@@ -27,8 +43,16 @@
    "url": "https://www.ynet.co.il/news/article/h1jhscrwqg",
    "time": "Sun, 27 Dec 2026 18:37:00 +0200",
    "ts": 1798389420.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
+  },
+  {
+   "id": "i24-secret-report-us-military-unprepared-iran-war",
+   "title": "דוח סודי חושף: צבא ארה\"ב לא היה ערוך למלחמה באיראן - ועלול לשלם בעימות מול סין",
+   "text": "מחקר סודי שהוזמן על ידי צבא ארצות הברית חשף כשלים בתכנון, באיתור מטרות ובניהול המבצע באיראן • לפי הדוח, בתוך פחות משישה שבועות צרך הצבא תחמושת בכמות כפולה מהתחזיות, ושיקום לרמה שתאפשר מערכה מול סין עשוי להימשך עשור",
+   "url": "https://www.i24news.tv/he/news/international/middle-east/secret-report-us-military-unprepared-iran-war",
+   "time": "Sun, 27 Dec 2026 16:35:50 GMT",
+   "ts": 1798389350.0,
+   "src": "i24"
   },
   {
    "id": "ynet-r1hf0050bmx",
@@ -37,8 +61,7 @@
    "url": "https://www.ynet.co.il/news/article/r1hf0050bmx",
    "time": "Sun, 27 Dec 2026 18:35:31 +0200",
    "ts": 1798389331.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020125-עוד-חודש-המהלך-הדרמטי-של-ערוץ-14",
@@ -47,8 +70,7 @@
    "url": "https://www.srugim.co.il/101020125-עוד-חודש-המהלך-הדרמטי-של-ערוץ-14",
    "time": "Sun, 27 Dec 2026 16:34:16 GMT",
    "ts": 1798389256.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hjgqx3a11xe",
@@ -57,8 +79,7 @@
    "url": "https://www.ynet.co.il/news/article/hjgqx3a11xe",
    "time": "Sun, 27 Dec 2026 18:23:46 +0200",
    "ts": 1798388626.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020124-ערוץ-14-על-הכוונת-הרשות-השנייה-בדרך",
@@ -67,8 +88,7 @@
    "url": "https://www.srugim.co.il/101020124-ערוץ-14-על-הכוונת-הרשות-השנייה-בדרך",
    "time": "Sun, 27 Dec 2026 16:22:34 GMT",
    "ts": 1798388554.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020123-מהפך-קיצוני-גשם-רוחות-הצפות-ושלג-תחזית",
@@ -77,8 +97,7 @@
    "url": "https://www.srugim.co.il/101020123-מהפך-קיצוני-גשם-רוחות-הצפות-ושלג-תחזית",
    "time": "Sun, 27 Dec 2026 16:20:36 GMT",
    "ts": 1798388436.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hjoakhrb7g",
@@ -87,8 +106,7 @@
    "url": "https://www.ynet.co.il/news/article/hjoakhrb7g",
    "time": "Sun, 27 Dec 2026 18:20:00 +0200",
    "ts": 1798388400.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968053",
@@ -97,8 +115,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968053",
    "time": "Sun, 27 Dec 2026 16:19:19 GMT",
    "ts": 1798388359.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjqedccw7e",
@@ -108,8 +125,7 @@
    "time": "Sun, 27 Dec 2026 18:18:49 +0200",
    "ts": 1798388329.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101020122-החכ-מהליכוד-מחמיא-לממשלת-איזנקוט-כשמגיע",
@@ -118,8 +134,7 @@
    "url": "https://www.srugim.co.il/101020122-החכ-מהליכוד-מחמיא-לממשלת-איזנקוט-כשמגיע",
    "time": "Sun, 27 Dec 2026 16:16:03 GMT",
    "ts": 1798388163.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-s1u00dsazmg",
@@ -129,8 +144,7 @@
    "time": "Sun, 27 Dec 2026 18:16:02 +0200",
    "ts": 1798388162.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383968052",
@@ -139,8 +153,7 @@
    "url": "https://www.walla.co.il/news/israel/383968052",
    "time": "Sun, 27 Dec 2026 16:12:46 GMT",
    "ts": 1798387966.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020120-בלי-לכתוב-כלום-הציוץ-של-סמוטריץ-הימם-את",
@@ -149,8 +162,7 @@
    "url": "https://www.srugim.co.il/101020120-בלי-לכתוב-כלום-הציוץ-של-סמוטריץ-הימם-את",
    "time": "Sun, 27 Dec 2026 16:07:51 GMT",
    "ts": 1798387671.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hydrhnc117x",
@@ -159,8 +171,7 @@
    "url": "https://www.ynet.co.il/news/article/hydrhnc117x",
    "time": "Sun, 27 Dec 2026 18:05:13 +0200",
    "ts": 1798387513.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020121-כוכב-מכבי-תא-לשעבר-מאותת-לאוהדי-ביתר",
@@ -169,8 +180,7 @@
    "url": "https://www.srugim.co.il/101020121-כוכב-מכבי-תא-לשעבר-מאותת-לאוהדי-ביתר",
    "time": "Sun, 27 Dec 2026 16:04:10 GMT",
    "ts": 1798387450.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968051",
@@ -179,8 +189,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968051",
    "time": "Sun, 27 Dec 2026 16:01:37 GMT",
    "ts": 1798387297.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402987",
@@ -189,8 +198,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402987",
    "time": "Sun, 27 Dec 2026 16:00:17 GMT",
    "ts": 1798387217.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020079-תום-אבני-מודה-הייתה-לי-ילדות-עשוקה",
@@ -199,8 +207,7 @@
    "url": "https://www.srugim.co.il/101020079-תום-אבני-מודה-הייתה-לי-ילדות-עשוקה",
    "time": "Sun, 27 Dec 2026 15:58:12 GMT",
    "ts": 1798387092.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hy2a42rb7x",
@@ -209,8 +216,7 @@
    "url": "https://www.ynet.co.il/news/article/hy2a42rb7x",
    "time": "Sun, 27 Dec 2026 17:56:59 +0200",
    "ts": 1798387019.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r111gic11ml",
@@ -219,8 +225,7 @@
    "url": "https://www.ynet.co.il/news/article/r111gic11ml",
    "time": "Sun, 27 Dec 2026 17:55:18 +0200",
    "ts": 1798386918.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968050",
@@ -229,8 +234,7 @@
    "url": "https://www.walla.co.il/news/israel/383968050",
    "time": "Sun, 27 Dec 2026 15:53:51 GMT",
    "ts": 1798386831.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020119-הלם-בממשלת-איזנקוט-לא-צפינו-את-זה-בא",
@@ -239,8 +243,7 @@
    "url": "https://www.srugim.co.il/101020119-הלם-בממשלת-איזנקוט-לא-צפינו-את-זה-בא",
    "time": "Sun, 27 Dec 2026 15:53:50 GMT",
    "ts": 1798386830.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968049",
@@ -249,8 +252,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968049",
    "time": "Sun, 27 Dec 2026 15:53:26 GMT",
    "ts": 1798386806.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968048",
@@ -259,8 +261,7 @@
    "url": "https://www.walla.co.il/news/israel/383968048",
    "time": "Sun, 27 Dec 2026 15:50:52 GMT",
    "ts": 1798386652.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402981",
@@ -269,8 +270,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402981",
    "time": "Sun, 27 Dec 2026 15:42:22 GMT",
    "ts": 1798386142.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020118-אבישי-בן-חיים-נתניהו-לעולם-לא-היה-מוותר",
@@ -279,8 +279,7 @@
    "url": "https://www.srugim.co.il/101020118-אבישי-בן-חיים-נתניהו-לעולם-לא-היה-מוותר",
    "time": "Sun, 27 Dec 2026 15:40:30 GMT",
    "ts": 1798386030.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-b1ii11qrwxl",
@@ -290,8 +289,7 @@
    "time": "Sun, 27 Dec 2026 17:39:46 +0200",
    "ts": 1798385986.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101020116-אירוע-חריג-הוחרמו-כלים-לטיפול-בחומרים",
@@ -300,8 +298,7 @@
    "url": "https://www.srugim.co.il/101020116-אירוע-חריג-הוחרמו-כלים-לטיפול-בחומרים",
    "time": "Sun, 27 Dec 2026 15:38:18 GMT",
    "ts": 1798385898.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402980",
@@ -310,8 +307,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402980",
    "time": "Sun, 27 Dec 2026 15:36:30 GMT",
    "ts": 1798385790.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402976",
@@ -320,8 +316,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1402976",
    "time": "Sun, 27 Dec 2026 15:35:53 GMT",
    "ts": 1798385753.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020117-רון-חולדאי-מודה-אנחנו-משלמים-את-המחיר",
@@ -330,8 +325,7 @@
    "url": "https://www.srugim.co.il/101020117-רון-חולדאי-מודה-אנחנו-משלמים-את-המחיר",
    "time": "Sun, 27 Dec 2026 15:35:27 GMT",
    "ts": 1798385727.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-s1cvynr117g",
@@ -340,8 +334,7 @@
    "url": "https://www.ynet.co.il/news/article/s1cvynr117g",
    "time": "Sun, 27 Dec 2026 17:33:54 +0200",
    "ts": 1798385634.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968046",
@@ -350,8 +343,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968046",
    "time": "Sun, 27 Dec 2026 15:33:46 GMT",
    "ts": 1798385626.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402979",
@@ -360,8 +352,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1402979",
    "time": "Sun, 27 Dec 2026 15:32:34 GMT",
    "ts": 1798385554.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402978",
@@ -370,8 +361,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402978",
    "time": "Sun, 27 Dec 2026 15:31:56 GMT",
    "ts": 1798385516.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-h16gj2cb7e",
@@ -380,8 +370,7 @@
    "url": "https://www.ynet.co.il/news/article/h16gj2cb7e",
    "time": "Sun, 27 Dec 2026 17:31:44 +0200",
    "ts": 1798385504.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402974",
@@ -390,8 +379,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1402974",
    "time": "Sun, 27 Dec 2026 15:30:05 GMT",
    "ts": 1798385405.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sknecs0zmx",
@@ -400,8 +388,7 @@
    "url": "https://www.ynet.co.il/news/article/sknecs0zmx",
    "time": "Sun, 27 Dec 2026 17:29:27 +0200",
    "ts": 1798385367.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bkg6i8rwql",
@@ -411,8 +398,7 @@
    "time": "Sun, 27 Dec 2026 17:18:45 +0200",
    "ts": 1798384725.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "walla-383968044",
@@ -421,8 +407,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968044",
    "time": "Sun, 27 Dec 2026 15:15:31 GMT",
    "ts": 1798384531.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-3880776",
@@ -432,8 +417,7 @@
    "time": "Sun, 27 Dec 2026 15:15:00 GMT",
    "ts": 1798384500.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101020115-ראש-עיריית-טייבה-על-ה-7-באוקטובר-אנסו",
@@ -442,8 +426,7 @@
    "url": "https://www.srugim.co.il/101020115-ראש-עיריית-טייבה-על-ה-7-באוקטובר-אנסו",
    "time": "Sun, 27 Dec 2026 15:14:18 GMT",
    "ts": 1798384458.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020114-אחרי-כמעט-ארבע-שנים-אסף-גרניט-נפרד",
@@ -452,8 +435,7 @@
    "url": "https://www.srugim.co.il/101020114-אחרי-כמעט-ארבע-שנים-אסף-גרניט-נפרד",
    "time": "Sun, 27 Dec 2026 15:13:41 GMT",
    "ts": 1798384421.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rkijqi0b7g",
@@ -462,8 +444,7 @@
    "url": "https://www.ynet.co.il/news/article/rkijqi0b7g",
    "time": "Sun, 27 Dec 2026 17:13:18 +0200",
    "ts": 1798384398.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hkdcoi0zxx",
@@ -472,8 +453,7 @@
    "url": "https://www.ynet.co.il/news/article/hkdcoi0zxx",
    "time": "Sun, 27 Dec 2026 17:11:28 +0200",
    "ts": 1798384288.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020113-גיא-פלג-קלט-מה-יש-מולו-והשתולל-בשידור",
@@ -482,8 +462,7 @@
    "url": "https://www.srugim.co.il/101020113-גיא-פלג-קלט-מה-יש-מולו-והשתולל-בשידור",
    "time": "Sun, 27 Dec 2026 15:08:32 GMT",
    "ts": 1798384112.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402968",
@@ -492,8 +471,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1402968",
    "time": "Sun, 27 Dec 2026 15:07:58 GMT",
    "ts": 1798384078.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1kzdsabql",
@@ -503,8 +481,7 @@
    "time": "Sun, 27 Dec 2026 17:06:37 +0200",
    "ts": 1798383997.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101020111-תגובה-ראשונה-במפלגות-הערביות-להתבטאות-של",
@@ -513,8 +490,7 @@
    "url": "https://www.srugim.co.il/101020111-תגובה-ראשונה-במפלגות-הערביות-להתבטאות-של",
    "time": "Sun, 27 Dec 2026 15:03:30 GMT",
    "ts": 1798383810.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020112-מה-הקשר-בין-ליידי-גאגא-להפגנת-הימין",
@@ -523,8 +499,7 @@
    "url": "https://www.srugim.co.il/101020112-מה-הקשר-בין-ליידי-גאגא-להפגנת-הימין",
    "time": "Sun, 27 Dec 2026 15:01:07 GMT",
    "ts": 1798383667.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968042",
@@ -533,8 +508,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968042",
    "time": "Sun, 27 Dec 2026 15:00:17 GMT",
    "ts": 1798383617.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-niv-gilboa-ori-gabriel-vegan-restaurant",
@@ -543,8 +517,7 @@
    "url": "https://www.i24news.tv/he/news/food/niv-gilboa-ori-gabriel-vegan-restaurant",
    "time": "Sun, 27 Dec 2026 15:00:00 GMT",
    "ts": 1798383600.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383968041",
@@ -554,8 +527,7 @@
    "time": "Sun, 27 Dec 2026 14:58:50 GMT",
    "ts": 1798383530.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "ynet-hj8buiazmx",
@@ -564,8 +536,7 @@
    "url": "https://www.ynet.co.il/news/article/hj8buiazmx",
    "time": "Sun, 27 Dec 2026 16:56:39 +0200",
    "ts": 1798383399.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020109-העיתונאי-נגד-דבריו-של-יאיר-לפיד-זה-פסיכי",
@@ -574,8 +545,7 @@
    "url": "https://www.srugim.co.il/101020109-העיתונאי-נגד-דבריו-של-יאיר-לפיד-זה-פסיכי",
    "time": "Sun, 27 Dec 2026 14:56:19 GMT",
    "ts": 1798383379.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-tel-aviv-clashes-hapoel-maccabi-fans-derby",
@@ -584,8 +554,7 @@
    "url": "https://www.i24news.tv/he/news/sport/tel-aviv-clashes-hapoel-maccabi-fans-derby",
    "time": "Sun, 27 Dec 2026 14:56:05 GMT",
    "ts": 1798383365.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020110-אחמד-טיבי-מציב-תנאים-לאיזנקוט-עד-התקציב",
@@ -594,8 +563,7 @@
    "url": "https://www.srugim.co.il/101020110-אחמד-טיבי-מציב-תנאים-לאיזנקוט-עד-התקציב",
    "time": "Sun, 27 Dec 2026 14:55:14 GMT",
    "ts": 1798383314.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402963",
@@ -604,8 +572,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1402963",
    "time": "Sun, 27 Dec 2026 14:54:44 GMT",
    "ts": 1798383284.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967989",
@@ -13667,33 +13634,6 @@
    "url": "https://www.srugim.co.il/101019939-מבין-כל-הספיידרמנים-למה-בדומסדיי-בחרו",
    "time": "Thu, 24 Dec 2026 13:59:21 GMT",
    "ts": 1798120761.0,
-   "src": "srugim"
-  },
-  {
-   "id": "i24-transport-minister-ousts-israel-railways-chairman",
-   "title": "שרת התחבורה קרן טרנר החליטה: יו\"ר רכבת ישראל יודח מתפקידו",
-   "text": "ממשלת איזנקוט ממשיכה בסבב ההדחות והמינויים • השרה טרנר הודיעה לאבנר פלור כי בכוונתה להחליפו: \"אני מבקשת להודות לו על עשייתו לאורך השנים ובפרט על עבודתו ברכבת ישראל\"",
-   "url": "https://www.i24news.tv/he/news/news/politics/transport-minister-ousts-israel-railways-chairman",
-   "time": "Thu, 24 Dec 2026 13:59:04 GMT",
-   "ts": 1798120744.0,
-   "src": "i24"
-  },
-  {
-   "id": "srugim-101019937-קוגל-תפוחי-אדמה-קלאסי-לשבת-קריספי-מבחוץ",
-   "title": "קוגל תפוחי אדמה קלאסי לשבת: קריספי מבחוץ ועסיסי בפנים",
-   "text": "מעטפת זהובה וקריספית ומרקם עסיסי בפנים. מתכון פרווה שמתאים גם לארוחת ערב חמה",
-   "url": "https://www.srugim.co.il/101019937-קוגל-תפוחי-אדמה-קלאסי-לשבת-קריספי-מבחוץ",
-   "time": "Thu, 24 Dec 2026 13:55:28 GMT",
-   "ts": 1798120528.0,
-   "src": "srugim"
-  },
-  {
-   "id": "srugim-101019936-ריקול-לתבלין-הפופולרי-הציבור-מתבקש-שלא",
-   "title": "ריקול לתבלין הפופולרי: “הציבור מתבקש שלא לצרוך”",
-   "text": "חברת תבליני נעמה הודיעה על איסוף מוצר הזעתר שלה ממדפי החנויות, בעקבות חריגות בשאריות חומרי הדברה שהתגלו בבדיקת שירות המזון במשרד הבריאות",
-   "url": "https://www.srugim.co.il/101019936-ריקול-לתבלין-הפופולרי-הציבור-מתבקש-שלא",
-   "time": "Thu, 24 Dec 2026 13:48:35 GMT",
-   "ts": 1798120115.0,
    "src": "srugim"
   }
  ]
