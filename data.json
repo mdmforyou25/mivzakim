@@ -1,14 +1,40 @@
 {
  "items": [
   {
+   "id": "maariv-article-1403026",
+   "title": "בן 14 נפצע בינוני במהלך רכיבה על אופניים חשמליים בת\"א",
+   "text": "רוכב אופניים חשמליים בן 14 נפצע באורח בינוני במהלך רכיבה ברחוב תשרי בתל אביב. חובשים ופרמדיקים של מד\"א העניקו לו טיפול רפואי ופינו אותו לבית החולים איכילוב בעיר, כשהוא סובל מחבלת ראש.",
+   "url": "https://www.maariv.co.il/breaking-news/article-1403026",
+   "time": "Sun, 27 Dec 2026 18:12:33 GMT",
+   "ts": 1798395153.0,
+   "src": "maariv"
+  },
+  {
+   "id": "i24-lebanon-assassination-us-green-light-eisenkot",
+   "title": "האור הירוק האמריקני לפעול צבאית - והמאמץ לחזק את מעמד איזנקוט",
+   "text": "לפי גורמים המעורים בפרטים, החיסול בביירות תואם מראש עם האמריקאים והיה חלק משורת פעולות שקיבלו אור ירוק מהממשל • לצד המטרות הביטחוניות והמדיניות, בוושינגטון מעוניינים גם לחזק את מעמדו של איזנקוט בדעת הקהל בישראל",
+   "url": "https://www.i24news.tv/he/news/news/diplomacy/lebanon-assassination-us-green-light-eisenkot",
+   "time": "Sun, 27 Dec 2026 18:12:20 GMT",
+   "ts": 1798395140.0,
+   "src": "i24"
+  },
+  {
+   "id": "walla-383968072",
+   "title": "יוזמה חדשה בכנסת: הקמת מטה בין-משרדי למאבק באלימות, בגזענות ובהקצנה בקרב נוער",
+   "text": "לקראת הדיון בוועדת החינוך של הכנסת שיתקיים מחר (שני), ארגון משמר החינוך הממלכתי מציע להקים מטה בין-משרדי למאבק באלימות ובגזענות ולמניעת הקצנה אלימה בקרב ילדים ונוער. על פי ההצעה, מנכ״ל משרד החינוך יעמוד בראש המטה, בשיתוף המטה לביטחון לאומי, משרדי הרווחה והמשפטים, הרשות הלאומית לביטחון קהילתי והשלטון המקומי.",
+   "url": "https://www.walla.co.il/news/israel/383968072",
+   "time": "Sun, 27 Dec 2026 18:12:00 GMT",
+   "ts": 1798395120.0,
+   "src": "walla"
+  },
+  {
    "id": "ynet-s1k3x0a11xl",
    "title": "אוקראינה: הרוג בתקיפת כטב\"ם רוסי בקייב",
    "text": "אדם נהרג מתקיפת כטב\"ם ששיגרה רוסיה לבירת אוקראינה קייב. כך מסר ראש העיר ויטלי קליצ'קו, שציין כי שישה בני אדם נוספים נפצעו.",
    "url": "https://www.ynet.co.il/news/article/s1k3x0a11xl",
    "time": "Sun, 27 Dec 2026 20:08:33 +0200",
    "ts": 1798394913.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020136-המכתב-הסודי-של-ארהב-לאיראן-תוך-ימים",
@@ -17,18 +43,7 @@
    "url": "https://www.srugim.co.il/101020136-המכתב-הסודי-של-ארהב-לאיראן-תוך-ימים",
    "time": "Sun, 27 Dec 2026 18:07:20 GMT",
    "ts": 1798394840.0,
-   "src": "srugim",
-   "audio": 1
-  },
-  {
-   "id": "i24-lebanon-assassination-us-green-light-eisenkot",
-   "title": "האור הירוק האמריקני לפעול צבאית - והמאמץ לחזק את מעמד איזנקוט | מאחורי החיסול בלבנון",
-   "text": "לפי גורמים המעורים בפרטים, החיסול בביירות תואם מראש עם האמריקאים והיה חלק משורת פעולות שקיבלו אור ירוק מהממשל • לצד המטרות הביטחוניות והמדיניות, בוושינגטון מעוניינים גם לחזק את מעמדו של איזנקוט בדעת הקהל בישראל",
-   "url": "https://www.i24news.tv/he/news/news/diplomacy/lebanon-assassination-us-green-light-eisenkot",
-   "time": "Sun, 27 Dec 2026 18:05:45 GMT",
-   "ts": 1798394745.0,
-   "src": "i24",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bkrzjocbql",
@@ -38,8 +53,7 @@
    "time": "Sun, 27 Dec 2026 20:03:54 +0200",
    "ts": 1798394634.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-h176jpcwme",
@@ -48,8 +62,7 @@
    "url": "https://www.ynet.co.il/news/article/h176jpcwme",
    "time": "Sun, 27 Dec 2026 20:01:33 +0200",
    "ts": 1798394493.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020129-כשרות-בלי-חותמת-כך-כבש-הארי-פוטר-את",
@@ -58,8 +71,7 @@
    "url": "https://www.srugim.co.il/101020129-כשרות-בלי-חותמת-כך-כבש-הארי-פוטר-את",
    "time": "Sun, 27 Dec 2026 18:01:00 GMT",
    "ts": 1798394460.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968070",
@@ -68,8 +80,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968070",
    "time": "Sun, 27 Dec 2026 17:59:23 GMT",
    "ts": 1798394363.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020135-הרב-אליהו-טוען-השוחט-שמת-בארגנטינה-ספג",
@@ -78,8 +89,7 @@
    "url": "https://www.srugim.co.il/101020135-הרב-אליהו-טוען-השוחט-שמת-בארגנטינה-ספג",
    "time": "Sun, 27 Dec 2026 17:59:07 GMT",
    "ts": 1798394347.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403021",
@@ -88,8 +98,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403021",
    "time": "Sun, 27 Dec 2026 17:56:24 GMT",
    "ts": 1798394184.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020133-יאיר-גולן-ועודד-פורר-חושפים-כך-נאבק",
@@ -98,8 +107,7 @@
    "url": "https://www.srugim.co.il/101020133-יאיר-גולן-ועודד-פורר-חושפים-כך-נאבק",
    "time": "Sun, 27 Dec 2026 17:44:33 GMT",
    "ts": 1798393473.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020134-הרב-ניר-בן-ארצי-מזהיר-תברחו-מהר-יהיה-שם",
@@ -108,8 +116,7 @@
    "url": "https://www.srugim.co.il/101020134-הרב-ניר-בן-ארצי-מזהיר-תברחו-מהר-יהיה-שם",
    "time": "Sun, 27 Dec 2026 17:44:04 GMT",
    "ts": 1798393444.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403009",
@@ -118,8 +125,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1403009",
    "time": "Sun, 27 Dec 2026 17:36:30 GMT",
    "ts": 1798392990.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1lyjarzxl",
@@ -128,8 +134,7 @@
    "url": "https://www.ynet.co.il/news/article/b1lyjarzxl",
    "time": "Sun, 27 Dec 2026 19:33:51 +0200",
    "ts": 1798392831.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjrshi0zqg",
@@ -139,8 +144,7 @@
    "time": "Sun, 27 Dec 2026 19:33:50 +0200",
    "ts": 1798392830.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-byqjqtczme",
@@ -149,8 +153,7 @@
    "url": "https://www.ynet.co.il/news/article/byqjqtczme",
    "time": "Sun, 27 Dec 2026 19:30:49 +0200",
    "ts": 1798392649.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020132-ארז-איסקוב-מתחזק-לא-עשיתי-את-זה-מגיל-13",
@@ -159,8 +162,7 @@
    "url": "https://www.srugim.co.il/101020132-ארז-איסקוב-מתחזק-לא-עשיתי-את-זה-מגיל-13",
    "time": "Sun, 27 Dec 2026 17:29:52 GMT",
    "ts": 1798392592.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968066",
@@ -169,8 +171,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968066",
    "time": "Sun, 27 Dec 2026 17:28:13 GMT",
    "ts": 1798392493.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-b15mqt0wxl",
@@ -179,8 +180,7 @@
    "url": "https://www.ynet.co.il/news/article/b15mqt0wxl",
    "time": "Sun, 27 Dec 2026 19:27:45 +0200",
    "ts": 1798392465.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403008",
@@ -189,8 +189,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1403008",
    "time": "Sun, 27 Dec 2026 17:27:40 GMT",
    "ts": 1798392460.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403011",
@@ -199,8 +198,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403011",
    "time": "Sun, 27 Dec 2026 17:27:37 GMT",
    "ts": 1798392457.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968065",
@@ -209,8 +207,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968065",
    "time": "Sun, 27 Dec 2026 17:26:36 GMT",
    "ts": 1798392396.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-s1betprb7x",
@@ -219,8 +216,7 @@
    "url": "https://www.ynet.co.il/news/article/s1betprb7x",
    "time": "Sun, 27 Dec 2026 19:23:08 +0200",
    "ts": 1798392188.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-hezbollah-chief-of-staff-assassination-details",
@@ -229,8 +225,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/hezbollah-chief-of-staff-assassination-details",
    "time": "Sun, 27 Dec 2026 17:22:45 GMT",
    "ts": 1798392165.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020131-התפתחות-בחקירת-מותו-של-רוצח-מוחמד-אבו",
@@ -239,8 +234,7 @@
    "url": "https://www.srugim.co.il/101020131-התפתחות-בחקירת-מותו-של-רוצח-מוחמד-אבו",
    "time": "Sun, 27 Dec 2026 17:16:53 GMT",
    "ts": 1798391813.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968062",
@@ -249,8 +243,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968062",
    "time": "Sun, 27 Dec 2026 17:16:22 GMT",
    "ts": 1798391782.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403007",
@@ -259,8 +252,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1403007",
    "time": "Sun, 27 Dec 2026 17:15:18 GMT",
    "ts": 1798391718.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-daniel-hagari-named-national-spokesperson",
@@ -269,8 +261,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/daniel-hagari-named-national-spokesperson",
    "time": "Sun, 27 Dec 2026 17:13:43 GMT",
    "ts": 1798391623.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-b1e102awxx",
@@ -279,8 +270,7 @@
    "url": "https://www.ynet.co.il/news/article/b1e102awxx",
    "time": "Sun, 27 Dec 2026 19:11:20 +0200",
    "ts": 1798391480.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403006",
@@ -289,8 +279,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1403006",
    "time": "Sun, 27 Dec 2026 17:11:04 GMT",
    "ts": 1798391464.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403003",
@@ -299,8 +288,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403003",
    "time": "Sun, 27 Dec 2026 17:10:35 GMT",
    "ts": 1798391435.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-police-arrest-two-suspects-modiin-illit-bus-driver",
@@ -309,8 +297,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/police-arrest-two-suspects-modiin-illit-bus-driver",
    "time": "Sun, 27 Dec 2026 17:10:32 GMT",
    "ts": 1798391432.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020130-פרקליט-המדינה-לשעבר-על-משפט-נתניהו-כאילו",
@@ -319,8 +306,7 @@
    "url": "https://www.srugim.co.il/101020130-פרקליט-המדינה-לשעבר-על-משפט-נתניהו-כאילו",
    "time": "Sun, 27 Dec 2026 17:08:22 GMT",
    "ts": 1798391302.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hjf54ar117l",
@@ -329,8 +315,7 @@
    "url": "https://www.ynet.co.il/news/article/hjf54ar117l",
    "time": "Sun, 27 Dec 2026 19:05:35 +0200",
    "ts": 1798391135.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-s1iu76rbqe",
@@ -339,8 +324,7 @@
    "url": "https://www.ynet.co.il/news/article/s1iu76rbqe",
    "time": "Sun, 27 Dec 2026 19:03:57 +0200",
    "ts": 1798391037.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968060",
@@ -349,8 +333,7 @@
    "url": "https://www.walla.co.il/news/israel/383968060",
    "time": "Sun, 27 Dec 2026 17:02:50 GMT",
    "ts": 1798390970.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403002",
@@ -359,8 +342,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403002",
    "time": "Sun, 27 Dec 2026 16:58:12 GMT",
    "ts": 1798390692.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-SyeuQTC11Xx",
@@ -369,8 +351,7 @@
    "url": "https://www.ynet.co.il/news/article/SyeuQTC11Xx",
    "time": "Sun, 27 Dec 2026 18:57:12 +0200",
    "ts": 1798390632.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020044-אחרי-שעלתה-למסך-עשרה-דברים-שלא-ידעתם-על",
@@ -379,8 +360,7 @@
    "url": "https://www.srugim.co.il/101020044-אחרי-שעלתה-למסך-עשרה-דברים-שלא-ידעתם-על",
    "time": "Sun, 27 Dec 2026 16:57:00 GMT",
    "ts": 1798390620.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968058",
@@ -389,8 +369,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968058",
    "time": "Sun, 27 Dec 2026 16:56:43 GMT",
    "ts": 1798390603.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020128-עוד-מקורב-איזנקוט-ממנה-את-דניאל-הגרי",
@@ -399,8 +378,7 @@
    "url": "https://www.srugim.co.il/101020128-עוד-מקורב-איזנקוט-ממנה-את-דניאל-הגרי",
    "time": "Sun, 27 Dec 2026 16:56:11 GMT",
    "ts": 1798390571.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020126-אחרי-מות-השוחט-ההנחיה-הדרמטית-של-הרב",
@@ -409,8 +387,7 @@
    "url": "https://www.srugim.co.il/101020126-אחרי-מות-השוחט-ההנחיה-הדרמטית-של-הרב",
    "time": "Sun, 27 Dec 2026 16:55:14 GMT",
    "ts": 1798390514.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020127-ביטוח-לאומי-בבשורה-ענקית-אלפי-שקלים-ישר",
@@ -419,8 +396,7 @@
    "url": "https://www.srugim.co.il/101020127-ביטוח-לאומי-בבשורה-ענקית-אלפי-שקלים-ישר",
    "time": "Sun, 27 Dec 2026 16:54:33 GMT",
    "ts": 1798390473.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-r1lll60bql",
@@ -429,8 +405,7 @@
    "url": "https://www.ynet.co.il/news/article/r1lll60bql",
    "time": "Sun, 27 Dec 2026 18:48:18 +0200",
    "ts": 1798390098.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hykn1a0bmg",
@@ -439,8 +414,7 @@
    "url": "https://www.ynet.co.il/news/article/hykn1a0bmg",
    "time": "Sun, 27 Dec 2026 18:43:54 +0200",
    "ts": 1798389834.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968056",
@@ -449,8 +423,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968056",
    "time": "Sun, 27 Dec 2026 16:43:31 GMT",
    "ts": 1798389811.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968055",
@@ -459,8 +432,7 @@
    "url": "https://www.walla.co.il/news/israel/383968055",
    "time": "Sun, 27 Dec 2026 16:42:51 GMT",
    "ts": 1798389771.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hjbct3czmg",
@@ -469,8 +441,7 @@
    "url": "https://www.ynet.co.il/news/article/hjbct3czmg",
    "time": "Sun, 27 Dec 2026 18:37:19 +0200",
    "ts": 1798389439.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h1jhscrwqg",
@@ -479,8 +450,7 @@
    "url": "https://www.ynet.co.il/news/article/h1jhscrwqg",
    "time": "Sun, 27 Dec 2026 18:37:00 +0200",
    "ts": 1798389420.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-secret-report-us-military-unprepared-iran-war",
@@ -489,8 +459,7 @@
    "url": "https://www.i24news.tv/he/news/international/middle-east/secret-report-us-military-unprepared-iran-war",
    "time": "Sun, 27 Dec 2026 16:35:50 GMT",
    "ts": 1798389350.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-r1hf0050bmx",
@@ -499,8 +468,7 @@
    "url": "https://www.ynet.co.il/news/article/r1hf0050bmx",
    "time": "Sun, 27 Dec 2026 18:35:31 +0200",
    "ts": 1798389331.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020125-עוד-חודש-המהלך-הדרמטי-של-ערוץ-14",
@@ -509,8 +477,7 @@
    "url": "https://www.srugim.co.il/101020125-עוד-חודש-המהלך-הדרמטי-של-ערוץ-14",
    "time": "Sun, 27 Dec 2026 16:34:16 GMT",
    "ts": 1798389256.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hjgqx3a11xe",
@@ -519,8 +486,7 @@
    "url": "https://www.ynet.co.il/news/article/hjgqx3a11xe",
    "time": "Sun, 27 Dec 2026 18:23:46 +0200",
    "ts": 1798388626.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020124-ערוץ-14-על-הכוונת-הרשות-השנייה-בדרך",
@@ -529,8 +495,7 @@
    "url": "https://www.srugim.co.il/101020124-ערוץ-14-על-הכוונת-הרשות-השנייה-בדרך",
    "time": "Sun, 27 Dec 2026 16:22:34 GMT",
    "ts": 1798388554.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020123-מהפך-קיצוני-גשם-רוחות-הצפות-ושלג-תחזית",
@@ -539,8 +504,7 @@
    "url": "https://www.srugim.co.il/101020123-מהפך-קיצוני-גשם-רוחות-הצפות-ושלג-תחזית",
    "time": "Sun, 27 Dec 2026 16:20:36 GMT",
    "ts": 1798388436.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hjoakhrb7g",
@@ -549,8 +513,7 @@
    "url": "https://www.ynet.co.il/news/article/hjoakhrb7g",
    "time": "Sun, 27 Dec 2026 18:20:00 +0200",
    "ts": 1798388400.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968053",
@@ -559,8 +522,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968053",
    "time": "Sun, 27 Dec 2026 16:19:19 GMT",
    "ts": 1798388359.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjqedccw7e",
@@ -570,8 +532,7 @@
    "time": "Sun, 27 Dec 2026 18:18:49 +0200",
    "ts": 1798388329.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101020122-החכ-מהליכוד-מחמיא-לממשלת-איזנקוט-כשמגיע",
@@ -580,8 +541,7 @@
    "url": "https://www.srugim.co.il/101020122-החכ-מהליכוד-מחמיא-לממשלת-איזנקוט-כשמגיע",
    "time": "Sun, 27 Dec 2026 16:16:03 GMT",
    "ts": 1798388163.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-s1u00dsazmg",
@@ -591,8 +551,7 @@
    "time": "Sun, 27 Dec 2026 18:16:02 +0200",
    "ts": 1798388162.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383968052",
@@ -601,8 +560,7 @@
    "url": "https://www.walla.co.il/news/israel/383968052",
    "time": "Sun, 27 Dec 2026 16:12:46 GMT",
    "ts": 1798387966.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020120-בלי-לכתוב-כלום-הציוץ-של-סמוטריץ-הימם-את",
@@ -13673,24 +13631,6 @@
    "time": "Thu, 24 Dec 2026 14:55:55 GMT",
    "ts": 1798124155.0,
    "src": "srugim"
-  },
-  {
-   "id": "i24-shin-bet-iran-covertly-fueling-social-polarization",
-   "title": "השב\"כ בהודעה חריגה: איראן פועלת בחשאי להגברת הקיטוב החברתי סביב מחאות הימין",
-   "text": "השב\"כ הזהיר כי גורמים איראניים פועלים להסתה ולניצול של אזרחים ישראלים על רקע המחאות בישראל • \"קוראים לציבור לגלות ערנות ומודעות גבוהה לגורמים המסיתים ברשתות החברתיות\", הזהירו",
-   "url": "https://www.i24news.tv/he/news/news/defense-news/shin-bet-iran-covertly-fueling-social-polarization",
-   "time": "Thu, 24 Dec 2026 14:54:40 GMT",
-   "ts": 1798124080.0,
-   "src": "i24"
-  },
-  {
-   "id": "maariv-article-1402152",
-   "title": "ליקויים מסכני חיים: להב 433 סגרה 2 אתרי בנייה באילת - הקבלן ייחקר",
-   "text": "צווי בטיחות לסגירת שני אתרי בנייה באילת הוצאו בעקבות חשיפת ליקויים חמורים ומסכני חיים במהלך פעילות אכיפה משולבת בעיר. במקביל, נפתחו חמישה תיקים נגד מעסיקים בגין העסקת עובדים בניגוד לחוק. הקבלן המבצע צפוי להיחקר, ובהמשך תיבחן האפשרות לנקוט הליכים פליליים. במסגרת הגברת האכיפה בתחום הבטיחות באתרי הבנייה, ערכו אתמול (רביעי) חוקרי היחידה הארצית למאבק בפשיעה הכלכלית (יאל\"כ) בלהב 433 פעילות אכיפה מינהלית באילת, בהובלת מפלג פל\"ס ובשיתוף מג\"ב אילת ומינהל הבטיחות במשרד העבודה. בפעילות השתתפו גם נציגי רשם הקבלנים, המוסד לביטוח לאומי ורשות האוכלוסין וההגירה.  גורמי האכיפה פשטו על ארבעה אתרי בנייה שבהם פועל אותו קבלן מבצע. במהלך הבדיקות איתרו מפקחי מינהל הבטיחות במשרד העבודה ליקויים חמורים שיש בהם כדי לסכן חיי אדם. בעקבות הממצאים הוצאו צווי בטיחות לסגירת שניים מהאתרים. חמישה תיקים נגד מעסיקים - הקבלן צפוי להיחקר מלבד ליקויי הבטיחות, התגלו במהלך הפעילות גם הפרות בתחום העסקת העובדים. בעקבות זאת פתחה רשות האוכלוסין וההגירה חמישה תיקים נגד מעסיקים בגין העסקת עובדים בניגוד לחוק. הקבלן המבצע צפוי להיחקר על ידי גורמי האכיפה השונים, כל אחד בהתאם לסמכויותיו. בהמשך תיבחן גם האפשרות לנקוט הליכים פליליים. במשטרה הדגישו כי הפעילות המשותפת עם מינהל הבטיחות במשרד העבודה ויתר גורמי האכיפה תימשך, במטרה להיאבק בהפרות החוק, להגביר את הבטיחות באתרי הבנייה ולשמור על חיי העובדים.",
-   "url": "https://www.maariv.co.il/news/law/article-1402152",
-   "time": "Thu, 24 Dec 2026 14:53:44 GMT",
-   "ts": 1798124024.0,
-   "src": "maariv"
   }
  ]
 }
