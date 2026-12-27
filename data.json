@@ -1,14 +1,31 @@
 {
  "items": [
   {
+   "id": "walla-383968090",
+   "title": "אישה נפצעה קשה וגבר בינוני בתאונת דרכים סמוך לסוסיה",
+   "text": "אישה כבת 50 נפצעה הערב (ראשון) קשה וגבר כבן 60 נפצע בינוני בתאונה בין משאית לרכב פרטי בכביש 317 סמוך לסוסיה שבדרום הר חברון. צוותי מד\"א וכוח רפואה של צה\"ל העניקו לשניים טיפול רפואי ופינו אותם לבית החולים סורוקה, כשהאישה פונתה במסוק צבאי.",
+   "url": "https://www.walla.co.il/news/breaking-news/383968090",
+   "time": "Sun, 27 Dec 2026 20:36:07 GMT",
+   "ts": 1798403767.0,
+   "src": "walla"
+  },
+  {
+   "id": "walla-383968089",
+   "title": "החורף חוזר: גשמים, רוחות חזקות ושלג בחרמון | התחזית",
+   "text": "הגשם צפוי לחזור הלילה (ראשון), ומחר צפויה המערכת החורפית להתחזק. במהלך הלילה יחלו לרדת גשמים מקומיים בצפון הארץ, שיתחזקו לקראת שעות הבוקר. \n\n מחר (שני) הגשמים ילוו בסופות רעמים ויתפשטו בהדרגה למרכז הארץ. תחול ירידה ניכרת בטמפרטורות, שיהיו נמוכות מהרגיל לעונה, ובחרמון צפוי לרדת שלג. ברוב אזורי הארץ ינשבו רוחות חזקות, ובדרום ייתכנו סופות חול מקומיות.",
+   "url": "https://www.walla.co.il/news/israel/383968089",
+   "time": "Sun, 27 Dec 2026 20:32:53 GMT",
+   "ts": 1798403573.0,
+   "src": "walla"
+  },
+  {
    "id": "ynet-byyyfe1gqx",
    "title": "נהגת נפצעה קשה בתאונה עם משאית בהר חברון",
    "text": "נהגת נפצעה באורח קשה בתאונה בין רכב פרטי ומשאית בכביש 317, סמוך להתנחלות סוסיא שבהר חברון. נהג המשאית נפצע קל, והשניים פונו במסוק לבית החולים. המשטרה פתחה בחקירה.",
    "url": "https://www.ynet.co.il/news/article/byyyfe1gqx",
    "time": "Sun, 27 Dec 2026 22:18:05 +0200",
    "ts": 1798402685.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1io11eyzxl",
@@ -17,8 +34,7 @@
    "url": "https://www.ynet.co.il/news/article/r1io11eyzxl",
    "time": "Sun, 27 Dec 2026 22:15:04 +0200",
    "ts": 1798402504.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1xele1mxl",
@@ -27,8 +43,7 @@
    "url": "https://www.ynet.co.il/news/article/r1xele1mxl",
    "time": "Sun, 27 Dec 2026 22:10:19 +0200",
    "ts": 1798402219.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968088",
@@ -37,8 +52,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968088",
    "time": "Sun, 27 Dec 2026 20:09:40 GMT",
    "ts": 1798402180.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-one542868",
@@ -48,8 +62,7 @@
    "time": "Sun, 27 Dec 2026 22:06:22 +0200",
    "ts": 1798401982.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-bkrzjocbql",
@@ -59,8 +72,7 @@
    "time": "Sun, 27 Dec 2026 22:02:51 +0200",
    "ts": 1798401771.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1403052",
@@ -79,8 +91,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/gaza-border-council-builds-basic-fence-budget",
    "time": "Sun, 27 Dec 2026 20:00:27 GMT",
    "ts": 1798401627.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-tel-aviv-clashes-hapoel-maccabi-fans-derby",
@@ -89,8 +100,7 @@
    "url": "https://www.i24news.tv/he/news/sport/tel-aviv-clashes-hapoel-maccabi-fans-derby",
    "time": "Sun, 27 Dec 2026 20:00:13 GMT",
    "ts": 1798401613.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-ryvt6jkz7e",
@@ -99,8 +109,7 @@
    "url": "https://www.ynet.co.il/news/article/ryvt6jkz7e",
    "time": "Sun, 27 Dec 2026 22:00:13 +0200",
    "ts": 1798401613.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968087",
@@ -109,8 +118,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968087",
    "time": "Sun, 27 Dec 2026 19:59:17 GMT",
    "ts": 1798401557.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020147-גולן-על-האלימות-בהפגנות-מה-שמטריד-זה-מה",
@@ -119,8 +127,7 @@
    "url": "https://www.srugim.co.il/101020147-גולן-על-האלימות-בהפגנות-מה-שמטריד-זה-מה",
    "time": "Sun, 27 Dec 2026 19:54:51 GMT",
    "ts": 1798401291.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hjyffc0wxl",
@@ -129,8 +136,7 @@
    "url": "https://www.ynet.co.il/news/article/hjyffc0wxl",
    "time": "Sun, 27 Dec 2026 21:53:01 +0200",
    "ts": 1798401181.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-ryih51yg7e",
@@ -139,8 +145,7 @@
    "url": "https://www.ynet.co.il/news/article/ryih51yg7e",
    "time": "Sun, 27 Dec 2026 21:46:01 +0200",
    "ts": 1798400761.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968085",
@@ -149,8 +154,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968085",
    "time": "Sun, 27 Dec 2026 19:45:47 GMT",
    "ts": 1798400747.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020146-קראו-לחילוץ-בלב-ים-המצילים-נדהמו-ממה",
@@ -159,8 +163,7 @@
    "url": "https://www.srugim.co.il/101020146-קראו-לחילוץ-בלב-ים-המצילים-נדהמו-ממה",
    "time": "Sun, 27 Dec 2026 19:44:23 GMT",
    "ts": 1798400663.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403050",
@@ -179,8 +182,7 @@
    "url": "https://www.ynet.co.il/news/article/bk7sly1fxe",
    "time": "Sun, 27 Dec 2026 21:29:21 +0200",
    "ts": 1798399761.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-byxgqyygxx",
@@ -189,8 +191,7 @@
    "url": "https://www.ynet.co.il/news/article/byxgqyygxx",
    "time": "Sun, 27 Dec 2026 21:29:00 +0200",
    "ts": 1798399740.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hjzj6oc11mg",
@@ -199,8 +200,7 @@
    "url": "https://www.ynet.co.il/news/article/hjzj6oc11mg",
    "time": "Sun, 27 Dec 2026 21:27:24 +0200",
    "ts": 1798399644.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968080",
@@ -209,8 +209,7 @@
    "url": "https://www.walla.co.il/news/israel/383968080",
    "time": "Sun, 27 Dec 2026 19:26:11 GMT",
    "ts": 1798399571.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968082",
@@ -219,8 +218,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968082",
    "time": "Sun, 27 Dec 2026 19:26:10 GMT",
    "ts": 1798399570.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-stones-thrown-at-buses-modiin-illit",
@@ -229,8 +227,7 @@
    "url": "https://www.i24news.tv/he/news/news/transport/stones-thrown-at-buses-modiin-illit",
    "time": "Sun, 27 Dec 2026 19:25:31 GMT",
    "ts": 1798399531.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hjdzhjyzxl",
@@ -239,8 +236,7 @@
    "url": "https://www.ynet.co.il/news/article/hjdzhjyzxl",
    "time": "Sun, 27 Dec 2026 21:25:19 +0200",
    "ts": 1798399519.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hyeog1jmmx",
@@ -249,8 +245,7 @@
    "url": "https://www.ynet.co.il/news/article/hyeog1jmmx",
    "time": "Sun, 27 Dec 2026 21:11:41 +0200",
    "ts": 1798398701.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403041",
@@ -269,8 +264,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968079",
    "time": "Sun, 27 Dec 2026 19:05:37 GMT",
    "ts": 1798398337.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020145-מכשול-חדש-לאיזנקוט-זו-הדרישה-של-יהדות",
@@ -279,8 +273,7 @@
    "url": "https://www.srugim.co.il/101020145-מכשול-חדש-לאיזנקוט-זו-הדרישה-של-יהדות",
    "time": "Sun, 27 Dec 2026 19:04:53 GMT",
    "ts": 1798398293.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403044",
@@ -299,8 +292,7 @@
    "url": "https://www.walla.co.il/news/israel/383968078",
    "time": "Sun, 27 Dec 2026 19:03:33 GMT",
    "ts": 1798398213.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403033",
@@ -319,8 +311,7 @@
    "url": "https://www.srugim.co.il/101020071-סערת-הליהוק-בהארי-פוטר-רשף-לוי-מסמן-את",
    "time": "Sun, 27 Dec 2026 19:02:03 GMT",
    "ts": 1798398123.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020144-בצל-ההסלמה-העיריה-בעדכון-חשוב-לתושבים",
@@ -329,8 +320,7 @@
    "url": "https://www.srugim.co.il/101020144-בצל-ההסלמה-העיריה-בעדכון-חשוב-לתושבים",
    "time": "Sun, 27 Dec 2026 18:55:41 GMT",
    "ts": 1798397741.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-suspect-threatening-yair-golan-questioned",
@@ -339,8 +329,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/suspect-threatening-yair-golan-questioned",
    "time": "Sun, 27 Dec 2026 18:55:40 GMT",
    "ts": 1798397740.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-deri-criticizes-netanyahu-private-talks",
@@ -349,8 +338,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/deri-criticizes-netanyahu-private-talks",
    "time": "Sun, 27 Dec 2026 18:49:07 GMT",
    "ts": 1798397347.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1403038",
@@ -369,8 +357,7 @@
    "url": "https://www.srugim.co.il/101020143-צבי-יחזקאלי-מעריך-זה-הסיכוי-שאיראן-תתקוף",
    "time": "Sun, 27 Dec 2026 18:46:22 GMT",
    "ts": 1798397182.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-b1sm3crbqg",
@@ -379,8 +366,7 @@
    "url": "https://www.ynet.co.il/news/article/b1sm3crbqg",
    "time": "Sun, 27 Dec 2026 20:44:45 +0200",
    "ts": 1798397085.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020142-מוטי-יוגב-במסר-לאיזנקוט-אתה-הראש-אתה-כעת",
@@ -389,8 +375,7 @@
    "url": "https://www.srugim.co.il/101020142-מוטי-יוגב-במסר-לאיזנקוט-אתה-הראש-אתה-כעת",
    "time": "Sun, 27 Dec 2026 18:39:37 GMT",
    "ts": 1798396777.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403035",
@@ -409,8 +394,7 @@
    "url": "https://www.ynet.co.il/news/article/s1opscc117g",
    "time": "Sun, 27 Dec 2026 20:37:30 +0200",
    "ts": 1798396650.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sj5zdc0bxg",
@@ -419,8 +403,7 @@
    "url": "https://www.ynet.co.il/news/article/sj5zdc0bxg",
    "time": "Sun, 27 Dec 2026 20:37:23 +0200",
    "ts": 1798396643.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968075",
@@ -429,8 +412,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968075",
    "time": "Sun, 27 Dec 2026 18:32:35 GMT",
    "ts": 1798396355.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020141-אירוע-בטחוני-בבנימין",
@@ -439,8 +421,7 @@
    "url": "https://www.srugim.co.il/101020141-אירוע-בטחוני-בבנימין",
    "time": "Sun, 27 Dec 2026 18:32:29 GMT",
    "ts": 1798396349.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968074",
@@ -449,8 +430,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968074",
    "time": "Sun, 27 Dec 2026 18:31:36 GMT",
    "ts": 1798396296.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjfh8rrb7x",
@@ -459,8 +439,7 @@
    "url": "https://www.ynet.co.il/news/article/rjfh8rrb7x",
    "time": "Sun, 27 Dec 2026 20:26:49 +0200",
    "ts": 1798396009.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020140-טראמפ-תוהה-על-איראן-על-מה-בדיוק-הם",
@@ -469,8 +448,7 @@
    "url": "https://www.srugim.co.il/101020140-טראמפ-תוהה-על-איראן-על-מה-בדיוק-הם",
    "time": "Sun, 27 Dec 2026 18:26:42 GMT",
    "ts": 1798396002.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hkab5pr11xx",
@@ -479,8 +457,7 @@
    "url": "https://www.ynet.co.il/news/article/hkab5pr11xx",
    "time": "Sun, 27 Dec 2026 20:20:01 +0200",
    "ts": 1798395601.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020139-דרעי-נגד-נתניהו-ברגע-שהוא-זז-מהדרך-הימין",
@@ -489,8 +466,7 @@
    "url": "https://www.srugim.co.il/101020139-דרעי-נגד-נתניהו-ברגע-שהוא-זז-מהדרך-הימין",
    "time": "Sun, 27 Dec 2026 18:19:47 GMT",
    "ts": 1798395587.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-syria-proposes-forces-lebanon-against-hezbollah",
@@ -499,8 +475,7 @@
    "url": "https://www.i24news.tv/he/news/international/middle-east/syria-proposes-forces-lebanon-against-hezbollah",
    "time": "Sun, 27 Dec 2026 18:19:28 GMT",
    "ts": 1798395568.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383968073",
@@ -509,8 +484,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968073",
    "time": "Sun, 27 Dec 2026 18:17:19 GMT",
    "ts": 1798395439.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bkzwbcrz7x",
@@ -520,8 +494,7 @@
    "time": "Sun, 27 Dec 2026 20:17:12 +0200",
    "ts": 1798395432.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "srugim-101020138-בצהל-מעריכים-זו-תהיה-תגובת-חיזבאללה",
@@ -530,8 +503,7 @@
    "url": "https://www.srugim.co.il/101020138-בצהל-מעריכים-זו-תהיה-תגובת-חיזבאללה",
    "time": "Sun, 27 Dec 2026 18:16:48 GMT",
    "ts": 1798395408.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-s1ze22rzml",
@@ -540,8 +512,7 @@
    "url": "https://www.ynet.co.il/news/article/s1ze22rzml",
    "time": "Sun, 27 Dec 2026 20:13:40 +0200",
    "ts": 1798395220.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020137-דיווח-זה-התפקיד-שיעקב-אשר-רוצה",
@@ -550,8 +521,7 @@
    "url": "https://www.srugim.co.il/101020137-דיווח-זה-התפקיד-שיעקב-אשר-רוצה",
    "time": "Sun, 27 Dec 2026 18:13:28 GMT",
    "ts": 1798395208.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403026",
@@ -570,8 +540,7 @@
    "url": "https://www.i24news.tv/he/news/news/diplomacy/lebanon-assassination-us-green-light-eisenkot",
    "time": "Sun, 27 Dec 2026 18:12:20 GMT",
    "ts": 1798395140.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383968072",
@@ -580,8 +549,7 @@
    "url": "https://www.walla.co.il/news/israel/383968072",
    "time": "Sun, 27 Dec 2026 18:12:00 GMT",
    "ts": 1798395120.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-s1k3x0a11xl",
@@ -590,8 +558,7 @@
    "url": "https://www.ynet.co.il/news/article/s1k3x0a11xl",
    "time": "Sun, 27 Dec 2026 20:08:33 +0200",
    "ts": 1798394913.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020136-המכתב-הסודי-של-ארהב-לאיראן-תוך-ימים",
@@ -600,8 +567,7 @@
    "url": "https://www.srugim.co.il/101020136-המכתב-הסודי-של-ארהב-לאיראן-תוך-ימים",
    "time": "Sun, 27 Dec 2026 18:07:20 GMT",
    "ts": 1798394840.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-h176jpcwme",
@@ -13673,24 +13639,6 @@
    "url": "https://www.ynet.co.il/news/article/sk111jpc11qe",
    "time": "Thu, 24 Dec 2026 18:45:59 +0200",
    "ts": 1798130759.0,
-   "src": "ynet"
-  },
-  {
-   "id": "walla-383967688",
-   "title": "ריקול לגלידת פיסטוק ללא תוספת סוכר בשל הימצאות אלרגן שלא סומן",
-   "text": "חברות ג'ילאטילאו וקטופוד נטוורק הודיעו היום (חמישי) על החזרה יזומה של גלידת פיסטוק ללא תוספת סוכר, בעקבות הימצאות רכיב סויה שלא סומן על גבי האריזה. מדובר במוצר במשקל 500 גרם, ברקוד 0693493157018, שתוקפו עד 9 במאי 2027. צרכנים האלרגיים לסויה מתבקשים שלא לצרוך את המוצר. לבירורים ניתן לפנות לשירות הלקוחות בטלפון 052-6617916.",
-   "url": "https://www.walla.co.il/news/breaking-news/383967688",
-   "time": "Thu, 24 Dec 2026 16:41:33 GMT",
-   "ts": 1798130493.0,
-   "src": "walla"
-  },
-  {
-   "id": "ynet-rj7n9aczmg",
-   "title": "סריקות אחר גולש שנעדר באזור חוף מעיין צבי",
-   "text": "סריקות אחר גולש שנעדר באזור חוף מעיין צבי. \"עם קבלת הדיווח החלו שוטרי תחנת זכרון יעקב בסריקות לאיתורו, בסיוע היחידה האווירית והשיטור ימי של משטרת ישראל, מתנדבים ויחידות נוספות\", נמסר.",
-   "url": "https://www.ynet.co.il/news/article/rj7n9aczmg",
-   "time": "Thu, 24 Dec 2026 18:38:11 +0200",
-   "ts": 1798130291.0,
    "src": "ynet"
   }
  ]
