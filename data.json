@@ -1,14 +1,32 @@
 {
  "items": [
   {
+   "id": "walla-383967977",
+   "title": "אישום נגד בן 17 שעבד במפעל ביטחוני וביצע משימות עבור סוכן זר",
+   "text": "פרקליטות המדינה הגישה היום (ראשון) כתב אישום נגד נער בן 17 מאזור המרכז, שעבד במסגרת לימודיו במפעל ביטחוני, בגין מגע עם סוכן חוץ. לפי כתב האישום, הנער ביצע משימות צילום עבור הסוכן בתמורה למטבעות דיגיטליים בשווי 244 דולר. לאחר שהסוכן ביקש ממנו לצלם בתוך המפעל הביטחוני, הנער חסם אותו בטלגרם, אך לא דיווח על הפנייה לממונים על הביטחון. הפרקליטות ביקשה לעוצרו עד תום ההליכים המשפטיים נגדו.",
+   "url": "https://www.walla.co.il/news/breaking-news/383967977",
+   "time": "Sun, 27 Dec 2026 10:36:05 GMT",
+   "ts": 1798367765.0,
+   "src": "walla"
+  },
+  {
+   "id": "walla-383967975",
+   "title": "כמה כסף שווה מיליארד צפיות ביוטיוב? מיסטר ביסט חושף את המספרים",
+   "text": "כמה כסף באמת אפשר להרוויח מיוטיוב? ג'ימי דונלדסון, המוכר בעולם כ מיסטר ביסט (MrBeast), סיפק בסוף השבוע הצצה נדירה למספרים שמאחורי תעשיית יוצרי התוכן.\n\n היוטיובר פרסם ברשת X צילום מסך ממערכת הנתונים של יוטיוב, לאחר שאחד מסרטוניו הגיע לראשונה למיליארד צפיות. לפי הנתונים שחשף, ההכנסות המשוערות מהסרטון מאז פרסומו עומדות על כ-3.7 מיליון דולר.",
+   "url": "https://www.walla.co.il/tech/viral/383967975",
+   "time": "Sun, 27 Dec 2026 10:35:26 GMT",
+   "ts": 1798367726.0,
+   "src": "walla",
+   "cat": "תרבות"
+  },
+  {
    "id": "walla-383967974",
    "title": "סוריה: ירי ארטילרי של צה\"ל השבית תחנת שאיבת מים בדרום המדינה",
    "text": "משרד האנרגיה הסורי טען היום (ראשון) כי ירי ארטילרי של צה\"ל פגע בתחנת שאיבת מים במחוז קוניטרה שבדרום סוריה, השבית את פעילותה וגרם להפסקות חשמל בשלושה יישובים סמוכים. מוקדם יותר הודיע צה\"ל כי חיסל מחבל שירה לעבר מוצב בדרום סוריה, אולם טרם התברר אם קיים קשר בין האירועים. כך דווח ברויטרס.",
    "url": "https://www.walla.co.il/news/breaking-news/383967974",
    "time": "Sun, 27 Dec 2026 10:26:47 GMT",
    "ts": 1798367207.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383967971",
@@ -17,8 +35,7 @@
    "url": "https://www.walla.co.il/news/israel/383967971",
    "time": "Sun, 27 Dec 2026 10:25:25 GMT",
    "ts": 1798367125.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402863",
@@ -27,8 +44,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402863",
    "time": "Sun, 27 Dec 2026 10:22:41 GMT",
    "ts": 1798366961.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-skkzshaz7g",
@@ -37,8 +53,7 @@
    "url": "https://www.ynet.co.il/news/article/skkzshaz7g",
    "time": "Sun, 27 Dec 2026 12:18:40 +0200",
    "ts": 1798366720.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-dutch-music-show-viewer-displays-swastika-live",
@@ -47,8 +62,7 @@
    "url": "https://www.i24news.tv/he/news/international/europe/dutch-music-show-viewer-displays-swastika-live",
    "time": "Sun, 27 Dec 2026 10:17:13 GMT",
    "ts": 1798366633.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020072-נסיון-רב-התפקיד-החדש-של-אורית-סטרוק",
@@ -57,8 +71,7 @@
    "url": "https://www.srugim.co.il/101020072-נסיון-רב-התפקיד-החדש-של-אורית-סטרוק",
    "time": "Sun, 27 Dec 2026 10:16:54 GMT",
    "ts": 1798366614.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-b1ufvwr11ml",
@@ -67,8 +80,7 @@
    "url": "https://www.ynet.co.il/news/article/b1ufvwr11ml",
    "time": "Sun, 27 Dec 2026 12:15:33 +0200",
    "ts": 1798366533.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402860",
@@ -77,8 +89,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402860",
    "time": "Sun, 27 Dec 2026 10:14:50 GMT",
    "ts": 1798366490.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402838",
@@ -87,8 +98,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1402838",
    "time": "Sun, 27 Dec 2026 10:10:16 GMT",
    "ts": 1798366216.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-education-ministry-inspector-indicted-kidnapping",
@@ -97,8 +107,7 @@
    "url": "https://www.i24news.tv/he/news/news/law/education-ministry-inspector-indicted-kidnapping",
    "time": "Sun, 27 Dec 2026 10:09:39 GMT",
    "ts": 1798366179.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-r14sslcwxl",
@@ -107,8 +116,7 @@
    "url": "https://www.ynet.co.il/news/article/r14sslcwxl",
    "time": "Sun, 27 Dec 2026 12:09:22 +0200",
    "ts": 1798366162.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402859",
@@ -117,8 +125,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1402859",
    "time": "Sun, 27 Dec 2026 10:09:15 GMT",
    "ts": 1798366155.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402855",
@@ -127,8 +134,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1402855",
    "time": "Sun, 27 Dec 2026 10:09:05 GMT",
    "ts": 1798366145.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-s1mczv0z7l",
@@ -137,8 +143,7 @@
    "url": "https://www.ynet.co.il/news/article/s1mczv0z7l",
    "time": "Sun, 27 Dec 2026 12:06:41 +0200",
    "ts": 1798366001.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402858",
@@ -147,8 +152,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402858",
    "time": "Sun, 27 Dec 2026 10:04:31 GMT",
    "ts": 1798365871.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rkr11qi0zmx",
@@ -157,8 +161,7 @@
    "url": "https://www.ynet.co.il/news/article/rkr11qi0zmx",
    "time": "Sun, 27 Dec 2026 12:03:35 +0200",
    "ts": 1798365815.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402857",
@@ -167,8 +170,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1402857",
    "time": "Sun, 27 Dec 2026 10:02:51 GMT",
    "ts": 1798365771.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hjbpm8a11xg",
@@ -177,8 +179,7 @@
    "url": "https://www.ynet.co.il/news/article/hjbpm8a11xg",
    "time": "Sun, 27 Dec 2026 12:02:16 +0200",
    "ts": 1798365736.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020070-אחרי-החיסול-צהל-בגלי-תקיפות-בבקעת-הלבנון",
@@ -187,8 +188,7 @@
    "url": "https://www.srugim.co.il/101020070-אחרי-החיסול-צהל-בגלי-תקיפות-בבקעת-הלבנון",
    "time": "Sun, 27 Dec 2026 10:00:33 GMT",
    "ts": 1798365633.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020069-ליברמן-הרבה-יותר-ביטחון-לאזרחי-ישראל",
@@ -197,8 +197,7 @@
    "url": "https://www.srugim.co.il/101020069-ליברמן-הרבה-יותר-ביטחון-לאזרחי-ישראל",
    "time": "Sun, 27 Dec 2026 09:59:53 GMT",
    "ts": 1798365593.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402856",
@@ -207,8 +206,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1402856",
    "time": "Sun, 27 Dec 2026 09:59:50 GMT",
    "ts": 1798365590.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967968",
@@ -217,8 +215,7 @@
    "url": "https://www.walla.co.il/news/israel/383967968",
    "time": "Sun, 27 Dec 2026 09:59:13 GMT",
    "ts": 1798365553.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-tiberias-burglary-suspect-clothesline",
@@ -227,8 +224,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/tiberias-burglary-suspect-clothesline",
    "time": "Sun, 27 Dec 2026 09:58:42 GMT",
    "ts": 1798365522.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020068-חמש-שנים-למותו-עשרה-דברים-שלא-ידעתם-על",
@@ -237,8 +233,7 @@
    "url": "https://www.srugim.co.il/101020068-חמש-שנים-למותו-עשרה-דברים-שלא-ידעתם-על",
    "time": "Sun, 27 Dec 2026 09:54:28 GMT",
    "ts": 1798365268.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402852",
@@ -247,8 +242,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1402852",
    "time": "Sun, 27 Dec 2026 09:54:15 GMT",
    "ts": 1798365255.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-israel-state-cup-round-of-16-draw",
@@ -257,8 +251,7 @@
    "url": "https://www.i24news.tv/he/news/sport/israel-state-cup-round-of-16-draw",
    "time": "Sun, 27 Dec 2026 09:50:00 GMT",
    "ts": 1798365000.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383967966",
@@ -267,8 +260,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967966",
    "time": "Sun, 27 Dec 2026 09:48:46 GMT",
    "ts": 1798364926.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-ariel-gas-worker-attack",
@@ -277,8 +269,7 @@
    "url": "https://www.i24news.tv/he/news/i24news-shows/sofshavua/ariel-gas-worker-attack",
    "time": "Sun, 27 Dec 2026 09:47:09 GMT",
    "ts": 1798364829.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020067-הקינוח-המושלם-לחורף-קראמבל-אגסים-ושוקולד",
@@ -287,8 +278,7 @@
    "url": "https://www.srugim.co.il/101020067-הקינוח-המושלם-לחורף-קראמבל-אגסים-ושוקולד",
    "time": "Sun, 27 Dec 2026 09:42:09 GMT",
    "ts": 1798364529.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1402843",
@@ -297,8 +287,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1402843",
    "time": "Sun, 27 Dec 2026 09:41:06 GMT",
    "ts": 1798364466.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bjrshi0zqg",
@@ -308,8 +297,7 @@
    "time": "Sun, 27 Dec 2026 11:40:13 +0200",
    "ts": 1798364413.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383967954",
@@ -319,8 +307,7 @@
    "time": "Sun, 27 Dec 2026 09:35:57 GMT",
    "ts": 1798364157.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "srugim-101020065-מזל-טוב-מאיה-ורטהיימר-בבשורה-מרגשת",
@@ -329,8 +316,7 @@
    "url": "https://www.srugim.co.il/101020065-מזל-טוב-מאיה-ורטהיימר-בבשורה-מרגשת",
    "time": "Sun, 27 Dec 2026 09:35:37 GMT",
    "ts": 1798364137.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-b1tzfi0b7l",
@@ -339,8 +325,7 @@
    "url": "https://www.ynet.co.il/news/article/b1tzfi0b7l",
    "time": "Sun, 27 Dec 2026 11:32:52 +0200",
    "ts": 1798363972.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020066-מזל-טוב-הבן-הבכור-של-רועי-קליין-זל",
@@ -349,8 +334,7 @@
    "url": "https://www.srugim.co.il/101020066-מזל-טוב-הבן-הבכור-של-רועי-קליין-זל",
    "time": "Sun, 27 Dec 2026 09:32:47 GMT",
    "ts": 1798363967.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020063-בגיל-52-השחקן-הישראלי-הפך-לראשונה-לאבא",
@@ -359,8 +343,7 @@
    "url": "https://www.srugim.co.il/101020063-בגיל-52-השחקן-הישראלי-הפך-לראשונה-לאבא",
    "time": "Sun, 27 Dec 2026 09:30:14 GMT",
    "ts": 1798363814.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-r1u87sabxg",
@@ -370,8 +353,7 @@
    "time": "Sun, 27 Dec 2026 11:28:59 +0200",
    "ts": 1798363739.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1402840",
@@ -380,8 +362,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1402840",
    "time": "Sun, 27 Dec 2026 09:28:01 GMT",
    "ts": 1798363681.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sju002hcbxg",
@@ -390,8 +371,7 @@
    "url": "https://www.ynet.co.il/news/article/sju002hcbxg",
    "time": "Sun, 27 Dec 2026 11:27:27 +0200",
    "ts": 1798363647.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402841",
@@ -400,8 +380,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402841",
    "time": "Sun, 27 Dec 2026 09:27:17 GMT",
    "ts": 1798363637.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sjut4iawxg",
@@ -410,8 +389,7 @@
    "url": "https://www.ynet.co.il/news/article/sjut4iawxg",
    "time": "Sun, 27 Dec 2026 11:26:27 +0200",
    "ts": 1798363587.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383967960",
@@ -420,8 +398,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967960",
    "time": "Sun, 27 Dec 2026 09:24:59 GMT",
    "ts": 1798363499.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-live-news-2026-12-27",
@@ -430,8 +407,7 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-27",
    "time": "Sun, 27 Dec 2026 09:24:40 GMT",
    "ts": 1798363480.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1402830",
@@ -440,8 +416,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1402830",
    "time": "Sun, 27 Dec 2026 09:21:55 GMT",
    "ts": 1798363315.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1402836",
@@ -450,8 +425,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402836",
    "time": "Sun, 27 Dec 2026 09:20:50 GMT",
    "ts": 1798363250.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967957",
@@ -460,8 +434,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383967957",
    "time": "Sun, 27 Dec 2026 09:20:11 GMT",
    "ts": 1798363211.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1402833",
@@ -470,8 +443,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402833",
    "time": "Sun, 27 Dec 2026 09:18:24 GMT",
    "ts": 1798363104.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-gesher-tension-index-2026",
@@ -480,8 +452,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/gesher-tension-index-2026",
    "time": "Sun, 27 Dec 2026 09:17:22 GMT",
    "ts": 1798363042.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-bjpbwerwxe",
@@ -491,8 +462,7 @@
    "time": "Sun, 27 Dec 2026 11:15:56 +0200",
    "ts": 1798362956.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-hk5blia11mx",
@@ -501,8 +471,7 @@
    "url": "https://www.ynet.co.il/news/article/hk5blia11mx",
    "time": "Sun, 27 Dec 2026 11:15:35 +0200",
    "ts": 1798362935.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1402829",
@@ -511,8 +480,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1402829",
    "time": "Sun, 27 Dec 2026 09:13:42 GMT",
    "ts": 1798362822.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383967952",
@@ -521,8 +489,7 @@
    "url": "https://www.walla.co.il/news/israel/383967952",
    "time": "Sun, 27 Dec 2026 09:12:39 GMT",
    "ts": 1798362759.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020061-ארוחה-בתבנית-אחת-ניוקי-זהוב-עם-בטטות",
@@ -531,8 +498,7 @@
    "url": "https://www.srugim.co.il/101020061-ארוחה-בתבנית-אחת-ניוקי-זהוב-עם-בטטות",
    "time": "Sun, 27 Dec 2026 09:11:52 GMT",
    "ts": 1798362712.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020060-פורץ-נתפס-בקומה-השלישית-על-חבלי-הכביסה",
@@ -541,8 +507,7 @@
    "url": "https://www.srugim.co.il/101020060-פורץ-נתפס-בקומה-השלישית-על-חבלי-הכביסה",
    "time": "Sun, 27 Dec 2026 09:11:01 GMT",
    "ts": 1798362661.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-s100678cwml",
@@ -551,8 +516,7 @@
    "url": "https://www.ynet.co.il/news/article/s100678cwml",
    "time": "Sun, 27 Dec 2026 11:09:57 +0200",
    "ts": 1798362597.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020059-אם-תרצו-מי-שמשתמש-באלימות-שישב-בכלא",
@@ -561,8 +525,7 @@
    "url": "https://www.srugim.co.il/101020059-אם-תרצו-מי-שמשתמש-באלימות-שישב-בכלא",
    "time": "Sun, 27 Dec 2026 09:09:08 GMT",
    "ts": 1798362548.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020058-הוא-עשה-360-הדמות-שגיתית-פישר-מאוהבת-בה",
@@ -571,8 +534,7 @@
    "url": "https://www.srugim.co.il/101020058-הוא-עשה-360-הדמות-שגיתית-פישר-מאוהבת-בה",
    "time": "Sun, 27 Dec 2026 09:06:22 GMT",
    "ts": 1798362382.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rjbgah0bxx",
@@ -581,8 +543,7 @@
    "url": "https://www.ynet.co.il/news/article/rjbgah0bxx",
    "time": "Sun, 27 Dec 2026 11:03:56 +0200",
    "ts": 1798362236.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjbbq8a11ml",
@@ -592,8 +553,7 @@
    "time": "Sun, 27 Dec 2026 11:03:07 +0200",
    "ts": 1798362187.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-bkm00ih0bqe",
@@ -602,8 +562,7 @@
    "url": "https://www.ynet.co.il/news/article/bkm00ih0bqe",
    "time": "Sun, 27 Dec 2026 11:01:50 +0200",
    "ts": 1798362110.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-israelis-aliexpress-purchases-2026",
@@ -13676,24 +13635,6 @@
    "time": "Thu, 24 Dec 2026 10:00:08 +0200",
    "ts": 1798099208.0,
    "src": "ynet"
-  },
-  {
-   "id": "i24-syrian-weapons-smuggling-indictment",
-   "title": "כתב אישום הוגש נגד אזרח סורי שהבריח נשק לישראל תמורת אלפי דולרים",
-   "text": "האזרח הסורי מואשם שסיפק כמויות נשק גדולות לאיש קבע בצה\"ל תמורת 10,000 דולר • הנאשם הבריח לישראל כ-12 אלף כדורי תחמושת, חמישה רובי קלצ'ניקוב, עשרה רימוני רסס ואביזרי נשק נוספים • בשבוע שעבר הוגש כתב אישום נגד שני מעורבים נוספים בפרשה",
-   "url": "https://www.i24news.tv/he/news/news/criminal/syrian-weapons-smuggling-indictment",
-   "time": "Thu, 24 Dec 2026 07:59:36 GMT",
-   "ts": 1798099176.0,
-   "src": "i24"
-  },
-  {
-   "id": "maariv-article-1401942",
-   "title": "\"הדיסנילנד שלי\": פארק השעשועים המיתולוגי נלחם על חייו לאחר 100 שנה",
-   "text": "במשך יותר ממאה שנים עלו דורות של ילדים על מתקני השעשועים בפארק ליברטי שבסולט לייק סיטי, יוטה. הגלגל הענק, הקרוסלה, הנדנדות וסירות הפדלים הפכו לחלק בלתי נפרד מזיכרונות הילדות של רבים מתושבי העיר. אלא שכעת מרחפת סכנת סגירה מעל המתחם ההיסטורי, ובעליו פונים לציבור בניסיון אחרון להצילו.             הצגת פוסט זה באינסטגרם  &rlm;&lrm;פוסט משותף על ידי &rlm;&lrm;Utah Happenings &bull; Michelle&lrm;&rlm; (@&rlm;&lrm;utahappenings&lrm;&rlm;)&lrm;&rlm;      דסטין ריד ורעייתו לארה, שקיבלו לידיהם את ניהול מתחם השעשועים בשנת 2022, הודיעו כי הם זקוקים ל-30 אלף דולר כדי לשרוד את חודשי החורף ולהמשיך לפעול עד האביב. על פי דיווח במגזין האמריקני \"פיפל\", עד יום רביעי הצליחו השניים לגייס מעט יותר משליש מהסכום המבוקש. עבור ריד, המאבק להצלת הפארק הוא גם עניין אישי. בילדותו נהג להגיע למקום בימי ראשון עם אמו, שגידלה אותו לבדה. מחירי הכרטיסים הנמוכים אפשרו להם ליהנות מבילוי משפחתי גם בתקופות שבהן מצבם הכלכלי היה קשה. \"עבורי, המקום הזה הרגיש ממש כמו דיסנילנד\", סיפר ריד לאתר החדשות המקומי KSL. כאשר קיבל לידיו את ניהול המתקנים, הציב לעצמו מטרה לשמור על המחירים הנגישים, כדי שגם הילדים של היום יוכלו ליהנות מחוויות דומות לאלו שליוו את ילדותו. מחיר העלייה למתקנים עומד על שלושה דולרים בלבד. אולם העלייה בהוצאות השכר, הביטוח, המזון והתחזוקה, לצד הירידה במספר המבקרים בעקבות סגירת מגרש משחקים סמוך, העמידו את העסק המשפחתי בפני משבר. יותר ממאה שנים של זיכרונות ההיסטוריה של פארק ליברטי עצמו מתחילה בשנת 1881. בשנת 1912 רכשה העירייה 20 סירות לשימוש המבקרים באגם שבשטחו, וכעשור לאחר מכן נוספו מתקני שעשועים נוספים, ובהם הקרוסלה הראשונה. המתקנים התחלפו במהלך השנים, אך המתחם נותר מוקד בילוי משפחתי. בני הזוג ריד מקווים כעת כי הקשר הרגשי של התושבים למקום יסייע להציל אותו. התרומות מיועדות לכיסוי משכורות העובדים, חשבונות החשמל, הביטוח והתחזוקה השוטפת.             הצגת פוסט זה באינסטגרם  &rlm;&lrm;פוסט ששותף על ידי @&rlm;&lrm;libertyparkamusement&lrm;&rlm;&lrm;&rlm;      גם בעיריית סולט לייק סיטי עוקבים אחר המצב ובוחנים פתרונות אפשריים, ובהם סיוע כספי או איתור מפעיל חלופי. לפי שעה, טרם התקבלה החלטה סופית על סגירת המתקנים. מבחינת ריד, מדובר במאבק על שימור חלק מההיסטוריה של העיר. אם לא יצליח לשרוד את החורף הקרוב, הוא חושש שהגלגל הענק של ילדותו עלול להפסיק להסתובב.",
-   "url": "https://www.maariv.co.il/news/viral/article-1401942",
-   "time": "Thu, 24 Dec 2026 07:58:45 GMT",
-   "ts": 1798099125.0,
-   "src": "maariv"
   }
  ]
 }
