@@ -1,14 +1,22 @@
 {
  "items": [
   {
+   "id": "walla-383968111",
+   "title": "חולצה מהבית הבוער - אך לא שרדה: בת 80 נספתה בזבולון",
+   "text": "אישה כבת 80 נספתה הלילה (שני) בשריפה שפרצה בבית פרטי במועצה האזורית זבולון. כשעה וחצי קודם לכן פרצה שריפה נוספת בדירת מגורים בדימונה, שממנה חילצו לוחמי האש אישה ובה בוצעו פעולות החייאה.\n\n בשעה 03:13 התקבל דיווח במוקד מד\"א על השריפה במועצה האזורית זבולון. לוחמי האש חילצו את האישה מהבית הבוער כשהיא מחוסרת הכרה, ללא דופק וללא נשימה ועם סימני שאיפת עשן. חובשים ופראמדיקים של מד\"א ביצעו בה פעולות החייאה, אך בסופן נאלצו לקבוע את מותה במקום.",
+   "url": "https://www.walla.co.il/news/israel/383968111",
+   "time": "Mon, 28 Dec 2026 03:01:35 GMT",
+   "ts": 1798426895.0,
+   "src": "walla"
+  },
+  {
    "id": "ynet-r1ejahkmxg",
    "title": "חבר פרלמנט מטעם חיזבאללה: הפיצוצים בדאחייה - \"תגובה כימית במפעל נעליים\"",
    "text": "חבר פרלמנט לבנוני המזוהה עם חיזבאללה, איברהים מוסאווי, טען כי הפיצוצים העזים שנשמעו ברובע הדאחייה בביירות נגרמו כתוצאה מ\"תגובה כימית\" במפעל נעליים. \"למעשה, פרצה שריפה שהובילה לסדרת פיצוצים עקב תגובה כימית שכללה מדלל צבע (טינר) וחומרים כימיים אחרים במפעל נעליים\", אמר מוסאווי בשידור בערוץ הטלוויזיה \"אל-מנאר\", והוסיף כי \"לא היו נפגעים, לא היו תקיפות אוויריות ולא היו חיסולים\".",
    "url": "https://www.ynet.co.il/news/article/r1ejahkmxg",
    "time": "Mon, 28 Dec 2026 04:52:49 +0200",
    "ts": 1798426369.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hkmvhn1mqg",
@@ -17,8 +25,7 @@
    "url": "https://www.ynet.co.il/news/article/hkmvhn1mqg",
    "time": "Mon, 28 Dec 2026 04:22:37 +0200",
    "ts": 1798424557.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-Hy917SkG7e",
@@ -27,8 +34,7 @@
    "url": "https://www.ynet.co.il/news/article/Hy917SkG7e",
    "time": "Mon, 28 Dec 2026 04:01:05 +0200",
    "ts": 1798423265.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968108",
@@ -37,8 +43,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968108",
    "time": "Mon, 28 Dec 2026 02:00:06 GMT",
    "ts": 1798423206.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hylglvyfqe",
@@ -47,8 +52,7 @@
    "url": "https://www.ynet.co.il/news/article/hylglvyfqe",
    "time": "Mon, 28 Dec 2026 03:31:12 +0200",
    "ts": 1798421472.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-byv8ze1z7g",
@@ -57,8 +61,7 @@
    "url": "https://www.ynet.co.il/news/article/byv8ze1z7g",
    "time": "Mon, 28 Dec 2026 03:25:10 +0200",
    "ts": 1798421110.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968107",
@@ -67,8 +70,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968107",
    "time": "Mon, 28 Dec 2026 01:19:09 GMT",
    "ts": 1798420749.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rymer4yfqe",
@@ -77,8 +79,7 @@
    "url": "https://www.ynet.co.il/news/article/rymer4yfqe",
    "time": "Mon, 28 Dec 2026 03:05:36 +0200",
    "ts": 1798419936.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968106",
@@ -87,8 +88,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968106",
    "time": "Mon, 28 Dec 2026 00:44:18 GMT",
    "ts": 1798418658.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403084",
@@ -97,8 +97,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403084",
    "time": "Mon, 28 Dec 2026 00:27:56 GMT",
    "ts": 1798417676.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hyais7km7e",
@@ -107,8 +106,7 @@
    "url": "https://www.ynet.co.il/news/article/hyais7km7e",
    "time": "Mon, 28 Dec 2026 02:23:45 +0200",
    "ts": 1798417425.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403083",
@@ -117,8 +115,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403083",
    "time": "Mon, 28 Dec 2026 00:13:06 GMT",
    "ts": 1798416786.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403082",
@@ -127,8 +124,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403082",
    "time": "Sun, 27 Dec 2026 23:59:23 GMT",
    "ts": 1798415963.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-r157bmkfqe",
@@ -137,8 +133,7 @@
    "url": "https://www.ynet.co.il/news/article/r157bmkfqe",
    "time": "Mon, 28 Dec 2026 01:54:53 +0200",
    "ts": 1798415693.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403081",
@@ -147,8 +142,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403081",
    "time": "Sun, 27 Dec 2026 23:50:47 GMT",
    "ts": 1798415447.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-dahiyeh-strikes-lebanon-israel",
@@ -157,8 +151,7 @@
    "url": "https://www.i24news.tv/he/news/international/middle-east/dahiyeh-strikes-lebanon-israel",
    "time": "Sun, 27 Dec 2026 23:47:37 GMT",
    "ts": 1798415257.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1403080",
@@ -167,8 +160,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403080",
    "time": "Sun, 27 Dec 2026 23:44:01 GMT",
    "ts": 1798415041.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-r1rbzm1z7g",
@@ -177,8 +169,7 @@
    "url": "https://www.ynet.co.il/news/article/r1rbzm1z7g",
    "time": "Mon, 28 Dec 2026 01:42:45 +0200",
    "ts": 1798414965.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403079",
@@ -187,8 +178,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403079",
    "time": "Sun, 27 Dec 2026 23:41:17 GMT",
    "ts": 1798414877.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bj9dw7ymqx",
@@ -197,8 +187,7 @@
    "url": "https://www.ynet.co.il/news/article/bj9dw7ymqx",
    "time": "Mon, 28 Dec 2026 01:40:38 +0200",
    "ts": 1798414838.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968104",
@@ -207,8 +196,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968104",
    "time": "Sun, 27 Dec 2026 23:34:25 GMT",
    "ts": 1798414465.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-h1cf3x1z7x",
@@ -218,8 +206,7 @@
    "time": "Mon, 28 Dec 2026 01:30:00 +0200",
    "ts": 1798414200.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-hy11t711kzmx",
@@ -229,8 +216,7 @@
    "time": "Mon, 28 Dec 2026 01:30:00 +0200",
    "ts": 1798414200.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-sjqfee1gxl",
@@ -240,8 +226,7 @@
    "time": "Mon, 28 Dec 2026 01:30:00 +0200",
    "ts": 1798414200.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-b1zlhg1zxx",
@@ -251,8 +236,7 @@
    "time": "Mon, 28 Dec 2026 01:30:00 +0200",
    "ts": 1798414200.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-yokra15003878",
@@ -261,8 +245,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra15003878",
    "time": "Mon, 28 Dec 2026 01:08:17 +0200",
    "ts": 1798412897.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjl9fzjgql",
@@ -271,8 +254,7 @@
    "url": "https://www.ynet.co.il/news/article/bjl9fzjgql",
    "time": "Mon, 28 Dec 2026 01:07:23 +0200",
    "ts": 1798412843.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra15003425",
@@ -281,8 +263,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra15003425",
    "time": "Mon, 28 Dec 2026 01:06:46 +0200",
    "ts": 1798412806.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra15003398",
@@ -291,8 +272,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra15003398",
    "time": "Mon, 28 Dec 2026 01:05:10 +0200",
    "ts": 1798412710.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra15003831",
@@ -301,8 +281,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra15003831",
    "time": "Mon, 28 Dec 2026 01:03:15 +0200",
    "ts": 1798412595.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra15003439",
@@ -311,8 +290,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra15003439",
    "time": "Mon, 28 Dec 2026 01:00:15 +0200",
    "ts": 1798412415.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968103",
@@ -321,8 +299,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968103",
    "time": "Sun, 27 Dec 2026 22:55:03 GMT",
    "ts": 1798412103.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-sycl4e1mmg",
@@ -331,8 +308,7 @@
    "url": "https://www.ynet.co.il/news/article/sycl4e1mmg",
    "time": "Mon, 28 Dec 2026 00:49:07 +0200",
    "ts": 1798411747.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-syd2i11gmx",
@@ -341,8 +317,7 @@
    "url": "https://www.ynet.co.il/news/article/syd2i11gmx",
    "time": "Mon, 28 Dec 2026 00:46:14 +0200",
    "ts": 1798411574.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sksm9x1mxl",
@@ -351,8 +326,7 @@
    "url": "https://www.ynet.co.il/news/article/sksm9x1mxl",
    "time": "Mon, 28 Dec 2026 00:42:35 +0200",
    "ts": 1798411355.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-b1s8nzjm7g",
@@ -361,8 +335,7 @@
    "url": "https://www.ynet.co.il/news/article/b1s8nzjm7g",
    "time": "Mon, 28 Dec 2026 00:38:59 +0200",
    "ts": 1798411139.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-b1bme00bme",
@@ -371,8 +344,7 @@
    "url": "https://www.ynet.co.il/news/article/b1bme00bme",
    "time": "Mon, 28 Dec 2026 00:30:11 +0200",
    "ts": 1798410611.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra15003174",
@@ -382,8 +354,7 @@
    "time": "Mon, 28 Dec 2026 00:00:00 +0200",
    "ts": 1798408800.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-by0oklkgme",
@@ -392,8 +363,7 @@
    "url": "https://www.ynet.co.il/news/article/by0oklkgme",
    "time": "Sun, 27 Dec 2026 23:57:48 +0200",
    "ts": 1798408668.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hyh6s11kzqx",
@@ -402,8 +372,7 @@
    "url": "https://www.ynet.co.il/news/article/hyh6s11kzqx",
    "time": "Sun, 27 Dec 2026 23:43:32 +0200",
    "ts": 1798407812.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968099",
@@ -412,8 +381,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968099",
    "time": "Sun, 27 Dec 2026 21:40:57 GMT",
    "ts": 1798407657.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rj6fgbygqg",
@@ -422,8 +390,7 @@
    "url": "https://www.ynet.co.il/news/article/rj6fgbygqg",
    "time": "Sun, 27 Dec 2026 23:22:26 +0200",
    "ts": 1798406546.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968098",
@@ -432,8 +399,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968098",
    "time": "Sun, 27 Dec 2026 21:19:40 GMT",
    "ts": 1798406380.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-police-reveal-iranian-involvement-in-protest",
@@ -442,8 +408,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/police-reveal-iranian-involvement-in-protest",
    "time": "Sun, 27 Dec 2026 21:14:12 GMT",
    "ts": 1798406052.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-sy91ylyzml",
@@ -452,8 +417,7 @@
    "url": "https://www.ynet.co.il/news/article/sy91ylyzml",
    "time": "Sun, 27 Dec 2026 23:09:33 +0200",
    "ts": 1798405773.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403068",
@@ -462,8 +426,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1403068",
    "time": "Sun, 27 Dec 2026 21:09:02 GMT",
    "ts": 1798405742.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bkocu2awmg",
@@ -472,8 +435,7 @@
    "url": "https://www.ynet.co.il/news/article/bkocu2awmg",
    "time": "Sun, 27 Dec 2026 23:06:09 +0200",
    "ts": 1798405569.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hjnz6lkzql",
@@ -482,8 +444,7 @@
    "url": "https://www.ynet.co.il/news/article/hjnz6lkzql",
    "time": "Sun, 27 Dec 2026 23:04:38 +0200",
    "ts": 1798405478.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020149-איזנקוט-הנחה-להקים-צוות-נגד-אלימות-והסתה",
@@ -492,8 +453,7 @@
    "url": "https://www.srugim.co.il/101020149-איזנקוט-הנחה-להקים-צוות-נגד-אלימות-והסתה",
    "time": "Sun, 27 Dec 2026 21:01:28 GMT",
    "ts": 1798405288.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rjksjljmmx",
@@ -502,8 +462,7 @@
    "url": "https://www.ynet.co.il/news/article/rjksjljmmx",
    "time": "Sun, 27 Dec 2026 22:59:46 +0200",
    "ts": 1798405186.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968095",
@@ -512,8 +471,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968095",
    "time": "Sun, 27 Dec 2026 20:57:57 GMT",
    "ts": 1798405077.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020148-טראמפ-ביקשתי-מאיזנקוט-לנרמל-את-היחסים-עם",
@@ -522,8 +480,7 @@
    "url": "https://www.srugim.co.il/101020148-טראמפ-ביקשתי-מאיזנקוט-לנרמל-את-היחסים-עם",
    "time": "Sun, 27 Dec 2026 20:52:40 GMT",
    "ts": 1798404760.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403067",
@@ -532,8 +489,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403067",
    "time": "Sun, 27 Dec 2026 20:48:39 GMT",
    "ts": 1798404519.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sk8byl1gmx",
@@ -542,8 +498,7 @@
    "url": "https://www.ynet.co.il/news/article/sk8byl1gmx",
    "time": "Sun, 27 Dec 2026 22:47:53 +0200",
    "ts": 1798404473.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403066",
@@ -552,8 +507,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403066",
    "time": "Sun, 27 Dec 2026 20:47:01 GMT",
    "ts": 1798404421.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968093",
@@ -562,8 +516,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968093",
    "time": "Sun, 27 Dec 2026 20:46:23 GMT",
    "ts": 1798404383.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403060",
@@ -572,8 +525,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403060",
    "time": "Sun, 27 Dec 2026 20:44:14 GMT",
    "ts": 1798404254.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968092",
@@ -582,8 +534,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968092",
    "time": "Sun, 27 Dec 2026 20:40:56 GMT",
    "ts": 1798404056.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968091",
@@ -592,8 +543,7 @@
    "url": "https://www.walla.co.il/news/israel/383968091",
    "time": "Sun, 27 Dec 2026 20:40:36 GMT",
    "ts": 1798404036.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403063",
@@ -602,8 +552,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403063",
    "time": "Sun, 27 Dec 2026 20:38:15 GMT",
    "ts": 1798403895.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968090",
@@ -13682,15 +13631,6 @@
    "time": "Thu, 24 Dec 2026 18:40:41 GMT",
    "ts": 1798137641.0,
    "src": "i24"
-  },
-  {
-   "id": "walla-383967699",
-   "title": "תושב עכו נעצר בחשד לאיומים על ח\"כ יונתן שלו ומשפחתו",
-   "text": "תושב עכו בן 35 נעצר הערב (חמישי) בחשד שאיים על חבר הכנסת יונתן שלו ובני משפחתו ברשת החברתית ובשיחה טלפונית. החקירה נפתחה בעקבות דיווח שהתקבל היום מהכנסת. שוטרי תחנת עכו איתרו את החשוד ועצרו אותו לחקירה, שבסיומה נכלא.",
-   "url": "https://www.walla.co.il/news/breaking-news/383967699",
-   "time": "Thu, 24 Dec 2026 18:35:37 GMT",
-   "ts": 1798137337.0,
-   "src": "walla"
   }
  ]
 }
