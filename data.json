@@ -1,14 +1,31 @@
 {
  "items": [
   {
+   "id": "ynet-bk11uxdgfqx",
+   "title": "הכנסת אישרה את הגדלת מספר חברי ועדת החוץ והביטחון מ-17 ל-19",
+   "text": "מליאת הכנסת אישרה את הגדלת מספר חברי ועדת החוץ והביטחון מ-17 ל-19. לוועדה יצטרפו חבר כנסת מטעם הקואליציה, מסיעת ישר, וחבר כנסת מטעם האופוזיציה, מסיעת הליכוד. 12 חברי כנסת תמכו בהצעה, ללא מתנגדים או נמנעים.",
+   "url": "https://www.ynet.co.il/news/article/bk11uxdgfqx",
+   "time": "Tue, 29 Dec 2026 00:35:14 +0200",
+   "ts": 1798497314.0,
+   "src": "ynet"
+  },
+  {
+   "id": "walla-383968315",
+   "title": "הכנסת אישרה להגדיל את מספר חברי ועדת החוץ והביטחון ל-19 ח״כים",
+   "text": "מליאת הכנסת אישרה הלילה (שלישי) את הצעת ועדת הכנסת להגדיל את מספר חברי ועדת החוץ והביטחון מ-17 ל-19. לוועדה יצטרפו נציג מסיעת ישר! מטעם הקואליציה ונציג מסיעת הליכוד מטעם האופוזיציה. ההצעה אושרה בתמיכת 12 חברי כנסת, ללא מתנגדים או נמנעים.",
+   "url": "https://www.walla.co.il/news/breaking-news/383968315",
+   "time": "Mon, 28 Dec 2026 22:35:12 GMT",
+   "ts": 1798497312.0,
+   "src": "walla"
+  },
+  {
    "id": "ynet-s1hlruez7e",
    "title": "מליאת הכנסת אישרה את מינוי סגני יו\"ר הכנסת, בהם מירי רגב ויעקב ברדוגו",
    "text": "מליאת הכנסת אישרה ברוב של 54 תומכים מול 38 מתנגדים את מינוי סגני יו\"ר הכנסת. חברי הכנסת מירי רגב, יעקב ברדוגו, לימור סון הר-מלך, מיכאל מלכיאלי וצבי מור יכהנו בתפקיד לאורך כל תקופת כהונתה של הכנסת ה-26. חברי הכנסת נאור שירי, מיכל נגרי, אחמד טיבי, מיכל רוזין, וליד טאהא, רפאל בן שטרית ויצחק פינדרוס יכהנו בתפקיד לסירוגין, כך שבכל עת יכהנו 11 סגנים.",
    "url": "https://www.ynet.co.il/news/article/s1hlruez7e",
    "time": "Tue, 29 Dec 2026 00:13:30 +0200",
    "ts": 1798496010.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra15004912",
@@ -17,8 +34,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra15004912",
    "time": "Tue, 29 Dec 2026 00:10:00 +0200",
    "ts": 1798495800.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968314",
@@ -27,8 +43,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968314",
    "time": "Mon, 28 Dec 2026 22:08:24 GMT",
    "ts": 1798495704.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403437",
@@ -47,8 +62,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra15004862",
    "time": "Tue, 29 Dec 2026 00:08:00 +0200",
    "ts": 1798495680.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra15004848",
@@ -57,8 +71,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra15004848",
    "time": "Tue, 29 Dec 2026 00:06:00 +0200",
    "ts": 1798495560.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra15004855",
@@ -67,8 +80,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra15004855",
    "time": "Tue, 29 Dec 2026 00:04:00 +0200",
    "ts": 1798495440.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403436",
@@ -87,8 +99,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra15004869",
    "time": "Tue, 29 Dec 2026 00:02:00 +0200",
    "ts": 1798495320.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra15004229",
@@ -98,8 +109,7 @@
    "time": "Tue, 29 Dec 2026 00:00:00 +0200",
    "ts": 1798495200.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-yokra15003097",
@@ -109,8 +119,7 @@
    "time": "Tue, 29 Dec 2026 00:00:00 +0200",
    "ts": 1798495200.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-syl00fsxf7l",
@@ -119,8 +128,7 @@
    "url": "https://www.ynet.co.il/news/article/syl00fsxf7l",
    "time": "Mon, 28 Dec 2026 23:55:28 +0200",
    "ts": 1798494928.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968313",
@@ -129,8 +137,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968313",
    "time": "Mon, 28 Dec 2026 21:50:59 GMT",
    "ts": 1798494659.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403435",
@@ -169,8 +176,7 @@
    "url": "https://www.srugim.co.il/101020297-בשורה-משמחת-להורים-ההוצאה-שעשויה-לרדת",
    "time": "Mon, 28 Dec 2026 21:24:55 GMT",
    "ts": 1798493095.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-h1zrglxzme",
@@ -179,8 +185,7 @@
    "url": "https://www.ynet.co.il/news/article/h1zrglxzme",
    "time": "Mon, 28 Dec 2026 23:22:40 +0200",
    "ts": 1798492960.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403431",
@@ -199,8 +204,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968311",
    "time": "Mon, 28 Dec 2026 21:20:46 GMT",
    "ts": 1798492846.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-byu2gilg7x",
@@ -210,8 +214,7 @@
    "time": "Mon, 28 Dec 2026 23:20:31 +0200",
    "ts": 1798492831.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "i24-rabies-puppy-hod-hasharon",
@@ -220,8 +223,7 @@
    "url": "https://www.i24news.tv/he/news/news/health/rabies-puppy-hod-hasharon",
    "time": "Mon, 28 Dec 2026 21:20:10 GMT",
    "ts": 1798492810.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1403430",
@@ -240,8 +242,7 @@
    "url": "https://www.srugim.co.il/101020296-שלוש-שנים-אחרי-הטבח-אופק-פגשה-את-מי",
    "time": "Mon, 28 Dec 2026 21:14:42 GMT",
    "ts": 1798492482.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rj0wkremqe",
@@ -250,8 +251,7 @@
    "url": "https://www.ynet.co.il/news/article/rj0wkremqe",
    "time": "Mon, 28 Dec 2026 23:08:26 +0200",
    "ts": 1798492106.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rk9sovgz7l",
@@ -260,8 +260,7 @@
    "url": "https://www.ynet.co.il/news/article/rk9sovgz7l",
    "time": "Mon, 28 Dec 2026 23:02:19 +0200",
    "ts": 1798491739.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020295-הרב-יהושע-ון-דייק-על-הרב-דב-לנדו-להיזהר",
@@ -270,8 +269,7 @@
    "url": "https://www.srugim.co.il/101020295-הרב-יהושע-ון-דייק-על-הרב-דב-לנדו-להיזהר",
    "time": "Mon, 28 Dec 2026 21:00:57 GMT",
    "ts": 1798491657.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-syxfxngfxg",
@@ -280,8 +278,7 @@
    "url": "https://www.ynet.co.il/news/article/syxfxngfxg",
    "time": "Mon, 28 Dec 2026 22:59:51 +0200",
    "ts": 1798491591.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rj6anzlmmg",
@@ -290,8 +287,7 @@
    "url": "https://www.ynet.co.il/news/article/rj6anzlmmg",
    "time": "Mon, 28 Dec 2026 22:54:17 +0200",
    "ts": 1798491257.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hjpqyseg7e",
@@ -301,8 +297,7 @@
    "time": "Mon, 28 Dec 2026 22:48:45 +0200",
    "ts": 1798490925.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101020292-סערה-ברבנות-אם-תאשר-הבשר-יהיה-בכשרות-הרב",
@@ -311,8 +306,7 @@
    "url": "https://www.srugim.co.il/101020292-סערה-ברבנות-אם-תאשר-הבשר-יהיה-בכשרות-הרב",
    "time": "Mon, 28 Dec 2026 20:48:27 GMT",
    "ts": 1798490907.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020294-ברוך-דיין-האמת-הלך-לעולמו-העיתונאי-שמעון",
@@ -321,8 +315,7 @@
    "url": "https://www.srugim.co.il/101020294-ברוך-דיין-האמת-הלך-לעולמו-העיתונאי-שמעון",
    "time": "Mon, 28 Dec 2026 20:39:51 GMT",
    "ts": 1798490391.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020293-הסיוט-של-כל-הורה-שלושה-ילדים-מאותה-שכבה",
@@ -331,8 +324,7 @@
    "url": "https://www.srugim.co.il/101020293-הסיוט-של-כל-הורה-שלושה-ילדים-מאותה-שכבה",
    "time": "Mon, 28 Dec 2026 20:37:06 GMT",
    "ts": 1798490226.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-syas004gz7x",
@@ -341,8 +333,7 @@
    "url": "https://www.ynet.co.il/news/article/syas004gz7x",
    "time": "Mon, 28 Dec 2026 22:36:38 +0200",
    "ts": 1798490198.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968307",
@@ -351,8 +342,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968307",
    "time": "Mon, 28 Dec 2026 20:35:44 GMT",
    "ts": 1798490144.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-ryqhvrxfxl",
@@ -361,8 +351,7 @@
    "url": "https://www.ynet.co.il/news/article/ryqhvrxfxl",
    "time": "Mon, 28 Dec 2026 22:35:03 +0200",
    "ts": 1798490103.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkiriakz7e",
@@ -371,8 +360,7 @@
    "url": "https://www.ynet.co.il/news/article/rkiriakz7e",
    "time": "Mon, 28 Dec 2026 22:31:27 +0200",
    "ts": 1798489887.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403422",
@@ -401,8 +389,7 @@
    "url": "https://www.ynet.co.il/news/article/r13asexz7e",
    "time": "Mon, 28 Dec 2026 22:24:11 +0200",
    "ts": 1798489451.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-s11t0mlgqx",
@@ -411,8 +398,7 @@
    "url": "https://www.ynet.co.il/news/article/s11t0mlgqx",
    "time": "Mon, 28 Dec 2026 22:21:11 +0200",
    "ts": 1798489271.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968304",
@@ -421,8 +407,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968304",
    "time": "Mon, 28 Dec 2026 20:14:25 GMT",
    "ts": 1798488865.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-smotrich-attacks-government-over-coalition",
@@ -431,8 +416,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/smotrich-attacks-government-over-coalition",
    "time": "Mon, 28 Dec 2026 20:11:49 GMT",
    "ts": 1798488709.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hyu7nfgfmg",
@@ -441,8 +425,7 @@
    "url": "https://www.ynet.co.il/news/article/hyu7nfgfmg",
    "time": "Mon, 28 Dec 2026 22:09:53 +0200",
    "ts": 1798488593.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-skbhrmegxg",
@@ -451,8 +434,7 @@
    "url": "https://www.ynet.co.il/news/article/skbhrmegxg",
    "time": "Mon, 28 Dec 2026 21:59:32 +0200",
    "ts": 1798487972.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403409",
@@ -472,8 +454,7 @@
    "time": "Mon, 28 Dec 2026 21:48:37 +0200",
    "ts": 1798487317.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383968302",
@@ -482,8 +463,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968302",
    "time": "Mon, 28 Dec 2026 19:46:45 GMT",
    "ts": 1798487205.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-wolt-courier-attacked-stabbed-robbed-south",
@@ -492,8 +472,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/wolt-courier-attacked-stabbed-robbed-south",
    "time": "Mon, 28 Dec 2026 19:41:28 GMT",
    "ts": 1798486888.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-r1fk94xfme",
@@ -503,8 +482,7 @@
    "time": "Mon, 28 Dec 2026 21:40:59 +0200",
    "ts": 1798486859.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "i24-man-near-minister-golan-arrested-murder-plot",
@@ -513,8 +491,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/man-near-minister-golan-arrested-murder-plot",
    "time": "Mon, 28 Dec 2026 19:33:30 GMT",
    "ts": 1798486410.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1403406",
@@ -533,8 +510,7 @@
    "url": "https://www.ynet.co.il/news/article/r1hd8bxfml",
    "time": "Mon, 28 Dec 2026 21:29:19 +0200",
    "ts": 1798486159.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-s1onkxgzqx",
@@ -543,8 +519,7 @@
    "url": "https://www.ynet.co.il/news/article/s1onkxgzqx",
    "time": "Mon, 28 Dec 2026 21:27:45 +0200",
    "ts": 1798486065.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sjyhg4egql",
@@ -553,8 +528,7 @@
    "url": "https://www.ynet.co.il/news/article/sjyhg4egql",
    "time": "Mon, 28 Dec 2026 21:27:00 +0200",
    "ts": 1798486020.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968300",
@@ -563,8 +537,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968300",
    "time": "Mon, 28 Dec 2026 19:26:49 GMT",
    "ts": 1798486009.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403398",
@@ -583,8 +556,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/bat-yam-elderly-woman-killed-by-bus",
    "time": "Mon, 28 Dec 2026 19:14:16 GMT",
    "ts": 1798485256.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-sjrlsmgmme",
@@ -593,8 +565,7 @@
    "url": "https://www.ynet.co.il/news/article/sjrlsmgmme",
    "time": "Mon, 28 Dec 2026 21:11:02 +0200",
    "ts": 1798485062.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h1fvzngzqx",
@@ -603,8 +574,7 @@
    "url": "https://www.ynet.co.il/news/article/h1fvzngzqx",
    "time": "Mon, 28 Dec 2026 21:10:24 +0200",
    "ts": 1798485024.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-internet-star-arrested-threatening-ahmad-tibi",
@@ -13658,24 +13628,6 @@
    "time": "Sat, 26 Dec 2026 18:33:57 +0200",
    "ts": 1798302837.0,
    "src": "ynet"
-  },
-  {
-   "id": "maariv-article-1402624",
-   "title": "ראש עיריית חיפה יונה יהב נפרד מבן דודו: \"מחלוצי הטלוויזיה הישראלית\"",
-   "text": "ראש עיריית חיפה יונה יהב בהספד לזכרו של בן דודו, מפיק הטלוויזיה אהרל'ה גולדפינגר שהלך היום לעולמו: \"אהרל'ה גולדפינגר, בן דודי האהוב, איננו. \"באנו ממשפחה קטנה, והקשר בינינו היה הרבה מעבר לקשר שבין בני דודים. אהרל'ה היה לי כאח, חבר קרוב ואדם שתמיד היה טוב לשוחח איתו, לשמוע את דעתו ולהיוועץ בו. ידעתי תמיד שיש לי הרבה מה ללמוד ממנו, מחוכמתו ומניסיון חייו העשיר. \"אהרל'ה היה אדם רב כישרונות, איש חזון ויצירה, מחלוצי הטלוויזיה הישראלית וממעצבי דמותה. במשך קרוב לחמישה עשורים היה שותף לכתיבת ההיסטוריה של השידור הציבורי בישראל, מימיו הראשונים ועד לסגירת הערוץ הראשון. \"הוא עמד מאחורי כמה מהתוכניות האייקוניות ביותר בתולדות הטלוויזיה הישראלית, והיה שותף להפקת משדרים היסטוריים שליוו את מדינת ישראל ברגעים מכוננים בתולדותיה. \"תרומתו יוצאת הדופן לעיצוב התרבות הישראלית ולזיכרון הקולקטיבי שלנו תישאר עמנו עוד שנים רבות. רבים הכירו את אהרל'ה גולדפינגר כאיש הטלוויזיה המוערך והיוצר המחונן. אני זכיתי להכיר אותו כאהרל'ה שלי, כאדם הקרוב ללבי וכחלק בלתי נפרד מסיפור חיי. \"לכתו מותירה בי חלל גדול. אתגעגע לשיחות שלנו, לעצותיו, לחוכמתו ובעיקר לנוכחותו בחיי. לבי וכאבי עם עמיאלה רעייתו, הילדים ושאר בני ובנות משפחת גולדפינגר האהובה שלנו, השותפים לצערי הגדול.  נוח על משכבך בשלום, אהרל'ה יקר שלי. יהי זכרך ברוך\".",
-   "url": "https://www.maariv.co.il/breaking-news/article-1402624",
-   "time": "Sat, 26 Dec 2026 16:32:26 GMT",
-   "ts": 1798302746.0,
-   "src": "maariv"
-  },
-  {
-   "id": "walla-383967850",
-   "title": "בן 29 נעצר בחשד לאיומים על השר לביטחון פנים",
-   "text": "שוטרי תחנת בת ים עצרו אמש (שישי) צעיר בן 29 בחשד לפרסום איומים כלפי נבחר ציבור ברשת החברתית. החשוד הועבר לחקירה בתחנת המשטרה, שבסיומה נכלא. הערב תבקש המשטרה להאריך את מעצרו בבית המשפט.",
-   "url": "https://www.walla.co.il/news/breaking-news/383967850",
-   "time": "Sat, 26 Dec 2026 16:30:58 GMT",
-   "ts": 1798302658.0,
-   "src": "walla"
   }
  ]
 }
