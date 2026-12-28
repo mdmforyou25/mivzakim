@@ -7,7 +7,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403209",
    "time": "Mon, 28 Dec 2026 10:19:17 GMT",
    "ts": 1798453157.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383968166",
@@ -16,7 +17,8 @@
    "url": "https://www.walla.co.il/news/israel/383968166",
    "time": "Mon, 28 Dec 2026 10:18:28 GMT",
    "ts": 1798453108.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403208",
@@ -25,7 +27,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403208",
    "time": "Mon, 28 Dec 2026 10:18:28 GMT",
    "ts": 1798453108.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403204",
@@ -34,7 +37,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403204",
    "time": "Mon, 28 Dec 2026 10:17:38 GMT",
    "ts": 1798453058.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101020209-רפואה-שלמה-השופטת-נאוה-ברוורמן-נפצעה",
@@ -43,7 +47,8 @@
    "url": "https://www.srugim.co.il/101020209-רפואה-שלמה-השופטת-נאוה-ברוורמן-נפצעה",
    "time": "Mon, 28 Dec 2026 10:16:39 GMT",
    "ts": 1798452999.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101020211-בר-זומר-נפרדת-בדמעות-אני-מהבוקר-בוכה-קשה",
@@ -52,7 +57,8 @@
    "url": "https://www.srugim.co.il/101020211-בר-זומר-נפרדת-בדמעות-אני-מהבוקר-בוכה-קשה",
    "time": "Mon, 28 Dec 2026 10:14:07 GMT",
    "ts": 1798452847.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383968165",
@@ -62,7 +68,8 @@
    "time": "Mon, 28 Dec 2026 10:14:01 GMT",
    "ts": 1798452841.0,
    "src": "walla",
-   "cat": "תרבות"
+   "cat": "תרבות",
+   "audio": 1
   },
   {
    "id": "ynet-bkiif31zxx",
@@ -71,7 +78,8 @@
    "url": "https://www.ynet.co.il/news/article/bkiif31zxx",
    "time": "Mon, 28 Dec 2026 12:12:11 +0200",
    "ts": 1798452731.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403202",
@@ -80,7 +88,8 @@
    "url": "https://www.maariv.co.il/news/viral/article-1403202",
    "time": "Mon, 28 Dec 2026 10:10:06 GMT",
    "ts": 1798452606.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383968164",
@@ -89,7 +98,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968164",
    "time": "Mon, 28 Dec 2026 10:09:04 GMT",
    "ts": 1798452544.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "walla-383968163",
@@ -98,7 +108,8 @@
    "url": "https://www.walla.co.il/news/israel/383968163",
    "time": "Mon, 28 Dec 2026 10:08:52 GMT",
    "ts": 1798452532.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "walla-3880881",
@@ -107,7 +118,8 @@
    "url": "https://www.walla.co.il/news/israel/3880881",
    "time": "Mon, 28 Dec 2026 10:08:00 GMT",
    "ts": 1798452480.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101020210-רוטמן-על-בכר-בושה-ללשכת-עורכי-הדין-ובושה",
@@ -116,7 +128,8 @@
    "url": "https://www.srugim.co.il/101020210-רוטמן-על-בכר-בושה-ללשכת-עורכי-הדין-ובושה",
    "time": "Mon, 28 Dec 2026 10:07:20 GMT",
    "ts": 1798452440.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-hyfszn1g7e",
@@ -125,7 +138,8 @@
    "url": "https://www.ynet.co.il/news/article/hyfszn1g7e",
    "time": "Mon, 28 Dec 2026 12:04:50 +0200",
    "ts": 1798452290.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101020207-עמית-בכר-הטיח-בהלומי-הקרב-אתם-לא-יהודים",
@@ -134,7 +148,8 @@
    "url": "https://www.srugim.co.il/101020207-עמית-בכר-הטיח-בהלומי-הקרב-אתם-לא-יהודים",
    "time": "Mon, 28 Dec 2026 10:03:59 GMT",
    "ts": 1798452239.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101020203-עשרות-אלפי-מדבקות-נגד-קניוני-עזריאלי",
@@ -143,7 +158,8 @@
    "url": "https://www.srugim.co.il/101020203-עשרות-אלפי-מדבקות-נגד-קניוני-עזריאלי",
    "time": "Mon, 28 Dec 2026 10:03:03 GMT",
    "ts": 1798452183.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403200",
@@ -152,7 +168,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403200",
    "time": "Mon, 28 Dec 2026 10:01:54 GMT",
    "ts": 1798452114.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403198",
@@ -161,7 +178,8 @@
    "url": "https://www.maariv.co.il/news/law/article-1403198",
    "time": "Mon, 28 Dec 2026 09:58:31 GMT",
    "ts": 1798451911.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101020208-דרמה-בבית-המשפט-שאול-אלוביץ-זוכה-משני",
@@ -170,7 +188,8 @@
    "url": "https://www.srugim.co.il/101020208-דרמה-בבית-המשפט-שאול-אלוביץ-זוכה-משני",
    "time": "Mon, 28 Dec 2026 09:56:39 GMT",
    "ts": 1798451799.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-bkj0cjygqx",
@@ -180,7 +199,8 @@
    "time": "Mon, 28 Dec 2026 11:55:59 +0200",
    "ts": 1798451759.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403196",
@@ -189,7 +209,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403196",
    "time": "Mon, 28 Dec 2026 09:54:16 GMT",
    "ts": 1798451656.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "i24-bezeq-yes-affair-elovitch-acquitted-two-charges",
@@ -198,7 +219,8 @@
    "url": "https://www.i24news.tv/he/news/news/law/bezeq-yes-affair-elovitch-acquitted-two-charges",
    "time": "Mon, 28 Dec 2026 09:52:42 GMT",
    "ts": 1798451562.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "ynet-skxe112ygml",
@@ -207,7 +229,8 @@
    "url": "https://www.ynet.co.il/news/article/skxe112ygml",
    "time": "Mon, 28 Dec 2026 11:52:26 +0200",
    "ts": 1798451546.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101020206-סוף-עידן-אחרי-60-שנה-זה-המוצר-שתנובה",
@@ -216,7 +239,8 @@
    "url": "https://www.srugim.co.il/101020206-סוף-עידן-אחרי-60-שנה-זה-המוצר-שתנובה",
    "time": "Mon, 28 Dec 2026 09:49:47 GMT",
    "ts": 1798451387.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101020205-פרגיות-צרובות-ברוטב-שום-לימון-ועשבי",
@@ -225,7 +249,8 @@
    "url": "https://www.srugim.co.il/101020205-פרגיות-צרובות-ברוטב-שום-לימון-ועשבי",
    "time": "Mon, 28 Dec 2026 09:47:24 GMT",
    "ts": 1798451244.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403191",
@@ -234,7 +259,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1403191",
    "time": "Mon, 28 Dec 2026 09:46:34 GMT",
    "ts": 1798451194.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101020204-סלמון-בציפוי-שום-דבש-ושומשום-על-מצע-אורז",
@@ -243,7 +269,8 @@
    "url": "https://www.srugim.co.il/101020204-סלמון-בציפוי-שום-דבש-ושומשום-על-מצע-אורז",
    "time": "Mon, 28 Dec 2026 09:43:50 GMT",
    "ts": 1798451030.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "i24-knesset-committee-uproar-bar-chair-veterans",
@@ -252,7 +279,8 @@
    "url": "https://www.i24news.tv/he/news/news/politics/knesset-committee-uproar-bar-chair-veterans",
    "time": "Mon, 28 Dec 2026 09:43:49 GMT",
    "ts": 1798451029.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "walla-383968159",
@@ -261,7 +289,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968159",
    "time": "Mon, 28 Dec 2026 09:43:44 GMT",
    "ts": 1798451024.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "walla-383968157",
@@ -270,7 +299,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968157",
    "time": "Mon, 28 Dec 2026 09:42:32 GMT",
    "ts": 1798450952.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403186",
@@ -279,7 +309,8 @@
    "url": "https://www.maariv.co.il/news/viral/article-1403186",
    "time": "Mon, 28 Dec 2026 09:40:36 GMT",
    "ts": 1798450836.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403187",
@@ -288,7 +319,8 @@
    "url": "https://www.maariv.co.il/news/law/article-1403187",
    "time": "Mon, 28 Dec 2026 09:38:42 GMT",
    "ts": 1798450722.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403185",
@@ -297,7 +329,8 @@
    "url": "https://www.maariv.co.il/news/military/article-1403185",
    "time": "Mon, 28 Dec 2026 09:35:57 GMT",
    "ts": 1798450557.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101020201-בן-כספית-חושף-הוא-גמגם-וכמעט-בכה-לי",
@@ -306,7 +339,8 @@
    "url": "https://www.srugim.co.il/101020201-בן-כספית-חושף-הוא-גמגם-וכמעט-בכה-לי",
    "time": "Mon, 28 Dec 2026 09:35:44 GMT",
    "ts": 1798450544.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403184",
@@ -315,7 +349,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403184",
    "time": "Mon, 28 Dec 2026 09:34:29 GMT",
    "ts": 1798450469.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101020202-התגעגעתם-דניאל-הגרי-חוזר-למסך-בתדרוך",
@@ -324,7 +359,8 @@
    "url": "https://www.srugim.co.il/101020202-התגעגעתם-דניאל-הגרי-חוזר-למסך-בתדרוך",
    "time": "Mon, 28 Dec 2026 09:34:18 GMT",
    "ts": 1798450458.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-ryma7ojmqg",
@@ -333,7 +369,8 @@
    "url": "https://www.ynet.co.il/news/article/ryma7ojmqg",
    "time": "Mon, 28 Dec 2026 11:33:09 +0200",
    "ts": 1798450389.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-h1sqng3117g",
@@ -343,7 +380,8 @@
    "time": "Mon, 28 Dec 2026 11:32:19 +0200",
    "ts": 1798450339.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "ynet-bknvusyzxe",
@@ -353,7 +391,8 @@
    "time": "Mon, 28 Dec 2026 11:30:32 +0200",
    "ts": 1798450232.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "walla-383968155",
@@ -362,7 +401,8 @@
    "url": "https://www.walla.co.il/news/israel/383968155",
    "time": "Mon, 28 Dec 2026 09:30:22 GMT",
    "ts": 1798450222.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-h1jhusjf7x",
@@ -371,7 +411,8 @@
    "url": "https://www.ynet.co.il/news/article/h1jhusjf7x",
    "time": "Mon, 28 Dec 2026 11:29:53 +0200",
    "ts": 1798450193.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403180",
@@ -380,7 +421,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403180",
    "time": "Mon, 28 Dec 2026 09:29:49 GMT",
    "ts": 1798450189.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-bkigyqkz7l",
@@ -390,7 +432,8 @@
    "time": "Mon, 28 Dec 2026 11:29:42 +0200",
    "ts": 1798450182.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "srugim-101020200-בשעה-טובה-השחקנית-הישראלית-בהיריון-ראשון",
@@ -399,7 +442,8 @@
    "url": "https://www.srugim.co.il/101020200-בשעה-טובה-השחקנית-הישראלית-בהיריון-ראשון",
    "time": "Mon, 28 Dec 2026 09:29:36 GMT",
    "ts": 1798450176.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-bk8nfiyfxe",
@@ -408,7 +452,8 @@
    "url": "https://www.ynet.co.il/news/article/bk8nfiyfxe",
    "time": "Mon, 28 Dec 2026 11:28:37 +0200",
    "ts": 1798450117.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101020198-יקי-רייסנר-על-הזוגיות-החדשה-היא-מדהימה",
@@ -417,7 +462,8 @@
    "url": "https://www.srugim.co.il/101020198-יקי-רייסנר-על-הזוגיות-החדשה-היא-מדהימה",
    "time": "Mon, 28 Dec 2026 09:27:38 GMT",
    "ts": 1798450058.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403181",
@@ -426,7 +472,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403181",
    "time": "Mon, 28 Dec 2026 09:25:37 GMT",
    "ts": 1798449937.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101020199-משרד-המשפטים-בהודעה-חשובה-לציבור",
@@ -435,7 +482,8 @@
    "url": "https://www.srugim.co.il/101020199-משרד-המשפטים-בהודעה-חשובה-לציבור",
    "time": "Mon, 28 Dec 2026 09:23:12 GMT",
    "ts": 1798449792.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403179",
@@ -444,7 +492,8 @@
    "url": "https://www.maariv.co.il/news/law/article-1403179",
    "time": "Mon, 28 Dec 2026 09:23:05 GMT",
    "ts": 1798449785.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403175",
@@ -453,7 +502,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403175",
    "time": "Mon, 28 Dec 2026 09:19:09 GMT",
    "ts": 1798449549.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403176",
@@ -462,7 +512,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403176",
    "time": "Mon, 28 Dec 2026 09:17:46 GMT",
    "ts": 1798449466.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101020195-מהרב-הראשי-ועד-אמו-של-הירש-גולדברג-פולין",
@@ -471,7 +522,8 @@
    "url": "https://www.srugim.co.il/101020195-מהרב-הראשי-ועד-אמו-של-הירש-גולדברג-פולין",
    "time": "Mon, 28 Dec 2026 09:16:17 GMT",
    "ts": 1798449377.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101020193-ב-4-מילים-התגובה-הראשונה-בקובה-לתקיפה",
@@ -480,7 +532,8 @@
    "url": "https://www.srugim.co.il/101020193-ב-4-מילים-התגובה-הראשונה-בקובה-לתקיפה",
    "time": "Mon, 28 Dec 2026 09:13:57 GMT",
    "ts": 1798449237.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101020196-משה-כחלון-טוען-אנחנו-בדרך-לממשלת-אחדות",
@@ -489,7 +542,8 @@
    "url": "https://www.srugim.co.il/101020196-משה-כחלון-טוען-אנחנו-בדרך-לממשלת-אחדות",
    "time": "Mon, 28 Dec 2026 09:13:32 GMT",
    "ts": 1798449212.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403173",
@@ -498,7 +552,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403173",
    "time": "Mon, 28 Dec 2026 09:13:26 GMT",
    "ts": 1798449206.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383968150",
@@ -507,7 +562,8 @@
    "url": "https://www.walla.co.il/news/israel/383968150",
    "time": "Mon, 28 Dec 2026 09:13:23 GMT",
    "ts": 1798449203.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-bkocu2awmg",
@@ -516,7 +572,8 @@
    "url": "https://www.ynet.co.il/news/article/bkocu2awmg",
    "time": "Mon, 28 Dec 2026 11:12:23 +0200",
    "ts": 1798449143.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-hkgzc9yfxe",
@@ -525,7 +582,8 @@
    "url": "https://www.ynet.co.il/news/article/hkgzc9yfxe",
    "time": "Mon, 28 Dec 2026 11:11:41 +0200",
    "ts": 1798449101.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403171",
@@ -534,7 +592,8 @@
    "url": "https://www.maariv.co.il/news/law/article-1403171",
    "time": "Mon, 28 Dec 2026 09:10:03 GMT",
    "ts": 1798449003.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403169",
@@ -543,7 +602,8 @@
    "url": "https://www.maariv.co.il/news/law/article-1403169",
    "time": "Mon, 28 Dec 2026 09:09:13 GMT",
    "ts": 1798448953.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383968149",
