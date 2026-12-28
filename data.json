@@ -1,14 +1,22 @@
 {
  "items": [
   {
+   "id": "maariv-article-1403082",
+   "title": "דיווח: תיעודים ברשתות הערביות על התקיפות בלבנון | צפו",
+   "text": "ברשתות הערביות מפורסמים תיעודים מהתקיפות שהתרחשו הלילה בביירות. כאמור, בישראל מכחישים כל מעורבות של צה\"ל.  תיעוד מביירות (צילום :רשתות ערביות)",
+   "url": "https://www.maariv.co.il/breaking-news/article-1403082",
+   "time": "Sun, 27 Dec 2026 23:59:23 GMT",
+   "ts": 1798415963.0,
+   "src": "maariv"
+  },
+  {
    "id": "ynet-r157bmkfqe",
    "title": "דיווחים בלבנון על תקיפות בדאחייה, צה\"ל: לא מכירים",
    "text": "רשת \"אל-מיאדין\" הלבנונית, המזוהה עם חיזבאללה, דיווחה על תקיפות ישראליות בדאחייה של ביירות, בשכונה מאדי. לפי הדיווחים, יש הרוגים ופצועים בזירה והתקיפות כוונו לעבר חניון תת-קרקעי הממוקם מתחת לכמה בניינים, תוך שימוש בפצצות חודרות בונקרים. בצה\"ל לא מוכר תקיפות בלבנון.",
    "url": "https://www.ynet.co.il/news/article/r157bmkfqe",
    "time": "Mon, 28 Dec 2026 01:54:53 +0200",
    "ts": 1798415693.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403081",
@@ -17,8 +25,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403081",
    "time": "Sun, 27 Dec 2026 23:50:47 GMT",
    "ts": 1798415447.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-dahiyeh-strikes-lebanon-israel",
@@ -27,8 +34,7 @@
    "url": "https://www.i24news.tv/he/news/international/middle-east/dahiyeh-strikes-lebanon-israel",
    "time": "Sun, 27 Dec 2026 23:47:37 GMT",
    "ts": 1798415257.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1403080",
@@ -37,18 +43,16 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403080",
    "time": "Sun, 27 Dec 2026 23:44:01 GMT",
    "ts": 1798415041.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-r1rbzm1z7g",
-   "title": "דיווח בלבנון: צה\"ל תקף בדאחייה, יש הרוגים",
+   "title": "דיווחים בלבנון על תקיפות בדאחייה, צה\"ל: לא מכירים",
    "text": "בערוץ אל-מיאדין דיווחו על תקיפות ישראליות בדאחייה של ביירות, בשכונה מאדי.  פרטים נוספים מיד.",
    "url": "https://www.ynet.co.il/news/article/r1rbzm1z7g",
    "time": "Mon, 28 Dec 2026 01:42:45 +0200",
    "ts": 1798414965.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403079",
@@ -57,8 +61,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403079",
    "time": "Sun, 27 Dec 2026 23:41:17 GMT",
    "ts": 1798414877.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bj9dw7ymqx",
@@ -67,8 +70,7 @@
    "url": "https://www.ynet.co.il/news/article/bj9dw7ymqx",
    "time": "Mon, 28 Dec 2026 01:40:38 +0200",
    "ts": 1798414838.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968104",
@@ -77,8 +79,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968104",
    "time": "Sun, 27 Dec 2026 23:34:25 GMT",
    "ts": 1798414465.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-h1cf3x1z7x",
@@ -88,8 +89,7 @@
    "time": "Mon, 28 Dec 2026 01:30:00 +0200",
    "ts": 1798414200.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-hy11t711kzmx",
@@ -99,8 +99,7 @@
    "time": "Mon, 28 Dec 2026 01:30:00 +0200",
    "ts": 1798414200.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-sjqfee1gxl",
@@ -110,8 +109,7 @@
    "time": "Mon, 28 Dec 2026 01:30:00 +0200",
    "ts": 1798414200.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-b1zlhg1zxx",
@@ -121,8 +119,7 @@
    "time": "Mon, 28 Dec 2026 01:30:00 +0200",
    "ts": 1798414200.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-yokra15003878",
@@ -131,8 +128,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra15003878",
    "time": "Mon, 28 Dec 2026 01:08:17 +0200",
    "ts": 1798412897.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjl9fzjgql",
@@ -141,8 +137,7 @@
    "url": "https://www.ynet.co.il/news/article/bjl9fzjgql",
    "time": "Mon, 28 Dec 2026 01:07:23 +0200",
    "ts": 1798412843.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra15003425",
@@ -151,8 +146,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra15003425",
    "time": "Mon, 28 Dec 2026 01:06:46 +0200",
    "ts": 1798412806.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra15003398",
@@ -161,8 +155,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra15003398",
    "time": "Mon, 28 Dec 2026 01:05:10 +0200",
    "ts": 1798412710.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra15003831",
@@ -171,8 +164,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra15003831",
    "time": "Mon, 28 Dec 2026 01:03:15 +0200",
    "ts": 1798412595.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra15003439",
@@ -181,8 +173,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra15003439",
    "time": "Mon, 28 Dec 2026 01:00:15 +0200",
    "ts": 1798412415.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968103",
@@ -191,8 +182,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968103",
    "time": "Sun, 27 Dec 2026 22:55:03 GMT",
    "ts": 1798412103.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-sycl4e1mmg",
@@ -201,8 +191,7 @@
    "url": "https://www.ynet.co.il/news/article/sycl4e1mmg",
    "time": "Mon, 28 Dec 2026 00:49:07 +0200",
    "ts": 1798411747.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-syd2i11gmx",
@@ -211,8 +200,7 @@
    "url": "https://www.ynet.co.il/news/article/syd2i11gmx",
    "time": "Mon, 28 Dec 2026 00:46:14 +0200",
    "ts": 1798411574.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sksm9x1mxl",
@@ -221,8 +209,7 @@
    "url": "https://www.ynet.co.il/news/article/sksm9x1mxl",
    "time": "Mon, 28 Dec 2026 00:42:35 +0200",
    "ts": 1798411355.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-b1s8nzjm7g",
@@ -231,8 +218,7 @@
    "url": "https://www.ynet.co.il/news/article/b1s8nzjm7g",
    "time": "Mon, 28 Dec 2026 00:38:59 +0200",
    "ts": 1798411139.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-b1bme00bme",
@@ -241,8 +227,7 @@
    "url": "https://www.ynet.co.il/news/article/b1bme00bme",
    "time": "Mon, 28 Dec 2026 00:30:11 +0200",
    "ts": 1798410611.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra15003174",
@@ -252,8 +237,7 @@
    "time": "Mon, 28 Dec 2026 00:00:00 +0200",
    "ts": 1798408800.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-by0oklkgme",
@@ -262,8 +246,7 @@
    "url": "https://www.ynet.co.il/news/article/by0oklkgme",
    "time": "Sun, 27 Dec 2026 23:57:48 +0200",
    "ts": 1798408668.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hyh6s11kzqx",
@@ -272,8 +255,7 @@
    "url": "https://www.ynet.co.il/news/article/hyh6s11kzqx",
    "time": "Sun, 27 Dec 2026 23:43:32 +0200",
    "ts": 1798407812.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968099",
@@ -282,8 +264,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968099",
    "time": "Sun, 27 Dec 2026 21:40:57 GMT",
    "ts": 1798407657.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rj6fgbygqg",
@@ -292,8 +273,7 @@
    "url": "https://www.ynet.co.il/news/article/rj6fgbygqg",
    "time": "Sun, 27 Dec 2026 23:22:26 +0200",
    "ts": 1798406546.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968098",
@@ -302,8 +282,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968098",
    "time": "Sun, 27 Dec 2026 21:19:40 GMT",
    "ts": 1798406380.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-police-reveal-iranian-involvement-in-protest",
@@ -312,8 +291,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/police-reveal-iranian-involvement-in-protest",
    "time": "Sun, 27 Dec 2026 21:14:12 GMT",
    "ts": 1798406052.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-sy91ylyzml",
@@ -322,8 +300,7 @@
    "url": "https://www.ynet.co.il/news/article/sy91ylyzml",
    "time": "Sun, 27 Dec 2026 23:09:33 +0200",
    "ts": 1798405773.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403068",
@@ -332,8 +309,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1403068",
    "time": "Sun, 27 Dec 2026 21:09:02 GMT",
    "ts": 1798405742.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bkocu2awmg",
@@ -342,8 +318,7 @@
    "url": "https://www.ynet.co.il/news/article/bkocu2awmg",
    "time": "Sun, 27 Dec 2026 23:06:09 +0200",
    "ts": 1798405569.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hjnz6lkzql",
@@ -352,8 +327,7 @@
    "url": "https://www.ynet.co.il/news/article/hjnz6lkzql",
    "time": "Sun, 27 Dec 2026 23:04:38 +0200",
    "ts": 1798405478.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020149-איזנקוט-הנחה-להקים-צוות-נגד-אלימות-והסתה",
@@ -362,8 +336,7 @@
    "url": "https://www.srugim.co.il/101020149-איזנקוט-הנחה-להקים-צוות-נגד-אלימות-והסתה",
    "time": "Sun, 27 Dec 2026 21:01:28 GMT",
    "ts": 1798405288.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rjksjljmmx",
@@ -372,8 +345,7 @@
    "url": "https://www.ynet.co.il/news/article/rjksjljmmx",
    "time": "Sun, 27 Dec 2026 22:59:46 +0200",
    "ts": 1798405186.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968095",
@@ -382,8 +354,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968095",
    "time": "Sun, 27 Dec 2026 20:57:57 GMT",
    "ts": 1798405077.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020148-טראמפ-ביקשתי-מאיזנקוט-לנרמל-את-היחסים-עם",
@@ -392,8 +363,7 @@
    "url": "https://www.srugim.co.il/101020148-טראמפ-ביקשתי-מאיזנקוט-לנרמל-את-היחסים-עם",
    "time": "Sun, 27 Dec 2026 20:52:40 GMT",
    "ts": 1798404760.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403067",
@@ -402,8 +372,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403067",
    "time": "Sun, 27 Dec 2026 20:48:39 GMT",
    "ts": 1798404519.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sk8byl1gmx",
@@ -412,8 +381,7 @@
    "url": "https://www.ynet.co.il/news/article/sk8byl1gmx",
    "time": "Sun, 27 Dec 2026 22:47:53 +0200",
    "ts": 1798404473.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403066",
@@ -422,8 +390,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403066",
    "time": "Sun, 27 Dec 2026 20:47:01 GMT",
    "ts": 1798404421.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968093",
@@ -432,8 +399,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968093",
    "time": "Sun, 27 Dec 2026 20:46:23 GMT",
    "ts": 1798404383.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403060",
@@ -442,8 +408,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403060",
    "time": "Sun, 27 Dec 2026 20:44:14 GMT",
    "ts": 1798404254.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968092",
@@ -452,8 +417,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968092",
    "time": "Sun, 27 Dec 2026 20:40:56 GMT",
    "ts": 1798404056.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968091",
@@ -462,8 +426,7 @@
    "url": "https://www.walla.co.il/news/israel/383968091",
    "time": "Sun, 27 Dec 2026 20:40:36 GMT",
    "ts": 1798404036.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403063",
@@ -472,8 +435,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403063",
    "time": "Sun, 27 Dec 2026 20:38:15 GMT",
    "ts": 1798403895.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968090",
@@ -482,8 +444,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968090",
    "time": "Sun, 27 Dec 2026 20:36:07 GMT",
    "ts": 1798403767.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403061",
@@ -492,8 +453,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403061",
    "time": "Sun, 27 Dec 2026 20:34:48 GMT",
    "ts": 1798403688.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hydg4l1fmx",
@@ -503,8 +463,7 @@
    "time": "Sun, 27 Dec 2026 22:34:32 +0200",
    "ts": 1798403672.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383968089",
@@ -513,8 +472,7 @@
    "url": "https://www.walla.co.il/news/israel/383968089",
    "time": "Sun, 27 Dec 2026 20:32:53 GMT",
    "ts": 1798403573.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-byyyfe1gqx",
@@ -523,8 +481,7 @@
    "url": "https://www.ynet.co.il/news/article/byyyfe1gqx",
    "time": "Sun, 27 Dec 2026 22:18:05 +0200",
    "ts": 1798402685.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1io11eyzxl",
@@ -533,8 +490,7 @@
    "url": "https://www.ynet.co.il/news/article/r1io11eyzxl",
    "time": "Sun, 27 Dec 2026 22:15:04 +0200",
    "ts": 1798402504.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1xele1mxl",
@@ -543,8 +499,7 @@
    "url": "https://www.ynet.co.il/news/article/r1xele1mxl",
    "time": "Sun, 27 Dec 2026 22:10:19 +0200",
    "ts": 1798402219.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968088",
@@ -553,8 +508,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968088",
    "time": "Sun, 27 Dec 2026 20:09:40 GMT",
    "ts": 1798402180.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-one542868",
@@ -564,8 +518,7 @@
    "time": "Sun, 27 Dec 2026 22:06:22 +0200",
    "ts": 1798401982.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-bkrzjocbql",
@@ -575,8 +528,7 @@
    "time": "Sun, 27 Dec 2026 22:02:51 +0200",
    "ts": 1798401771.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1403052",
@@ -585,8 +537,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403052",
    "time": "Sun, 27 Dec 2026 20:00:52 GMT",
    "ts": 1798401652.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-gaza-border-council-builds-basic-fence-budget",
@@ -595,8 +546,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/gaza-border-council-builds-basic-fence-budget",
    "time": "Sun, 27 Dec 2026 20:00:27 GMT",
    "ts": 1798401627.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-tel-aviv-clashes-hapoel-maccabi-fans-derby",
@@ -605,8 +555,7 @@
    "url": "https://www.i24news.tv/he/news/sport/tel-aviv-clashes-hapoel-maccabi-fans-derby",
    "time": "Sun, 27 Dec 2026 20:00:13 GMT",
    "ts": 1798401613.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-ryvt6jkz7e",
@@ -13682,16 +13631,6 @@
    "time": "Thu, 24 Dec 2026 20:15:53 +0200",
    "ts": 1798136153.0,
    "src": "ynet"
-  },
-  {
-   "id": "ynet-ry4da05zqe",
-   "title": "\"אלה האנשים שלי, לתמיד\": לברון חוזר ללוס אנג'לס - הפעם כיריב",
-   "text": "אחד המשחקים המסקרנים של חג המולד ב-NBA יפגיש בין לוס אנג'לס לייקרס לפילדלפיה סיקסרס, אבל הפעם הסיפור הגדול נמצא דווקא בצד האורח. בלילה שבין שישי לשבת (00:00, שעון ישראל), לברון ג'יימס יחזור לראשונה ל-קריפטו קום ארנה מאז שעזב את הלייקרס בקיץ האחרון וחתם בפילדלפיה. אחרי שמונה עונות במדי הקבוצה מעיר המלאכים, שבהן זכה באליפות ב-2020 והפך למלך הסלים של ה-NBA, הכוכב יפגוש את האקסית דווקא על הבמה המסורתית של חג המולד. ג'יימס, שיחגוג את הופעתו ה-21 ברציפות במשחקי חג המולד, לא מסתיר את ההתרגשות מהמפגש המחודש עם האנשים שאיתם חלק שנים משמעותיות בקריירה. בפודקאסט Mind the Game, שאותו הוא מגיש לצד סטיב נאש, סיפר: \"אני חושב שזה יהיה כיף לחזור ולראות את חבריי לשעבר לקבוצה ואת צוות האימון. אלה האנשים שלי, לתמיד. אני פשוט מצפה לפגוש אותם ולנסות לשחק כדורסל טוב\".   לברון אף הזכיר באופן אישי את לוקה דונצ'יץ', אוסטין ריבס, ג'ארד ונדרבילט, בנו ברוני, המאמן ג'יי ג'יי רדיק ועוזר המאמן גרג סנט ז'אן. הוא גם הודה שהעובדה שהמשחק נערך בלוס אנג'לס הופכת אותו למיוחד עוד יותר, משום שמשפחתו תוכל להיות לצדו בחג. \"אשתי והילדים שלי יהיו שם, ברייס חוזר הביתה לחופשת חג המולד וגם אמא שלי תגיע. זה יהיה כמו מפגש משפחתי קטן. אני מעריך את אדם סילבר ואת אנשי הליגה על השיבוץ הזה. שיחקתי הרבה פעמים בחג המולד הרחק מהבית, אז אני באמת אסיר תודה על ההזדמנות להיות בבית\". לצד המפגש עם חבריו לשעבר, תהיה גם הזדמנות למפגש משפחתי מסוג אחר. לברון עשוי למצוא את עצמו על הפרקט מול בנו ברוני, שמשחק כיום בלייקרס. אם שניהם יעלו לשחק, הם יהפכו לצמד האב והבן הראשון בהיסטוריה של ארבע הליגות המקצועניות הגדולות בארה\"ב – NBA, NFL, MLB ו-NHL – שמתמודדים זה מול זה במשחק רשמי. ג'יימס כבר הכין בדיחה לקראת האפשרות הזאת. \"אם אראה את ברוני, כנראה אקח ממנו בחזרה את מתנת חג המולד שנתתי לו בבוקר. אני אתן לו אותה, אצא מהבית ואז אחטוף אותה בחזרה, כמו הגרינץ'\", צחק.   \"לשחק איתו היה משהו מיוחד\" גם בצד של הלייקרס מצפים למפגש, אם כי לא כולם בהכרח מתלהבים מהאפשרות להתמודד מולו. אוסטין ריבס, ששיחק לצד ג'יימס במשך חמש עונות והפך לאחד האנשים הקרובים אליו בקבוצה, יפגוש אותו לראשונה כיריב במשחק רשמי. הרכז נזכר כיצד כבר במחנה האימונים הראשון שלו, כרוקי אלמוני, נדרש לשמור על לברון – ולא ממש הצליח. \"המאזן שלי בשמירה עליו לא טוב במיוחד\", הודה ריבס לקראת המשחק. \"אז אם אמצא את עצמי מולו בעקבות חילוף, אני בטוח שתגיע עזרה כפולה מאיפשהו\". בהמשך הוסיף בחיוך: \"זו הייתה חוויה נפלאה לצפות בו, ואני מקווה שיהיה לו משחק נוראי\". גם דונצ'יץ', ששיתף פעולה עם לברון בלייקרס, התייחס לפרידה ולתקופה המשותפת. בריאיון ל-ESPN סיפר הסלובני כי הוא עדיין מצטער על האופן שבו הסתיימה העונה הקודמת מבחינתם: \"אני עצוב מאוד בגלל הדרך שבה העונה הסתיימה. באמת חשבתי שהייתה לנו הזדמנות להגיע לגמר ולזכות באליפות. הייתה לנו קבוצה נהדרת\".   על עצם השותפות עם אחד מגדולי השחקנים בתולדות המשחק אמר: \"לשחק עם לברון היה כמובן משהו מיוחד. הייתי צריך ללמוד ממנו איך הוא מטפל בגוף שלו. כולם רואים מה הוא מסוגל לעשות על מגרש הכדורסל, הוא אחד השחקנים הגדולים אי פעם. עצם העובדה שהייתי לידו ושיחקתי איתו עזרה לי מאוד\". מבחינה מקצועית, המפגש מגיע כששתי הקבוצות נמצאות במומנטום שונה. הלייקרס, שמחזיקים במאזן 7:23, נהנים מפתיחת עונה מצוינת בהובלת דונצ'יץ' וריבס, בעוד פילדלפיה, עם מאזן 11:19, הפסידה בשישה משבעת משחקיה האחרונים. לברון, שקלע העונה 17.8 נקודות בממוצע למשחק ומדייק ב-41.2% מחוץ לקשת – שיא קריירה מבחינתו – יקווה לסייע לסיקסרס לעצור את כדור השלג דווקא מול האקסית. עם זאת, גם שאלת כשירותו של דונצ'יץ' מעיבה על ההכנות. הסלובני נפגע בירכו הימנית במהלך ההפסד לדנבר ביום רביעי, ולא חזר לשחק בהמשך. בשלב זה לא ברור אם יהיה כשיר למפגש מול פילדלפיה, כך שהאפשרות לראות אותו מול לברון שוב על הפרקט עדיין אינה מובטחת.",
-   "url": "https://www.ynet.co.il/sport/worldbasketball/article/ry4da05zqe",
-   "time": "Thu, 24 Dec 2026 20:15:22 +0200",
-   "ts": 1798136122.0,
-   "src": "ynet",
-   "cat": "ספורט"
   }
  ]
 }
