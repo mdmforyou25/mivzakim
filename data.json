@@ -1,14 +1,49 @@
 {
  "items": [
   {
+   "id": "i24-live-news-2026-12-28",
+   "title": "דיווח: חיזבאללה מטיל כתר על האזור בו אירע הפיצוץ בדאחייה הלילה",
+   "text": "פיצוץ אירע בדאחייה - תחילה, נטען לתקיפות ישראליות ברובע בביירות, אולם לאחר מכן דווח כי מדובר במפעל נעליים • במהלך הימים האחרונים: צה\"ל חיסל מספר מחבלים מארגוני הטרור חמאס והג'יהאד האסלאמי",
+   "url": "https://www.i24news.tv/he/news/international/middle-east/live-news-2026-12-28",
+   "time": "Mon, 28 Dec 2026 16:37:05 GMT",
+   "ts": 1798475825.0,
+   "src": "i24"
+  },
+  {
+   "id": "walla-383968264",
+   "title": "המקרה ה-132 מתחילת השנה: כלב שאומץ מהשטחים נשך אדם - ואובחן כחולה בכלבת",
+   "text": "המכון הווטרינרי בבית דגן אישר היום (שני) כי כלב שאומץ דרך עמותת \"SOS חיות\" והגיע מאזור יהודה ושומרון נמצא חיובי לכלבת. מדובר במקרה הכלבת ה-132 המתועד בישראל מתחילת שנת 2026 , לאחר שבסוף השבוע האחרון דווח על המקרה ה-131 ברמת הגולן ויום קודם לכן על גור כלבים משוטט בשומרון שאובחן כמקרה ה-130.",
+   "url": "https://www.walla.co.il/news/israel/383968264",
+   "time": "Mon, 28 Dec 2026 16:35:56 GMT",
+   "ts": 1798475756.0,
+   "src": "walla"
+  },
+  {
+   "id": "i24-idf-robotics-arm-million-drones",
+   "title": "מיליון רחפנים ועשרות אלפי רובוטים בחזית: צה\"ל מקים זרוע רובוטיקה חדשה",
+   "text": "הרמטכ\"ל החליט על הקמת הגוף המרכזי שיפעל באוויר, ביבשה ובים עד סוף 2028 • הזרוע תאיץ את קצב הפיתוח פי שלושה ותקים יחידות חדשות: \"יצירת יתרון מבצעי משמעותי ומתמשך\"",
+   "url": "https://www.i24news.tv/he/news/news/defense-news/idf-robotics-arm-million-drones",
+   "time": "Mon, 28 Dec 2026 16:35:51 GMT",
+   "ts": 1798475751.0,
+   "src": "i24"
+  },
+  {
+   "id": "srugim-101020267-לראשונה-מ-1999-המהלך-הדרמטי-של-צהל",
+   "title": "לראשונה מ-1999: המהלך הדרמטי של צה\"ל",
+   "text": "במערכת הביטחון מציבים יעד שאפתני לשינוי פני שדה הקרב והצלת חיי אדם; החטיבה הרב-ממדית תשולב בזרוע החדשה",
+   "url": "https://www.srugim.co.il/101020267-לראשונה-מ-1999-המהלך-הדרמטי-של-צהל",
+   "time": "Mon, 28 Dec 2026 16:35:48 GMT",
+   "ts": 1798475748.0,
+   "src": "srugim"
+  },
+  {
    "id": "walla-383968263",
    "title": "מזכ״ל האו״ם מגנה את התקיפה האמריקנית בקובה: ״הפרה של החוק הבינלאומי״",
    "text": "מזכ״ל האו״ם אנטוניו גוטרש גינה היום (שני) את התקיפה האמריקנית בקובה. ״אני מגנה את המתקפה הזאת, המהווה הפרה של החוק הבינלאומי״, אמר במטה האו״ם בניו יורק. גוטרש קרא לצדדים להימנע מפעולות צבאיות נוספות ולפעול להפחתת המתיחות באמצעות דיאלוג ודיפלומטיה, במיוחד לנוכח הידרדרות המצב ההומניטרי בקובה.",
    "url": "https://www.walla.co.il/news/breaking-news/383968263",
    "time": "Mon, 28 Dec 2026 16:34:23 GMT",
    "ts": 1798475663.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403352",
@@ -17,8 +52,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403352",
    "time": "Mon, 28 Dec 2026 16:30:34 GMT",
    "ts": 1798475434.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-s1mk7wem7g",
@@ -27,8 +61,7 @@
    "url": "https://www.ynet.co.il/news/article/s1mk7wem7g",
    "time": "Mon, 28 Dec 2026 18:29:31 +0200",
    "ts": 1798475371.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403351",
@@ -37,8 +70,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403351",
    "time": "Mon, 28 Dec 2026 16:26:47 GMT",
    "ts": 1798475207.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bj911izxzxx",
@@ -47,8 +79,7 @@
    "url": "https://www.ynet.co.il/news/article/bj911izxzxx",
    "time": "Mon, 28 Dec 2026 18:25:44 +0200",
    "ts": 1798475144.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403349",
@@ -57,8 +88,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403349",
    "time": "Mon, 28 Dec 2026 16:22:58 GMT",
    "ts": 1798474978.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-s1wci11ggqe",
@@ -68,8 +98,7 @@
    "time": "Mon, 28 Dec 2026 18:20:58 +0200",
    "ts": 1798474858.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "i24-moshav-kibbutz-construction-reform-returns",
@@ -78,8 +107,7 @@
    "url": "https://www.i24news.tv/he/news/economic/real-estate/moshav-kibbutz-construction-reform-returns",
    "time": "Mon, 28 Dec 2026 16:17:23 GMT",
    "ts": 1798474643.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hkrucblz7x",
@@ -89,8 +117,7 @@
    "time": "Mon, 28 Dec 2026 18:15:04 +0200",
    "ts": 1798474504.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-r1jkubxzqg",
@@ -99,8 +126,7 @@
    "url": "https://www.ynet.co.il/news/article/r1jkubxzqg",
    "time": "Mon, 28 Dec 2026 18:13:52 +0200",
    "ts": 1798474432.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968259",
@@ -109,8 +135,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968259",
    "time": "Mon, 28 Dec 2026 16:12:21 GMT",
    "ts": 1798474341.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403344",
@@ -119,8 +144,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403344",
    "time": "Mon, 28 Dec 2026 16:11:40 GMT",
    "ts": 1798474300.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020266-גשם-חזק-רוחות-שלג-ושטפונות-תחזית-מזג",
@@ -129,8 +153,7 @@
    "url": "https://www.srugim.co.il/101020266-גשם-חזק-רוחות-שלג-ושטפונות-תחזית-מזג",
    "time": "Mon, 28 Dec 2026 16:10:15 GMT",
    "ts": 1798474215.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-r1nnebegqe",
@@ -140,8 +163,7 @@
    "time": "Mon, 28 Dec 2026 18:06:33 +0200",
    "ts": 1798473993.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-bkigyqkz7l",
@@ -151,8 +173,7 @@
    "time": "Mon, 28 Dec 2026 18:05:04 +0200",
    "ts": 1798473904.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "maariv-article-1403341",
@@ -161,8 +182,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403341",
    "time": "Mon, 28 Dec 2026 16:05:00 GMT",
    "ts": 1798473900.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403340",
@@ -171,8 +191,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403340",
    "time": "Mon, 28 Dec 2026 16:00:52 GMT",
    "ts": 1798473652.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bkkrf1lgxx",
@@ -181,8 +200,7 @@
    "url": "https://www.ynet.co.il/news/article/bkkrf1lgxx",
    "time": "Mon, 28 Dec 2026 17:58:40 +0200",
    "ts": 1798473520.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-3880908",
@@ -192,8 +210,7 @@
    "time": "Mon, 28 Dec 2026 15:56:00 GMT",
    "ts": 1798473360.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "srugim-101020265-לראשונה-מאז-התקיפה-החריגה-טראמפ-מתייצב",
@@ -202,8 +219,7 @@
    "url": "https://www.srugim.co.il/101020265-לראשונה-מאז-התקיפה-החריגה-טראמפ-מתייצב",
    "time": "Mon, 28 Dec 2026 15:53:23 GMT",
    "ts": 1798473203.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-finance-minister-two-year-budget-2027-2028",
@@ -212,8 +228,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/finance-minister-two-year-budget-2027-2028",
    "time": "Mon, 28 Dec 2026 15:51:30 GMT",
    "ts": 1798473090.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-syli3gemml",
@@ -222,8 +237,7 @@
    "url": "https://www.ynet.co.il/news/article/syli3gemml",
    "time": "Mon, 28 Dec 2026 17:51:21 +0200",
    "ts": 1798473081.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968254",
@@ -232,8 +246,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968254",
    "time": "Mon, 28 Dec 2026 15:50:57 GMT",
    "ts": 1798473057.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020264-העדות-הקשה-מהפגנת-הימין-יותר-מעשרה",
@@ -242,8 +255,7 @@
    "url": "https://www.srugim.co.il/101020264-העדות-הקשה-מהפגנת-הימין-יותר-מעשרה",
    "time": "Mon, 28 Dec 2026 15:49:19 GMT",
    "ts": 1798472959.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020263-פיקוד-העורף-עדכון-חשוב-לימים-הקרובים",
@@ -252,8 +264,7 @@
    "url": "https://www.srugim.co.il/101020263-פיקוד-העורף-עדכון-חשוב-לימים-הקרובים",
    "time": "Mon, 28 Dec 2026 15:48:55 GMT",
    "ts": 1798472935.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403333",
@@ -262,8 +273,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1403333",
    "time": "Mon, 28 Dec 2026 15:48:17 GMT",
    "ts": 1798472897.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-skkenwlgxx",
@@ -273,8 +283,7 @@
    "time": "Mon, 28 Dec 2026 17:47:34 +0200",
    "ts": 1798472854.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-rk6cebemmx",
@@ -283,8 +292,7 @@
    "url": "https://www.ynet.co.il/news/article/rk6cebemmx",
    "time": "Mon, 28 Dec 2026 17:46:37 +0200",
    "ts": 1798472797.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-s19bq11lzml",
@@ -293,8 +301,7 @@
    "url": "https://www.ynet.co.il/news/article/s19bq11lzml",
    "time": "Mon, 28 Dec 2026 17:46:19 +0200",
    "ts": 1798472779.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rydp7zggqx",
@@ -303,8 +310,7 @@
    "url": "https://www.ynet.co.il/news/article/rydp7zggqx",
    "time": "Mon, 28 Dec 2026 17:46:16 +0200",
    "ts": 1798472776.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968252",
@@ -313,8 +319,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968252",
    "time": "Mon, 28 Dec 2026 15:45:22 GMT",
    "ts": 1798472722.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020262-איזנקוט-מזהיר-האויב-מנצל-את-ההפגנות",
@@ -323,8 +328,7 @@
    "url": "https://www.srugim.co.il/101020262-איזנקוט-מזהיר-האויב-מנצל-את-ההפגנות",
    "time": "Mon, 28 Dec 2026 15:44:47 GMT",
    "ts": 1798472687.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968251",
@@ -333,8 +337,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968251",
    "time": "Mon, 28 Dec 2026 15:44:29 GMT",
    "ts": 1798472669.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403336",
@@ -343,8 +346,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403336",
    "time": "Mon, 28 Dec 2026 15:42:33 GMT",
    "ts": 1798472553.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020261-ארוחת-ערב-מושלמת-מאפה-פילו-במילוי-בטטה",
@@ -353,8 +355,7 @@
    "url": "https://www.srugim.co.il/101020261-ארוחת-ערב-מושלמת-מאפה-פילו-במילוי-בטטה",
    "time": "Mon, 28 Dec 2026 15:42:04 GMT",
    "ts": 1798472524.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-s16pz11gz7e",
@@ -363,8 +364,7 @@
    "url": "https://www.ynet.co.il/news/article/s16pz11gz7e",
    "time": "Mon, 28 Dec 2026 17:41:12 +0200",
    "ts": 1798472472.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bk00pz11gmmg",
@@ -373,8 +373,7 @@
    "url": "https://www.ynet.co.il/news/article/bk00pz11gmmg",
    "time": "Mon, 28 Dec 2026 17:40:04 +0200",
    "ts": 1798472404.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403334",
@@ -383,8 +382,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1403334",
    "time": "Mon, 28 Dec 2026 15:38:53 GMT",
    "ts": 1798472333.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020260-סוחט-את-הלימון-הדרישה-של-יעקב-אשר",
@@ -393,8 +391,7 @@
    "url": "https://www.srugim.co.il/101020260-סוחט-את-הלימון-הדרישה-של-יעקב-אשר",
    "time": "Mon, 28 Dec 2026 15:37:40 GMT",
    "ts": 1798472260.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-putin-finland-russian-missile",
@@ -403,8 +400,7 @@
    "url": "https://www.i24news.tv/he/news/international/europe/putin-finland-russian-missile",
    "time": "Mon, 28 Dec 2026 15:35:23 GMT",
    "ts": 1798472123.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383968250",
@@ -413,8 +409,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968250",
    "time": "Mon, 28 Dec 2026 15:32:22 GMT",
    "ts": 1798471942.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bkxvtjyz7x",
@@ -423,8 +418,7 @@
    "url": "https://www.ynet.co.il/news/article/bkxvtjyz7x",
    "time": "Mon, 28 Dec 2026 17:31:28 +0200",
    "ts": 1798471888.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkdwjgxf7x",
@@ -433,8 +427,7 @@
    "url": "https://www.ynet.co.il/news/article/rkdwjgxf7x",
    "time": "Mon, 28 Dec 2026 17:30:52 +0200",
    "ts": 1798471852.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968249",
@@ -443,8 +436,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968249",
    "time": "Mon, 28 Dec 2026 15:23:54 GMT",
    "ts": 1798471434.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020259-מזל-טוב-עמית-סגל-בבשורה-משמחת",
@@ -453,8 +445,7 @@
    "url": "https://www.srugim.co.il/101020259-מזל-טוב-עמית-סגל-בבשורה-משמחת",
    "time": "Mon, 28 Dec 2026 15:22:59 GMT",
    "ts": 1798471379.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hjakrlgz7g",
@@ -463,8 +454,7 @@
    "url": "https://www.ynet.co.il/news/article/hjakrlgz7g",
    "time": "Mon, 28 Dec 2026 17:21:14 +0200",
    "ts": 1798471274.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403329",
@@ -473,8 +463,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1403329",
    "time": "Mon, 28 Dec 2026 15:18:11 GMT",
    "ts": 1798471091.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-3880890",
@@ -484,8 +473,7 @@
    "time": "Mon, 28 Dec 2026 15:17:00 GMT",
    "ts": 1798471020.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1403328",
@@ -494,8 +482,7 @@
    "url": "https://www.maariv.co.il/news/health/article-1403328",
    "time": "Mon, 28 Dec 2026 15:16:40 GMT",
    "ts": 1798471000.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-s1vhpcyz7g",
@@ -504,8 +491,7 @@
    "url": "https://www.ynet.co.il/news/article/s1vhpcyz7g",
    "time": "Mon, 28 Dec 2026 17:16:14 +0200",
    "ts": 1798470974.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-3880888",
@@ -515,8 +501,7 @@
    "time": "Mon, 28 Dec 2026 15:15:00 GMT",
    "ts": 1798470900.0,
    "src": "walla",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-rjjlwyegml",
@@ -525,8 +510,7 @@
    "url": "https://www.ynet.co.il/news/article/rjjlwyegml",
    "time": "Mon, 28 Dec 2026 17:12:10 +0200",
    "ts": 1798470730.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-cuba-cuts-ties-with-us-trump-more-strikes-possible",
@@ -535,8 +519,7 @@
    "url": "https://www.i24news.tv/he/news/international/cuba-cuts-ties-with-us-trump-more-strikes-possible",
    "time": "Mon, 28 Dec 2026 15:09:56 GMT",
    "ts": 1798470596.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-bynyoexg7l",
@@ -545,8 +528,7 @@
    "url": "https://www.ynet.co.il/news/article/bynyoexg7l",
    "time": "Mon, 28 Dec 2026 17:07:55 +0200",
    "ts": 1798470475.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968246",
@@ -555,8 +537,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968246",
    "time": "Mon, 28 Dec 2026 15:06:48 GMT",
    "ts": 1798470408.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020258-מתן-כהנא-נגד-חבריו-בקואליציה-תפסיקו",
@@ -565,8 +546,7 @@
    "url": "https://www.srugim.co.il/101020258-מתן-כהנא-נגד-חבריו-בקואליציה-תפסיקו",
    "time": "Mon, 28 Dec 2026 15:06:44 GMT",
    "ts": 1798470404.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968244",
@@ -575,8 +555,7 @@
    "url": "https://www.walla.co.il/news/israel/383968244",
    "time": "Mon, 28 Dec 2026 15:04:21 GMT",
    "ts": 1798470261.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020257-אלמוג-כהן-פורש-תיאטרון-אבסורד",
@@ -585,8 +564,7 @@
    "url": "https://www.srugim.co.il/101020257-אלמוג-כהן-פורש-תיאטרון-אבסורד",
    "time": "Mon, 28 Dec 2026 15:01:19 GMT",
    "ts": 1798470079.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hjk7ueefxg",
@@ -595,8 +573,7 @@
    "url": "https://www.ynet.co.il/news/article/hjk7ueefxg",
    "time": "Mon, 28 Dec 2026 16:56:48 +0200",
    "ts": 1798469808.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403323",
@@ -605,8 +582,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403323",
    "time": "Mon, 28 Dec 2026 14:55:22 GMT",
    "ts": 1798469722.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020255-מכה-קשה-לנהגים-זה-יהיה-מחיר-הדלק-בחודש",
@@ -778,15 +754,6 @@
    "time": "Mon, 28 Dec 2026 14:27:43 GMT",
    "ts": 1798468063.0,
    "src": "maariv"
-  },
-  {
-   "id": "i24-live-news-2026-12-28",
-   "title": "דיווח: חיזבאללה מטיל כתר על האזור בו אירע הפיצוץ בדאחייה הלילה",
-   "text": "פיצוץ אירע בדאחייה - תחילה, נטען לתקיפות ישראליות ברובע בביירות, אולם לאחר מכן דווח כי מדובר במפעל נעליים • במהלך הימים האחרונים: צה\"ל חיסל מספר מחבלים מארגוני הטרור חמאס והג'יהאד האסלאמי",
-   "url": "https://www.i24news.tv/he/news/international/middle-east/live-news-2026-12-28",
-   "time": "Mon, 28 Dec 2026 14:26:08 GMT",
-   "ts": 1798467968.0,
-   "src": "i24"
   },
   {
    "id": "maariv-article-1403301",
@@ -13647,33 +13614,6 @@
    "time": "Sat, 26 Dec 2026 07:01:38 GMT",
    "ts": 1798268498.0,
    "src": "maariv"
-  },
-  {
-   "id": "walla-383967807",
-   "title": "56 חיילים נהרגו במתקפה של בוקו חראם בצ'אד",
-   "text": "56 חיילים נהרגו ו-145 נוספים נפצעו במתקפה של ארגון הטרור בוקו חראם באזור אגם צ'אד, סמוך לגבול עם ניז'ר. כך מסר צבא צ'אד. לפי הודעת הצבא, 200 חמושים של הארגון נהרגו ו-79 נפצעו במהלך חילופי האש, שנמשכו כחמש שעות. שלושה מהחיילים הפצועים במצב קשה.",
-   "url": "https://www.walla.co.il/news/breaking-news/383967807",
-   "time": "Sat, 26 Dec 2026 06:58:38 GMT",
-   "ts": 1798268318.0,
-   "src": "walla"
-  },
-  {
-   "id": "maariv-article-1402512",
-   "title": "חתול הבר הגדול בישראל שוטט באור יום והגיע עד לבתי תושבים",
-   "text": "קרקל צעיר שחולץ אמש (שישי) ממדרשת בן גוריון שבנגב מאושפז במצב רפואי קשה בבית החולים לחיות בר בספארי ברמת גן. בעל החיים סובל מאנמיה קשה, מהתייבשות, מחום גוף נמוך ומקצב לב נמוך. הוא אותר לאחר שתושבים הבחינו בו משוטט ברחובות היישוב ובחצרות הבתים בשעות האור &ndash; התנהגות חריגה עבור חתול הבר, הנוהג להימנע ממפגש עם בני אדם. ביום חמישי התקבל ברשות הטבע והגנים תיעוד של הקרקל לאחר שנכנס לחצר אחד הבתים ביישוב. בעקבות דיווחים נוספים שהתקבלו בתוך זמן קצר, התעורר בקרב אנשי הרשות החשש כי בעל החיים נמצא במצוקה. גלית פרג, מנהלת שמורת מצוק הצינים ברשות הטבע והגנים, הגיעה ליישוב והחלה בחיפושים בסיוע מתנדבים. הקרקל אותר כשהוא מסתתר מתחת לשיח באחת מחצרות הבתים. צוות החיפוש שמר עמו על קשר עין, מבלי להטרידו, עד להגעתו של ד\"ר תומר ניסימיאן, הווטרינר הראשי של הרשות. בתום פעילות שנמשכה כמה שעות נלכד הקרקל והועבר לבית החולים לחיות בר, בסיוע תושבי השכונה, בהם ד\"ר איתי רנן, זואולוג ואוצר הספארי, ובנו. ההתנהגות החריגה שעוררה חשד \"בתחילה שקלנו להרחיק את הקרקל משטח היישוב ולהשיבו לסביבתו הטבעית, אולם ריבוי התצפיות בפרק זמן קצר והתנהגותו החריגה עוררו אצלנו חשש שמשהו אינו כשורה\", סיפרה פרג. \"בהתייעצות עם הווטרינר החלטנו לפנותו לבדיקה, בראש ובראשונה כדי להגן עליו ולדאוג לשלומו\". לדברי ד\"ר ניסימיאן, שינוי בדפוסי ההתנהגות של חיית בר עשוי להעיד על מצוקה. \"במקרה הזה, העובדה שהקרקל הסתובב בנינוחות בסביבת בני אדם ובשעות האור עוררה חשש למצבו הבריאותי. לא ניתן לקבוע על סמך ההתנהגות בלבד מה גרם לכך, ולכן ההחלטה הייתה לפנות אותו לבדיקה וטרינרית\". בבדיקה הראשונית התברר כי מדובר בקרקל צעיר מאוד, הסובל מהתייבשות ומאנמיה. לאחר שיקבל טיפול רפואי, יבחנו אנשי המקצוע את האפשרות להשיבו לסביבתו הטבעית. ד\"ר רותי שבירו מבית החולים לחיות הבר בספארי מסרה: \"הקרקל במצב רפואי קשה: רזה וכחוש מאוד, עם אנמיה קשה, התייבשות, היפותרמיה וקצב לב נמוך. בבדיקות ובצילומים שעשינו לא נמצאו שברים או פציעות משמעותיות. כעת הוא מאושפז ומטופל בעירוי נוזלים לווריד, אנטיביוטיקה וויטמינים, ואנחנו מחכים שהתאושש\". חתול הבר הגדול בישראל הקרקל (Caracal caracal) הוא הגדול מבין חתולי הבר החיים כיום בישראל, ואחד מסימני ההיכר הבולטים שלו הוא ציציות השיער השחורות בקצות אוזניו. הוא מצוי בנגב, בערבה ובאזורים נוספים בארץ, חי בעיקר ביחידות וניזון בין היתר ממכרסמים, מארנבות ומעופות.  \"הקרקל הוא אחד מחתולי הבר המרשימים והמסתוריים החיים בישראל. הוא חלק בלתי נפרד מהמערכת האקולוגית המדברית וממלא תפקיד חשוב במארג המזון כטורף\", הסבירה זהבה סיגל, אקולוגית הר הנגב במחוז דרום ברשות הטבע והגנים. הקרקל הוא חיית בר מוגנת, המוגדרת בישראל במעמד שימור פגיע (VU), אף שבעולם המין אינו מוגדר בסיכון. בין האיומים המרכזיים על אוכלוסיית הקרקלים בישראל נמנים אובדן בתי גידול, קיטוע השטחים הפתוחים ודריסות בכבישים. ברשות הטבע והגנים מדגישים כי נוכחות של חיית בר בקרבת יישוב אינה מחייבת בהכרח התערבות. עם זאת, במקרה של התנהגות חריגה או סימני מצוקה יש לשמור על מרחק, להימנע מהאכלה או מניסיון לכידה עצמאי ולדווח למוקד הרשות בטלפון 3639*.",
-   "url": "https://www.maariv.co.il/news/israel/article-1402512",
-   "time": "Sat, 26 Dec 2026 06:44:42 GMT",
-   "ts": 1798267482.0,
-   "src": "maariv"
-  },
-  {
-   "id": "ynet-hk0hcrnb7g",
-   "title": "הודו: 8 הרוגים בפיצוץ במכרה פחם בצפון-מזרח המדינה",
-   "text": "לפחות שמונה בני אדם נהרגו בפיצוץ במכרה פחם בלתי חוקי במחוז מגהלאיה שבצפון-מזרח הודו. לפי דיווחים בתקשורת המקומית, כל הקורבנות הם ממחוז אסאם הסמוך וכורים נוספים לכודים במכרה.",
-   "url": "https://www.ynet.co.il/news/article/hk0hcrnb7g",
-   "time": "Sat, 26 Dec 2026 08:37:57 +0200",
-   "ts": 1798267077.0,
-   "src": "ynet"
   }
  ]
 }
