@@ -1,14 +1,31 @@
 {
  "items": [
   {
+   "id": "ynet-syas004gz7x",
+   "title": "מועצת הביטחון תדון מחר בתקיפה בקובה, הנשיא טען: \"ארה\"ב רוצה להשמיד אותנו\"",
+   "text": "אלפי בני אדם התאספו בהוואנה בירת קובה לתמיכה בממשלה אחרי התקיפות של צבא ארה\"ב, ופתחו בצעדה לעבר השגרירות האמריקנית. במקביל, הנשיא הקובני מיגל דיאס-קאנל האשים שארה\"ב רוצה \"להשמיד\" את קובה, וכינה את המתקפה \"פחדנית ובלתי חוקית\". כמו כן, מועצת הביטחון של האו\"ם תתכנס מחר בשעה 17:00 (לפי שעון ישראל) לדיון בתקיפות, לבקשת רוסיה וסין.",
+   "url": "https://www.ynet.co.il/news/article/syas004gz7x",
+   "time": "Mon, 28 Dec 2026 22:36:38 +0200",
+   "ts": 1798490198.0,
+   "src": "ynet"
+  },
+  {
    "id": "walla-383968307",
    "title": "הכנסת אישרה העברת סמכויות לשר הכלכלה והתעשייה",
    "text": "מליאת הכנסת אישרה הערב (שני) את העברתן של סמכויות שהיו נתונות לשר לשיתוף פעולה אזורי ולראש הממשלה לידי שר הכלכלה והתעשייה, ובהן סמכויות מכוח חוק עקרונות האסדרה. שתי הודעות הממשלה אושרו ברוב של 60 חברי כנסת מול 41 מתנגדים.",
    "url": "https://www.walla.co.il/news/breaking-news/383968307",
    "time": "Mon, 28 Dec 2026 20:35:44 GMT",
    "ts": 1798490144.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
+  },
+  {
+   "id": "ynet-ryqhvrxfxl",
+   "title": "התאגיד: העיתונאי שמעון וילנאי הלך לעולמו",
+   "text": "תאגיד השידור הישראלי הודיע כי העיתונאי שמעון וילנאי הלך לעולמו בגיל 81, לאחר שהתמודד עם מחלה קשה. וילנאי שימש ככתב משטרה, תעשיה וחקלאות וככתב תחום הספורט.",
+   "url": "https://www.ynet.co.il/news/article/ryqhvrxfxl",
+   "time": "Mon, 28 Dec 2026 22:35:03 +0200",
+   "ts": 1798490103.0,
+   "src": "ynet"
   },
   {
    "id": "ynet-rkiriakz7e",
@@ -17,8 +34,7 @@
    "url": "https://www.ynet.co.il/news/article/rkiriakz7e",
    "time": "Mon, 28 Dec 2026 22:31:27 +0200",
    "ts": 1798489887.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403422",
@@ -27,8 +43,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403422",
    "time": "Mon, 28 Dec 2026 20:26:50 GMT",
    "ts": 1798489610.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403421",
@@ -37,8 +52,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403421",
    "time": "Mon, 28 Dec 2026 20:25:08 GMT",
    "ts": 1798489508.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-r13asexz7e",
@@ -47,8 +61,7 @@
    "url": "https://www.ynet.co.il/news/article/r13asexz7e",
    "time": "Mon, 28 Dec 2026 22:24:11 +0200",
    "ts": 1798489451.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-s11t0mlgqx",
@@ -57,8 +70,7 @@
    "url": "https://www.ynet.co.il/news/article/s11t0mlgqx",
    "time": "Mon, 28 Dec 2026 22:21:11 +0200",
    "ts": 1798489271.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968304",
@@ -67,8 +79,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968304",
    "time": "Mon, 28 Dec 2026 20:14:25 GMT",
    "ts": 1798488865.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-smotrich-attacks-government-over-coalition",
@@ -77,8 +88,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/smotrich-attacks-government-over-coalition",
    "time": "Mon, 28 Dec 2026 20:11:49 GMT",
    "ts": 1798488709.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hyu7nfgfmg",
@@ -87,8 +97,7 @@
    "url": "https://www.ynet.co.il/news/article/hyu7nfgfmg",
    "time": "Mon, 28 Dec 2026 22:09:53 +0200",
    "ts": 1798488593.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-skbhrmegxg",
@@ -97,8 +106,7 @@
    "url": "https://www.ynet.co.il/news/article/skbhrmegxg",
    "time": "Mon, 28 Dec 2026 21:59:32 +0200",
    "ts": 1798487972.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403409",
@@ -107,8 +115,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1403409",
    "time": "Mon, 28 Dec 2026 19:58:55 GMT",
    "ts": 1798487935.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-one542999",
@@ -118,8 +125,7 @@
    "time": "Mon, 28 Dec 2026 21:48:37 +0200",
    "ts": 1798487317.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383968302",
@@ -128,8 +134,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968302",
    "time": "Mon, 28 Dec 2026 19:46:45 GMT",
    "ts": 1798487205.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-wolt-courier-attacked-stabbed-robbed-south",
@@ -138,8 +143,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/wolt-courier-attacked-stabbed-robbed-south",
    "time": "Mon, 28 Dec 2026 19:41:28 GMT",
    "ts": 1798486888.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-r1fk94xfme",
@@ -149,8 +153,7 @@
    "time": "Mon, 28 Dec 2026 21:40:59 +0200",
    "ts": 1798486859.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "i24-man-near-minister-golan-arrested-murder-plot",
@@ -159,8 +162,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/man-near-minister-golan-arrested-murder-plot",
    "time": "Mon, 28 Dec 2026 19:33:30 GMT",
    "ts": 1798486410.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1403406",
@@ -169,8 +171,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403406",
    "time": "Mon, 28 Dec 2026 19:32:54 GMT",
    "ts": 1798486374.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-r1hd8bxfml",
@@ -179,8 +180,7 @@
    "url": "https://www.ynet.co.il/news/article/r1hd8bxfml",
    "time": "Mon, 28 Dec 2026 21:29:19 +0200",
    "ts": 1798486159.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-s1onkxgzqx",
@@ -189,8 +189,7 @@
    "url": "https://www.ynet.co.il/news/article/s1onkxgzqx",
    "time": "Mon, 28 Dec 2026 21:27:45 +0200",
    "ts": 1798486065.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sjyhg4egql",
@@ -199,8 +198,7 @@
    "url": "https://www.ynet.co.il/news/article/sjyhg4egql",
    "time": "Mon, 28 Dec 2026 21:27:00 +0200",
    "ts": 1798486020.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968300",
@@ -209,8 +207,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968300",
    "time": "Mon, 28 Dec 2026 19:26:49 GMT",
    "ts": 1798486009.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403398",
@@ -219,8 +216,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1403398",
    "time": "Mon, 28 Dec 2026 19:20:13 GMT",
    "ts": 1798485613.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-bat-yam-elderly-woman-killed-by-bus",
@@ -229,8 +225,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/bat-yam-elderly-woman-killed-by-bus",
    "time": "Mon, 28 Dec 2026 19:14:16 GMT",
    "ts": 1798485256.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-sjrlsmgmme",
@@ -239,8 +234,7 @@
    "url": "https://www.ynet.co.il/news/article/sjrlsmgmme",
    "time": "Mon, 28 Dec 2026 21:11:02 +0200",
    "ts": 1798485062.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h1fvzngzqx",
@@ -249,8 +243,7 @@
    "url": "https://www.ynet.co.il/news/article/h1fvzngzqx",
    "time": "Mon, 28 Dec 2026 21:10:24 +0200",
    "ts": 1798485024.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-internet-star-arrested-threatening-ahmad-tibi",
@@ -259,8 +252,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/internet-star-arrested-threatening-ahmad-tibi",
    "time": "Mon, 28 Dec 2026 19:09:37 GMT",
    "ts": 1798484977.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020291-מבוכה-ליאיר-גולן-זה-מה-שאסור-לו-לעשות",
@@ -269,8 +261,7 @@
    "url": "https://www.srugim.co.il/101020291-מבוכה-ליאיר-גולן-זה-מה-שאסור-לו-לעשות",
    "time": "Mon, 28 Dec 2026 19:09:27 GMT",
    "ts": 1798484967.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-yonatan-shalo-security-yashar-party",
@@ -279,8 +270,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/yonatan-shalo-security-yashar-party",
    "time": "Mon, 28 Dec 2026 19:07:43 GMT",
    "ts": 1798484863.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-byoxbelmqe",
@@ -289,8 +279,7 @@
    "url": "https://www.ynet.co.il/news/article/byoxbelmqe",
    "time": "Mon, 28 Dec 2026 21:02:06 +0200",
    "ts": 1798484526.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020290-אליסף-פרץ-בהקלטה-דרמטית-יש-עוד-כמוני",
@@ -299,8 +288,7 @@
    "url": "https://www.srugim.co.il/101020290-אליסף-פרץ-בהקלטה-דרמטית-יש-עוד-כמוני",
    "time": "Mon, 28 Dec 2026 19:00:52 GMT",
    "ts": 1798484452.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403397",
@@ -309,8 +297,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1403397",
    "time": "Mon, 28 Dec 2026 18:59:19 GMT",
    "ts": 1798484359.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hjo6kqezxg",
@@ -319,8 +306,7 @@
    "url": "https://www.ynet.co.il/news/article/hjo6kqezxg",
    "time": "Mon, 28 Dec 2026 20:57:29 +0200",
    "ts": 1798484249.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r19c6xgf7e",
@@ -329,8 +315,7 @@
    "url": "https://www.ynet.co.il/news/article/r19c6xgf7e",
    "time": "Mon, 28 Dec 2026 20:56:00 +0200",
    "ts": 1798484160.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020288-תושבי-עוטף-עזה-עודכנו-זה-מה-שיקרה-בקרוב",
@@ -339,8 +324,7 @@
    "url": "https://www.srugim.co.il/101020288-תושבי-עוטף-עזה-עודכנו-זה-מה-שיקרה-בקרוב",
    "time": "Mon, 28 Dec 2026 18:55:08 GMT",
    "ts": 1798484108.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020289-כוכב-רשת-מוכר-נעצר-בחשד-שאיים-על-אחמד",
@@ -349,8 +333,7 @@
    "url": "https://www.srugim.co.il/101020289-כוכב-רשת-מוכר-נעצר-בחשד-שאיים-על-אחמד",
    "time": "Mon, 28 Dec 2026 18:54:59 GMT",
    "ts": 1798484099.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968295",
@@ -359,8 +342,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968295",
    "time": "Mon, 28 Dec 2026 18:54:23 GMT",
    "ts": 1798484063.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403379",
@@ -369,8 +351,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1403379",
    "time": "Mon, 28 Dec 2026 18:45:10 GMT",
    "ts": 1798483510.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968292",
@@ -379,8 +360,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968292",
    "time": "Mon, 28 Dec 2026 18:44:30 GMT",
    "ts": 1798483470.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-B18gAQgzQe",
@@ -389,8 +369,7 @@
    "url": "https://www.ynet.co.il/news/article/B18gAQgzQe",
    "time": "Mon, 28 Dec 2026 20:43:57 +0200",
    "ts": 1798483437.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968291",
@@ -409,8 +388,7 @@
    "url": "https://www.srugim.co.il/101020253-ראש-ישיבת-עתניאל-נגד-הממשלה-הם-לא-עשו",
    "time": "Mon, 28 Dec 2026 18:41:41 GMT",
    "ts": 1798483301.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968290",
@@ -419,8 +397,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968290",
    "time": "Mon, 28 Dec 2026 18:40:16 GMT",
    "ts": 1798483216.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-israel-syria-security-agreement-talks",
@@ -429,8 +406,7 @@
    "url": "https://www.i24news.tv/he/news/news/diplomacy/israel-syria-security-agreement-talks",
    "time": "Mon, 28 Dec 2026 18:39:16 GMT",
    "ts": 1798483156.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-sjxk5zggxg",
@@ -439,8 +415,7 @@
    "url": "https://www.ynet.co.il/news/article/sjxk5zggxg",
    "time": "Mon, 28 Dec 2026 20:38:05 +0200",
    "ts": 1798483085.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020286-השמאל-באטרף-מהתפקיד-החדש-של-בן-גביר-זה",
@@ -449,8 +424,7 @@
    "url": "https://www.srugim.co.il/101020286-השמאל-באטרף-מהתפקיד-החדש-של-בן-גביר-זה",
    "time": "Mon, 28 Dec 2026 18:32:55 GMT",
    "ts": 1798482775.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403386",
@@ -469,8 +443,7 @@
    "url": "https://www.srugim.co.il/101020285-דיווח-זה-התפקיד-שגבי-אשכנזי-עשוי-לקבל",
    "time": "Mon, 28 Dec 2026 18:29:55 GMT",
    "ts": 1798482595.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hj9jyxxgxl",
@@ -480,8 +453,7 @@
    "time": "Mon, 28 Dec 2026 20:29:22 +0200",
    "ts": 1798482562.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383968288",
@@ -490,8 +462,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968288",
    "time": "Mon, 28 Dec 2026 18:25:47 GMT",
    "ts": 1798482347.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-public-transport-violence-security-unit",
@@ -500,8 +471,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/public-transport-violence-security-unit",
    "time": "Mon, 28 Dec 2026 18:23:51 GMT",
    "ts": 1798482231.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-r1krbqxm7x",
@@ -511,8 +481,7 @@
    "time": "Mon, 28 Dec 2026 20:22:27 +0200",
    "ts": 1798482147.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-rjr2sxefxg",
@@ -522,8 +491,7 @@
    "time": "Mon, 28 Dec 2026 20:21:20 +0200",
    "ts": 1798482080.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-r1gagflfql",
@@ -532,8 +500,7 @@
    "url": "https://www.ynet.co.il/news/article/r1gagflfql",
    "time": "Mon, 28 Dec 2026 20:19:42 +0200",
    "ts": 1798481982.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020284-סוגיית-מיהו-יהודי-חזרה-לכנסת-והפעם",
@@ -542,8 +509,7 @@
    "url": "https://www.srugim.co.il/101020284-סוגיית-מיהו-יהודי-חזרה-לכנסת-והפעם",
    "time": "Mon, 28 Dec 2026 18:17:27 GMT",
    "ts": 1798481847.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020283-אחרי-ההתפטרות-זו-חברת-הכנסת-החדשה-של",
@@ -552,8 +518,7 @@
    "url": "https://www.srugim.co.il/101020283-אחרי-ההתפטרות-זו-חברת-הכנסת-החדשה-של",
    "time": "Mon, 28 Dec 2026 18:16:30 GMT",
    "ts": 1798481790.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-idf-underground-cavity-palestinian-village",
@@ -562,8 +527,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/idf-underground-cavity-palestinian-village",
    "time": "Mon, 28 Dec 2026 18:10:43 GMT",
    "ts": 1798481443.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020282-בעקבות-הדרמה-הבטחונית-דובר-צהל-בעדכון",
@@ -572,8 +536,7 @@
    "url": "https://www.srugim.co.il/101020282-בעקבות-הדרמה-הבטחונית-דובר-צהל-בעדכון",
    "time": "Mon, 28 Dec 2026 18:09:10 GMT",
    "ts": 1798481350.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hjjucgezxg",
@@ -583,8 +546,7 @@
    "time": "Mon, 28 Dec 2026 20:07:28 +0200",
    "ts": 1798481248.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "maariv-article-1403375",
@@ -593,8 +555,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403375",
    "time": "Mon, 28 Dec 2026 18:07:27 GMT",
    "ts": 1798481247.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968286",
@@ -603,8 +564,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968286",
    "time": "Mon, 28 Dec 2026 18:05:44 GMT",
    "ts": 1798481144.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-byqptzxmmx",
@@ -13656,24 +13616,6 @@
    "time": "Sat, 26 Dec 2026 15:33:31 GMT",
    "ts": 1798299211.0,
    "src": "walla"
-  },
-  {
-   "id": "maariv-article-1402591",
-   "title": "חשד לתכנון התנקשות בדמות בכירה, מחאה חסרת תקדים והאיום בעוטף | סיכום חדשות השבת",
-   "text": "\"אפס סובלנות\": השב\"כ מסמן שלוש קבוצות בימין הקיצוני בעקבות מעצר צעיר החשוד בתכנון פגיעה בדמות פוליטית בכירה, בשב\"כ ובמשטרה מגבירים את הפעילות נגד הפשיעה הלאומנית. מערכת הביטחון מיפתה שלושה זרמים בימין הקיצוני, כשאחד מהם מעורר דאגה מיוחדת בשל רמת האלימות שלו. במקביל, גוברת ההיערכות למניעת הסלמה, פירוק מאחזים לא חוקיים וייבוש מקורות המימון של הפעילים. לכתבה המלאה לחצו כאן הותקף באור יום: ח\"כ יונתן שלו דיווח על תקיפה מצד פעיל ימין ח\"כ יונתן שלו דיווח כי פעיל ימין תקף אותו ביישוב אזור, קילל אותו, ירק על רכבו וניסה לפתוח את דלתו בכוח. לפי הדיווח, החשוד אותר ונעצר והועבר לחקירה. האירוע מצטרף לשורת איומים נגד חבר הכנסת ומשפחתו, בהם איומים ברצח והפגנה סמוך לבית הוריו בזכרון יעקב. לכתבה המלאה לחצו כאן  סכסוך בין משפחות בדרום: גבר בן כ-60 נרצח, בן 3 נפצע בינוני מירי ילד בן 3 נפצע בינוני וגבר בן כ-60 נפצע אנוש מירי בערערה בנגב - מותו נקבע לאחר זמן קצר. המשטרה פתחה בחקירה, הרקע הוא ככל הנראה סכסוך בין משפחות. לכתבה המלאה לחצו כאן \"מחר זה מטענים ממולכדים\": החשש החדש שמדאיג את תושבי העוטף בלוני הברחה שחצו ממצרים נחתו באזור נחל עוז, וכוחות הביטחון הוזעקו לנטרל אותם. במועצה האזורית שער הנגב ובתנועת עתיד לעוטף מזהירים מפני התעצמות חמאס ודורשים מהממשלה וממערכת הביטחון תשובות ברורות: \"לא חזרנו הביתה כדי לחזור למציאות הביטחונית שקדמה לשבעה באוקטובר\". לכתבה המלאה לחצו כאן  לא רק קפלן: עשרות מוקדי מחאה ברחבי הארץ &ndash; והמשטרה נערכת בכוחות מתוגברים המחאה נגד ממשלת איזנקוט נמשכת: הפגנות צפויות הערב בתל אביב, בחיפה, בזכרון יעקב ובמוקדים נוספים ברחבי הארץ. בקפלן נערכים לאפשרות של יותר מ-100 אלף משתתפים, כ-2,000 שוטרים יאבטחו את האירוע ונתיבי איילון ייסגרו לתנועה. גם רכבת ישראל תפעיל עשר רכבות נוספות בעקבות העומסים והאירועים החריגים בשבוע שעבר. לכתבה המלאה לחצו כאן  לא ימנעו כניסת רעולי פנים: המשטרה נערכת להפגנת הענק בקפלן כ-2,000 שוטרים, בהם 300 בלשים סמויים, יאבטחו את ההפגנה הערב בקפלן. למרות כוונת המפכ\"ל, המשטרה לא תמנע כניסת מפגינים רעולי פנים בשל קשיים משפטיים, והפעם תאפשר גם ירידה של המפגינים לאיילון. במקביל, מחר יתקיים דיון חירום במל\"ל בעקבות גל האלימות במחאות. לכתבה המלאה לחצו כאן  פיצוץ המשחק: שלושה אוהדים נעצרו בחשד לאלימות שלושה חשודים נעצרו בחשד למעורבות באירוע האלימות שהוביל להפסקת המשחק בין הקבוצות. על פי החשד, אוהדי הפועל פתח תקווה עברו ליציע הנגדי, ירדו לכר הדשא והתעמתו עם שחקנים, אנשי צוות וסדרנים. המשטרה פתחה בחקירה והעבירה את החשודים לחקירה בתחנת המשטרה. לכתבה המלאה לחצו כאן  אחרי הניצחון בתביעה: אופירה אסייג תתרום את 230 אלף השקלים שתקבל מנאור ציון בתוכניתה בקשת 12 הודיעה אסייג כי תעביר את מלוא הסכום שצפויה לקבל מנאור ציון בעקבות ההכרעה בתביעה שהגישה נגדו לנפגעות עבירות מין. \"הניצחון הזה הוא לא רק שלי, הוא של כולן\", אמרה והוסיפה כי החליטה להיאבק גם עבור נשים שאין להן קול או כוח. לכתבה המלאה לחצו כאן אופירה אסייג מדברת על התביעה בתוכניתה (צילום :באדיבות קשת 12) תעלומה בקפריסין: ישראלי בן 43 נמצא מת במלון יוקרה ישראלי בן 43 נמצא ללא רוח חיים במלון AMARA היוקרתי בלימסול, לאחר שסעד עם חבריו במקום. במשטרה המקומית מעריכים כי נפל מגובה, אך נסיבות מותו עדיין נחקרות. בשלב זה לא נמצאו סימנים לאירוע פלילי. לכתבה המלאה לחצו כאן  בכיר מצרי חושף: א-סיסי הוא שיזם את השיחה עם איזנקוט לפי דיווח באתר \"מידל איסט איי\", נשיא מצרים א-סיסי ביקש לקיים את שיחת הטלפון הישירה עם ראש הממשלה גדי איזנקוט, במטרה להתקרב להנהגה החדשה בישראל. מאחורי השיחה נחשפים גם פערים בין המדינות בנוגע לעתיד עזה, פירוז חמאס ונסיגת כוחות צה\"ל, לצד אינטרסים כלכליים וביטחוניים משותפים. לכתבה המלאה לחצו כאן  נזק של 20 מיליארד דולר: קטאר משנה את אסטרטגיית הגז בעקבות המלחמה המלחמה עם איראן והשיבושים במצר הורמוז פגעו בתעשיית האנרגיה של קטאר, שהשביתה כ-17% מתפוקתה וספגה נזק שנתי המוערך בכ-20 מיליארד דולר. בתגובה, חתמה קטאר על הסכמים ארוכי טווח לרכישת גז מארצות הברית ולמכירתו ללקוחותיה, אך מדובר בפתרון עתידי ולא במענה למצוקה המיידית. לכתבה המלאה לחצו כאן  \"בואו נתעורר\": האפיפיור מזהיר מפני הבינה המלאכותית והמשברים בעולם בנאום חג המולד המסורתי בוותיקן קרא האפיפיור לאו ה-14 לעולם להתעורר לנוכח הסבל האנושי והאיומים שמציבה הבינה המלאכותית. הוא התייחס למצב ההומניטרי בעזה, למלחמה באוקראינה ולמשבר בסודן, אך לא הזכיר את ישראל בשמה. נוסף על כך, הזהיר מפני שעבוד חיי האדם לאינטרסים כלכליים ולרדיפה אחר כוח, וחידש מסורת שהופסקה ב-1994: מיסת בוקר חג המולד בבזיליקת פטרוס הקדוש. לכתבה המלאה לחצו כאן  תמונת חלל בת 58 שנה חשפה ניסוי גרעיני סיני שנעלם מהעין חוקר בינה מלאכותית הצליח לאתר בתמונות שצילמה החללית אפולו 8 בשנת 1968 הבזק אור שתועד בזמן ניסוי גרעיני סיני. באמצעות מודל AI נסרקו מאגרי תמונות, והממצאים הוצלבו עם נתונים סייסמוגרפיים שאישרו את מועד הפיצוץ ומיקומו. הניסוי, שבו פוצצה סין פצצת מימן בעוצמה של שלושה מגה-טון, התרחש בזמן שהחללית הייתה בדרכה חזרה מהירח לכדור הארץ. לכתבה המלאה לחצו כאן",
-   "url": "https://www.maariv.co.il/news/israel/article-1402591",
-   "time": "Sat, 26 Dec 2026 15:23:38 GMT",
-   "ts": 1798298618.0,
-   "src": "maariv"
-  },
-  {
-   "id": "i24-saturday-news-roundup-tel-aviv-protest-gaza",
-   "title": "היערכות שיא לחידוש הפגנת הימין בתל אביב, בלונים שחצו ממצרים נחתו בעוטף עזה | סיכום חדשות השבת",
-   "text": "המשטרה הכפילה את סדר הכוחות שיטפל בהפגנה בתל אביב, שיכלול יותר מ-2,000 שוטרים • דיון חירום ייערך בנושא במל\"ל • האלימות במגזר הערבי: בן 3 נפצע בינוני מרסיסי ירי, בן 60 נרצח בערערה שבנגב • נעצר חשוד בתקיפת ח\"כ יונתן שלו ביישוב אזור",
-   "url": "https://www.i24news.tv/he/news/news/local/saturday-news-roundup-tel-aviv-protest-gaza",
-   "time": "Sat, 26 Dec 2026 15:23:02 GMT",
-   "ts": 1798298582.0,
-   "src": "i24"
   }
  ]
 }
