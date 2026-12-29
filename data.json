@@ -8,7 +8,8 @@
    "time": "Tue, 29 Dec 2026 19:00:00 GMT",
    "ts": 1798561615.9500582,
    "src": "walla",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "srugim-101020417-מגיש-הטלוויזיה-נקנס-ב-49-אלף-שקל-לא",
@@ -17,7 +18,8 @@
    "url": "https://www.srugim.co.il/101020417-מגיש-הטלוויזיה-נקנס-ב-49-אלף-שקל-לא",
    "time": "Tue, 29 Dec 2026 16:26:11 GMT",
    "ts": 1798561571.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101020416-שס-בתגובה-ראשונה-להחלטת-בגץ",
@@ -26,7 +28,8 @@
    "url": "https://www.srugim.co.il/101020416-שס-בתגובה-ראשונה-להחלטת-בגץ",
    "time": "Tue, 29 Dec 2026 16:26:04 GMT",
    "ts": 1798561564.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383968488",
@@ -35,7 +38,8 @@
    "url": "https://www.walla.co.il/news/israel/383968488",
    "time": "Tue, 29 Dec 2026 16:23:26 GMT",
    "ts": 1798561406.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403696",
@@ -54,7 +58,8 @@
    "url": "https://www.ynet.co.il/news/article/b1urclwmxg",
    "time": "Tue, 29 Dec 2026 18:17:56 +0200",
    "ts": 1798561076.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403694",
@@ -73,7 +78,8 @@
    "url": "https://www.srugim.co.il/101020414-לקראת-תקיפה-באיראן-בכיר-אמריקני-ייפגש-עם",
    "time": "Tue, 29 Dec 2026 16:11:33 GMT",
    "ts": 1798560693.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101020415-עלייה-בטמפ-גשם-רוחות-ורעמים-תחזית-מזג",
@@ -82,7 +88,8 @@
    "url": "https://www.srugim.co.il/101020415-עלייה-בטמפ-גשם-רוחות-ורעמים-תחזית-מזג",
    "time": "Tue, 29 Dec 2026 16:09:59 GMT",
    "ts": 1798560599.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-rjc3o8wgxx",
@@ -91,7 +98,8 @@
    "url": "https://www.ynet.co.il/news/article/rjc3o8wgxx",
    "time": "Tue, 29 Dec 2026 18:04:04 +0200",
    "ts": 1798560244.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403691",
@@ -110,7 +118,8 @@
    "url": "https://www.srugim.co.il/101020413-לא-מוותר-ההצעה-של-נתניהו-לחברי-יהדות",
    "time": "Tue, 29 Dec 2026 16:02:16 GMT",
    "ts": 1798560136.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383968485",
@@ -119,7 +128,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968485",
    "time": "Tue, 29 Dec 2026 16:01:43 GMT",
    "ts": 1798560103.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-hkjbg9awxg",
@@ -129,7 +139,8 @@
    "time": "Tue, 29 Dec 2026 18:00:00 +0200",
    "ts": 1798560000.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "srugim-101020412-צהל-מאשר-חוסלו-מחבלים-שפשטו-לישראל-בטבח",
@@ -138,7 +149,8 @@
    "url": "https://www.srugim.co.il/101020412-צהל-מאשר-חוסלו-מחבלים-שפשטו-לישראל-בטבח",
    "time": "Tue, 29 Dec 2026 15:59:05 GMT",
    "ts": 1798559945.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-sk2mvlzfxx",
@@ -147,7 +159,8 @@
    "url": "https://www.ynet.co.il/news/article/sk2mvlzfxx",
    "time": "Tue, 29 Dec 2026 17:58:42 +0200",
    "ts": 1798559922.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-ry0ywlzm7x",
@@ -156,7 +169,8 @@
    "url": "https://www.ynet.co.il/news/article/ry0ywlzm7x",
    "time": "Tue, 29 Dec 2026 17:57:27 +0200",
    "ts": 1798559847.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403688",
@@ -175,7 +189,8 @@
    "url": "https://www.srugim.co.il/101020411-פה-אחד-בגץ-מנחית-מכה-נוספת-על-החרדים",
    "time": "Tue, 29 Dec 2026 15:57:12 GMT",
    "ts": 1798559832.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383968484",
@@ -184,7 +199,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968484",
    "time": "Tue, 29 Dec 2026 15:56:18 GMT",
    "ts": 1798559778.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "walla-383968483",
@@ -193,7 +209,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968483",
    "time": "Tue, 29 Dec 2026 15:54:40 GMT",
    "ts": 1798559680.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "walla-383968482",
@@ -202,7 +219,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968482",
    "time": "Tue, 29 Dec 2026 15:50:28 GMT",
    "ts": 1798559428.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101020409-האזהרה-מתרחבת-תחזיקו-כסף-מזומן-בבית",
@@ -211,7 +229,8 @@
    "url": "https://www.srugim.co.il/101020409-האזהרה-מתרחבת-תחזיקו-כסף-מזומן-בבית",
    "time": "Tue, 29 Dec 2026 15:46:07 GMT",
    "ts": 1798559167.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403686",
@@ -240,7 +259,8 @@
    "url": "https://www.srugim.co.il/101020408-הפתעה-שופט-הכוכב-הבא-מצטרף-ללימודים",
    "time": "Tue, 29 Dec 2026 15:44:24 GMT",
    "ts": 1798559064.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101020406-עד-ההגנה-במשפט-נתניהו-מסתבך",
@@ -249,7 +269,8 @@
    "url": "https://www.srugim.co.il/101020406-עד-ההגנה-במשפט-נתניהו-מסתבך",
    "time": "Tue, 29 Dec 2026 15:44:06 GMT",
    "ts": 1798559046.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-syurmizg7e",
@@ -259,7 +280,8 @@
    "time": "Tue, 29 Dec 2026 17:42:12 +0200",
    "ts": 1798558932.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "ynet-rkllkbwzxx",
@@ -268,7 +290,8 @@
    "url": "https://www.ynet.co.il/news/article/rkllkbwzxx",
    "time": "Tue, 29 Dec 2026 17:41:56 +0200",
    "ts": 1798558916.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "i24-israel-constitution-kahana-forer",
@@ -277,7 +300,8 @@
    "url": "https://www.i24news.tv/he/news/opinion-and-analysis/israel-constitution-kahana-forer",
    "time": "Tue, 29 Dec 2026 15:41:43 GMT",
    "ts": 1798558903.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "srugim-101020404-בגלל-הפגנת-הימין-מופע-הענק-נדחה",
@@ -286,7 +310,8 @@
    "url": "https://www.srugim.co.il/101020404-בגלל-הפגנת-הימין-מופע-הענק-נדחה",
    "time": "Tue, 29 Dec 2026 15:37:32 GMT",
    "ts": 1798558652.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101020405-שתי-צעירות-אושפזו-בעקבות-זריקות-הרזיה",
@@ -295,7 +320,8 @@
    "url": "https://www.srugim.co.il/101020405-שתי-צעירות-אושפזו-בעקבות-זריקות-הרזיה",
    "time": "Tue, 29 Dec 2026 15:35:30 GMT",
    "ts": 1798558530.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383968478",
@@ -304,7 +330,8 @@
    "url": "https://www.walla.co.il/news/israel/383968478",
    "time": "Tue, 29 Dec 2026 15:31:29 GMT",
    "ts": 1798558289.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403681",
@@ -324,7 +351,8 @@
    "time": "Tue, 29 Dec 2026 17:30:19 +0200",
    "ts": 1798558219.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "ynet-sykhpbwgml",
@@ -333,7 +361,8 @@
    "url": "https://www.ynet.co.il/news/article/sykhpbwgml",
    "time": "Tue, 29 Dec 2026 17:25:22 +0200",
    "ts": 1798557922.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101020378-עוגת-תפוחים-עם-קינמון-ופירורים-רכה-בפנים",
@@ -342,7 +371,8 @@
    "url": "https://www.srugim.co.il/101020378-עוגת-תפוחים-עם-קינמון-ופירורים-רכה-בפנים",
    "time": "Tue, 29 Dec 2026 15:23:00 GMT",
    "ts": 1798557780.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383968477",
@@ -351,7 +381,8 @@
    "url": "https://www.walla.co.il/news/israel/383968477",
    "time": "Tue, 29 Dec 2026 15:22:08 GMT",
    "ts": 1798557728.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101020403-הדרמה-החדשה-בזוגיות-של-יקי-רייסנר-האנשים",
@@ -360,7 +391,8 @@
    "url": "https://www.srugim.co.il/101020403-הדרמה-החדשה-בזוגיות-של-יקי-רייסנר-האנשים",
    "time": "Tue, 29 Dec 2026 15:21:10 GMT",
    "ts": 1798557670.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-b1bs00bzgme",
@@ -369,7 +401,8 @@
    "url": "https://www.ynet.co.il/news/article/b1bs00bzgme",
    "time": "Tue, 29 Dec 2026 17:20:54 +0200",
    "ts": 1798557654.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403679",
@@ -398,7 +431,8 @@
    "url": "https://www.srugim.co.il/101020402-בית-המשפט-בהחלטה-דרמטית-הנאשם-ברצח-הרב",
    "time": "Tue, 29 Dec 2026 15:15:28 GMT",
    "ts": 1798557328.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403676",
@@ -427,7 +461,8 @@
    "url": "https://www.ynet.co.il/news/article/s1mmjhbgme",
    "time": "Tue, 29 Dec 2026 17:06:14 +0200",
    "ts": 1798556774.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-bjmcch11mqg",
@@ -437,7 +472,8 @@
    "time": "Tue, 29 Dec 2026 17:06:02 +0200",
    "ts": 1798556762.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "srugim-101020401-חודשיים-אחרי-הבחירות-מכה-כואבת-לליכוד",
@@ -446,7 +482,8 @@
    "url": "https://www.srugim.co.il/101020401-חודשיים-אחרי-הבחירות-מכה-כואבת-לליכוד",
    "time": "Tue, 29 Dec 2026 15:05:41 GMT",
    "ts": 1798556741.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101020400-החל-מיום-שישי-המדינה-מחלקת-מענק-של-10000",
@@ -455,7 +492,8 @@
    "url": "https://www.srugim.co.il/101020400-החל-מיום-שישי-המדינה-מחלקת-מענק-של-10000",
    "time": "Tue, 29 Dec 2026 15:01:59 GMT",
    "ts": 1798556519.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403673",
@@ -474,7 +512,8 @@
    "url": "https://www.srugim.co.il/101020399-live-בהשתתפות-המונים-שידור-חי-מההילולא",
    "time": "Tue, 29 Dec 2026 14:59:39 GMT",
    "ts": 1798556379.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403670",
@@ -503,7 +542,8 @@
    "url": "https://www.ynet.co.il/news/article/bkuofrwg7g",
    "time": "Tue, 29 Dec 2026 16:55:27 +0200",
    "ts": 1798556127.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101020398-שרת-האוצר-קיבלה-החלטה-לגבי-העלאת-המעמ",
@@ -512,7 +552,8 @@
    "url": "https://www.srugim.co.il/101020398-שרת-האוצר-קיבלה-החלטה-לגבי-העלאת-המעמ",
    "time": "Tue, 29 Dec 2026 14:55:11 GMT",
    "ts": 1798556111.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383968472",
@@ -521,7 +562,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968472",
    "time": "Tue, 29 Dec 2026 14:55:07 GMT",
    "ts": 1798556107.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403668",
@@ -540,7 +582,8 @@
    "url": "https://www.ynet.co.il/news/article/b1zqeb11mql",
    "time": "Tue, 29 Dec 2026 16:51:14 +0200",
    "ts": 1798555874.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403666",
@@ -559,7 +602,8 @@
    "url": "https://www.srugim.co.il/101020397-שבעה-חודשים-אחרי-האירוויזיון-הבשורה",
    "time": "Tue, 29 Dec 2026 14:48:07 GMT",
    "ts": 1798555687.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383968471",
@@ -577,8 +621,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403662",
    "time": "Tue, 29 Dec 2026 14:46:17 GMT",
    "ts": 1798555577.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020396-ליברמן-משתולל-חמישה-חשודים-עוכבו-בפינוי",
@@ -596,8 +639,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1403659",
    "time": "Tue, 29 Dec 2026 14:41:11 GMT",
    "ts": 1798555271.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-by711qezmxe",
