@@ -1,14 +1,32 @@
 {
  "items": [
   {
+   "id": "ynet-syurmizg7e",
+   "title": "סוף הסיפור: יהוא אורלנד פוטר מבני הרצליה",
+   "text": "בני הרצליה הודיעה היום (שלישי) על סיום דרכו של המאמן יהוא אורלנד, לאחר שנתיים בתפקיד.  אורלנד הוביל את הרצליה לשתי עונות מוצלחות, שבמהלכן סיימה הקבוצה פעמיים ברציפות במקום הרביעי בליגה, העפילה לחצי גמר גביע המדינה ובהמשך גם לגמר המפעל. הרצליה השיגה בכל המסגרות העונה עד כה חמישה ניצחונות ו-12 הפסדים, כשזה להפועל חולון אתמול היה הקש ששבר את גב הגמל מבחינת ההנהלה.   אורלנד נפרד מהמועדון ואמר: \"אני מבקש להודות למועדון על תקופה משמעותית. התחברתי מאוד למקום ואני גאה במה שהצלחנו לייצר ביחד. אני רוצה להודות להנהלת הקבוצה, לאוהדים ולקהילה שעוטפת את הקבוצה, לצוות שנמצא איתי, למאמנים ולשחקנים\". יו\"ר הקבוצה, אלדד אקוניס, התייחס לפרידה והביע הערכה רבה למאמן: \"יהוא מאמן מצוין ואישיות יוצאת דופן. הוא מחובר למערכת, לאנשים, ואחד האנשים שאני אישית הכי נהניתי לעבוד איתם. לצערי השנה נכשלנו לבנות קבוצה שתתאים לסוג הכדורסל שהוא אוהב ורוצה לשחק, זה שייחד אותנו בשנתיים האחרונות. למרות שניסינו בשבועות האחרונים לעשות הכל בשביל לשנות את הכיוון זה לא הצליח\". אקוניס הוסיף: \"אני רוצה לאחל ליהוא הצלחה בכל מקום אליו ילך ובטוח שהוא עוד יעשה דברים יפים בכדורסל\"",
+   "url": "https://www.ynet.co.il/sport/israelibasketball/article/syurmizg7e",
+   "time": "Tue, 29 Dec 2026 17:42:12 +0200",
+   "ts": 1798558932.0,
+   "src": "ynet",
+   "cat": "ספורט"
+  },
+  {
    "id": "srugim-101020404-בגלל-הפגנת-הימין-מופע-הענק-נדחה",
    "title": "בגלל הפגנת הימין: מופע הענק נדחה",
    "text": "בעקבות ההפגנה המתוכננת בקפלן וחסימות הכבישים הצפויות בתל אביב, הודיעו מירי מסיקה וקרן פלס על דחיית המופע המשותף שלהן",
    "url": "https://www.srugim.co.il/101020404-בגלל-הפגנת-הימין-מופע-הענק-נדחה",
    "time": "Tue, 29 Dec 2026 15:37:32 GMT",
    "ts": 1798558652.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
+  },
+  {
+   "id": "srugim-101020405-שתי-צעירות-אושפזו-בעקבות-זריקות-הרזיה",
+   "title": "שתי צעירות אושפזו בעקבות זריקות הרזיה",
+   "text": "החומר טרם אושר בשום מקום בעולם, ונמכר ברשת. אחת הנשים קיבלה אותו ממאמן כושר, והשנייה השיגה אותו בטלגרם",
+   "url": "https://www.srugim.co.il/101020405-שתי-צעירות-אושפזו-בעקבות-זריקות-הרזיה",
+   "time": "Tue, 29 Dec 2026 15:35:30 GMT",
+   "ts": 1798558530.0,
+   "src": "srugim"
   },
   {
    "id": "walla-383968478",
@@ -17,8 +35,7 @@
    "url": "https://www.walla.co.il/news/israel/383968478",
    "time": "Tue, 29 Dec 2026 15:31:29 GMT",
    "ts": 1798558289.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403681",
@@ -38,8 +55,7 @@
    "time": "Tue, 29 Dec 2026 17:30:19 +0200",
    "ts": 1798558219.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-sykhpbwgml",
@@ -48,8 +64,7 @@
    "url": "https://www.ynet.co.il/news/article/sykhpbwgml",
    "time": "Tue, 29 Dec 2026 17:25:22 +0200",
    "ts": 1798557922.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020378-עוגת-תפוחים-עם-קינמון-ופירורים-רכה-בפנים",
@@ -58,8 +73,7 @@
    "url": "https://www.srugim.co.il/101020378-עוגת-תפוחים-עם-קינמון-ופירורים-רכה-בפנים",
    "time": "Tue, 29 Dec 2026 15:23:00 GMT",
    "ts": 1798557780.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968477",
@@ -68,8 +82,7 @@
    "url": "https://www.walla.co.il/news/israel/383968477",
    "time": "Tue, 29 Dec 2026 15:22:08 GMT",
    "ts": 1798557728.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020403-הדרמה-החדשה-בזוגיות-של-יקי-רייסנר-האנשים",
@@ -78,8 +91,7 @@
    "url": "https://www.srugim.co.il/101020403-הדרמה-החדשה-בזוגיות-של-יקי-רייסנר-האנשים",
    "time": "Tue, 29 Dec 2026 15:21:10 GMT",
    "ts": 1798557670.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-b1bs00bzgme",
@@ -88,8 +100,7 @@
    "url": "https://www.ynet.co.il/news/article/b1bs00bzgme",
    "time": "Tue, 29 Dec 2026 17:20:54 +0200",
    "ts": 1798557654.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403679",
@@ -118,8 +129,7 @@
    "url": "https://www.srugim.co.il/101020402-בית-המשפט-בהחלטה-דרמטית-הנאשם-ברצח-הרב",
    "time": "Tue, 29 Dec 2026 15:15:28 GMT",
    "ts": 1798557328.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403676",
@@ -148,8 +158,7 @@
    "url": "https://www.ynet.co.il/news/article/s1mmjhbgme",
    "time": "Tue, 29 Dec 2026 17:06:14 +0200",
    "ts": 1798556774.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjmcch11mqg",
@@ -159,8 +168,7 @@
    "time": "Tue, 29 Dec 2026 17:06:02 +0200",
    "ts": 1798556762.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "srugim-101020401-חודשיים-אחרי-הבחירות-מכה-כואבת-לליכוד",
@@ -169,8 +177,7 @@
    "url": "https://www.srugim.co.il/101020401-חודשיים-אחרי-הבחירות-מכה-כואבת-לליכוד",
    "time": "Tue, 29 Dec 2026 15:05:41 GMT",
    "ts": 1798556741.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020400-החל-מיום-שישי-המדינה-מחלקת-מענק-של-10000",
@@ -179,8 +186,7 @@
    "url": "https://www.srugim.co.il/101020400-החל-מיום-שישי-המדינה-מחלקת-מענק-של-10000",
    "time": "Tue, 29 Dec 2026 15:01:59 GMT",
    "ts": 1798556519.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403673",
@@ -199,8 +205,7 @@
    "url": "https://www.srugim.co.il/101020399-live-בהשתתפות-המונים-שידור-חי-מההילולא",
    "time": "Tue, 29 Dec 2026 14:59:39 GMT",
    "ts": 1798556379.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403670",
@@ -229,8 +234,7 @@
    "url": "https://www.ynet.co.il/news/article/bkuofrwg7g",
    "time": "Tue, 29 Dec 2026 16:55:27 +0200",
    "ts": 1798556127.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020398-שרת-האוצר-קיבלה-החלטה-לגבי-העלאת-המעמ",
@@ -239,8 +243,7 @@
    "url": "https://www.srugim.co.il/101020398-שרת-האוצר-קיבלה-החלטה-לגבי-העלאת-המעמ",
    "time": "Tue, 29 Dec 2026 14:55:11 GMT",
    "ts": 1798556111.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968472",
@@ -249,8 +252,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968472",
    "time": "Tue, 29 Dec 2026 14:55:07 GMT",
    "ts": 1798556107.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403668",
@@ -269,8 +271,7 @@
    "url": "https://www.ynet.co.il/news/article/b1zqeb11mql",
    "time": "Tue, 29 Dec 2026 16:51:14 +0200",
    "ts": 1798555874.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403666",
@@ -289,8 +290,7 @@
    "url": "https://www.srugim.co.il/101020397-שבעה-חודשים-אחרי-האירוויזיון-הבשורה",
    "time": "Tue, 29 Dec 2026 14:48:07 GMT",
    "ts": 1798555687.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968471",
@@ -299,8 +299,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968471",
    "time": "Tue, 29 Dec 2026 14:47:42 GMT",
    "ts": 1798555662.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403662",
@@ -319,8 +318,7 @@
    "url": "https://www.srugim.co.il/101020396-ליברמן-משתולל-חמישה-חשודים-עוכבו-בפינוי",
    "time": "Tue, 29 Dec 2026 14:43:13 GMT",
    "ts": 1798555393.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403659",
@@ -340,8 +338,7 @@
    "time": "Tue, 29 Dec 2026 16:41:03 +0200",
    "ts": 1798555263.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "walla-383968470",
@@ -350,8 +347,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968470",
    "time": "Tue, 29 Dec 2026 14:40:09 GMT",
    "ts": 1798555209.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hkw7rvzmxe",
@@ -360,8 +356,7 @@
    "url": "https://www.ynet.co.il/news/article/hkw7rvzmxe",
    "time": "Tue, 29 Dec 2026 16:38:32 +0200",
    "ts": 1798555112.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-vladimir-beliak-syria-withdrawal",
@@ -370,8 +365,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/vladimir-beliak-syria-withdrawal",
    "time": "Tue, 29 Dec 2026 14:36:31 GMT",
    "ts": 1798554991.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383968468",
@@ -380,8 +374,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968468",
    "time": "Tue, 29 Dec 2026 14:34:26 GMT",
    "ts": 1798554866.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020394-בן-גביר-תוקף-תורידו-את-הידיים-מהלוחמים",
@@ -390,8 +383,7 @@
    "url": "https://www.srugim.co.il/101020394-בן-גביר-תוקף-תורידו-את-הידיים-מהלוחמים",
    "time": "Tue, 29 Dec 2026 14:34:09 GMT",
    "ts": 1798554849.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403658",
@@ -420,8 +412,7 @@
    "url": "https://www.ynet.co.il/news/article/rkc6ve11zqx",
    "time": "Tue, 29 Dec 2026 16:30:56 +0200",
    "ts": 1798554656.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bylfyvwg7g",
@@ -430,8 +421,7 @@
    "url": "https://www.ynet.co.il/news/article/bylfyvwg7g",
    "time": "Tue, 29 Dec 2026 16:30:39 +0200",
    "ts": 1798554639.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403653",
@@ -450,8 +440,7 @@
    "url": "https://www.i24news.tv/he/news/economic/tax-authority-director-promotes-10-percent-rental",
    "time": "Tue, 29 Dec 2026 14:20:19 GMT",
    "ts": 1798554019.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020393-השיר-שנשמע-כמו-הלהיט-של-עדן-בן-זקן",
@@ -460,8 +449,7 @@
    "url": "https://www.srugim.co.il/101020393-השיר-שנשמע-כמו-הלהיט-של-עדן-בן-זקן",
    "time": "Tue, 29 Dec 2026 14:19:01 GMT",
    "ts": 1798553941.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403649",
@@ -481,8 +469,7 @@
    "time": "Tue, 29 Dec 2026 14:12:09 GMT",
    "ts": 1798553529.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "srugim-101020392-נתניהו-זועם-על-הקיצוץנתן-לטיבי-ועבאס",
@@ -491,8 +478,7 @@
    "url": "https://www.srugim.co.il/101020392-נתניהו-זועם-על-הקיצוץנתן-לטיבי-ועבאס",
    "time": "Tue, 29 Dec 2026 14:11:10 GMT",
    "ts": 1798553470.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-r1jyaqbgml",
@@ -501,8 +487,7 @@
    "url": "https://www.ynet.co.il/news/article/r1jyaqbgml",
    "time": "Tue, 29 Dec 2026 16:09:23 +0200",
    "ts": 1798553363.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968463",
@@ -511,8 +496,7 @@
    "url": "https://www.walla.co.il/news/israel/383968463",
    "time": "Tue, 29 Dec 2026 14:07:21 GMT",
    "ts": 1798553241.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020391-צהל-הודיע-על-קיצוץ-דרמטי-במענקי-המלחמה",
@@ -521,8 +505,7 @@
    "url": "https://www.srugim.co.il/101020391-צהל-הודיע-על-קיצוץ-דרמטי-במענקי-המלחמה",
    "time": "Tue, 29 Dec 2026 14:07:01 GMT",
    "ts": 1798553221.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403646",
@@ -542,8 +525,7 @@
    "time": "Tue, 29 Dec 2026 16:05:34 +0200",
    "ts": 1798553134.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "i24-new-campaign-against-e-cigarettes",
@@ -552,8 +534,7 @@
    "url": "https://www.i24news.tv/he/news/news/health/new-campaign-against-e-cigarettes",
    "time": "Tue, 29 Dec 2026 14:02:19 GMT",
    "ts": 1798552939.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1403643",
@@ -572,8 +553,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/idf-cuts-career-soldier-grants",
    "time": "Tue, 29 Dec 2026 13:57:43 GMT",
    "ts": 1798552663.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020390-בלי-טיגון-כרובית-קריספית-ברוטב-צילי-ודבש",
@@ -582,8 +562,7 @@
    "url": "https://www.srugim.co.il/101020390-בלי-טיגון-כרובית-קריספית-ברוטב-צילי-ודבש",
    "time": "Tue, 29 Dec 2026 13:56:43 GMT",
    "ts": 1798552603.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403639",
@@ -13678,24 +13657,6 @@
    "time": "Sun, 27 Dec 2026 12:18:40 +0200",
    "ts": 1798366720.0,
    "src": "ynet"
-  },
-  {
-   "id": "i24-dutch-music-show-viewer-displays-swastika-live",
-   "title": "סערה בשידור חי בהולנד: צופה הציג צלב קרס במהלך מצעד המוזיקה הפופולרי",
-   "text": "במהלך שידור מצעד ה-\"טופ 2000\" בערוץ הציבורי NPO3, הבחינו צופים בסמל הנאצי על מסך טלפון שהונף בשיחת וידאו מהבית • הבמאי העביר בתוך שניות לשקופית בדיקה, וברשות השידור עדכנו את המשטרה: \"מעשה ראוי לגנאי\"",
-   "url": "https://www.i24news.tv/he/news/international/europe/dutch-music-show-viewer-displays-swastika-live",
-   "time": "Sun, 27 Dec 2026 10:17:13 GMT",
-   "ts": 1798366633.0,
-   "src": "i24"
-  },
-  {
-   "id": "srugim-101020072-נסיון-רב-התפקיד-החדש-של-אורית-סטרוק",
-   "title": "\"בעלת נסיון רב\": התפקיד החדש של אורית סטרוק",
-   "text": "יו\"ר מפלגת הציונות הדתית, ח\"כ בצלאל סמוטריץ', הודיע היום על מינויה של שרת ההתיישבות לשעבר לתפקיד הפרלמנטרי הבכיר בסיעה – במקומו של ח\"כ איתמר איתם",
-   "url": "https://www.srugim.co.il/101020072-נסיון-רב-התפקיד-החדש-של-אורית-סטרוק",
-   "time": "Sun, 27 Dec 2026 10:16:54 GMT",
-   "ts": 1798366614.0,
-   "src": "srugim"
   }
  ]
 }
