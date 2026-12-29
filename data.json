@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "i24-cyclone-hits-us-east-coast-three-dead",
+   "title": "שלושה הרוגים ולמעלה מ-730 אלף מנותקים מחשמל: סופת ציקלון מכה בחוף המזרחי של ארה\"ב",
+   "text": "עשרות סנטימטרים של שלג ירדו במספר מוקדים בחוף המזרחי של ארצות הברית • מאות אלפים מנותקים מחשמל • מצב חירום הוכרז במדינות שהושפעו מהסופה",
+   "url": "https://www.i24news.tv/he/news/international/usa-canada/cyclone-hits-us-east-coast-three-dead",
+   "time": "Tue, 29 Dec 2026 10:56:08 GMT",
+   "ts": 1798541768.0,
+   "src": "i24"
+  },
+  {
+   "id": "walla-383968406",
+   "title": "צעירה ישראלית נהרגה בתאונת טרקטורון בגאורגיה",
+   "text": "צעירה כבת 20 מאשדוד נהרגה בתאונת טרקטורון בבטומי שבגאורגיה, כך נמסר הבוקר (שלישי) מזק\"א. משרד החוץ וזק\"א פועלים מול הרשויות המקומיות להבאת גופתה לקבורה בישראל.",
+   "url": "https://www.walla.co.il/news/breaking-news/383968406",
+   "time": "Tue, 29 Dec 2026 10:55:13 GMT",
+   "ts": 1798541713.0,
+   "src": "walla"
+  },
+  {
+   "id": "i24-ichilov-relative-attacks-arab-doctor",
+   "title": "אירוע חמור באיכילוב: קרובת משפחה של מטופלת תקפה רופאה ערבייה - בזמן הליך רפואי",
+   "text": "המרכז הרפואי עדכן כי הרופאה המתמחה הותקפה בצעקות ובביטויים גזעניים - עד צורך בהתערבות צוות הביטחון • צוותים הוקפצו להחליפה, בית החולים: \"מקבלת מעטפת תמיכה מלאה מאיתנו, תקרית חמורה שאין לה מקום\"",
+   "url": "https://www.i24news.tv/he/news/news/health/ichilov-relative-attacks-arab-doctor",
+   "time": "Tue, 29 Dec 2026 10:52:56 GMT",
+   "ts": 1798541576.0,
+   "src": "i24"
+  },
+  {
    "id": "walla-383968399",
    "title": "כמה מסרונים נשלחו ביום הבחירות, ואיזה שידור ניצח את המדגם? פרטנר מסכמת את 2026",
    "text": "מה אפשר ללמוד על השנה שעברה עלינו דרך הסמארטפון, הטלוויזיה ואפילו חשבון החשמל? קבוצת התקשורת פרטנר מפרסמת היום (שלישי) את נתוני סיכום שנת 2026, המספקים הצצה להרגלי הצריכה של לקוחותיה. בין הממצאים: משחק ותיק שקבע את השיא השנתי בתעבורת האינטרנט הביתי, שלישיית אייפונים בצמרת מכירות הסמארטפונים וסדרה אחת שהשתלטה על דירוג הצפייה.",
@@ -8,8 +35,7 @@
    "time": "Tue, 29 Dec 2026 10:49:10 GMT",
    "ts": 1798541350.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "maariv-article-1403556",
@@ -18,8 +44,16 @@
    "url": "https://www.maariv.co.il/news/viral/article-1403556",
    "time": "Tue, 29 Dec 2026 10:48:40 GMT",
    "ts": 1798541320.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
+  },
+  {
+   "id": "srugim-101020359-חגי-לובר-מתפוצץ-על-הקואליציה-ריח-כבד-של",
+   "title": "חגי לובר מתפוצץ על הקואליציה: \"ריח כבד של סתימת פיות\"",
+   "text": "האב השכול חגי לובר תקף את התנהלות ועדת הכספים בראשות פינדרוס, לאחר שלטענתו המתין שעה וחצי לקבלת זכות הדיבור והשווה ליחס שקיבל בכנסת הקודמת",
+   "url": "https://www.srugim.co.il/101020359-חגי-לובר-מתפוצץ-על-הקואליציה-ריח-כבד-של",
+   "time": "Tue, 29 Dec 2026 10:48:36 GMT",
+   "ts": 1798541316.0,
+   "src": "srugim"
   },
   {
    "id": "srugim-101020358-אלמוג-כהן-מסרב-להתנצל-אני-לא-חוזר-בי",
@@ -28,8 +62,7 @@
    "url": "https://www.srugim.co.il/101020358-אלמוג-כהן-מסרב-להתנצל-אני-לא-חוזר-בי",
    "time": "Tue, 29 Dec 2026 10:48:05 GMT",
    "ts": 1798541285.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968403",
@@ -38,8 +71,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968403",
    "time": "Tue, 29 Dec 2026 10:47:59 GMT",
    "ts": 1798541279.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403559",
@@ -48,8 +80,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403559",
    "time": "Tue, 29 Dec 2026 10:44:25 GMT",
    "ts": 1798541065.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403558",
@@ -58,8 +89,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403558",
    "time": "Tue, 29 Dec 2026 10:42:01 GMT",
    "ts": 1798540921.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b18x9zzgqx",
@@ -69,8 +99,7 @@
    "time": "Tue, 29 Dec 2026 12:41:50 +0200",
    "ts": 1798540910.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-rkqk2zzgme",
@@ -79,8 +108,7 @@
    "url": "https://www.ynet.co.il/news/article/rkqk2zzgme",
    "time": "Tue, 29 Dec 2026 12:41:40 +0200",
    "ts": 1798540900.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1dm9bzz7x",
@@ -90,8 +118,7 @@
    "time": "Tue, 29 Dec 2026 12:39:57 +0200",
    "ts": 1798540797.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383968402",
@@ -100,8 +127,7 @@
    "url": "https://www.walla.co.il/news/israel/383968402",
    "time": "Tue, 29 Dec 2026 10:34:10 GMT",
    "ts": 1798540450.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968401",
@@ -110,8 +136,7 @@
    "url": "https://www.walla.co.il/news/israel/383968401",
    "time": "Tue, 29 Dec 2026 10:33:47 GMT",
    "ts": 1798540427.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020357-אחרי-נאום-היועמשית-המשטרה-נערכת-לאכיפה",
@@ -120,8 +145,7 @@
    "url": "https://www.srugim.co.il/101020357-אחרי-נאום-היועמשית-המשטרה-נערכת-לאכיפה",
    "time": "Tue, 29 Dec 2026 10:33:25 GMT",
    "ts": 1798540405.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-attorney-general-death-to-arabs-chant-is",
@@ -130,8 +154,7 @@
    "url": "https://www.i24news.tv/he/news/news/law/attorney-general-death-to-arabs-chant-is",
    "time": "Tue, 29 Dec 2026 10:28:51 GMT",
    "ts": 1798540131.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020355-בית-המשפט-גזר-5-וחצי-שנות-מאסר-על-יהודי",
@@ -140,8 +163,7 @@
    "url": "https://www.srugim.co.il/101020355-בית-המשפט-גזר-5-וחצי-שנות-מאסר-על-יהודי",
    "time": "Tue, 29 Dec 2026 10:26:31 GMT",
    "ts": 1798539991.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-israeli-sentenced-5-5-years-contact-foreign-agent",
@@ -150,8 +172,7 @@
    "url": "https://www.i24news.tv/he/news/news/law/israeli-sentenced-5-5-years-contact-foreign-agent",
    "time": "Tue, 29 Dec 2026 10:25:32 GMT",
    "ts": 1798539932.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383968398",
@@ -160,8 +181,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968398",
    "time": "Tue, 29 Dec 2026 10:24:21 GMT",
    "ts": 1798539861.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968397",
@@ -170,8 +190,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968397",
    "time": "Tue, 29 Dec 2026 10:23:57 GMT",
    "ts": 1798539837.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403551",
@@ -180,8 +199,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403551",
    "time": "Tue, 29 Dec 2026 10:22:33 GMT",
    "ts": 1798539753.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020354-עיתון-המודיע-חטף-מכה-משפטית-ישלם-רבע",
@@ -190,8 +208,7 @@
    "url": "https://www.srugim.co.il/101020354-עיתון-המודיע-חטף-מכה-משפטית-ישלם-רבע",
    "time": "Tue, 29 Dec 2026 10:19:32 GMT",
    "ts": 1798539572.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403550",
@@ -200,8 +217,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1403550",
    "time": "Tue, 29 Dec 2026 10:18:45 GMT",
    "ts": 1798539525.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b13ovwwzql",
@@ -211,8 +227,7 @@
    "time": "Tue, 29 Dec 2026 12:18:25 +0200",
    "ts": 1798539505.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "i24-record-haredi-enlistment-hasmonean-brigade",
@@ -221,8 +236,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/record-haredi-enlistment-hasmonean-brigade",
    "time": "Tue, 29 Dec 2026 10:17:11 GMT",
    "ts": 1798539431.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-b1nww11bgqg",
@@ -231,8 +245,7 @@
    "url": "https://www.ynet.co.il/news/article/b1nww11bgqg",
    "time": "Tue, 29 Dec 2026 12:16:44 +0200",
    "ts": 1798539404.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rjnxv11bf7l",
@@ -241,8 +254,7 @@
    "url": "https://www.ynet.co.il/news/article/rjnxv11bf7l",
    "time": "Tue, 29 Dec 2026 12:15:20 +0200",
    "ts": 1798539320.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968392",
@@ -251,8 +263,7 @@
    "url": "https://www.walla.co.il/news/israel/383968392",
    "time": "Tue, 29 Dec 2026 10:14:12 GMT",
    "ts": 1798539252.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020352-פה-אחד-אושרה-חלוקת-התפקידים-לחכים",
@@ -261,8 +272,7 @@
    "url": "https://www.srugim.co.il/101020352-פה-אחד-אושרה-חלוקת-התפקידים-לחכים",
    "time": "Tue, 29 Dec 2026 10:11:45 GMT",
    "ts": 1798539105.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403546",
@@ -271,8 +281,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403546",
    "time": "Tue, 29 Dec 2026 10:11:14 GMT",
    "ts": 1798539074.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403545",
@@ -281,8 +290,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403545",
    "time": "Tue, 29 Dec 2026 10:10:06 GMT",
    "ts": 1798539006.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-ben-gvir-new-knesset-role-after-ministry",
@@ -291,8 +299,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/ben-gvir-new-knesset-role-after-ministry",
    "time": "Tue, 29 Dec 2026 10:09:39 GMT",
    "ts": 1798538979.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1403544",
@@ -301,8 +308,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403544",
    "time": "Tue, 29 Dec 2026 10:09:07 GMT",
    "ts": 1798538947.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020351-אפילו-הבחירות-לא-ניצחו-זה-מה-שהישראלים",
@@ -311,8 +317,7 @@
    "url": "https://www.srugim.co.il/101020351-אפילו-הבחירות-לא-ניצחו-זה-מה-שהישראלים",
    "time": "Tue, 29 Dec 2026 10:02:32 GMT",
    "ts": 1798538552.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rjq1febmxe",
@@ -321,8 +326,7 @@
    "url": "https://www.ynet.co.il/news/article/rjq1febmxe",
    "time": "Tue, 29 Dec 2026 12:00:53 +0200",
    "ts": 1798538453.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968390",
@@ -331,8 +335,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968390",
    "time": "Tue, 29 Dec 2026 09:58:23 GMT",
    "ts": 1798538303.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020310-קערת-אורז-ועוף-עם-ירקות-המתכון-המלא",
@@ -341,8 +344,7 @@
    "url": "https://www.srugim.co.il/101020310-קערת-אורז-ועוף-עם-ירקות-המתכון-המלא",
    "time": "Tue, 29 Dec 2026 09:58:00 GMT",
    "ts": 1798538280.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020350-סערה-באיכילוב-הרופאה-הותקפה-בגלל-מוצאה",
@@ -351,8 +353,7 @@
    "url": "https://www.srugim.co.il/101020350-סערה-באיכילוב-הרופאה-הותקפה-בגלל-מוצאה",
    "time": "Tue, 29 Dec 2026 09:57:03 GMT",
    "ts": 1798538223.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020348-משרד-הביטחון-היערכות-חירום-לתרחיש-טרור",
@@ -361,8 +362,7 @@
    "url": "https://www.srugim.co.il/101020348-משרד-הביטחון-היערכות-חירום-לתרחיש-טרור",
    "time": "Tue, 29 Dec 2026 09:55:54 GMT",
    "ts": 1798538154.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020349-בנות-שירות-בבית-חולים-קיבלו-הרצאה-נגד",
@@ -371,8 +371,7 @@
    "url": "https://www.srugim.co.il/101020349-בנות-שירות-בבית-חולים-קיבלו-הרצאה-נגד",
    "time": "Tue, 29 Dec 2026 09:55:41 GMT",
    "ts": 1798538141.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bk7nz11wgql",
@@ -382,8 +381,7 @@
    "time": "Tue, 29 Dec 2026 11:55:22 +0200",
    "ts": 1798538122.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "maariv-article-1403539",
@@ -392,8 +390,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403539",
    "time": "Tue, 29 Dec 2026 09:50:49 GMT",
    "ts": 1798537849.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-yair-golan-wins-court-case-against-sara-netanyahu",
@@ -402,8 +399,7 @@
    "url": "https://www.i24news.tv/he/news/news/law/yair-golan-wins-court-case-against-sara-netanyahu",
    "time": "Tue, 29 Dec 2026 09:49:54 GMT",
    "ts": 1798537794.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-b1bozxwzqg",
@@ -413,8 +409,7 @@
    "time": "Tue, 29 Dec 2026 11:47:11 +0200",
    "ts": 1798537631.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-hjctaxwmqg",
@@ -423,8 +418,7 @@
    "url": "https://www.ynet.co.il/news/article/hjctaxwmqg",
    "time": "Tue, 29 Dec 2026 11:40:37 +0200",
    "ts": 1798537237.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403536",
@@ -433,8 +427,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403536",
    "time": "Tue, 29 Dec 2026 09:40:08 GMT",
    "ts": 1798537208.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968385",
@@ -443,8 +436,7 @@
    "url": "https://www.walla.co.il/news/israel/383968385",
    "time": "Tue, 29 Dec 2026 09:40:05 GMT",
    "ts": 1798537205.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968384",
@@ -453,8 +445,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968384",
    "time": "Tue, 29 Dec 2026 09:39:55 GMT",
    "ts": 1798537195.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rye3rgzm7x",
@@ -463,8 +454,7 @@
    "url": "https://www.ynet.co.il/news/article/rye3rgzm7x",
    "time": "Tue, 29 Dec 2026 11:39:52 +0200",
    "ts": 1798537192.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403535",
@@ -473,8 +463,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1403535",
    "time": "Tue, 29 Dec 2026 09:36:58 GMT",
    "ts": 1798537018.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403533",
@@ -483,8 +472,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403533",
    "time": "Tue, 29 Dec 2026 09:36:06 GMT",
    "ts": 1798536966.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403532",
@@ -493,8 +481,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403532",
    "time": "Tue, 29 Dec 2026 09:35:00 GMT",
    "ts": 1798536900.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bk5grezfqe",
@@ -503,8 +490,7 @@
    "url": "https://www.ynet.co.il/news/article/bk5grezfqe",
    "time": "Tue, 29 Dec 2026 11:33:26 +0200",
    "ts": 1798536806.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020346-מגיש-ערוץ-14-מותח-ביקורת-על-ממשלת-נתניהו",
@@ -513,8 +499,7 @@
    "url": "https://www.srugim.co.il/101020346-מגיש-ערוץ-14-מותח-ביקורת-על-ממשלת-נתניהו",
    "time": "Tue, 29 Dec 2026 09:31:14 GMT",
    "ts": 1798536674.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-two-women-hospitalized-experimental-weight-loss",
@@ -523,8 +508,7 @@
    "url": "https://www.i24news.tv/he/news/news/health/two-women-hospitalized-experimental-weight-loss",
    "time": "Tue, 29 Dec 2026 09:30:00 GMT",
    "ts": 1798536600.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020347-כוכבת-האח-הגדול-בדמעות-איך-אמרו-לי-להפיל",
@@ -533,8 +517,7 @@
    "url": "https://www.srugim.co.il/101020347-כוכבת-האח-הגדול-בדמעות-איך-אמרו-לי-להפיל",
    "time": "Tue, 29 Dec 2026 09:29:50 GMT",
    "ts": 1798536590.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403529",
@@ -543,8 +526,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403529",
    "time": "Tue, 29 Dec 2026 09:29:17 GMT",
    "ts": 1798536557.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bj0iqezzxl",
@@ -554,8 +536,7 @@
    "time": "Tue, 29 Dec 2026 11:29:12 +0200",
    "ts": 1798536552.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "maariv-article-1403526",
@@ -564,8 +545,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403526",
    "time": "Tue, 29 Dec 2026 09:28:05 GMT",
    "ts": 1798536485.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968382",
@@ -574,8 +554,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968382",
    "time": "Tue, 29 Dec 2026 09:28:00 GMT",
    "ts": 1798536480.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-sjdipplz7x",
@@ -584,8 +563,7 @@
    "url": "https://www.ynet.co.il/news/article/sjdipplz7x",
    "time": "Tue, 29 Dec 2026 11:24:47 +0200",
    "ts": 1798536287.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968381",
@@ -594,8 +572,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968381",
    "time": "Tue, 29 Dec 2026 09:24:20 GMT",
    "ts": 1798536260.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403524",
@@ -604,8 +581,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1403524",
    "time": "Tue, 29 Dec 2026 09:23:46 GMT",
    "ts": 1798536226.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hyx8ckwgxe",
@@ -13652,42 +13628,6 @@
    "url": "https://www.maariv.co.il/news/world/article-1402759",
    "time": "Sun, 27 Dec 2026 06:12:41 GMT",
    "ts": 1798351961.0,
-   "src": "maariv"
-  },
-  {
-   "id": "walla-383967918",
-   "title": "נקבע מותו של הגבר שאותר עם פציעה חודרת בירושלים",
-   "text": "צוותי מד\"א קבעו הבוקר (ראשון) את מותו של גבר כבן 30, שאותר מחוסר הכרה בשדרות נווה יעקב בירושלים. הגבר נמצא ללא דופק וללא נשימה כשהוא סובל מפציעה חודרת בגופו. כוחות המשטרה סגרו את הזירה ופתחו בבירור נסיבות המקרה.",
-   "url": "https://www.walla.co.il/news/breaking-news/383967918",
-   "time": "Sun, 27 Dec 2026 06:10:17 GMT",
-   "ts": 1798351817.0,
-   "src": "walla"
-  },
-  {
-   "id": "walla-383967917",
-   "title": "חשד לרצח: גבר כבן 30 נמצא ללא רוח חיים עם פציעה חודרת בירושלים",
-   "text": "חשדר לרצח בירושלים: גבר כבן 30 אותר הבוקר (ראשון) מחוסר הכרה עם פציעה חודרת בשדרות נווה יעקב בעיר. חובשים ופראמדיקים של מד\"א שהוזעקו למקום ביצעו בדיקות רפואיות ונאלצו לקבוע את מותו.\n\n כוחות משטרה ממחוז ירושלים הגיעו למקום, סגרו את הזירה והחלו באיסוף ממצאים ובבירור נסיבות המקרה. בשלב זה טרם נמסר מה הרקע לאירוע.",
-   "url": "https://www.walla.co.il/news/israel/383967917",
-   "time": "Sun, 27 Dec 2026 06:10:02 GMT",
-   "ts": 1798351802.0,
-   "src": "walla"
-  },
-  {
-   "id": "ynet-sj7i5xr11xl",
-   "title": "גבר נורה בירושלים ואותר מחוסר הכרה",
-   "text": "גבר כבן 30 נורה בשדרות נווה יעקב בירושלים ואותר מחוסר הכרה. צוותי מד\"א במקום. כוחות משטרה סגרו את הזירה והחלו באיסוף ממצאים ובבירור הנסיבות.",
-   "url": "https://www.ynet.co.il/news/article/sj7i5xr11xl",
-   "time": "Sun, 27 Dec 2026 08:06:13 +0200",
-   "ts": 1798351573.0,
-   "src": "ynet"
-  },
-  {
-   "id": "maariv-article-1402757",
-   "title": "סירב לשלם חצי מיליון שקל - והחשודים השתלטו על העסק",
-   "text": "שבעה חשודים בסחיטה באיומים של בעל עסק בסמוך לעיר אריאל צפויים לעמוד לדין, לאחר שעל פי החשד דרשו ממנו להעביר לידיהם חצי מיליון שקלים או למסור להם את בית העסק שבבעלותו. משלא נענה לדרישותיהם, השתלטו החשודים לכאורה על העסק. בתום חקירת היחידה ללוחמה בפשיעה (יל\"פ) של מרחב שומרון, הוגשה נגד השבעה הצהרת תובע. ראשיתה של הפרשה לפני מספר שבועות, בעקבות דיווח שהתקבל במשטרה על סחיטת בעל העסק באיומים. בעקבות הדיווח נפתחה חקירה סמויה ביל\"פ מרחב שומרון, שבמסגרתה נאספו ראיות נגד החשודים במעורבות בפרשה.  עם המעבר לשלב הגלוי של החקירה, פשטו לוחמי יס\"מ שומרון ובלשי היל\"פ על בתיהם של החשודים בג'לג'וליה ובאריאל ועצרו ארבעה מהם. במהלך החיפושים נתפסו סכומי כסף גדולים במזומן וכן מספר כלי רכב, שהועברו לבחינת הליך מנהלי. בהמשך החקירה נעצרו שלושה חשודים נוספים בחשד למעורבות בפרשת הסחיטה, ובכך עלה מספר העצורים לשבעה. מעצרם של החשודים הוארך מעת לעת בבית המשפט, ועם סיום החקירה וגיבוש התשתית הראייתית נגדם, הוגשה הצהרת תובע לקראת הגשת כתב אישום. במשטרה מציינים כי הפעילות בוצעה במסגרת המאבק בארגוני הפשיעה במחוז ש\"י, ומדגישים כי ימשיכו לפעול תוך שימוש בכלל האמצעים והיכולות העומדים לרשותם למעצרם של מחוללי הפשיעה, לחקירתם ולמיצוי הדין עמם, במטרה לשמור על שלומו וביטחונו של הציבור.",
-   "url": "https://www.maariv.co.il/news/law/article-1402757",
-   "time": "Sun, 27 Dec 2026 06:05:35 GMT",
-   "ts": 1798351535.0,
    "src": "maariv"
   }
  ]
