@@ -1,14 +1,41 @@
 {
  "items": [
   {
+   "id": "walla-383968457",
+   "title": "תושב לקייה נעצר בחשד לאיומים על חבר הכנסת אלמוג כהן ובני משפחתו",
+   "text": "תחנת אופקים פתחה בחקירה בעקבות חשד לאיומים כלפי חבר הכנסת אלמוג כהן מהליכוד ופגיעה בבני משפחתו ברשת החברתית. במסגרת החקירה נעצר החשוד, תושב לקייה, בשנות ה-20 לחייו, לאחר שהסגיר את עצמו היום למשטרה ובסיומה נכלא. בהתאם לצרכי החקירה וממצאיה יובא החשוד מחר לבית משפט השלום בבאר שבע בבקשה להאריך את מעצרו. משטרת ישראל רואה בחומרה עבירות איומים כלפי נבחרי ציבור ותפעל בנחישות למיצוי הדין עם המעורבים בהן.",
+   "url": "https://www.walla.co.il/news/breaking-news/383968457",
+   "time": "Tue, 29 Dec 2026 13:40:50 GMT",
+   "ts": 1798551650.0,
+   "src": "walla"
+  },
+  {
+   "id": "walla-383968456",
+   "title": "כוננות סייבר בבנקים בעולם: קצבאות התעכבו, אפליקציות הושבתו וכסף נגנב מחשבונות לקוחות",
+   "text": "רגע לפני חגיגות השנה החדשה, בנקים ברחבי העולם נערכים לאיום שהולך ומחריף: מתקפות סייבר. באוסטרליה מחזירים אנשי אבטחת מידע מחופשות, בהולנד שלושה בנקים השביתו מערכות בעקבות חשש לפריצה, וביפן אחד הבנקים הגדולים במדינה הודיע כי ישבית מראש את שירותי הבנקאות הדיגיטלית שלו למשך 54 שעות, אף שלא זוהתה חדירה למערכותיו.",
+   "url": "https://www.walla.co.il/tech/privacy-and-security/383968456",
+   "time": "Tue, 29 Dec 2026 13:40:48 GMT",
+   "ts": 1798551648.0,
+   "src": "walla",
+   "cat": "תרבות"
+  },
+  {
+   "id": "i24-rabbi-amos-gueta-murder-suspect-hospitalization",
+   "title": "פרסום ראשון: הנאשם ברצח הרב עמוס גואטה - יישלח לאשפוז פסיכיאטרי ל-25 שנה",
+   "text": "בית המשפט המחוזי בלוד קיבל חוות דעת פסיכיאטרית על בנימין פרידריך • ההליכים הפליליים נגדו הופסקו",
+   "url": "https://www.i24news.tv/he/news/news/rabbi-amos-gueta-murder-suspect-hospitalization",
+   "time": "Tue, 29 Dec 2026 13:36:29 GMT",
+   "ts": 1798551389.0,
+   "src": "i24"
+  },
+  {
    "id": "maariv-article-1403635",
    "title": "הולכת רגל בת 15 במצב בינוני לאחר שנפגעה מרכב באשקלון",
    "text": "הולכת רגל בת 15 במצב בינוני עם חבלת אגן לאחר שנפגעה מרכב ברחוב ביאליק באשקלון. צוותי מגן דוד אדום העניקו לה טיפול רפואי במקום ופינו אותה לבית החולים ברזילי בעיר.",
    "url": "https://www.maariv.co.il/breaking-news/article-1403635",
    "time": "Tue, 29 Dec 2026 13:36:05 GMT",
    "ts": 1798551365.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403633",
@@ -17,8 +44,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403633",
    "time": "Tue, 29 Dec 2026 13:33:05 GMT",
    "ts": 1798551185.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403632",
@@ -27,8 +53,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403632",
    "time": "Tue, 29 Dec 2026 13:32:23 GMT",
    "ts": 1798551143.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020389-עמרי-מירן-נגד-החלטת-הקיבוץ-לא-תהיה-דרך",
@@ -37,8 +62,7 @@
    "url": "https://www.srugim.co.il/101020389-עמרי-מירן-נגד-החלטת-הקיבוץ-לא-תהיה-דרך",
    "time": "Tue, 29 Dec 2026 13:31:12 GMT",
    "ts": 1798551072.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020388-אחרי-יומיים-של-שקט-צהל-תוקף-בכפר-סמוך",
@@ -47,8 +71,7 @@
    "url": "https://www.srugim.co.il/101020388-אחרי-יומיים-של-שקט-צהל-תוקף-בכפר-סמוך",
    "time": "Tue, 29 Dec 2026 13:28:48 GMT",
    "ts": 1798550928.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hjtzhebgxl",
@@ -57,8 +80,7 @@
    "url": "https://www.ynet.co.il/news/article/hjtzhebgxl",
    "time": "Tue, 29 Dec 2026 15:28:42 +0200",
    "ts": 1798550922.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-castro-told-family-kill-me-us-capture",
@@ -67,8 +89,7 @@
    "url": "https://www.i24news.tv/he/news/international/usa-canada/castro-told-family-kill-me-us-capture",
    "time": "Tue, 29 Dec 2026 13:28:36 GMT",
    "ts": 1798550916.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1403628",
@@ -77,8 +98,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403628",
    "time": "Tue, 29 Dec 2026 13:28:32 GMT",
    "ts": 1798550912.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968453",
@@ -87,8 +107,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968453",
    "time": "Tue, 29 Dec 2026 13:28:15 GMT",
    "ts": 1798550895.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-lakiya-resident-arrested-threatening-almog-cohen",
@@ -97,8 +116,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/lakiya-resident-arrested-threatening-almog-cohen",
    "time": "Tue, 29 Dec 2026 13:27:12 GMT",
    "ts": 1798550832.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-rjm5enwgxl",
@@ -107,8 +125,7 @@
    "url": "https://www.ynet.co.il/news/article/rjm5enwgxl",
    "time": "Tue, 29 Dec 2026 15:26:22 +0200",
    "ts": 1798550782.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968449",
@@ -117,8 +134,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968449",
    "time": "Tue, 29 Dec 2026 13:25:18 GMT",
    "ts": 1798550718.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-man-dies-tayibe-protest-arrests-police-delayed-mda",
@@ -127,8 +143,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/man-dies-tayibe-protest-arrests-police-delayed-mda",
    "time": "Tue, 29 Dec 2026 13:21:28 GMT",
    "ts": 1798550488.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-r1xjgnefmx",
@@ -138,8 +153,7 @@
    "time": "Tue, 29 Dec 2026 15:17:36 +0200",
    "ts": 1798550256.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1403625",
@@ -148,8 +162,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403625",
    "time": "Tue, 29 Dec 2026 13:15:54 GMT",
    "ts": 1798550154.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968442",
@@ -158,8 +171,7 @@
    "url": "https://www.walla.co.il/news/israel/383968442",
    "time": "Tue, 29 Dec 2026 13:15:42 GMT",
    "ts": 1798550142.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968446",
@@ -168,8 +180,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968446",
    "time": "Tue, 29 Dec 2026 13:12:04 GMT",
    "ts": 1798549924.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-h1gnxewg7e",
@@ -178,8 +189,7 @@
    "url": "https://www.ynet.co.il/news/article/h1gnxewg7e",
    "time": "Tue, 29 Dec 2026 15:08:49 +0200",
    "ts": 1798549729.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020384-כוכבי-ווארט-יפרדו-הוא-ילד-טוב-רוצה-ערס",
@@ -188,8 +198,7 @@
    "url": "https://www.srugim.co.il/101020384-כוכבי-ווארט-יפרדו-הוא-ילד-טוב-רוצה-ערס",
    "time": "Tue, 29 Dec 2026 13:04:22 GMT",
    "ts": 1798549462.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020383-השר-מהקואליציה-מברך-את-החכ-מהאופוזיציה",
@@ -198,8 +207,7 @@
    "url": "https://www.srugim.co.il/101020383-השר-מהקואליציה-מברך-את-החכ-מהאופוזיציה",
    "time": "Tue, 29 Dec 2026 13:02:12 GMT",
    "ts": 1798549332.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968443",
@@ -208,8 +216,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968443",
    "time": "Tue, 29 Dec 2026 13:01:57 GMT",
    "ts": 1798549317.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020376-כשהקור-מתחזק-מרק-בצל-צרפתי-עם-גבינה",
@@ -218,18 +225,16 @@
    "url": "https://www.srugim.co.il/101020376-כשהקור-מתחזק-מרק-בצל-צרפתי-עם-גבינה",
    "time": "Tue, 29 Dec 2026 13:01:00 GMT",
    "ts": 1798549260.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403622",
-   "title": "בצל האיומים מאיראן: ישראל נערכת לתרחישי טרור לא קונבנציונלי",
+   "title": "בצל הדיווחים על \"פצצות מלוכלכות\": ההיערכות בישראל",
    "text": "משרד הביטחון קיים היום (שלישי) כנס דוברים לאומי להיערכות לתרחישי טרור בלתי קונבנציונלי (טב\"ק), בהשתתפות כ-150 דוברים מגופי החירום, משרדי הממשלה, הרשויות המקומיות והאזוריות וגופים נוספים. הכנס, שהתקיים במטה הארצי של כבאות והצלה לישראל בראשון לציון, נערך בהובלת אגף דוברות וקשרי ציבור במשרד הביטחון, וכלל הרצאות והדרכות מקצועיות שנועדו לחזק את המוכנות ואת שיתוף הפעולה בין הגופים השונים. במשרד הביטחון הבהירו כי הכנס נערך במסגרת תוכנית רב-שנתית שתוכננה מראש, וכי מדובר בחלק מתהליך היערכות מתמשך שאינו קשור להתרחשות או להתראה נקודתית כלשהי. עם זאת, הכנס מתקיים על רקע החששות בישראל מפני פיתוח יכולות בלתי קונבנציונליות בידי איראן ושלוחותיה באזור.  כמה שבועות לפני סיום תפקידו טען שר הביטחון היוצא, ישראל כץ, כי בישראל מזהים ניסיונות איראניים לפתח ראשי קרב כימיים המיועדים לשיגור לעבר ישראל בעימות עתידי. ביממה האחרונה אף פורסם כי חיזבאללה פועל בתיאום עם איראן להעברת \"פצצות מלוכלכות\" דרך עיראק וסוריה, כחלק מהמאמצים האיראניים לשקם את יכולות הארגון בלבנון. עם זאת, הטענות הללו טרם אומתו באופן עצמאי, ובצה\"ל הובע בעבר ספק באשר ליכולתה הטכנולוגית של איראן לשגר ראשי קרב כימיים באמצעות טילים בליסטיים לטווחים של אלפי קילומטרים.",
    "url": "https://www.maariv.co.il/news/military/article-1403622",
    "time": "Tue, 29 Dec 2026 13:00:24 GMT",
    "ts": 1798549224.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-ben-and-jerrys-israel-top-flavor-2026",
@@ -238,8 +243,7 @@
    "url": "https://www.i24news.tv/he/news/food/ben-and-jerrys-israel-top-flavor-2026",
    "time": "Tue, 29 Dec 2026 12:54:18 GMT",
    "ts": 1798548858.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020382-19-ימים-בתפקיד-יאיר-גולן-הופך-את-ההחלטה",
@@ -248,8 +252,7 @@
    "url": "https://www.srugim.co.il/101020382-19-ימים-בתפקיד-יאיר-גולן-הופך-את-ההחלטה",
    "time": "Tue, 29 Dec 2026 12:51:45 GMT",
    "ts": 1798548705.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403616",
@@ -258,8 +261,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1403616",
    "time": "Tue, 29 Dec 2026 12:47:21 GMT",
    "ts": 1798548441.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020381-החכית-מהשמאל-טוענת-זה-מה-שאלמוג-כהן-איים",
@@ -268,8 +270,7 @@
    "url": "https://www.srugim.co.il/101020381-החכית-מהשמאל-טוענת-זה-מה-שאלמוג-כהן-איים",
    "time": "Tue, 29 Dec 2026 12:46:41 GMT",
    "ts": 1798548401.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403614",
@@ -278,8 +279,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1403614",
    "time": "Tue, 29 Dec 2026 12:43:44 GMT",
    "ts": 1798548224.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rj7h0bwz7g",
@@ -289,8 +289,7 @@
    "time": "Tue, 29 Dec 2026 14:43:22 +0200",
    "ts": 1798548202.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-hkihngbmml",
@@ -300,8 +299,7 @@
    "time": "Tue, 29 Dec 2026 14:43:17 +0200",
    "ts": 1798548197.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "srugim-101020380-בית-המשפט-קיבל-החלטה-בעניין-מנפץ-הדלת",
@@ -310,8 +308,7 @@
    "url": "https://www.srugim.co.il/101020380-בית-המשפט-קיבל-החלטה-בעניין-מנפץ-הדלת",
    "time": "Tue, 29 Dec 2026 12:43:01 GMT",
    "ts": 1798548181.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403613",
@@ -320,8 +317,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403613",
    "time": "Tue, 29 Dec 2026 12:42:57 GMT",
    "ts": 1798548177.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-r1det7wgql",
@@ -331,8 +327,7 @@
    "time": "Tue, 29 Dec 2026 14:42:49 +0200",
    "ts": 1798548169.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-byrpiwwmxe",
@@ -341,8 +336,7 @@
    "url": "https://www.ynet.co.il/news/article/byrpiwwmxe",
    "time": "Tue, 29 Dec 2026 14:42:33 +0200",
    "ts": 1798548153.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-israel-road-accident-deaths-2026-or-yarok",
@@ -351,8 +345,7 @@
    "url": "https://www.i24news.tv/he/news/news/transport/israel-road-accident-deaths-2026-or-yarok",
    "time": "Tue, 29 Dec 2026 12:42:33 GMT",
    "ts": 1798548153.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383968436",
@@ -361,8 +354,7 @@
    "url": "https://www.walla.co.il/news/israel/383968436",
    "time": "Tue, 29 Dec 2026 12:40:45 GMT",
    "ts": 1798548045.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403606",
@@ -371,8 +363,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1403606",
    "time": "Tue, 29 Dec 2026 12:39:29 GMT",
    "ts": 1798547969.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rjxd1zwm7e",
@@ -381,8 +372,7 @@
    "url": "https://www.ynet.co.il/news/article/rjxd1zwm7e",
    "time": "Tue, 29 Dec 2026 14:36:31 +0200",
    "ts": 1798547791.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bk7vd7wgxx",
@@ -391,8 +381,7 @@
    "url": "https://www.ynet.co.il/news/article/bk7vd7wgxx",
    "time": "Tue, 29 Dec 2026 14:35:08 +0200",
    "ts": 1798547708.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403604",
@@ -401,8 +390,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1403604",
    "time": "Tue, 29 Dec 2026 12:34:10 GMT",
    "ts": 1798547650.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403605",
@@ -411,8 +399,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403605",
    "time": "Tue, 29 Dec 2026 12:32:10 GMT",
    "ts": 1798547530.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rkxcdqbf7x",
@@ -421,8 +408,7 @@
    "url": "https://www.ynet.co.il/news/article/rkxcdqbf7x",
    "time": "Tue, 29 Dec 2026 14:31:19 +0200",
    "ts": 1798547479.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020377-הרב-יצחק-יוסף-אסור-ללכת-להפגנות-הימין",
@@ -431,8 +417,7 @@
    "url": "https://www.srugim.co.il/101020377-הרב-יצחק-יוסף-אסור-ללכת-להפגנות-הימין",
    "time": "Tue, 29 Dec 2026 12:30:57 GMT",
    "ts": 1798547457.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968434",
@@ -441,8 +426,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968434",
    "time": "Tue, 29 Dec 2026 12:30:44 GMT",
    "ts": 1798547444.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-syamxmzm7x",
@@ -452,8 +436,7 @@
    "time": "Tue, 29 Dec 2026 14:29:55 +0200",
    "ts": 1798547395.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-hyddbxbm7g",
@@ -462,8 +445,7 @@
    "url": "https://www.ynet.co.il/news/article/hyddbxbm7g",
    "time": "Tue, 29 Dec 2026 14:26:22 +0200",
    "ts": 1798547182.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968433",
@@ -472,8 +454,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968433",
    "time": "Tue, 29 Dec 2026 12:24:23 GMT",
    "ts": 1798547063.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403603",
@@ -482,8 +463,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403603",
    "time": "Tue, 29 Dec 2026 12:23:09 GMT",
    "ts": 1798546989.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020375-יום-הולדת-שמח-עשרה-דברים-שלא-ידעתם-על",
@@ -492,8 +472,7 @@
    "url": "https://www.srugim.co.il/101020375-יום-הולדת-שמח-עשרה-דברים-שלא-ידעתם-על",
    "time": "Tue, 29 Dec 2026 12:19:45 GMT",
    "ts": 1798546785.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020374-מיכל-הקטנה-קיבלה-גוב-חדש-וזה-הסכום-הענק",
@@ -502,8 +481,7 @@
    "url": "https://www.srugim.co.il/101020374-מיכל-הקטנה-קיבלה-גוב-חדש-וזה-הסכום-הענק",
    "time": "Tue, 29 Dec 2026 12:16:32 GMT",
    "ts": 1798546592.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-stone-thrower-channel-12-haaretz-rehab-detention",
@@ -512,8 +490,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/stone-thrower-channel-12-haaretz-rehab-detention",
    "time": "Tue, 29 Dec 2026 12:15:16 GMT",
    "ts": 1798546516.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020373-העמותה-להנצחת-לחי-מתנערת-מנוער-הגבעות",
@@ -522,8 +499,7 @@
    "url": "https://www.srugim.co.il/101020373-העמותה-להנצחת-לחי-מתנערת-מנוער-הגבעות",
    "time": "Tue, 29 Dec 2026 12:14:10 GMT",
    "ts": 1798546450.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020372-המשטרה-בהודעת-הבהרה-חריגה-לציבור",
@@ -532,8 +508,7 @@
    "url": "https://www.srugim.co.il/101020372-המשטרה-בהודעת-הבהרה-חריגה-לציבור",
    "time": "Tue, 29 Dec 2026 12:13:52 GMT",
    "ts": 1798546432.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968429",
@@ -542,8 +517,7 @@
    "url": "https://www.walla.co.il/news/israel/383968429",
    "time": "Tue, 29 Dec 2026 12:09:59 GMT",
    "ts": 1798546199.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403596",
@@ -552,8 +526,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403596",
    "time": "Tue, 29 Dec 2026 12:08:47 GMT",
    "ts": 1798546127.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403595",
@@ -562,8 +535,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1403595",
    "time": "Tue, 29 Dec 2026 12:05:19 GMT",
    "ts": 1798545919.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020370-חני-נחמיאס-משתפת-בכאב-איך-קורה-שבן-אדם",
@@ -572,8 +544,7 @@
    "url": "https://www.srugim.co.il/101020370-חני-נחמיאס-משתפת-בכאב-איך-קורה-שבן-אדם",
    "time": "Tue, 29 Dec 2026 12:03:07 GMT",
    "ts": 1798545787.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rj6yl4lzxl",
@@ -583,8 +554,7 @@
    "time": "Tue, 29 Dec 2026 14:01:29 +0200",
    "ts": 1798545689.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1403592",
@@ -593,8 +563,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1403592",
    "time": "Tue, 29 Dec 2026 12:00:15 GMT",
    "ts": 1798545615.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968428",
@@ -603,8 +572,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968428",
    "time": "Tue, 29 Dec 2026 11:59:45 GMT",
    "ts": 1798545585.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-s1olufbzqg",
@@ -13668,33 +13636,6 @@
    "time": "Sun, 27 Dec 2026 08:45:31 GMT",
    "ts": 1798361131.0,
    "src": "maariv"
-  },
-  {
-   "id": "ynet-syw90sazqg",
-   "title": "נשיא לבנון מגנה את התקיפה שבה חוסל רמטכ\"ל חיזבאללה: \"הפרת ההסכם\"",
-   "text": "נשיא לבנון ג'וזף עאון גינה את התקיפה הישראלית באזור הר הלבנון, שבה חוסל רמטכ\"ל חיזבאללה בילאל אבו עיסא. \"מדובר במעשה בלתי מקובל, המוסיף לסדרת ההפרות של ישראל נגד הסכם המסגרת שהושג בחסות ארה\"ב\", מסר. לפי עאון, התקיפה \"מהווה הפרה בלתי מקובלת של הסטנדרטים המוסכמים\", לצד סדרת התקיפות היום באזור בקעת הלבנון. הוא טען שמדובר ב\"הסלמה מסוכנת, הפרה של ​​ריבונותה ושלמותה הטריטוריאלית של לבנון, והפרה נוספת של הסכמים והתחייבויות בינלאומיות רלוונטיות\".",
-   "url": "https://www.ynet.co.il/news/article/syw90sazqg",
-   "time": "Sun, 27 Dec 2026 10:43:28 +0200",
-   "ts": 1798361008.0,
-   "src": "ynet"
-  },
-  {
-   "id": "srugim-101020051-נלי-תגר-יש-הרבה-בעיות-בישראל-לא-יזיק-פה",
-   "title": "נלי תגר: \"יש הרבה בעיות בישראל, לא יזיק פה כמה קסמים\"",
-   "text": "השחקנית הגיעה להקרנת הבכורה החגיגית שערכה yes לקראת יציאת \"הארי פוטר ואבן החכמים\" - בעיקר בגלל הילדים, הודתה שעשתה \"השלמות\", והתייחסה בהומור גם ליופי, להנהגה ולמצב במדינה",
-   "url": "https://www.srugim.co.il/101020051-נלי-תגר-יש-הרבה-בעיות-בישראל-לא-יזיק-פה",
-   "time": "Sun, 27 Dec 2026 08:42:33 GMT",
-   "ts": 1798360953.0,
-   "src": "srugim"
-  },
-  {
-   "id": "i24-great-pager-operation-trailer-hezbollah",
-   "title": "\"מבצע הביפרים הגדול\" מגיע לקולנוע: הצצה ראשונה למותחן הריגול על המבצע החשאי נגד חיזבאללה",
-   "text": "דני א. אביכזר מביים מותחן ריגול על המבצע החשאי נגד חיזבאללה • קאסט רחב בראשות אקי אבני, מארינה מקסימיליאן ושורדת השבי מייה שם • הסרט ייצא לאקרנים בחודש הבא",
-   "url": "https://www.i24news.tv/he/news/culture/great-pager-operation-trailer-hezbollah",
-   "time": "Sun, 27 Dec 2026 08:41:54 GMT",
-   "ts": 1798360914.0,
-   "src": "i24"
   }
  ]
 }
