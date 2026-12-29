@@ -1,24 +1,49 @@
 {
  "items": [
   {
+   "id": "walla-383968390",
+   "title": "הקרמלין: טראמפ לא עדכן את פוטין מראש על התקיפות בקובה",
+   "text": "דובר הקרמלין דמיטרי פסקוב אמר היום (שלישי) כי נשיא ארצות הברית דונלד טראמפ לא עדכן את נשיא רוסיה ולדימיר פוטין מראש על התקיפות האמריקניות שבוצעו אתמול בקובה - כך דיווחה סוכנות הידיעות רויטרס. פסקוב הוסיף כי עמדת רוסיה היא שיש לפתור את הסכסוך באמצעות דיאלוג.",
+   "url": "https://www.walla.co.il/news/breaking-news/383968390",
+   "time": "Tue, 29 Dec 2026 09:58:23 GMT",
+   "ts": 1798538303.0,
+   "src": "walla"
+  },
+  {
+   "id": "srugim-101020310-קערת-אורז-ועוף-עם-ירקות-המתכון-המלא",
+   "title": "קערת אורז ועוף עם ירקות: המתכון המלא",
+   "text": "אורז, פרגית צרובה וירקות טריים בקערה אחת. בפנים תוכלו למצוא את הכמויות המדויקות וסדר הפעולות להכנה מהירה",
+   "url": "https://www.srugim.co.il/101020310-קערת-אורז-ועוף-עם-ירקות-המתכון-המלא",
+   "time": "Tue, 29 Dec 2026 09:58:00 GMT",
+   "ts": 1798538280.0,
+   "src": "srugim"
+  },
+  {
+   "id": "srugim-101020348-משרד-הביטחון-היערכות-חירום-לתרחיש-טרור",
+   "title": "משרד הביטחון: היערכות חירום לתרחיש טרור",
+   "text": "כחלק מתוכנית המוכנות הרב-שנתית: משרד הביטחון קיים כנס דוברים לאומי להיערכות לחירום בתרחישי טרור בלתי קונבנציונלי",
+   "url": "https://www.srugim.co.il/101020348-משרד-הביטחון-היערכות-חירום-לתרחיש-טרור",
+   "time": "Tue, 29 Dec 2026 09:55:54 GMT",
+   "ts": 1798538154.0,
+   "src": "srugim"
+  },
+  {
    "id": "maariv-article-1403539",
    "title": "אריה דרעי מגיב בחריפות לדברי גלי בהרב-מיארה: \"עד מתי תזרי חול בעיני הציבור?\"",
    "text": "יו\"ר ש\"ס הרב אריה דרעי הגיב לדברי גלי בהרב מיארה בועידת המשפט ה-15: \"גברתי היועמ\"שית המודחת, שמעתי שבירכת היום על ביטול חוקי הרפורמה המשפטית בטענה שהם 'אנטי-דמוקרטיים'. ואני שואל: ועדה למינוי שופטים עם שוויון בין הקואליציה לאופוזיציה היא אנטי-דמוקרטית, אבל ועדה עם רוב מוחלט לקואליציה היא דמוקרטית? פיצול תפקידי היועמ\"ש והתובע הכללי הוא אנטי-דמוקרטי, אבל ריכוז סמכויות דיקטטוריות בידי אדם אחד הוא דמוקרטי? מח\"ש עצמאית היא אנטי-דמוקרטית, אבל מח\"ש הכפופה לפרקליטות היא דמוקרטית? עד מתי תזרי חול בעיני הציבור ותמשיכי לרמוס את הדמוקרטיה ולרסק את אמון העם במערכת המשפט?\"",
    "url": "https://www.maariv.co.il/breaking-news/article-1403539",
    "time": "Tue, 29 Dec 2026 09:50:49 GMT",
    "ts": 1798537849.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-yair-golan-wins-court-case-against-sara-netanyahu",
-   "title": "ביהמ\"ש דחה את בקשת הערעור של שרה נתניהו נגד יאיר גולן: \"מנסה להסתתר מאחורי ערוץ 14\"",
+   "title": "ביהמ\"ש דחה את בקשת הערעור של שרה נתניהו; יאיר גולן: מנסה להסתתר מאחורי ערוץ 14",
    "text": "שופט העליון דחה את בקשת רשות הערעור שהגישה רעיית יו\"ר האופוזיציה במסגרת תביעת הדיבה שהגיש נגדה השר לביטחון פנים • עוד נקבע כי ההוצאות המשפטיות שנפסקו לחובתה יישארו",
    "url": "https://www.i24news.tv/he/news/news/law/yair-golan-wins-court-case-against-sara-netanyahu",
    "time": "Tue, 29 Dec 2026 09:49:54 GMT",
    "ts": 1798537794.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-b1bozxwzqg",
@@ -28,8 +53,7 @@
    "time": "Tue, 29 Dec 2026 11:47:11 +0200",
    "ts": 1798537631.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-hjctaxwmqg",
@@ -38,8 +62,7 @@
    "url": "https://www.ynet.co.il/news/article/hjctaxwmqg",
    "time": "Tue, 29 Dec 2026 11:40:37 +0200",
    "ts": 1798537237.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403536",
@@ -48,8 +71,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403536",
    "time": "Tue, 29 Dec 2026 09:40:08 GMT",
    "ts": 1798537208.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968385",
@@ -58,8 +80,7 @@
    "url": "https://www.walla.co.il/news/israel/383968385",
    "time": "Tue, 29 Dec 2026 09:40:05 GMT",
    "ts": 1798537205.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968384",
@@ -68,8 +89,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968384",
    "time": "Tue, 29 Dec 2026 09:39:55 GMT",
    "ts": 1798537195.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rye3rgzm7x",
@@ -78,8 +98,7 @@
    "url": "https://www.ynet.co.il/news/article/rye3rgzm7x",
    "time": "Tue, 29 Dec 2026 11:39:52 +0200",
    "ts": 1798537192.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403535",
@@ -88,8 +107,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1403535",
    "time": "Tue, 29 Dec 2026 09:36:58 GMT",
    "ts": 1798537018.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403533",
@@ -98,8 +116,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403533",
    "time": "Tue, 29 Dec 2026 09:36:06 GMT",
    "ts": 1798536966.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403532",
@@ -108,8 +125,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403532",
    "time": "Tue, 29 Dec 2026 09:35:00 GMT",
    "ts": 1798536900.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bk5grezfqe",
@@ -118,8 +134,7 @@
    "url": "https://www.ynet.co.il/news/article/bk5grezfqe",
    "time": "Tue, 29 Dec 2026 11:33:26 +0200",
    "ts": 1798536806.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020346-מגיש-ערוץ-14-מותח-ביקורת-על-ממשלת-נתניהו",
@@ -128,8 +143,7 @@
    "url": "https://www.srugim.co.il/101020346-מגיש-ערוץ-14-מותח-ביקורת-על-ממשלת-נתניהו",
    "time": "Tue, 29 Dec 2026 09:31:14 GMT",
    "ts": 1798536674.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-two-women-hospitalized-experimental-weight-loss",
@@ -138,8 +152,16 @@
    "url": "https://www.i24news.tv/he/news/news/health/two-women-hospitalized-experimental-weight-loss",
    "time": "Tue, 29 Dec 2026 09:30:00 GMT",
    "ts": 1798536600.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
+  },
+  {
+   "id": "srugim-101020347-כוכבת-האח-הגדול-בדמעות-איך-אמרו-לי-להפיל",
+   "title": "כוכבת האח הגדול בדמעות: \"איך אמרו לי להפיל את הבן שלי?\"",
+   "text": "בר כהן חוגגת שנה לבנה אליה, ובסרטון ששיתפה הבוקר פרצה בבכי כשנזכרה ברגע שבו המליצו לה להפיל אותו, וסיפרה על האמונה בבורא עולם שליוותה אותה לאורך ההיריון",
+   "url": "https://www.srugim.co.il/101020347-כוכבת-האח-הגדול-בדמעות-איך-אמרו-לי-להפיל",
+   "time": "Tue, 29 Dec 2026 09:29:50 GMT",
+   "ts": 1798536590.0,
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403529",
@@ -148,8 +170,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403529",
    "time": "Tue, 29 Dec 2026 09:29:17 GMT",
    "ts": 1798536557.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bj0iqezzxl",
@@ -159,8 +180,7 @@
    "time": "Tue, 29 Dec 2026 11:29:12 +0200",
    "ts": 1798536552.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "maariv-article-1403526",
@@ -169,8 +189,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403526",
    "time": "Tue, 29 Dec 2026 09:28:05 GMT",
    "ts": 1798536485.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968382",
@@ -179,8 +198,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968382",
    "time": "Tue, 29 Dec 2026 09:28:00 GMT",
    "ts": 1798536480.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-sjdipplz7x",
@@ -189,8 +207,7 @@
    "url": "https://www.ynet.co.il/news/article/sjdipplz7x",
    "time": "Tue, 29 Dec 2026 11:24:47 +0200",
    "ts": 1798536287.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968381",
@@ -199,8 +216,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968381",
    "time": "Tue, 29 Dec 2026 09:24:20 GMT",
    "ts": 1798536260.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403524",
@@ -209,8 +225,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1403524",
    "time": "Tue, 29 Dec 2026 09:23:46 GMT",
    "ts": 1798536226.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hyx8ckwgxe",
@@ -219,8 +234,7 @@
    "url": "https://www.ynet.co.il/news/article/hyx8ckwgxe",
    "time": "Tue, 29 Dec 2026 11:20:53 +0200",
    "ts": 1798536053.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-syuc00ewf7g",
@@ -229,8 +243,7 @@
    "url": "https://www.ynet.co.il/news/article/syuc00ewf7g",
    "time": "Tue, 29 Dec 2026 11:18:18 +0200",
    "ts": 1798535898.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403522",
@@ -239,8 +252,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1403522",
    "time": "Tue, 29 Dec 2026 09:14:04 GMT",
    "ts": 1798535644.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968377",
@@ -249,8 +261,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968377",
    "time": "Tue, 29 Dec 2026 09:12:25 GMT",
    "ts": 1798535545.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403521",
@@ -259,8 +270,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1403521",
    "time": "Tue, 29 Dec 2026 09:11:42 GMT",
    "ts": 1798535502.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bjesdewgxl",
@@ -269,8 +279,7 @@
    "url": "https://www.ynet.co.il/news/article/bjesdewgxl",
    "time": "Tue, 29 Dec 2026 11:11:01 +0200",
    "ts": 1798535461.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020344-רשות-המים-עדכון-נפלא-על-מפלס-הכנרת",
@@ -279,8 +288,7 @@
    "url": "https://www.srugim.co.il/101020344-רשות-המים-עדכון-נפלא-על-מפלס-הכנרת",
    "time": "Tue, 29 Dec 2026 09:10:32 GMT",
    "ts": 1798535432.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968375",
@@ -289,8 +297,7 @@
    "url": "https://www.walla.co.il/news/israel/383968375",
    "time": "Tue, 29 Dec 2026 09:09:07 GMT",
    "ts": 1798535347.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403520",
@@ -299,8 +306,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403520",
    "time": "Tue, 29 Dec 2026 09:07:56 GMT",
    "ts": 1798535276.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-live-news-2026-12-29",
@@ -309,8 +315,7 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-29",
    "time": "Tue, 29 Dec 2026 09:07:43 GMT",
    "ts": 1798535263.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383968374",
@@ -319,8 +324,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968374",
    "time": "Tue, 29 Dec 2026 09:07:18 GMT",
    "ts": 1798535238.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020342-החכית-מגוש-איזנקוט-בקריאה-לליכוד-תצטרפו",
@@ -329,8 +333,7 @@
    "url": "https://www.srugim.co.il/101020342-החכית-מגוש-איזנקוט-בקריאה-לליכוד-תצטרפו",
    "time": "Tue, 29 Dec 2026 09:05:51 GMT",
    "ts": 1798535151.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020343-הזמר-הסרוג-הודיע-על-פרישה-החלטה-לא-פשוטה",
@@ -339,8 +342,7 @@
    "url": "https://www.srugim.co.il/101020343-הזמר-הסרוג-הודיע-על-פרישה-החלטה-לא-פשוטה",
    "time": "Tue, 29 Dec 2026 08:59:40 GMT",
    "ts": 1798534780.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403512",
@@ -349,8 +351,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403512",
    "time": "Tue, 29 Dec 2026 08:57:55 GMT",
    "ts": 1798534675.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-s1glgxbfmx",
@@ -359,8 +360,7 @@
    "url": "https://www.ynet.co.il/news/article/s1glgxbfmx",
    "time": "Tue, 29 Dec 2026 10:56:12 +0200",
    "ts": 1798534572.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968370",
@@ -369,8 +369,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968370",
    "time": "Tue, 29 Dec 2026 08:55:26 GMT",
    "ts": 1798534526.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403510",
@@ -379,8 +378,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403510",
    "time": "Tue, 29 Dec 2026 08:53:48 GMT",
    "ts": 1798534428.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020341-איום-ישיר-על-ישראל-התגובה-תהיה-נחרצת",
@@ -389,8 +387,7 @@
    "url": "https://www.srugim.co.il/101020341-איום-ישיר-על-ישראל-התגובה-תהיה-נחרצת",
    "time": "Tue, 29 Dec 2026 08:52:01 GMT",
    "ts": 1798534321.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-attorney-general-death-to-arabs-chant-is",
@@ -399,8 +396,7 @@
    "url": "https://www.i24news.tv/he/news/news/law/attorney-general-death-to-arabs-chant-is",
    "time": "Tue, 29 Dec 2026 08:52:00 GMT",
    "ts": 1798534320.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020340-לא-משחררת-היועמשית-משתלחת-שוב-בממשלת",
@@ -409,8 +405,7 @@
    "url": "https://www.srugim.co.il/101020340-לא-משחררת-היועמשית-משתלחת-שוב-בממשלת",
    "time": "Tue, 29 Dec 2026 08:51:49 GMT",
    "ts": 1798534309.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403509",
@@ -419,8 +414,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1403509",
    "time": "Tue, 29 Dec 2026 08:50:56 GMT",
    "ts": 1798534256.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bk68me11z7g",
@@ -429,8 +423,7 @@
    "url": "https://www.ynet.co.il/news/article/bk68me11z7g",
    "time": "Tue, 29 Dec 2026 10:47:32 +0200",
    "ts": 1798534052.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-HyIw7l11Mmg",
@@ -439,8 +432,7 @@
    "url": "https://www.ynet.co.il/news/article/HyIw7l11Mmg",
    "time": "Tue, 29 Dec 2026 10:46:21 +0200",
    "ts": 1798533981.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968366",
@@ -449,8 +441,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968366",
    "time": "Tue, 29 Dec 2026 08:44:35 GMT",
    "ts": 1798533875.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020339-יום-הולדת-שמח-עשרה-דברים-שלא-ידעתם-על",
@@ -459,8 +450,7 @@
    "url": "https://www.srugim.co.il/101020339-יום-הולדת-שמח-עשרה-דברים-שלא-ידעתם-על",
    "time": "Tue, 29 Dec 2026 08:42:43 GMT",
    "ts": 1798533763.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rjapujzmmx",
@@ -469,8 +459,7 @@
    "url": "https://www.ynet.co.il/news/article/rjapujzmmx",
    "time": "Tue, 29 Dec 2026 10:36:55 +0200",
    "ts": 1798533415.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403503",
@@ -479,8 +468,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1403503",
    "time": "Tue, 29 Dec 2026 08:36:39 GMT",
    "ts": 1798533399.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-r1xielbzmx",
@@ -489,8 +477,7 @@
    "url": "https://www.ynet.co.il/news/article/r1xielbzmx",
    "time": "Tue, 29 Dec 2026 10:35:33 +0200",
    "ts": 1798533333.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020338-הנה-זה-מתחיל-חשש-ביהדות-התורה-מהמהלך-של",
@@ -499,8 +486,7 @@
    "url": "https://www.srugim.co.il/101020338-הנה-זה-מתחיל-חשש-ביהדות-התורה-מהמהלך-של",
    "time": "Tue, 29 Dec 2026 08:34:09 GMT",
    "ts": 1798533249.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020337-ממשלת-איזנקוט-תקדם-רפורמה-משפטית-בהקדם",
@@ -509,8 +495,7 @@
    "url": "https://www.srugim.co.il/101020337-ממשלת-איזנקוט-תקדם-רפורמה-משפטית-בהקדם",
    "time": "Tue, 29 Dec 2026 08:32:43 GMT",
    "ts": 1798533163.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-study-links-favorite-movies-to-personality",
@@ -519,8 +504,7 @@
    "url": "https://www.i24news.tv/he/news/culture/study-links-favorite-movies-to-personality",
    "time": "Tue, 29 Dec 2026 08:30:00 GMT",
    "ts": 1798533000.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1403476",
@@ -529,8 +513,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1403476",
    "time": "Tue, 29 Dec 2026 08:28:27 GMT",
    "ts": 1798532907.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968363",
@@ -539,8 +522,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968363",
    "time": "Tue, 29 Dec 2026 08:28:15 GMT",
    "ts": 1798532895.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403501",
@@ -549,8 +531,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1403501",
    "time": "Tue, 29 Dec 2026 08:27:15 GMT",
    "ts": 1798532835.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-r16wr111fqx",
@@ -559,8 +540,7 @@
    "url": "https://www.ynet.co.il/news/article/r16wr111fqx",
    "time": "Tue, 29 Dec 2026 10:26:28 +0200",
    "ts": 1798532788.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403502",
@@ -569,8 +549,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1403502",
    "time": "Tue, 29 Dec 2026 08:25:52 GMT",
    "ts": 1798532752.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020333-מתן-כהנא-מטיל-פצצה-בשלה-העת-לעשות-את-זה",
@@ -579,8 +558,7 @@
    "url": "https://www.srugim.co.il/101020333-מתן-כהנא-מטיל-פצצה-בשלה-העת-לעשות-את-זה",
    "time": "Tue, 29 Dec 2026 08:24:28 GMT",
    "ts": 1798532668.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-b10h31bzxg",
@@ -589,8 +567,7 @@
    "url": "https://www.ynet.co.il/news/article/b10h31bzxg",
    "time": "Tue, 29 Dec 2026 10:21:43 +0200",
    "ts": 1798532503.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-isracard-seeks-to-acquire-one-zero-bank",
@@ -599,8 +576,7 @@
    "url": "https://www.i24news.tv/he/news/economic/isracard-seeks-to-acquire-one-zero-bank",
    "time": "Tue, 29 Dec 2026 08:21:14 GMT",
    "ts": 1798532474.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020336-סמוטריץ-עוקץ-את-בנט-שכח-לציין-פרט-אחד",
@@ -13655,42 +13631,6 @@
    "ts": 1798348272.0,
    "src": "ynet",
    "cat": "כלכלה"
-  },
-  {
-   "id": "maariv-article-1402740",
-   "title": "טבעת החנק מתהדקת: לפחות 80 זימונים בחקירה הנרחבת נגד אילהאן עומאר",
-   "text": "חקירה פלילית פדרלית רחבת היקף בוחנת את היסטוריית ההגירה של חברת הקונגרס הדמוקרטית ממינסוטה, אילהאן עומאר, כך עולה מדיווח של \"הניו יורק טיימס\". על פי הדיווח, משרד התובע הפדרלי במינסוטה הוציא עד כה לפחות 80 זימונים לחבר מושבעים גדול במסגרת הפרשה, נתון המעיד לדברי תובעים פדרליים לשעבר על השקעת משאבים עצומה בבדיקת נסיבות קליטתה של עומאר בארצות הברית בשנות ה-90, לאחר שהגיעה ממחנה פליטים בקניה. החקירה נחשפה בעקבות מאבק משפטי שמנהלת בשבועות האחרונים הינדי עומאר מוחמד, תושבת וירג'יניה בשנות ה-60 המאוחרות לחייה, שזומנה בחודש שעבר להעיד תחת שבועה במינסוטה. עורך דינה, ברוס ריברס, מסר כי מרשתו ביקשה לבטל את הזימון בשל טיפול רפואי במפרצת מוחית, ובתגובה הוציאו התובעים זימון חדש להעיד בצפון וירג'יניה. לפי ריברס, התובעים סבורים כי למרשתו יש מידע על הדרך שבה קיבלה עומאר אזרחות אמריקאית בשנת 2000. גורמים המעורים בחקירה מסרו כי החוקרים בודקים אם עומאר וכמה מקרובי משפחתה שיקרו בטופסי ההגירה, ואם הייתה זכאית לקבל אזרחות באמצעות התאזרחותו של אביה. בנוסף, נבחן החשד כי נישאה בשנת 2009 בנישואים פיקטיביים כדי לסייע לגבר, שלטענת גורמים בממשל טראמפ הוא אחיה, לקבל גרין קארד. גם אחותה של עומאר, סהרה נור, קיבלה זימון להעיד, ואיש הקשר בזימון הוא סוכן ותיק של המשרד לביטחון המולדת, מייקל פלוטניק, הבוחן את עברה של עומאר יותר מעשור. עורך הדין ריברס כינה את השימוש הנרחב בזימונים ניצול לרעה של כוח מצד ממשל טראמפ, ואמר: \"זה האדם הרביעי שאני יודע עליו שהם רודפים אחריו ושיש לו מידע מוגבל או שאין לו מידע כלל. הם משליכים חכות לבריכה שאין בה דגים\". מנגד, התובעת הפדרלית בוושינגטון, ג'נין פירו, הצהירה במסמך לבית המשפט כי \"החקירה המתנהלת נמצאת בשיא פעילותה\". בריאיון לפוקס ניוז הוסיפה: \"זו חקירה ארוכת שנים שלנו, ואנחנו נחשוף כל מה שממשל אובמה או ממשל ביידן סירבו לחשוף\". עומאר, שנבחרה בחודש שעבר לכהונה חמישית, מכחישה כל עבירה ומגדירה את החקירה רדיפה פוליטית. בהודעת גיוס תרומות כתבה: \"בחירות האמצע אולי הסתיימו, אבל ממשל טראמפ לא מוותר על מאמציו לשקר עליי, להטריד אותי ואת משפחתי ולהפוך את כוחם של משרד המשפטים והמשרד לביטחון המולדת לנשק נגד אחת המתנגדות הקולניות והיעילות ביותר שלו\". בתחילת דצמבר דיווח הקמפיין שלה כי גייס 2.8 מיליון דולר, יותר מכל שאר הדמוקרטים בבית הנבחרים ממינסוטה יחד.",
-   "url": "https://www.maariv.co.il/breaking-news/article-1402740",
-   "time": "Sun, 27 Dec 2026 05:08:24 GMT",
-   "ts": 1798348104.0,
-   "src": "maariv"
-  },
-  {
-   "id": "maariv-article-1402739",
-   "title": "ארבעה צעירים נעצרו בבת עין בחשד ליידוי אבנים לעבר כוחות הביטחון",
-   "text": "ארבעה צעירים נעצרו אמש ביישוב בת עין שבגוש עציון, בחשד למעורבות בהפרת סדר אלימה שכללה יידוי אבנים וחפצים לעבר שוטרי מחוז ש\"י, לוחמי מג\"ב איו\"ש וכוחות חטיבת עציון של צה\"ל, שנערכו במקום למניעת אירועי חיכוך ואלימות קיצונית. במהלך הפרת הסדר נפצעה לוחמת מג\"ב באורח קל ונגרם נזק לניידת משטרה. כוחות ביטחון נוספים שהוזעקו למקום פעלו להשבת הסדר ולביצוע סריקות אחר המעורבים. במסגרת הפעילות נעצרו ארבעה חשודים שהועברו לחקירה בתחנת המשטרה בעציון. בתום חקירתם נכלאו שלושה מהחשודים, והם יובאו במהלך היום בפני בית המשפט לדיון בעניינם. במשטרה מדגישים כי כוחות הביטחון ימשיכו לפעול לסיכול אירועי אלימות בכלל ואלימות קיצונית בפרט ברחבי יהודה ושומרון, תוך פריסת כוחות למניעה, לסיכול ולשמירה על הסדר הציבורי באזור.",
-   "url": "https://www.maariv.co.il/breaking-news/article-1402739",
-   "time": "Sun, 27 Dec 2026 05:07:33 GMT",
-   "ts": 1798348053.0,
-   "src": "maariv"
-  },
-  {
-   "id": "maariv-article-1402737",
-   "title": "מהלך אחד של רמטכ\"ל חיזבאללה הדליק נורה אדומה בישראל - ואז הגיעה התקיפה",
-   "text": "בישראל מעריכים כי רמטכ\"ל חיזבאללה, בילאל אבו עיסא, תכנן הפיכה שעלולה הייתה להוביל למלחמת אזרחים. בלבנון טוענים כי חסימת הדרך לנמל התעופה בביירות הייתה רק השלב הראשון בתוכנית להשתלטות על המדינה. לחצו כאן לידיעה המלאה על הפרטים החדשים לאחר חיסול הבכיר בארגון הטרור &gt;&gt;&gt;",
-   "url": "https://www.maariv.co.il/breaking-news/article-1402737",
-   "time": "Sun, 27 Dec 2026 05:02:38 GMT",
-   "ts": 1798347758.0,
-   "src": "maariv"
-  },
-  {
-   "id": "ynet-sk6vkfawqg",
-   "title": "התחזית: ירידה קלה בטמפרטורות, הלילה הגשם יחזור לצפון",
-   "text": "מזג האוויר היום יהיה מעונן חלקית עד מעונן, ותחול ירידה קלה בטמפרטורות. במהלך הלילה יחל לרדת גשם מקומי בצפון הארץ, שיתחזק לקראת שעות הבוקר. הטמפרטורות החזויות היום והלילה: ירושלים 9-15, תל אביב 11-20, חיפה 12-19, צפת 8-14, קצרין 11-17, טבריה 12-19, נצרת 12-18, עפולה 9-20, בית שאן 12-21, לוד 11-19, אשדוד 12-19, עין גדי 16-21, באר שבע 11-18, מצפה רמון 10-17, אילת 15-23.",
-   "url": "https://www.ynet.co.il/news/article/sk6vkfawqg",
-   "time": "Sun, 27 Dec 2026 07:00:10 +0200",
-   "ts": 1798347610.0,
-   "src": "ynet"
   }
  ]
 }
