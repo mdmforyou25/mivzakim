@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "id": "ynet-hjtzhebgxl",
+   "title": "עקב תקיפות בלבנון: הדי פיצוצים יישמעו ברחבי הצפון",
+   "text": "הדי פיצוצים יישמעו במרכז הגליל העליון והמערבי, בצפון רמת הגולן, בעמק החולה וברכס רמים בעקבות תקיפות קרב צפויות בלבנון. כך הודיע פיקוד הצפון.",
+   "url": "https://www.ynet.co.il/news/article/hjtzhebgxl",
+   "time": "Tue, 29 Dec 2026 15:28:42 +0200",
+   "ts": 1798550922.0,
+   "src": "ynet"
+  },
+  {
+   "id": "maariv-article-1403628",
+   "title": "פועל בן 67 במצב בינוני לאחר שנפצע במהלך עבודתו במושב במועצה אזורית חוף אשקלון",
+   "text": "פועל בן 67 במצב בינוני עם חבלה רב-מערכתית לאחר שנפצע במהלך עבודתו במושב במועצה אזורית חוף אשקלון . צוותי מגן דוד אדום העניקו לו טיפול רפואי במקום ופינו אותו לבית החולים ברזילי.",
+   "url": "https://www.maariv.co.il/breaking-news/article-1403628",
+   "time": "Tue, 29 Dec 2026 13:28:32 GMT",
+   "ts": 1798550912.0,
+   "src": "maariv"
+  },
+  {
+   "id": "walla-383968453",
+   "title": "ליברמן שוחח עם שר ההגנה של לטביה על הרחבת שיתוף הפעולה הביטחוני",
+   "text": "שר הביטחון אביגדור ליברמן שוחח עם מקבילו הלטבי, ראיביס מלניס. השניים דנו בהרחבת שיתוף הפעולה הביטחוני והתעשייתי בין המדינות. ליברמן הודה למקבילו על תמיכתה של לטביה בישראל וציין כי הוא מצפה להיפגש עמו להמשך קידום שיתוף הפעולה.",
+   "url": "https://www.walla.co.il/news/breaking-news/383968453",
+   "time": "Tue, 29 Dec 2026 13:28:15 GMT",
+   "ts": 1798550895.0,
+   "src": "walla"
+  },
+  {
+   "id": "i24-lakiya-resident-arrested-threatening-almog-cohen",
+   "title": "תושב לקייה נעצר בחשד לאיומים על ח\"כ אלמוג כהן ומשפחתו",
+   "text": "החשד הוא כי הצעיר בשנות ה-20 לחייו פרסם ברשת חברתית איומים נגד סגן השר לשעבר • הוא הסגיר את עצמו למשטרה, נחקר ונכלא • הוא יובא מחר לביהמ\"ש בבקשה להאריך את מעצרו",
+   "url": "https://www.i24news.tv/he/news/news/criminal/lakiya-resident-arrested-threatening-almog-cohen",
+   "time": "Tue, 29 Dec 2026 13:27:12 GMT",
+   "ts": 1798550832.0,
+   "src": "i24"
+  },
+  {
    "id": "ynet-rjm5enwgxl",
    "title": "תושב לקייה נעצר בחשד לאיומים על ח\"כ אלמוג כהן ובני משפחתו",
    "text": "תושב לקייה בשנות ה-20 לחייו נעצר בחשד לאיומים על ח\"כ אלמוג כהן ועל בני משפחתו ברשת. במסגרת החקירה נעצר החשוד לאחר שהסגיר את עצמו למשטרה.",
@@ -44,8 +80,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403625",
    "time": "Tue, 29 Dec 2026 13:15:54 GMT",
    "ts": 1798550154.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968442",
@@ -117,8 +152,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1403622",
    "time": "Tue, 29 Dec 2026 13:00:24 GMT",
    "ts": 1798549224.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-ben-and-jerrys-israel-top-flavor-2026",
@@ -145,8 +179,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1403616",
    "time": "Tue, 29 Dec 2026 12:47:21 GMT",
    "ts": 1798548441.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020381-החכית-מהשמאל-טוענת-זה-מה-שאלמוג-כהן-איים",
@@ -164,8 +197,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1403614",
    "time": "Tue, 29 Dec 2026 12:43:44 GMT",
    "ts": 1798548224.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rj7h0bwz7g",
@@ -203,8 +235,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403613",
    "time": "Tue, 29 Dec 2026 12:42:57 GMT",
    "ts": 1798548177.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-r1det7wgql",
@@ -250,8 +281,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1403606",
    "time": "Tue, 29 Dec 2026 12:39:29 GMT",
    "ts": 1798547969.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rjxd1zwm7e",
@@ -278,8 +308,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1403604",
    "time": "Tue, 29 Dec 2026 12:34:10 GMT",
    "ts": 1798547650.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403605",
@@ -288,8 +317,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403605",
    "time": "Tue, 29 Dec 2026 12:32:10 GMT",
    "ts": 1798547530.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rkxcdqbf7x",
@@ -353,8 +381,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403603",
    "time": "Tue, 29 Dec 2026 12:23:09 GMT",
    "ts": 1798546989.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020375-יום-הולדת-שמח-עשרה-דברים-שלא-ידעתם-על",
@@ -417,8 +444,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403596",
    "time": "Tue, 29 Dec 2026 12:08:47 GMT",
    "ts": 1798546127.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403595",
@@ -427,8 +453,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1403595",
    "time": "Tue, 29 Dec 2026 12:05:19 GMT",
    "ts": 1798545919.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020370-חני-נחמיאס-משתפת-בכאב-איך-קורה-שבן-אדם",
@@ -456,8 +481,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1403592",
    "time": "Tue, 29 Dec 2026 12:00:15 GMT",
    "ts": 1798545615.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968428",
@@ -521,8 +545,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403581",
    "time": "Tue, 29 Dec 2026 11:38:53 GMT",
    "ts": 1798544333.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-h1e9yzbfqx",
@@ -595,8 +618,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403575",
    "time": "Tue, 29 Dec 2026 11:21:47 GMT",
    "ts": 1798543307.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-ryuorgwmmg",
@@ -13612,42 +13634,6 @@
    "url": "https://www.ynet.co.il/news/article/hycnns011mg",
    "time": "Sun, 27 Dec 2026 10:35:39 +0200",
    "ts": 1798360539.0,
-   "src": "ynet"
-  },
-  {
-   "id": "i24-suspects-arrested-planned-revenge-attack-boy-shot",
-   "title": "עמדו להוציא לפועל אירוע פלילי בתגובה לירי בילד בן ה-9 - ונעצרו | תיעוד חריג מהצפון",
-   "text": "הילד נורה אתמול בכפר כנא, ככל הנראה במסגרת סכסוך משפחות • כוח משטרתי שהגיע למקום זיהה את שני החשודים בשטח פתוח והם נעצרו • ברשותם אותרו אקדחים טעונים ומוכנים לשימוש",
-   "url": "https://www.i24news.tv/he/news/news/criminal/suspects-arrested-planned-revenge-attack-boy-shot",
-   "time": "Sun, 27 Dec 2026 08:35:08 GMT",
-   "ts": 1798360508.0,
-   "src": "i24"
-  },
-  {
-   "id": "i24-tel-aviv-givatayim-protest-violence",
-   "title": "התיעודים מתוך האלימות שהתפשטה לשכונות מגורים בת\"א וגבעתיים: מפגינים פלשו לבתים, ירו זיקוקים ויידו אבנים",
-   "text": "ברשתות החברתיות מוצגים תיעודים של ונדליזם בשכונות המגורים הסמוכות למוקדי הפגנות הימין, בהן הצתות פחים, מפגינים שפולשים לחצרות פרטיות ויורים זיקוקים, ומיידים אבנים לעבר חלונות של בתי מגורים • בני זוג שמעו מפגינים קוראים לנפץ את חלון ביתם שעליו תלוי דגל הגאווה",
-   "url": "https://www.i24news.tv/he/news/news/local/tel-aviv-givatayim-protest-violence",
-   "time": "Sun, 27 Dec 2026 08:35:08 GMT",
-   "ts": 1798360508.0,
-   "src": "i24"
-  },
-  {
-   "id": "srugim-101020052-עדן-הראל-חושפת-התבקשנו-לפנות-את-הבית",
-   "title": "עדן הראל חושפת: \"התבקשנו לפנות את הבית שלנו\"",
-   "text": "בתקופה האחרונה עדן הראל משתפת לא מעט בהכנות לקראת המעבר לבית החדש, אבל עכשיו היא חושפת כי היא ועודד בכלל לא רצו לעבור דירה, אלא התבקשו לפנות את הבית",
-   "url": "https://www.srugim.co.il/101020052-עדן-הראל-חושפת-התבקשנו-לפנות-את-הבית",
-   "time": "Sun, 27 Dec 2026 08:32:21 GMT",
-   "ts": 1798360341.0,
-   "src": "srugim"
-  },
-  {
-   "id": "ynet-b1d8fv0z7x",
-   "title": "אישום: מפקח במשרד החינוך חטף בת 14 לדירתו, החזיק בה 6 ימים - ותקף מינית",
-   "text": "הפרקליטות הגישה לבית המשפט המחוזי בנוף הגליל-נצרת כתב אישום נגד מפקח במשרד החינוך, תושב ערערה, בגין חטיפה, מעשים מגונים בבת 14, כליאת שווא והדחה בחקירה. במסגרת תפקידו עבד בנוף הגליל ושכר שם דירה. ב-19 בספטמבר פגש בנצרת נערה בת 14 שביקשה לנסוע דרומה, ולפי האישום שיקר לה ואמר שיסיע אותה כדי שתיכנס לרכב, ואז חטף אותה לדירתו - שם החזיק בה במשך שישה ימים ונעל אותה. באישום נכתב שבמשך התקופה ביצע בה עבירות מין בכמה הזדמנויות, שיקר ששוחח עם אמה והורה לה לא לספר לאיש על שהותה בדירה, עד שהסיע והוריד אותה בסמוך לביתה.",
-   "url": "https://www.ynet.co.il/news/article/b1d8fv0z7x",
-   "time": "Sun, 27 Dec 2026 10:30:43 +0200",
-   "ts": 1798360243.0,
    "src": "ynet"
   }
  ]
