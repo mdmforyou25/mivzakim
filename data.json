@@ -7,7 +7,8 @@
    "url": "https://www.walla.co.il/news/israel/383968385",
    "time": "Tue, 29 Dec 2026 09:40:05 GMT",
    "ts": 1798537205.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "walla-383968384",
@@ -16,7 +17,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968384",
    "time": "Tue, 29 Dec 2026 09:39:55 GMT",
    "ts": 1798537195.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-rye3rgzm7x",
@@ -25,7 +27,8 @@
    "url": "https://www.ynet.co.il/news/article/rye3rgzm7x",
    "time": "Tue, 29 Dec 2026 11:39:52 +0200",
    "ts": 1798537192.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-bk5grezfqe",
@@ -34,7 +37,8 @@
    "url": "https://www.ynet.co.il/news/article/bk5grezfqe",
    "time": "Tue, 29 Dec 2026 11:33:26 +0200",
    "ts": 1798536806.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101020346-מגיש-ערוץ-14-מותח-ביקורת-על-ממשלת-נתניהו",
@@ -43,7 +47,8 @@
    "url": "https://www.srugim.co.il/101020346-מגיש-ערוץ-14-מותח-ביקורת-על-ממשלת-נתניהו",
    "time": "Tue, 29 Dec 2026 09:31:14 GMT",
    "ts": 1798536674.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "i24-two-women-hospitalized-experimental-weight-loss",
@@ -52,7 +57,8 @@
    "url": "https://www.i24news.tv/he/news/news/health/two-women-hospitalized-experimental-weight-loss",
    "time": "Tue, 29 Dec 2026 09:30:00 GMT",
    "ts": 1798536600.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403529",
@@ -72,7 +78,8 @@
    "time": "Tue, 29 Dec 2026 11:29:12 +0200",
    "ts": 1798536552.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403526",
@@ -91,7 +98,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968382",
    "time": "Tue, 29 Dec 2026 09:28:00 GMT",
    "ts": 1798536480.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-sjdipplz7x",
@@ -100,7 +108,8 @@
    "url": "https://www.ynet.co.il/news/article/sjdipplz7x",
    "time": "Tue, 29 Dec 2026 11:24:47 +0200",
    "ts": 1798536287.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383968381",
@@ -109,7 +118,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968381",
    "time": "Tue, 29 Dec 2026 09:24:20 GMT",
    "ts": 1798536260.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403524",
@@ -128,7 +138,8 @@
    "url": "https://www.ynet.co.il/news/article/hyx8ckwgxe",
    "time": "Tue, 29 Dec 2026 11:20:53 +0200",
    "ts": 1798536053.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-syuc00ewf7g",
@@ -137,7 +148,8 @@
    "url": "https://www.ynet.co.il/news/article/syuc00ewf7g",
    "time": "Tue, 29 Dec 2026 11:18:18 +0200",
    "ts": 1798535898.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403522",
@@ -156,7 +168,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968377",
    "time": "Tue, 29 Dec 2026 09:12:25 GMT",
    "ts": 1798535545.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403521",
@@ -175,7 +188,8 @@
    "url": "https://www.ynet.co.il/news/article/bjesdewgxl",
    "time": "Tue, 29 Dec 2026 11:11:01 +0200",
    "ts": 1798535461.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101020344-רשות-המים-עדכון-נפלא-על-מפלס-הכנרת",
@@ -184,7 +198,8 @@
    "url": "https://www.srugim.co.il/101020344-רשות-המים-עדכון-נפלא-על-מפלס-הכנרת",
    "time": "Tue, 29 Dec 2026 09:10:32 GMT",
    "ts": 1798535432.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383968375",
@@ -193,7 +208,8 @@
    "url": "https://www.walla.co.il/news/israel/383968375",
    "time": "Tue, 29 Dec 2026 09:09:07 GMT",
    "ts": 1798535347.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403520",
@@ -212,7 +228,8 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-29",
    "time": "Tue, 29 Dec 2026 09:07:43 GMT",
    "ts": 1798535263.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "walla-383968374",
@@ -221,7 +238,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968374",
    "time": "Tue, 29 Dec 2026 09:07:18 GMT",
    "ts": 1798535238.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101020342-החכית-מגוש-איזנקוט-בקריאה-לליכוד-תצטרפו",
@@ -230,7 +248,8 @@
    "url": "https://www.srugim.co.il/101020342-החכית-מגוש-איזנקוט-בקריאה-לליכוד-תצטרפו",
    "time": "Tue, 29 Dec 2026 09:05:51 GMT",
    "ts": 1798535151.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101020343-הזמר-הסרוג-הודיע-על-פרישה-החלטה-לא-פשוטה",
@@ -239,7 +258,8 @@
    "url": "https://www.srugim.co.il/101020343-הזמר-הסרוג-הודיע-על-פרישה-החלטה-לא-פשוטה",
    "time": "Tue, 29 Dec 2026 08:59:40 GMT",
    "ts": 1798534780.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403512",
@@ -258,7 +278,8 @@
    "url": "https://www.ynet.co.il/news/article/s1glgxbfmx",
    "time": "Tue, 29 Dec 2026 10:56:12 +0200",
    "ts": 1798534572.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383968370",
@@ -267,7 +288,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968370",
    "time": "Tue, 29 Dec 2026 08:55:26 GMT",
    "ts": 1798534526.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403510",
@@ -286,7 +308,8 @@
    "url": "https://www.srugim.co.il/101020341-איום-ישיר-על-ישראל-התגובה-תהיה-נחרצת",
    "time": "Tue, 29 Dec 2026 08:52:01 GMT",
    "ts": 1798534321.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "i24-attorney-general-death-to-arabs-chant-is",
@@ -295,7 +318,8 @@
    "url": "https://www.i24news.tv/he/news/news/law/attorney-general-death-to-arabs-chant-is",
    "time": "Tue, 29 Dec 2026 08:52:00 GMT",
    "ts": 1798534320.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "srugim-101020340-לא-משחררת-היועמשית-משתלחת-שוב-בממשלת",
@@ -304,7 +328,8 @@
    "url": "https://www.srugim.co.il/101020340-לא-משחררת-היועמשית-משתלחת-שוב-בממשלת",
    "time": "Tue, 29 Dec 2026 08:51:49 GMT",
    "ts": 1798534309.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403509",
@@ -323,7 +348,8 @@
    "url": "https://www.ynet.co.il/news/article/bk68me11z7g",
    "time": "Tue, 29 Dec 2026 10:47:32 +0200",
    "ts": 1798534052.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-HyIw7l11Mmg",
@@ -332,7 +358,8 @@
    "url": "https://www.ynet.co.il/news/article/HyIw7l11Mmg",
    "time": "Tue, 29 Dec 2026 10:46:21 +0200",
    "ts": 1798533981.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383968366",
@@ -341,7 +368,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968366",
    "time": "Tue, 29 Dec 2026 08:44:35 GMT",
    "ts": 1798533875.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101020339-יום-הולדת-שמח-עשרה-דברים-שלא-ידעתם-על",
@@ -350,7 +378,8 @@
    "url": "https://www.srugim.co.il/101020339-יום-הולדת-שמח-עשרה-דברים-שלא-ידעתם-על",
    "time": "Tue, 29 Dec 2026 08:42:43 GMT",
    "ts": 1798533763.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-rjapujzmmx",
@@ -359,7 +388,8 @@
    "url": "https://www.ynet.co.il/news/article/rjapujzmmx",
    "time": "Tue, 29 Dec 2026 10:36:55 +0200",
    "ts": 1798533415.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403503",
@@ -378,7 +408,8 @@
    "url": "https://www.ynet.co.il/news/article/r1xielbzmx",
    "time": "Tue, 29 Dec 2026 10:35:33 +0200",
    "ts": 1798533333.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101020338-הנה-זה-מתחיל-חשש-ביהדות-התורה-מהמהלך-של",
@@ -387,7 +418,8 @@
    "url": "https://www.srugim.co.il/101020338-הנה-זה-מתחיל-חשש-ביהדות-התורה-מהמהלך-של",
    "time": "Tue, 29 Dec 2026 08:34:09 GMT",
    "ts": 1798533249.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101020337-ממשלת-איזנקוט-תקדם-רפורמה-משפטית-בהקדם",
@@ -396,7 +428,8 @@
    "url": "https://www.srugim.co.il/101020337-ממשלת-איזנקוט-תקדם-רפורמה-משפטית-בהקדם",
    "time": "Tue, 29 Dec 2026 08:32:43 GMT",
    "ts": 1798533163.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "i24-study-links-favorite-movies-to-personality",
@@ -405,7 +438,8 @@
    "url": "https://www.i24news.tv/he/news/culture/study-links-favorite-movies-to-personality",
    "time": "Tue, 29 Dec 2026 08:30:00 GMT",
    "ts": 1798533000.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403476",
@@ -424,7 +458,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968363",
    "time": "Tue, 29 Dec 2026 08:28:15 GMT",
    "ts": 1798532895.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403501",
@@ -443,7 +478,8 @@
    "url": "https://www.ynet.co.il/news/article/r16wr111fqx",
    "time": "Tue, 29 Dec 2026 10:26:28 +0200",
    "ts": 1798532788.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403502",
@@ -462,7 +498,8 @@
    "url": "https://www.srugim.co.il/101020333-מתן-כהנא-מטיל-פצצה-בשלה-העת-לעשות-את-זה",
    "time": "Tue, 29 Dec 2026 08:24:28 GMT",
    "ts": 1798532668.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-b10h31bzxg",
@@ -471,7 +508,8 @@
    "url": "https://www.ynet.co.il/news/article/b10h31bzxg",
    "time": "Tue, 29 Dec 2026 10:21:43 +0200",
    "ts": 1798532503.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "i24-isracard-seeks-to-acquire-one-zero-bank",
@@ -480,7 +518,8 @@
    "url": "https://www.i24news.tv/he/news/economic/isracard-seeks-to-acquire-one-zero-bank",
    "time": "Tue, 29 Dec 2026 08:21:14 GMT",
    "ts": 1798532474.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "srugim-101020336-סמוטריץ-עוקץ-את-בנט-שכח-לציין-פרט-אחד",
@@ -489,7 +528,8 @@
    "url": "https://www.srugim.co.il/101020336-סמוטריץ-עוקץ-את-בנט-שכח-לציין-פרט-אחד",
    "time": "Tue, 29 Dec 2026 08:20:25 GMT",
    "ts": 1798532425.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403499",
@@ -508,7 +548,8 @@
    "url": "https://www.i24news.tv/he/news/news/politics/knesset-speaker-ohana-lean-constitution",
    "time": "Tue, 29 Dec 2026 08:18:51 GMT",
    "ts": 1798532331.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "walla-383968361",
@@ -517,7 +558,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968361",
    "time": "Tue, 29 Dec 2026 08:17:04 GMT",
    "ts": 1798532224.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403497",
@@ -537,7 +579,8 @@
    "time": "Tue, 29 Dec 2026 10:15:49 +0200",
    "ts": 1798532149.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "srugim-101020335-רועי-אסף-מול-חואקין-פיניקס-רעדתי",
@@ -546,7 +589,8 @@
    "url": "https://www.srugim.co.il/101020335-רועי-אסף-מול-חואקין-פיניקס-רעדתי",
    "time": "Tue, 29 Dec 2026 08:15:18 GMT",
    "ts": 1798532118.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101020334-אופירה-אסייג-משתפת-פרצתי-בבכי",
@@ -555,7 +599,8 @@
    "url": "https://www.srugim.co.il/101020334-אופירה-אסייג-משתפת-פרצתי-בבכי",
    "time": "Tue, 29 Dec 2026 08:14:33 GMT",
    "ts": 1798532073.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403492",
@@ -564,8 +609,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403492",
    "time": "Tue, 29 Dec 2026 08:12:46 GMT",
    "ts": 1798531966.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020331-יסדוק-את-הקואליציה-התרגיל-של-נפתלי-בנט",
