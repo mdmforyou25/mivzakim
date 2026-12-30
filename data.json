@@ -1,14 +1,49 @@
 {
  "items": [
   {
+   "id": "walla-383968694",
+   "title": "ניר ברקת הגיש את מועמדותו לוועדה לבחירת שופטים",
+   "text": "שר הכלכלה והתעשייה לשעבר, ח\"כ ניר ברקת, הגיש היום (רביעי) במזכירות הכנסת את מועמדותו לוועדה לבחירת שופטים. ההצבעה החשאית לבחירת נציגי הקואליציה והאופוזיציה בוועדה תתקיים במליאת הכנסת ב-13 בינואר.",
+   "url": "https://www.walla.co.il/news/breaking-news/383968694",
+   "time": "Wed, 30 Dec 2026 16:42:15 GMT",
+   "ts": 1798648935.0,
+   "src": "walla"
+  },
+  {
+   "id": "ynet-byk813mgme",
+   "title": "נתניהו: נתנגד לממשלה בכל חזית, אך אם תוציא לפועל את תוכנית התקיפה באיראן - נביע תמיכה",
+   "text": "ראש האופוזיציה בנימין נתניהו התייחס במליאת הכנסת למתיחות מול איראן, ואמר: \"שבועות רבים לפני הבחירות הכנו תוכנית לפעולה עוצמתית יחד עם ארה\"ב, ואם צריך גם בלעדיה. תוכנית שתפגע קשות במשטר הזה, ותפגע ביכולות שלו לייצר נשק להשמדה המונית\". לדבריו, \"היא נדחתה פעם אחר פעם לא בגללנו, אבל היא מוכנה, כחרב מושחזת. אנחנו נתנגד לממשלה הזו בכל החזיתות, אבל בעניין הזה אם אכן תתבצע הפעולה הזו - אנחנו נתמוך תמיכה מלאה\".",
+   "url": "https://www.ynet.co.il/news/article/byk813mgme",
+   "time": "Wed, 30 Dec 2026 18:39:25 +0200",
+   "ts": 1798648765.0,
+   "src": "ynet"
+  },
+  {
+   "id": "maariv-article-1404060",
+   "title": "ניר ברקת הגיש את מועמדותו להיות נציג האופוזיציה בוועדה לבחירת שופטים",
+   "text": "שר הכלכלה והתעשייה לשעבר, ח\"כ ניר ברקת, הגיש כעת במזכירות הכנסת את מועמדותו לוועדה לבחירת שופטים. ההצבעה החשאית על נציגי האופוזיציה והקואליציה בוועדה תתקיים במליאה ב-13 בינואר.",
+   "url": "https://www.maariv.co.il/breaking-news/article-1404060",
+   "time": "Wed, 30 Dec 2026 16:38:08 GMT",
+   "ts": 1798648688.0,
+   "src": "maariv"
+  },
+  {
    "id": "maariv-article-1404059",
    "title": "רוכב אופנוע נפצע בינוני בכביש 5 סמוך למחלף הכפר הירוק",
    "text": "גבר בן 38 נפצע באורח בינוני במהלך רכיבה על אופנוע בכביש 5, סמוך למחלף הכפר הירוק. חובשים ופרמדיקים של מד\"א העניקו לו טיפול רפואי ופינו אותו לבית החולים בילינסון, כשהוא סובל מחבלה רב-מערכתית.",
    "url": "https://www.maariv.co.il/breaking-news/article-1404059",
    "time": "Wed, 30 Dec 2026 16:37:56 GMT",
    "ts": 1798648676.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
+  },
+  {
+   "id": "srugim-101020528-מרד-בגולני-לוחמים-סירבו-פקודה-ונשלחו",
+   "title": "מרד בגולני: לוחמים סירבו פקודה ונשלחו לכלא",
+   "text": "לוחמים ממחלקת הרחפנים בגדוד 13 של גולני נשלחו ל-20 ימי מחבוש בעקבות סירוב פקודה, כחמישה חודשים לאחר מרד הלוחמים בגבעתי",
+   "url": "https://www.srugim.co.il/101020528-מרד-בגולני-לוחמים-סירבו-פקודה-ונשלחו",
+   "time": "Wed, 30 Dec 2026 16:35:52 GMT",
+   "ts": 1798648552.0,
+   "src": "srugim"
   },
   {
    "id": "srugim-101020525-החכית-החדשה-ממפלגתו-של-איזנקוט-אני",
@@ -17,8 +52,7 @@
    "url": "https://www.srugim.co.il/101020525-החכית-החדשה-ממפלגתו-של-איזנקוט-אני",
    "time": "Wed, 30 Dec 2026 16:28:13 GMT",
    "ts": 1798648093.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020501-כיפות-ברזל-היועמשית-היא-מלכת-סדום-ועמורה",
@@ -27,8 +61,7 @@
    "url": "https://www.srugim.co.il/101020501-כיפות-ברזל-היועמשית-היא-מלכת-סדום-ועמורה",
    "time": "Wed, 30 Dec 2026 16:24:00 GMT",
    "ts": 1798647840.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020527-מסתבך-ועדת-הצוללות-מציבה-אולטימטום",
@@ -37,8 +70,7 @@
    "url": "https://www.srugim.co.il/101020527-מסתבך-ועדת-הצוללות-מציבה-אולטימטום",
    "time": "Wed, 30 Dec 2026 16:23:27 GMT",
    "ts": 1798647807.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-ryv3aogfxg",
@@ -47,8 +79,7 @@
    "url": "https://www.ynet.co.il/news/article/ryv3aogfxg",
    "time": "Wed, 30 Dec 2026 18:20:19 +0200",
    "ts": 1798647619.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404054",
@@ -57,8 +88,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404054",
    "time": "Wed, 30 Dec 2026 16:17:12 GMT",
    "ts": 1798647432.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-ryhsuomfme",
@@ -67,8 +97,7 @@
    "url": "https://www.ynet.co.il/news/article/ryhsuomfme",
    "time": "Wed, 30 Dec 2026 18:12:50 +0200",
    "ts": 1798647170.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020518-לא-כל-מוגבלות-נראית-לעין-ליאת-בכור-על",
@@ -77,8 +106,7 @@
    "url": "https://www.srugim.co.il/101020518-לא-כל-מוגבלות-נראית-לעין-ליאת-בכור-על",
    "time": "Wed, 30 Dec 2026 16:11:02 GMT",
    "ts": 1798647062.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hyvsosffmg",
@@ -87,8 +115,7 @@
    "url": "https://www.ynet.co.il/news/article/hyvsosffmg",
    "time": "Wed, 30 Dec 2026 18:08:33 +0200",
    "ts": 1798646913.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-skubpigg7g",
@@ -97,8 +124,7 @@
    "url": "https://www.ynet.co.il/news/article/skubpigg7g",
    "time": "Wed, 30 Dec 2026 18:05:53 +0200",
    "ts": 1798646753.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020524-נתניהו-זועק-הוא-אמר-את-זה-יומיים-לפני",
@@ -107,18 +133,16 @@
    "url": "https://www.srugim.co.il/101020524-נתניהו-זועק-הוא-אמר-את-זה-יומיים-לפני",
    "time": "Wed, 30 Dec 2026 16:04:36 GMT",
    "ts": 1798646676.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-netanyahu-knesset-jewish-majority-zionism-racism",
    "title": "נתניהו בכנסת למתנגדים לשימוש בביטוי \"רוב יהודי\": \"אתם בעצם אומרים שהציונות היא גזענות\"",
-   "text": "יו\"ר האופוזיציה בנימין נתניהו נאם במליאת הכנסת • הוא תקף את ההמשלה: \"לראשונה בתולדות ישראל איזנקוט הקים ממשלה ללא רוב יהודי, ממשלה שנשלטת על ידי שותפיו ברע\"ם והמשותפת\"",
+   "text": "יו\"ר האופוזיציה בנימין נתניהו נאם במליאת הכנסת • הוא תקף את ההמשלה: \"לראשונה בתולדות ישראל איזנקוט הקים ממשלה ללא רוב יהודי, ממשלה שנשלטת על ידי שותפיו ברע\"ם והמשותפת\" • נתניהו הצהיר כי במידה והממשלה תתקוף באיראן - האופוזיציה תתמוך \"תמיכה מלאה\"",
    "url": "https://www.i24news.tv/he/news/news/politics/netanyahu-knesset-jewish-majority-zionism-racism",
    "time": "Wed, 30 Dec 2026 16:00:33 GMT",
    "ts": 1798646433.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1404049",
@@ -127,8 +151,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404049",
    "time": "Wed, 30 Dec 2026 15:55:29 GMT",
    "ts": 1798646129.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020523-בזכות-הרב-דוד-יוסף-סוף-ל-18-שנות-עגינות",
@@ -137,8 +160,7 @@
    "url": "https://www.srugim.co.il/101020523-בזכות-הרב-דוד-יוסף-סוף-ל-18-שנות-עגינות",
    "time": "Wed, 30 Dec 2026 15:55:00 GMT",
    "ts": 1798646100.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1404048",
@@ -147,8 +169,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1404048",
    "time": "Wed, 30 Dec 2026 15:54:59 GMT",
    "ts": 1798646099.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020522-אלמוג-כהן-קורא-למצור-על-הכנסת-נשבש-את",
@@ -157,8 +178,7 @@
    "url": "https://www.srugim.co.il/101020522-אלמוג-כהן-קורא-למצור-על-הכנסת-נשבש-את",
    "time": "Wed, 30 Dec 2026 15:53:08 GMT",
    "ts": 1798645988.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1404047",
@@ -167,8 +187,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404047",
    "time": "Wed, 30 Dec 2026 15:52:18 GMT",
    "ts": 1798645938.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968688",
@@ -177,8 +196,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968688",
    "time": "Wed, 30 Dec 2026 15:46:15 GMT",
    "ts": 1798645575.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-police-no-evidence-organized-group-behind-riots",
@@ -187,8 +205,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/police-no-evidence-organized-group-behind-riots",
    "time": "Wed, 30 Dec 2026 15:40:58 GMT",
    "ts": 1798645258.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1404044",
@@ -197,8 +214,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1404044",
    "time": "Wed, 30 Dec 2026 15:39:02 GMT",
    "ts": 1798645142.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968687",
@@ -207,8 +223,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968687",
    "time": "Wed, 30 Dec 2026 15:37:29 GMT",
    "ts": 1798645049.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020521-כבוד-למגזר-נתנאל-איזק-מונה-ליועץ-שר",
@@ -217,8 +232,7 @@
    "url": "https://www.srugim.co.il/101020521-כבוד-למגזר-נתנאל-איזק-מונה-ליועץ-שר",
    "time": "Wed, 30 Dec 2026 15:35:45 GMT",
    "ts": 1798644945.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020520-זעם-בימין-בית-המשפט-בהחלטה-לטובת-אליעד",
@@ -227,8 +241,7 @@
    "url": "https://www.srugim.co.il/101020520-זעם-בימין-בית-המשפט-בהחלטה-לטובת-אליעד",
    "time": "Wed, 30 Dec 2026 15:34:35 GMT",
    "ts": 1798644875.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-s19gaqzm7e",
@@ -238,8 +251,7 @@
    "time": "Wed, 30 Dec 2026 17:30:11 +0200",
    "ts": 1798644611.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "i24-enforcement-operation-illegal-construction-west",
@@ -248,8 +260,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/enforcement-operation-illegal-construction-west",
    "time": "Wed, 30 Dec 2026 15:29:39 GMT",
    "ts": 1798644579.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020517-בזמן-ממשלת-איזנקוט-בשורה-משמחת-לתושבי",
@@ -258,8 +269,7 @@
    "url": "https://www.srugim.co.il/101020517-בזמן-ממשלת-איזנקוט-בשורה-משמחת-לתושבי",
    "time": "Wed, 30 Dec 2026 15:29:00 GMT",
    "ts": 1798644540.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968685",
@@ -268,8 +278,7 @@
    "url": "https://www.walla.co.il/news/israel/383968685",
    "time": "Wed, 30 Dec 2026 15:27:19 GMT",
    "ts": 1798644439.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404040",
@@ -278,8 +287,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1404040",
    "time": "Wed, 30 Dec 2026 15:25:14 GMT",
    "ts": 1798644314.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bkliwizgmg",
@@ -289,8 +297,7 @@
    "time": "Wed, 30 Dec 2026 17:24:49 +0200",
    "ts": 1798644289.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "walla-383968684",
@@ -299,8 +306,7 @@
    "url": "https://www.walla.co.il/news/israel/383968684",
    "time": "Wed, 30 Dec 2026 15:22:46 GMT",
    "ts": 1798644166.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hybokszzqg",
@@ -309,8 +315,7 @@
    "url": "https://www.ynet.co.il/news/article/hybokszzqg",
    "time": "Wed, 30 Dec 2026 17:21:15 +0200",
    "ts": 1798644075.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-idf-strikes-hezbollah-weapons-shipment-tripoli",
@@ -319,8 +324,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/idf-strikes-hezbollah-weapons-shipment-tripoli",
    "time": "Wed, 30 Dec 2026 15:20:27 GMT",
    "ts": 1798644027.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hjg249mfml",
@@ -329,8 +333,7 @@
    "url": "https://www.ynet.co.il/news/article/hjg249mfml",
    "time": "Wed, 30 Dec 2026 17:20:00 +0200",
    "ts": 1798644000.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020519-פרטים-חדשים-על-תקיפת-האוטובוס-בלבנון",
@@ -339,8 +342,7 @@
    "url": "https://www.srugim.co.il/101020519-פרטים-חדשים-על-תקיפת-האוטובוס-בלבנון",
    "time": "Wed, 30 Dec 2026 15:12:37 GMT",
    "ts": 1798643557.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968682",
@@ -349,8 +351,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968682",
    "time": "Wed, 30 Dec 2026 15:09:42 GMT",
    "ts": 1798643382.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404035",
@@ -359,8 +360,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404035",
    "time": "Wed, 30 Dec 2026 15:09:26 GMT",
    "ts": 1798643366.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968681",
@@ -369,8 +369,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968681",
    "time": "Wed, 30 Dec 2026 15:07:29 GMT",
    "ts": 1798643249.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404034",
@@ -379,8 +378,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404034",
    "time": "Wed, 30 Dec 2026 15:06:57 GMT",
    "ts": 1798643217.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020498-פשטידת-גבינות-עם-פסטה-ושמנת-ארוחת-ערב",
@@ -389,8 +387,7 @@
    "url": "https://www.srugim.co.il/101020498-פשטידת-גבינות-עם-פסטה-ושמנת-ארוחת-ערב",
    "time": "Wed, 30 Dec 2026 15:06:00 GMT",
    "ts": 1798643160.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020514-צהל-תקף-באופן-חריג-בצפון-לבנון",
@@ -399,8 +396,7 @@
    "url": "https://www.srugim.co.il/101020514-צהל-תקף-באופן-חריג-בצפון-לבנון",
    "time": "Wed, 30 Dec 2026 15:01:00 GMT",
    "ts": 1798642860.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-tiberias-municipality-double-contracts-probe-ends",
@@ -409,8 +405,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/tiberias-municipality-double-contracts-probe-ends",
    "time": "Wed, 30 Dec 2026 14:56:24 GMT",
    "ts": 1798642584.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-eilat-vat-exemption-ends-arrangements-law",
@@ -419,8 +414,7 @@
    "url": "https://www.i24news.tv/he/news/economic/eilat-vat-exemption-ends-arrangements-law",
    "time": "Wed, 30 Dec 2026 14:52:46 GMT",
    "ts": 1798642366.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020516-איזנקוט-מתקפל-ישראל-החזירה-את-גופות",
@@ -429,8 +423,7 @@
    "url": "https://www.srugim.co.il/101020516-איזנקוט-מתקפל-ישראל-החזירה-את-גופות",
    "time": "Wed, 30 Dec 2026 14:51:39 GMT",
    "ts": 1798642299.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020515-20-שנה-להוצאתו-להורג-10-דברים-שלא-ידעתם",
@@ -439,8 +432,7 @@
    "url": "https://www.srugim.co.il/101020515-20-שנה-להוצאתו-להורג-10-דברים-שלא-ידעתם",
    "time": "Wed, 30 Dec 2026 14:50:07 GMT",
    "ts": 1798642207.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1404019",
@@ -449,8 +441,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1404019",
    "time": "Wed, 30 Dec 2026 14:47:16 GMT",
    "ts": 1798642036.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sjx00xwgz7x",
@@ -459,8 +450,7 @@
    "url": "https://www.ynet.co.il/news/article/sjx00xwgz7x",
    "time": "Wed, 30 Dec 2026 16:46:30 +0200",
    "ts": 1798641990.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-skqoo9zgql",
@@ -469,8 +459,7 @@
    "url": "https://www.ynet.co.il/news/article/skqoo9zgql",
    "time": "Wed, 30 Dec 2026 16:46:17 +0200",
    "ts": 1798641977.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968677",
@@ -479,8 +468,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968677",
    "time": "Wed, 30 Dec 2026 14:45:52 GMT",
    "ts": 1798641952.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404020",
@@ -489,8 +477,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1404020",
    "time": "Wed, 30 Dec 2026 14:45:11 GMT",
    "ts": 1798641911.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404029",
@@ -499,8 +486,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404029",
    "time": "Wed, 30 Dec 2026 14:43:50 GMT",
    "ts": 1798641830.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404025",
@@ -509,8 +495,7 @@
    "url": "https://www.maariv.co.il/news/health/article-1404025",
    "time": "Wed, 30 Dec 2026 14:40:51 GMT",
    "ts": 1798641651.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968675",
@@ -519,8 +504,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968675",
    "time": "Wed, 30 Dec 2026 14:40:02 GMT",
    "ts": 1798641602.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-ryxdi5mf7x",
@@ -529,8 +513,7 @@
    "url": "https://www.ynet.co.il/news/article/ryxdi5mf7x",
    "time": "Wed, 30 Dec 2026 16:39:28 +0200",
    "ts": 1798641568.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404024",
@@ -539,8 +522,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1404024",
    "time": "Wed, 30 Dec 2026 14:38:43 GMT",
    "ts": 1798641523.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-r1gtb5mf7e",
@@ -550,8 +532,7 @@
    "time": "Wed, 30 Dec 2026 16:37:48 +0200",
    "ts": 1798641468.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-rkfvu9ffxe",
@@ -560,8 +541,7 @@
    "url": "https://www.ynet.co.il/news/article/rkfvu9ffxe",
    "time": "Wed, 30 Dec 2026 16:37:34 +0200",
    "ts": 1798641454.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404023",
@@ -570,8 +550,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404023",
    "time": "Wed, 30 Dec 2026 14:37:10 GMT",
    "ts": 1798641430.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968674",
@@ -580,8 +559,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968674",
    "time": "Wed, 30 Dec 2026 14:36:07 GMT",
    "ts": 1798641367.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020512-עיתונאי-ערוץ-13-יוצא-להגנת-היועץ-שפוטר",
@@ -590,8 +568,7 @@
    "url": "https://www.srugim.co.il/101020512-עיתונאי-ערוץ-13-יוצא-להגנת-היועץ-שפוטר",
    "time": "Wed, 30 Dec 2026 14:35:38 GMT",
    "ts": 1798641338.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-BJc5LqzMXl",
@@ -600,8 +577,7 @@
    "url": "https://www.ynet.co.il/news/article/BJc5LqzMXl",
    "time": "Wed, 30 Dec 2026 16:34:57 +0200",
    "ts": 1798641297.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020513-מאות-נחקרו-חקירת-ענק-נגד-קבוצה-מליגת-העל",
@@ -13691,42 +13667,6 @@
    "time": "Mon, 28 Dec 2026 12:37:25 +0200",
    "ts": 1798454245.0,
    "src": "ynet"
-  },
-  {
-   "id": "i24-most-expensive-football-tickets-2026",
-   "title": "יותר מ-5,000 אירו לכרטיס: משחקי הכדורגל הכי יקרים בשנת 2026",
-   "text": "לפי סיכום השנה של SeatPick, מחיר חציוני של 821 אירו (כ-2,900 שקל) לכרטיס יד שנייה למשחק בית של ליברפול • שמונה מעשר הקבוצות היקרות הן אנגליות",
-   "url": "https://www.i24news.tv/he/news/sport/most-expensive-football-tickets-2026",
-   "time": "Mon, 28 Dec 2026 10:36:37 GMT",
-   "ts": 1798454197.0,
-   "src": "i24"
-  },
-  {
-   "id": "ynet-syfit3jz7l",
-   "title": "גולן וסגן רה\"מ מתפטרים מהכנסת: במקומם - הח\"כית הכי צעירה ומנהיגת המחאה",
-   "text": "יונתן שלו הפך לפני חודשיים לחבר הכנסת הצעיר אי פעם, והשבוע תהיה שי פישר לחברת הכנסת הצעירה בהיסטוריה: סגן ראש הממשלה, ראש השב\"כ לשעבר יורם כהן, יתפטר היום מהכנסת כחלק מהחוק הנורבגי - ובמקומו תיכנס מספר 24 בסיעת ישר, פישר בת ה-25.    פישר, תושבת כפר יובל, היא פרמדיקית קרבית בגבעתי ושירתה במילואים במלחמה האחרונה בעזה ובלבנון. בבוקר 7 באוקטובר קפצה מביתה לקיבוץ כיסופים שבעוטף עזה, שם טיפלה באזרחים ובחיילים שנפצעו במתקפת הטרור של חמאס. בהמשך המלחמה המשיכה פישר לשרת בחזית ולהעניק טיפול רפואי ללוחמים, וזכתה להצטיינות מטעם חטיבה 401.  בינואר 2024 פגעו שני טילי קורנט בבית קרובי משפחתה של פישר בכפר יובל והרגו את סבתה, מירה איילון ז\"ל, ואת דודה, רב-סמל ברק איילון ז\"ל, חבר כיתת הכוננות במושב.",
-   "url": "https://www.ynet.co.il/news/article/syfit3jz7l",
-   "time": "Mon, 28 Dec 2026 12:36:10 +0200",
-   "ts": 1798454170.0,
-   "src": "ynet"
-  },
-  {
-   "id": "srugim-101020214-שר-נוסף-ממפלגתו-של-איזנקוט-התפטר-מהכנסת",
-   "title": "שר נוסף ממפלגתו של איזנקוט התפטר מהכנסת",
-   "text": "סגן ראש הממשלה והשר במשרד ראש הממשלה יורם כהן יתפטר מהכנסת במסגרת החוק הנורווגי; שי פישר תושבע כחברת הכנסת הצעירה ביותר בתולדות המשכן ותצטרף לסיעת ישר!",
-   "url": "https://www.srugim.co.il/101020214-שר-נוסף-ממפלגתו-של-איזנקוט-התפטר-מהכנסת",
-   "time": "Mon, 28 Dec 2026 10:35:48 GMT",
-   "ts": 1798454148.0,
-   "src": "srugim"
-  },
-  {
-   "id": "maariv-article-1403203",
-   "title": "\"אחמד, לאן נעלמת?\": עמיחי שיקלי ובן כספית על הרכב הממשלה",
-   "text": "ח\"כ עמיחי שיקלי, שר התפוצות לשעבר מטעם הליכוד, רואה מספסלי האופוזיציה את החיסולים האחרונים בלבנון ובעזה, ולא מתרשם מהם במיוחד. למרות שהוא תומך במדיניות החיסולים הוא סבור כי הממשלה הנוכחית מסוכנת, וכי השר לביטחון פנים הוא לא פחות מאשר אנרכיסט. הוא שוחח עם בן כספית ועם ינון מגל ב-103fm. במהלך הריאיון התפתח ויכוח בינו לבין כספית.  (function(){const e=document.querySelector('iframe[src*=\"103\"]');let t=!1;const n={title:document.title,url:window.location.href,referrer:document.referrer};e&&!t&&\"postMessage\"in window&&(e.onload=function(){e.contentWindow.postMessage(n,\"https://103embed.maariv.co.il\"),t=!0})})();  \"אני חושב שיש כאן כרגע ממשלה שהיא ממשלת שמאל רדיקלי, שמי שמוביל אותה הם הגורמים הכי קיצוניים, אנרכיסטים. יאיר גולן הוא אנרכיסט\", אמר השר לשעבר. כספית השתומם: \"יאיר גולן הוא אנרכיסט? שהיה 40 שנה במדים?\". שיקלי השיב בחיוב והוסיף כי \"הוא קרא למרי אזרחי. לראשונה בתולדות ישראל קמה ממשלה שאין לה רוב ציוני, שנשענת על הלאומנים הפלסטינים הכי טובים שיש\". כספית תהה אם שיקלי מוכן לפרגן לממשלה על החיסולים האחרונים ברצועה ובלבנון. \"חיזבאללה היום במצב כל כך קשה, שתראה מה זה - איש לא יודע מי זה רמטכ\"ל חיזבאללה\". ענה לו שיקלי: \"אני מקווה מאוד שאנחנו נישאר באזור החיץ, בקו הצהוב, ולא כפי שאיזנקוט חתר כל המלחמה ל־1701 משופר, הרי הוא התנגד לתמרון לעומק לבנון, הוא התנגד לפעולות נגד חיזבאללה\", טען שיקלי, כספית הכחיש את דבריו לגבי איזנקוט מכל וכול. \"אני מאוד מקווה שאנחנו לא נראה עכשיו נסיגה, ולא נראה נסיגה בגולן, כפי שגם אמר איזנקוט בריאיון ל-INSS או משהו מהסגנון הזה. הוא בא ואמר שהוא רואה במשטר אל ג'ולאני הזדמנות\", טען שר התפוצות לשעבר.  \"אחמד טיבי קבע שהשאהיד זה הערך הנעלה ביותר. אני חושב שאנחנו בסיטואציה לא נורמלית שאי אפשר להתרגל אליה, שבה ממשלת ישראל נשענת על קואליציה שאין לה אפילו קרוב לרוב ציוני, וממנים בה את יועצו של ערפאת, אחמד טיבי\", ביקר שיקלי את הממשלה הנוכחית. \"הוא האיש שקבע שהשאהיד זה הערך הנעלה ביותר, והשהיד משרטט בדמו את הדרך, ואנחנו אפילו לא חשופים להסכם הקואליציוני שמכוחו הוא מתמנה לתפקיד כל כך בכיר ליושב ראש ועדת הבריאות\". \"זה אותו אחמד טיבי שהיה דייר קבוע בבלפור, זה מצולם, והוא זה שחיבר לנתניהו באותה תקופה של אחמד סעדאת את ערפאת בטלפון\", השיב לו כספית. כספית: \"טיבי ניהל משא ומתן עם נתניהו\" שיקלי טען מצידו כי טיבי מעולם לא קיבל כוח ניהולי, וכספית הזכיר כי הוא כיהן כסגן יושב-ראש הכנסת, גם בממשלות ימין. \"זה יופי של כוח אקזקיוטיבי. שנית, הוא גם ניהל משא ומתן עם נתניהו. אני לא אשמיע לך את נתניהו מספר כמה הוא שותה איתו קפה, לא אשמיע לך את הווידאו של שרה נתניהו אומרת לו בכנסת: 'אחמד, לאן נעלמת?'\". לאחר שכספית אמר לו כי גם הוא אמר שהוא ישמח אם יכהן בממשלה שר ערבי, השיב לו שיקלי כי הוא לא חוזר בו. \"אני עומד מאחורי שר ערבי, חברי כנסת ערבים, מפלגות ערביות, אין לי שום דבר נגד שר ערבי\".",
-   "url": "https://www.maariv.co.il/news/politics/article-1403203",
-   "time": "Mon, 28 Dec 2026 10:33:04 GMT",
-   "ts": 1798453984.0,
-   "src": "maariv"
   }
  ]
 }
