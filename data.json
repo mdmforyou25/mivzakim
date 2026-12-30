@@ -7,7 +7,8 @@
    "url": "https://www.walla.co.il/news/israel/383968602",
    "time": "Wed, 30 Dec 2026 09:40:49 GMT",
    "ts": 1798623649.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101020472-אחרי-הפרידה-משרה-יונה-מווארט-נפגש-עם",
@@ -16,7 +17,8 @@
    "url": "https://www.srugim.co.il/101020472-אחרי-הפרידה-משרה-יונה-מווארט-נפגש-עם",
    "time": "Wed, 30 Dec 2026 09:33:23 GMT",
    "ts": 1798623203.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383968600",
@@ -25,7 +27,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968600",
    "time": "Wed, 30 Dec 2026 09:33:18 GMT",
    "ts": 1798623198.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403896",
@@ -34,7 +37,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403896",
    "time": "Wed, 30 Dec 2026 09:31:38 GMT",
    "ts": 1798623098.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403893",
@@ -43,7 +47,8 @@
    "url": "https://www.maariv.co.il/news/military/article-1403893",
    "time": "Wed, 30 Dec 2026 09:27:28 GMT",
    "ts": 1798622848.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101020471-הקינוח-שתתמכרו-אליו-מאפינס-שוקולד-עם",
@@ -52,7 +57,8 @@
    "url": "https://www.srugim.co.il/101020471-הקינוח-שתתמכרו-אליו-מאפינס-שוקולד-עם",
    "time": "Wed, 30 Dec 2026 09:25:49 GMT",
    "ts": 1798622749.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383968597",
@@ -61,7 +67,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968597",
    "time": "Wed, 30 Dec 2026 09:24:06 GMT",
    "ts": 1798622646.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403898",
@@ -70,7 +77,8 @@
    "url": "https://www.maariv.co.il/news/viral/article-1403898",
    "time": "Wed, 30 Dec 2026 09:22:25 GMT",
    "ts": 1798622545.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383968593",
@@ -80,7 +88,8 @@
    "time": "Wed, 30 Dec 2026 09:19:20 GMT",
    "ts": 1798622360.0,
    "src": "walla",
-   "cat": "תרבות"
+   "cat": "תרבות",
+   "audio": 1
   },
   {
    "id": "walla-383968592",
@@ -89,7 +98,8 @@
    "url": "https://www.walla.co.il/sheva/israel/383968592",
    "time": "Wed, 30 Dec 2026 09:19:10 GMT",
    "ts": 1798622350.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "walla-383968591",
@@ -98,7 +108,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968591",
    "time": "Wed, 30 Dec 2026 09:18:50 GMT",
    "ts": 1798622330.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "walla-383968590",
@@ -107,7 +118,8 @@
    "url": "https://www.walla.co.il/news/israel/383968590",
    "time": "Wed, 30 Dec 2026 09:18:08 GMT",
    "ts": 1798622288.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101020470-סקר-oecd-מפתיע-זה-מקומה-של-ישראל-בשימוש",
@@ -116,7 +128,8 @@
    "url": "https://www.srugim.co.il/101020470-סקר-oecd-מפתיע-זה-מקומה-של-ישראל-בשימוש",
    "time": "Wed, 30 Dec 2026 09:16:40 GMT",
    "ts": 1798622200.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-hydbx11ffxg",
@@ -126,7 +139,8 @@
    "time": "Wed, 30 Dec 2026 11:16:01 +0200",
    "ts": 1798622161.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "i24-flydubai-pilot-charged-with-terrorism",
@@ -135,7 +149,8 @@
    "url": "https://www.i24news.tv/he/news/international/middle-east/flydubai-pilot-charged-with-terrorism",
    "time": "Wed, 30 Dec 2026 09:14:11 GMT",
    "ts": 1798622051.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "ynet-rkwyorzgxe",
@@ -144,7 +159,8 @@
    "url": "https://www.ynet.co.il/news/article/rkwyorzgxe",
    "time": "Wed, 30 Dec 2026 11:12:59 +0200",
    "ts": 1798621979.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "srugim-101020468-טייס-פליי-דובאי-מואשם-בניסיון-רצח-וקידום",
@@ -153,7 +169,8 @@
    "url": "https://www.srugim.co.il/101020468-טייס-פליי-דובאי-מואשם-בניסיון-רצח-וקידום",
    "time": "Wed, 30 Dec 2026 09:09:13 GMT",
    "ts": 1798621753.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403895",
@@ -162,7 +179,8 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1403895",
    "time": "Wed, 30 Dec 2026 09:08:52 GMT",
    "ts": 1798621732.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101020467-מזל-טוב-ריף-נאמן-בבשורה-משמחת",
@@ -171,7 +189,8 @@
    "url": "https://www.srugim.co.il/101020467-מזל-טוב-ריף-נאמן-בבשורה-משמחת",
    "time": "Wed, 30 Dec 2026 09:08:21 GMT",
    "ts": 1798621701.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-bjginszzml",
@@ -180,7 +199,8 @@
    "url": "https://www.ynet.co.il/news/article/bjginszzml",
    "time": "Wed, 30 Dec 2026 11:07:06 +0200",
    "ts": 1798621626.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403894",
@@ -189,7 +209,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403894",
    "time": "Wed, 30 Dec 2026 09:05:37 GMT",
    "ts": 1798621537.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383968588",
@@ -198,7 +219,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968588",
    "time": "Wed, 30 Dec 2026 09:04:51 GMT",
    "ts": 1798621491.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "i24-signal-failure-disrupts-tel-aviv-train-service",
@@ -207,7 +229,8 @@
    "url": "https://www.i24news.tv/he/news/news/transport/signal-failure-disrupts-tel-aviv-train-service",
    "time": "Wed, 30 Dec 2026 09:04:03 GMT",
    "ts": 1798621443.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "walla-383968586",
@@ -216,7 +239,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968586",
    "time": "Wed, 30 Dec 2026 09:00:53 GMT",
    "ts": 1798621253.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "ynet-hk9uwrzgml",
@@ -225,7 +249,8 @@
    "url": "https://www.ynet.co.il/news/article/hk9uwrzgml",
    "time": "Wed, 30 Dec 2026 11:00:18 +0200",
    "ts": 1798621218.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-skogdrfgqg",
@@ -234,7 +259,8 @@
    "url": "https://www.ynet.co.il/news/article/skogdrfgqg",
    "time": "Wed, 30 Dec 2026 10:59:17 +0200",
    "ts": 1798621157.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403891",
@@ -243,7 +269,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1403891",
    "time": "Wed, 30 Dec 2026 08:59:08 GMT",
    "ts": 1798621148.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403888",
@@ -252,7 +279,8 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403888",
    "time": "Wed, 30 Dec 2026 08:58:53 GMT",
    "ts": 1798621133.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101020466-בגיל-34-ניימאר-בבשורה-משמחת-במיוחד",
@@ -261,7 +289,8 @@
    "url": "https://www.srugim.co.il/101020466-בגיל-34-ניימאר-בבשורה-משמחת-במיוחד",
    "time": "Wed, 30 Dec 2026 08:55:39 GMT",
    "ts": 1798620939.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "srugim-101020465-בגלל-תקלת-איתות-אלפי-נוסעים-נתקעו-ברכבת",
@@ -270,7 +299,8 @@
    "url": "https://www.srugim.co.il/101020465-בגלל-תקלת-איתות-אלפי-נוסעים-נתקעו-ברכבת",
    "time": "Wed, 30 Dec 2026 08:55:23 GMT",
    "ts": 1798620923.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "walla-383968583",
@@ -279,7 +309,8 @@
    "url": "https://www.walla.co.il/sheva/israel/383968583",
    "time": "Wed, 30 Dec 2026 08:53:40 GMT",
    "ts": 1798620820.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101020463-שר-נוסף-ממפלגתו-של-איזנקוט-יתפטר-מהכנסת",
@@ -288,7 +319,8 @@
    "url": "https://www.srugim.co.il/101020463-שר-נוסף-ממפלגתו-של-איזנקוט-יתפטר-מהכנסת",
    "time": "Wed, 30 Dec 2026 08:52:37 GMT",
    "ts": 1798620757.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-sylvrhmzxg",
@@ -297,7 +329,8 @@
    "url": "https://www.ynet.co.il/news/article/sylvrhmzxg",
    "time": "Wed, 30 Dec 2026 10:52:34 +0200",
    "ts": 1798620754.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-hj6hrsmf7l",
@@ -306,7 +339,8 @@
    "url": "https://www.ynet.co.il/news/article/hj6hrsmf7l",
    "time": "Wed, 30 Dec 2026 10:51:24 +0200",
    "ts": 1798620684.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "ynet-b1l8rngmqg",
@@ -315,7 +349,8 @@
    "url": "https://www.ynet.co.il/news/article/b1l8rngmqg",
    "time": "Wed, 30 Dec 2026 10:49:51 +0200",
    "ts": 1798620591.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403886",
@@ -324,7 +359,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403886",
    "time": "Wed, 30 Dec 2026 08:48:23 GMT",
    "ts": 1798620503.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101020464-אם-תרצו-עתרה-דיקטטורת-יאיר-גולן-לא-תקום",
@@ -333,7 +369,8 @@
    "url": "https://www.srugim.co.il/101020464-אם-תרצו-עתרה-דיקטטורת-יאיר-גולן-לא-תקום",
    "time": "Wed, 30 Dec 2026 08:47:57 GMT",
    "ts": 1798620477.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403885",
@@ -342,7 +379,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403885",
    "time": "Wed, 30 Dec 2026 08:47:50 GMT",
    "ts": 1798620470.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403884",
@@ -351,7 +389,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403884",
    "time": "Wed, 30 Dec 2026 08:45:53 GMT",
    "ts": 1798620353.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403883",
@@ -360,7 +399,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403883",
    "time": "Wed, 30 Dec 2026 08:44:57 GMT",
    "ts": 1798620297.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403882",
@@ -369,7 +409,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403882",
    "time": "Wed, 30 Dec 2026 08:44:09 GMT",
    "ts": 1798620249.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "ynet-b16xbsfzmg",
@@ -379,7 +420,8 @@
    "time": "Wed, 30 Dec 2026 10:39:45 +0200",
    "ts": 1798619985.0,
    "src": "ynet",
-   "cat": "כלכלה"
+   "cat": "כלכלה",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403874",
@@ -388,7 +430,8 @@
    "url": "https://www.maariv.co.il/news/world/article-1403874",
    "time": "Wed, 30 Dec 2026 08:39:41 GMT",
    "ts": 1798619981.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "i24-live-news-2026-12-30",
@@ -397,7 +440,8 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/live-news-2026-12-30",
    "time": "Wed, 30 Dec 2026 08:38:19 GMT",
    "ts": 1798619899.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "walla-383968577",
@@ -406,7 +450,8 @@
    "url": "https://www.walla.co.il/news/israel/383968577",
    "time": "Wed, 30 Dec 2026 08:37:58 GMT",
    "ts": 1798619878.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101020462-בגיל-98-השחקנית-הישראלית-נינט-דינר-הלכה",
@@ -415,7 +460,8 @@
    "url": "https://www.srugim.co.il/101020462-בגיל-98-השחקנית-הישראלית-נינט-דינר-הלכה",
    "time": "Wed, 30 Dec 2026 08:37:23 GMT",
    "ts": 1798619843.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-ryu1svmg7e",
@@ -425,7 +471,8 @@
    "time": "Wed, 30 Dec 2026 10:36:40 +0200",
    "ts": 1798619800.0,
    "src": "ynet",
-   "cat": "ספורט"
+   "cat": "ספורט",
+   "audio": 1
   },
   {
    "id": "ynet-rksb11hgmxe",
@@ -434,7 +481,8 @@
    "url": "https://www.ynet.co.il/news/article/rksb11hgmxe",
    "time": "Wed, 30 Dec 2026 10:35:59 +0200",
    "ts": 1798619759.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403878",
@@ -443,7 +491,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403878",
    "time": "Wed, 30 Dec 2026 08:33:35 GMT",
    "ts": 1798619615.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "i24-turkey-ditches-russian-air-defense-f35-bid",
@@ -452,7 +501,8 @@
    "url": "https://www.i24news.tv/he/news/international/turkey-ditches-russian-air-defense-f35-bid",
    "time": "Wed, 30 Dec 2026 08:33:18 GMT",
    "ts": 1798619598.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403875",
@@ -461,7 +511,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403875",
    "time": "Wed, 30 Dec 2026 08:29:30 GMT",
    "ts": 1798619370.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "i24-false-nova-survivor-claims-compensation-fraud",
@@ -470,7 +521,8 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/false-nova-survivor-claims-compensation-fraud",
    "time": "Wed, 30 Dec 2026 08:28:57 GMT",
    "ts": 1798619337.0,
-   "src": "i24"
+   "src": "i24",
+   "audio": 1
   },
   {
    "id": "ynet-syf4esmg7l",
@@ -479,7 +531,8 @@
    "url": "https://www.ynet.co.il/news/article/syf4esmg7l",
    "time": "Wed, 30 Dec 2026 10:27:45 +0200",
    "ts": 1798619265.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403873",
@@ -488,7 +541,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403873",
    "time": "Wed, 30 Dec 2026 08:25:44 GMT",
    "ts": 1798619144.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "walla-383968572",
@@ -497,7 +551,8 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968572",
    "time": "Wed, 30 Dec 2026 08:22:21 GMT",
    "ts": 1798618941.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "srugim-101020460-סגן-השר-בתגובה-ראשונה-להתפטרות-הדובר-שלו",
@@ -506,7 +561,8 @@
    "url": "https://www.srugim.co.il/101020460-סגן-השר-בתגובה-ראשונה-להתפטרות-הדובר-שלו",
    "time": "Wed, 30 Dec 2026 08:21:40 GMT",
    "ts": 1798618900.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "ynet-hylianmmxe",
@@ -515,7 +571,8 @@
    "url": "https://www.ynet.co.il/news/article/hylianmmxe",
    "time": "Wed, 30 Dec 2026 10:20:51 +0200",
    "ts": 1798618851.0,
-   "src": "ynet"
+   "src": "ynet",
+   "audio": 1
   },
   {
    "id": "walla-383968570",
@@ -524,7 +581,8 @@
    "url": "https://www.walla.co.il/news/israel/383968570",
    "time": "Wed, 30 Dec 2026 08:20:26 GMT",
    "ts": 1798618826.0,
-   "src": "walla"
+   "src": "walla",
+   "audio": 1
   },
   {
    "id": "maariv-article-1403870",
@@ -533,7 +591,8 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403870",
    "time": "Wed, 30 Dec 2026 08:17:08 GMT",
    "ts": 1798618628.0,
-   "src": "maariv"
+   "src": "maariv",
+   "audio": 1
   },
   {
    "id": "srugim-101020457-סגירת-מעגל-האדמור-התפלל-בקבר-יוסף-ובירך",
@@ -542,7 +601,8 @@
    "url": "https://www.srugim.co.il/101020457-סגירת-מעגל-האדמור-התפלל-בקבר-יוסף-ובירך",
    "time": "Wed, 30 Dec 2026 08:16:16 GMT",
    "ts": 1798618576.0,
-   "src": "srugim"
+   "src": "srugim",
+   "audio": 1
   },
   {
    "id": "i24-deputy-minister-adviser-resigns-over-hero-remarks",
