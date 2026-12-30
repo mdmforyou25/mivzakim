@@ -1,14 +1,40 @@
 {
  "items": [
   {
+   "id": "walla-383968544",
+   "title": "\"יש עוד הזדמנות למערכה שלישית\": פגישת ואנס עם ראש המל\"ל מבשרת על תקיפה באיראן?",
+   "text": "על רקע פגישתם המתוכננת של ראש המל\"ל החדש ניצן אלון וסגן נשיא ארצות הברית ג'יי די ואנס, המומחה לענייני ארצות הברית יקי דיין התייחס הבוקר (רביעי) בריאיון ל-103fm לאפשרות של חידוש המערכה מול איראן. בשיחה עם עמיחי אתאלי וגדעון אוקו בתוכנית \"שבע-תשע\", העריך דיין כי ישראל וארצות הברית נערכות לאפשרות של תקיפה עתידית, אך בוושינגטון עדיין לא התקבלה החלטה לצאת למערכה נוספת.",
+   "url": "https://www.walla.co.il/news/israel/383968544",
+   "time": "Wed, 30 Dec 2026 06:37:00 GMT",
+   "ts": 1798612620.0,
+   "src": "walla"
+  },
+  {
+   "id": "srugim-101020444-זלנסקי-צפוי-להיפגש-עם-איזנקוט-זה-התאריך",
+   "title": "זלנסקי צפוי להיפגש עם איזנקוט; זה התאריך המסתמן",
+   "text": "באוקראינה מכוונים לקיים פגישה בין הנשיא ולדימיר זלנסקי לראש הממשלה גדי איזנקוט עד סוף חודש מרץ, כשנערכים מגעים לביקור של זלנסקי בישראל ונסיעה של איזנקוט לאוקראינה",
+   "url": "https://www.srugim.co.il/101020444-זלנסקי-צפוי-להיפגש-עם-איזנקוט-זה-התאריך",
+   "time": "Wed, 30 Dec 2026 06:32:54 GMT",
+   "ts": 1798612374.0,
+   "src": "srugim"
+  },
+  {
+   "id": "i24-coffee-carts-stay-open-winter-rain",
+   "title": "עגלות הקפה לא נכנסות לתרדמת חורף: לאן יוצאים לקפה חם בגשם",
+   "text": "עד היום עגלות הקפה היו בילוי של יום שמשי • יצאנו לבדוק מספר עגלות שלא מפחדות מקצת גשם, מקורות, מחוממות, שנותנות אווירה של טבע עם משהו חם ביד • צפו",
+   "url": "https://www.i24news.tv/he/general/coffee-carts-stay-open-winter-rain",
+   "time": "Wed, 30 Dec 2026 06:30:00 GMT",
+   "ts": 1798612200.0,
+   "src": "i24"
+  },
+  {
    "id": "srugim-101020446-שוקו-חם-חורפי-מתכון-לכוס-גדולה-ליום-גשום",
    "title": "שוקו חם חורפי: מתכון לכוס גדולה ליום גשום",
    "text": "שוקו עם קינמון, הל ושוקולד מריר. הקצפת או המרשמלו שומרים על החום של המשקה",
    "url": "https://www.srugim.co.il/101020446-שוקו-חם-חורפי-מתכון-לכוס-גדולה-ליום-גשום",
    "time": "Wed, 30 Dec 2026 06:26:58 GMT",
    "ts": 1798612018.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-b180m7gmmg",
@@ -18,8 +44,7 @@
    "time": "Wed, 30 Dec 2026 08:26:13 +0200",
    "ts": 1798611973.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "maariv-article-1403816",
@@ -28,8 +53,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403816",
    "time": "Wed, 30 Dec 2026 06:26:00 GMT",
    "ts": 1798611960.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sjpc117fgml",
@@ -39,8 +63,7 @@
    "time": "Wed, 30 Dec 2026 08:25:47 +0200",
    "ts": 1798611947.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-hkthlxzfxg",
@@ -50,8 +73,7 @@
    "time": "Wed, 30 Dec 2026 08:25:17 +0200",
    "ts": 1798611917.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "walla-383968543",
@@ -60,8 +82,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968543",
    "time": "Wed, 30 Dec 2026 06:21:04 GMT",
    "ts": 1798611664.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bkgoczmfme",
@@ -70,8 +91,7 @@
    "url": "https://www.ynet.co.il/news/article/bkgoczmfme",
    "time": "Wed, 30 Dec 2026 08:18:09 +0200",
    "ts": 1798611489.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403786",
@@ -80,8 +100,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1403786",
    "time": "Wed, 30 Dec 2026 06:16:13 GMT",
    "ts": 1798611373.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bjztlmmf7l",
@@ -90,8 +109,7 @@
    "url": "https://www.ynet.co.il/news/article/bjztlmmf7l",
    "time": "Wed, 30 Dec 2026 08:15:06 +0200",
    "ts": 1798611306.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hk4mewzm7g",
@@ -100,8 +118,7 @@
    "url": "https://www.ynet.co.il/news/article/hk4mewzm7g",
    "time": "Wed, 30 Dec 2026 08:15:03 +0200",
    "ts": 1798611303.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403809",
@@ -110,8 +127,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1403809",
    "time": "Wed, 30 Dec 2026 06:13:54 GMT",
    "ts": 1798611234.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-israel-ptsd-diagnoses-surge-depression-rises",
@@ -120,8 +136,7 @@
    "url": "https://www.i24news.tv/he/news/news/health/israel-ptsd-diagnoses-surge-depression-rises",
    "time": "Wed, 30 Dec 2026 06:13:42 GMT",
    "ts": 1798611222.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1403814",
@@ -130,8 +145,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403814",
    "time": "Wed, 30 Dec 2026 06:12:25 GMT",
    "ts": 1798611145.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403813",
@@ -140,8 +154,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403813",
    "time": "Wed, 30 Dec 2026 06:10:52 GMT",
    "ts": 1798611052.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403812",
@@ -150,8 +163,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403812",
    "time": "Wed, 30 Dec 2026 06:10:49 GMT",
    "ts": 1798611049.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403810",
@@ -160,8 +172,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1403810",
    "time": "Wed, 30 Dec 2026 06:08:49 GMT",
    "ts": 1798610929.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rjdb1mzmme",
@@ -170,8 +181,7 @@
    "url": "https://www.ynet.co.il/news/article/rjdb1mzmme",
    "time": "Wed, 30 Dec 2026 08:07:14 +0200",
    "ts": 1798610834.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020443-צהל-מאשר-חוסל-ראש-חוליית-חמאס-שהחזיק",
@@ -180,8 +190,7 @@
    "url": "https://www.srugim.co.il/101020443-צהל-מאשר-חוסל-ראש-חוליית-חמאס-שהחזיק",
    "time": "Wed, 30 Dec 2026 06:06:40 GMT",
    "ts": 1798610800.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968541",
@@ -190,8 +199,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968541",
    "time": "Wed, 30 Dec 2026 06:05:57 GMT",
    "ts": 1798610757.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-live-news-2026-12-30",
@@ -200,8 +208,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/live-news-2026-12-30",
    "time": "Wed, 30 Dec 2026 06:03:41 GMT",
    "ts": 1798610621.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-israel-restaurants-new-year-eve",
@@ -210,8 +217,7 @@
    "url": "https://www.i24news.tv/he/news/lifestyle/israel-restaurants-new-year-eve",
    "time": "Wed, 30 Dec 2026 06:00:00 GMT",
    "ts": 1798610400.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383968540",
@@ -220,8 +226,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968540",
    "time": "Wed, 30 Dec 2026 06:00:00 GMT",
    "ts": 1798610400.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403805",
@@ -230,8 +235,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1403805",
    "time": "Wed, 30 Dec 2026 05:47:05 GMT",
    "ts": 1798609625.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403802",
@@ -240,8 +244,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1403802",
    "time": "Wed, 30 Dec 2026 05:45:19 GMT",
    "ts": 1798609519.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968539",
@@ -250,8 +253,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968539",
    "time": "Wed, 30 Dec 2026 05:45:00 GMT",
    "ts": 1798609500.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403804",
@@ -260,8 +262,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403804",
    "time": "Wed, 30 Dec 2026 05:41:56 GMT",
    "ts": 1798609316.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sjc0os11zml",
@@ -270,8 +271,7 @@
    "url": "https://www.ynet.co.il/news/article/sjc0os11zml",
    "time": "Wed, 30 Dec 2026 07:40:45 +0200",
    "ts": 1798609245.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r111cvzgmqx",
@@ -280,8 +280,7 @@
    "url": "https://www.ynet.co.il/news/article/r111cvzgmqx",
    "time": "Wed, 30 Dec 2026 07:35:48 +0200",
    "ts": 1798608948.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hk3qwzmgqg",
@@ -290,8 +289,7 @@
    "url": "https://www.ynet.co.il/news/article/hk3qwzmgqg",
    "time": "Wed, 30 Dec 2026 07:34:48 +0200",
    "ts": 1798608888.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968538",
@@ -300,8 +298,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968538",
    "time": "Wed, 30 Dec 2026 05:33:49 GMT",
    "ts": 1798608829.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-spanish-airline-resumes-madrid-tel-aviv-flights",
@@ -310,8 +307,7 @@
    "url": "https://www.i24news.tv/he/news/tourism/spanish-airline-resumes-madrid-tel-aviv-flights",
    "time": "Wed, 30 Dec 2026 05:31:05 GMT",
    "ts": 1798608665.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-retatrutide-black-market-warning",
@@ -320,8 +316,7 @@
    "url": "https://www.i24news.tv/he/news/news/health/retatrutide-black-market-warning",
    "time": "Wed, 30 Dec 2026 05:30:00 GMT",
    "ts": 1798608600.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-syi6hfzfxg",
@@ -330,8 +325,7 @@
    "url": "https://www.ynet.co.il/news/article/syi6hfzfxg",
    "time": "Wed, 30 Dec 2026 07:27:50 +0200",
    "ts": 1798608470.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403800",
@@ -340,8 +334,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1403800",
    "time": "Wed, 30 Dec 2026 05:24:45 GMT",
    "ts": 1798608285.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rji64ozgzqg",
@@ -351,8 +344,7 @@
    "time": "Wed, 30 Dec 2026 07:23:23 +0200",
    "ts": 1798608203.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383968537",
@@ -361,8 +353,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968537",
    "time": "Wed, 30 Dec 2026 05:22:43 GMT",
    "ts": 1798608163.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-s1tm6i11mxe",
@@ -372,8 +363,7 @@
    "time": "Wed, 30 Dec 2026 07:15:25 +0200",
    "ts": 1798607725.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-hyz6fgfzqg",
@@ -382,8 +372,7 @@
    "url": "https://www.ynet.co.il/news/article/hyz6fgfzqg",
    "time": "Wed, 30 Dec 2026 07:14:42 +0200",
    "ts": 1798607682.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra15004582",
@@ -393,8 +382,7 @@
    "time": "Wed, 30 Dec 2026 07:10:29 +0200",
    "ts": 1798607429.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-hkydwgzm7e",
@@ -403,8 +391,7 @@
    "url": "https://www.ynet.co.il/news/article/hkydwgzm7e",
    "time": "Wed, 30 Dec 2026 07:09:20 +0200",
    "ts": 1798607360.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-s1lqfiwzml",
@@ -414,8 +401,7 @@
    "time": "Wed, 30 Dec 2026 07:09:14 +0200",
    "ts": 1798607354.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-yokra15005494",
@@ -425,8 +411,7 @@
    "time": "Wed, 30 Dec 2026 07:07:37 +0200",
    "ts": 1798607257.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "walla-383968536",
@@ -435,8 +420,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968536",
    "time": "Wed, 30 Dec 2026 05:07:36 GMT",
    "ts": 1798607256.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-r1ijxnez7l",
@@ -446,8 +430,7 @@
    "time": "Wed, 30 Dec 2026 07:00:00 +0200",
    "ts": 1798606800.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "i24-israel-baby-formula-prices-nutrilon",
@@ -456,8 +439,7 @@
    "url": "https://www.i24news.tv/he/news/economic/consumption/israel-baby-formula-prices-nutrilon",
    "time": "Wed, 30 Dec 2026 05:00:00 GMT",
    "ts": 1798606800.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1403794",
@@ -466,8 +448,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403794",
    "time": "Wed, 30 Dec 2026 04:58:51 GMT",
    "ts": 1798606731.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hkcvj11gzxg",
@@ -477,8 +458,7 @@
    "time": "Wed, 30 Dec 2026 06:57:13 +0200",
    "ts": 1798606633.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-one543150",
@@ -488,8 +468,7 @@
    "time": "Wed, 30 Dec 2026 06:56:53 +0200",
    "ts": 1798606613.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-h11dk311m7e",
@@ -499,8 +478,7 @@
    "time": "Wed, 30 Dec 2026 06:56:47 +0200",
    "ts": 1798606607.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-bynx11hbzme",
@@ -510,8 +488,7 @@
    "time": "Wed, 30 Dec 2026 06:56:18 +0200",
    "ts": 1798606578.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "srugim-101020441-בזכות-המודיעין-הישראלי-נחשפה-מזימה",
@@ -520,8 +497,7 @@
    "url": "https://www.srugim.co.il/101020441-בזכות-המודיעין-הישראלי-נחשפה-מזימה",
    "time": "Wed, 30 Dec 2026 04:52:55 GMT",
    "ts": 1798606375.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rylp5zggmx",
@@ -530,8 +506,7 @@
    "url": "https://www.ynet.co.il/news/article/rylp5zggmx",
    "time": "Wed, 30 Dec 2026 06:43:22 +0200",
    "ts": 1798605802.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra14996910",
@@ -540,8 +515,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra14996910",
    "time": "Wed, 30 Dec 2026 06:41:55 +0200",
    "ts": 1798605715.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020440-שר-הכלכלה-אני-שרוף-על-ביתר-אבל-הערב",
@@ -550,8 +524,7 @@
    "url": "https://www.srugim.co.il/101020440-שר-הכלכלה-אני-שרוף-על-ביתר-אבל-הערב",
    "time": "Wed, 30 Dec 2026 04:37:46 GMT",
    "ts": 1798605466.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-hezbollah-drone-factory-strike",
@@ -560,8 +533,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/hezbollah-drone-factory-strike",
    "time": "Wed, 30 Dec 2026 04:30:00 GMT",
    "ts": 1798605000.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-bkegoabgme",
@@ -571,8 +543,7 @@
    "time": "Wed, 30 Dec 2026 06:30:00 +0200",
    "ts": 1798605000.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-s1w30gzmqe",
@@ -582,8 +553,7 @@
    "time": "Wed, 30 Dec 2026 06:30:00 +0200",
    "ts": 1798605000.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-rkwyqiwzqg",
@@ -593,8 +563,7 @@
    "time": "Wed, 30 Dec 2026 06:30:00 +0200",
    "ts": 1798605000.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-hydbx11ffxg",
@@ -604,8 +573,7 @@
    "time": "Wed, 30 Dec 2026 06:30:00 +0200",
    "ts": 1798605000.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-rjfaia11mqg",
@@ -615,8 +583,7 @@
    "time": "Wed, 30 Dec 2026 06:30:00 +0200",
    "ts": 1798605000.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383968530",
@@ -13711,34 +13678,6 @@
    "time": "Sun, 27 Dec 2026 18:19:28 GMT",
    "ts": 1798395568.0,
    "src": "i24"
-  },
-  {
-   "id": "walla-383968073",
-   "title": "לקראת הדרבי התל אביבי: חשודים נעצרו בגין החזקת כלי תקיפה ואבוקות",
-   "text": "המשטרה עצרה הערב (ראשון) מספר חשודים במסגרת ההיערכות לדרבי התל אביבי באצטדיון בלומפילד. חמישה נעצרו לאחר שנתפסו כלי תקיפה וסכין, חמישה נוספים נעצרו בעקבות קטטה בין אוהדים ושניים נעצרו לאחר שנתפסו ברשותם אבוקות. כלל החשודים הועברו לחקירה בתחנת יפו.",
-   "url": "https://www.walla.co.il/news/breaking-news/383968073",
-   "time": "Sun, 27 Dec 2026 18:17:19 GMT",
-   "ts": 1798395439.0,
-   "src": "walla"
-  },
-  {
-   "id": "ynet-bkzwbcrz7x",
-   "title": "הנגיד עוזב ברגע הכי פחות נוח לממשלה | סבר פלוצקר",
-   "text": "בדומה לשני נגידי בנק ישראל שהובאו כמותו ארצה ממשרות בכירות באמריקה, פרופ׳ יעקב פרנקל ופרופ׳ סטנלי פישר, בחר גם הנגיד הנוכחי פרופ׳ אמיר ירון שלא להשלים את כהונתו השנייה והודיע - שמונה שנים לאחר השבעתו לנגידות - על כוונתו לפרוש עד בסוף מרץ 2027.  בני זוג, ושורה של בכירים נוספים: המועמדים לתפקיד נגיד בנק ישראל הבא נגיד בנק ישראל פרופ' אמיר ירון התפטר אף שההודעה של פרופ׳ ירון לא נפלה כרעם ביום בהיר, ומי שראוי היה לקבל עדכון על כוונותיו קיבל אותו במועד הנכון, אין מה לעטוף את ההודעה בנייר צבעוני: זו גלולה מרה לממשלת איזנקוט. לאתגר התקציבי המסובך נוסף כעת אתגר מורכב לא פחות - למצוא מחליף שייכנס לנעליו הגדולות של ירון.     זה עשורים רבים שאף נגיד בנק ישראל לא כיהן שתי קדנציות רובם פרשו אחרי אחת. שני נגידים העדיפו שלא לסיים את השנייה. פרופ׳ ירון לא הצטיין ככוכב התקשורת, וספק אם הציבור הרחב הכיר את פניו והפנים את סגנונו האקדמי הכבד, אך לדעת הכול הוא היה נגיד מופתי. מופת של מקצוענות נקייה משיקולים זרים, מופת של גישה ממלכתית לכל החלטה כלכלית, מופת של עצמאות, נחישות וגם – מה שנוטים לשכוח – גמישות, היעדר דוגמטיות ואי-היצמדות לדפוסי חשיבה קודמים כאשר המציאות מסביב משתנה בחטף, כפי שהשתנתה בשנים אחרונות.  מבוגר אחראי זכורה היטב החלטתו של פרופ׳ ירון להתערב בשוק מטבע חוץ גם כאשר הדולר נחלש יותר מדי וגם להפך, כשעם פרוץ מלחמת חרבות ברזל שער הדולר קפץ יותר מדי. הוא השכיל להקדים נגידים של הבנקים המרכזיים הכי גדולים בהעלאות ריבית מול תפנית לרעה בקצב האינפלציה והורדתה מול האטת אינפלציה ברורה. בנק ישראל בהובלת פרופ׳ ירון לא היסס לנקוט צעדים חריגים בתחומי אשראי ונזילות בתקופות המאתגרות של מגפת קורונה, פלישה רוסית לאוקראינה, הפיכה משפטית והמלחמה המתמשכת מאז טבח 7 באוקטובר. זאת בלי לטייח ובלי להסתיר חילוקי דעות עמוקים עם ארבעה שרי האוצר – משה כחלון, ישראל כ״ץ, אביגדור ליברמן ובצלאל סמוטריץ׳ - ולעתים גם עם ראשי הממשלה, נתניהו ובנט.  התואר שהעניקה לו דעת קהל כלכלית, ״מבוגר אחראי״, לא ממצה את תרומתנו להצלחה מעוררת הקנאה שבה עברה כלכלת ישראל, עד כה, את התקופות המסוכנות הללו. הסלידה שלו מפופוליזם בנושאים שנויים במחלוקת – כמו מיסוי מיוחד על רווחי הבנקים, אכיפת תשלומי ריבית על יתרות עובר ושב, שימוש בעתודות מטבע חוץ למימון גרעונות הממשלה ועוד – לא נשא חן בעיני מבקריו הצעקניים קולו השקול גבר עליהם. מקצוענות, פטריוטיזם וממלכתיות, אלו היו רכיבי היסוד של נגידותו. תקופה מורכבת לממשלה לכן כה חבל שהוא עוזב דווקא בפתיחת כהונתה של ממשלת שינוי המתחילה לעבוד למימוש אותו שינוי מיוחל שחרטה על דגלה. פרישתו תקשה עליה להשיג את מטרותיה, במיוחד כאשר גם לראש הממשלה, גם לשרת האוצר, גם לשר הכלכלה אין ניסיון מיניסטריאלי. פרופ׳ ירון, בגיבוי כלל כלכלני בנק ישראל, פרס בפניהם את תוכניותיו לעתיד המשק הישראלי הלכוד עדיין בין המלחמה המתמשכת מצד אחד והחברה המשוסעת מצד שני.  בתמצית אלו המלצותיו: להגביל את תקציבי הביטחון השנתיים ל-125 מיליארדי שקלים (ולא להגדילו ל-185 מיליארדי שקלים כפי שסיכמו ראש הממשלה ושר הביטחון), לגייס לצה״ל 7500 צעירים חרדים מדי שנה, להגדיל משמעותית ובחוכמה את ההשקעה הממשלתית בתשתיות תחבורה, בריאות וחברה ערבית, לשפר את מערכת החינוך על כל שלביה ולהעלות את ציוני התלמידים, לעודד גברים חרדים ונשים ערביות להצטרף למעגל תעסוקה ולהרחיב את בסיס המיסים הישירים והעקיפים כדי שיהיו יותר צודקים ויעילים. כל זה תוך היצמדות לתוואי יורד של היחס בין חוב ממשלתי לתוצר מקומי. כולן משימות כבדות – חיוניות ונכון תעשה ממשלת איזנקוט אם תאמץ את רובן.  פרישתו של פרופ׳ ירון מראשות בנק ישראל תקשה על הגשמתן. תקשה אך לא תסכל. כעת מתבקש לכן למסור את הגה בנק ישראל לידיים מנוסות ונאמנות מהר ככל הניתן. בלי פוליטיקה קטנה ובלי עיכובים מיותרים. הג׳וב של נגיד לשעת חירום לא יכול להישאר פנוי.",
-   "url": "https://www.ynet.co.il/economy/article/bkzwbcrz7x",
-   "time": "Sun, 27 Dec 2026 20:17:12 +0200",
-   "ts": 1798395432.0,
-   "src": "ynet",
-   "cat": "כלכלה"
-  },
-  {
-   "id": "srugim-101020138-בצהל-מעריכים-זו-תהיה-תגובת-חיזבאללה",
-   "title": "בצה\"ל מעריכים: זו תהיה תגובת חיזבאללה לחיסול הדרמטי",
-   "text": "פרטים חדשים על חיסול רמטכ\"ל חיזבאללה בילאל אבו עיסא: מה היתה הערכת המודיעין שהובילה לאישור הפעולה, כיצד התבצע החיסול המדויק ומה היה הנזק האגבי שאושר לתקיפה?",
-   "url": "https://www.srugim.co.il/101020138-בצהל-מעריכים-זו-תהיה-תגובת-חיזבאללה",
-   "time": "Sun, 27 Dec 2026 18:16:48 GMT",
-   "ts": 1798395408.0,
-   "src": "srugim"
   }
  ]
 }
