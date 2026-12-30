@@ -1,14 +1,31 @@
 {
  "items": [
   {
+   "id": "maariv-article-1404015",
+   "title": "נטפליקס נפרדת מדרמה אהובה - ומביאה מותחן חדש לסוף השבוע",
+   "text": "נטפליקס סוגרת את שנת 2026 ופותחת את השנה האזרחית החדשה עם שורה של סדרות, סרטים ועונות המשך. אחרי ש\"המשך מעלליו של קליף בות'\" והעונה השישית של \"אמילי בפריז\" עלו לשירות בשבוע שעבר, את סוף השבוע הקרוב צפויים להוביל מותחן בריטי בכיכובו של כוכב \"חמישים גוונים של אפור\" וגרסה חדשה לאחד הסרטים הבולטים של גיירמו דל טורו. לרשימה המלאה לקראת השנה האזרחית החדשה לחצו כאן &gt;&gt;&gt;",
+   "url": "https://www.maariv.co.il/breaking-news/article-1404015",
+   "time": "Wed, 30 Dec 2026 14:18:53 GMT",
+   "ts": 1798640333.0,
+   "src": "maariv"
+  },
+  {
+   "id": "srugim-101020506-החכ-מהקואליציה-מנחית-מכה-על-איזנקוט-יש",
+   "title": "הח\"כ מהקואליציה מנחית מכה על איזנקוט: \"יש לו סיבה לדאוג\"",
+   "text": "חבר הכנסת אליסף פרץ, שהצביע נגד ממשלת איזנקוט בתמיכת רע\"מ ויהדות התורה - מאותת סימנים מדאיגים לממשלה, ולא שולל מהלך של פרישה מסיעתו והקמת סיעת יחיד, אם יתממש מהלך המיזוג עם ששת הפורשים ממפלגתו של נפתלי בנט",
+   "url": "https://www.srugim.co.il/101020506-החכ-מהקואליציה-מנחית-מכה-על-איזנקוט-יש",
+   "time": "Wed, 30 Dec 2026 14:14:29 GMT",
+   "ts": 1798640069.0,
+   "src": "srugim"
+  },
+  {
    "id": "maariv-article-1404013",
    "title": "אזהרה לרוחצים בתל אביב והרצליה: ההודעה הדחופה של משרד הבריאות",
    "text": "משרד הבריאות מזהיר את הציבור בפני רחצה בחופי תל אביב והרצליה, זאת בעקבות ירידת גשמים חזקים במרחב גוש דן וחדירת מי גשם וחשש מזרימת מי נגר וניקוז לחופים.",
    "url": "https://www.maariv.co.il/breaking-news/article-1404013",
    "time": "Wed, 30 Dec 2026 14:13:17 GMT",
    "ts": 1798639997.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-h1sxe5fgmx",
@@ -17,8 +34,16 @@
    "url": "https://www.ynet.co.il/news/article/h1sxe5fgmx",
    "time": "Wed, 30 Dec 2026 16:09:22 +0200",
    "ts": 1798639762.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
+  },
+  {
+   "id": "srugim-101020508-כמו-במסעדה-מרק-עגבניות-צלויות-עם-שום",
+   "title": "כמו במסעדה: מרק עגבניות צלויות עם שום ובזיליקום",
+   "text": "הסוד למרק עגבניות עשיר במיוחד מתחיל דווקא בתנור. עם עגבניות צלויות, שום ובזיליקום טרי, תקבלו מרק חם ומפנק שפשוט מתבקש להכין בימי החורף",
+   "url": "https://www.srugim.co.il/101020508-כמו-במסעדה-מרק-עגבניות-צלויות-עם-שום",
+   "time": "Wed, 30 Dec 2026 14:08:50 GMT",
+   "ts": 1798639730.0,
+   "src": "srugim"
   },
   {
    "id": "ynet-h11wotzmql",
@@ -27,8 +52,7 @@
    "url": "https://www.ynet.co.il/news/article/h11wotzmql",
    "time": "Wed, 30 Dec 2026 16:06:53 +0200",
    "ts": 1798639613.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bktbcfzzxe",
@@ -37,8 +61,7 @@
    "url": "https://www.ynet.co.il/news/article/bktbcfzzxe",
    "time": "Wed, 30 Dec 2026 16:05:49 +0200",
    "ts": 1798639549.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra15006084",
@@ -47,8 +70,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra15006084",
    "time": "Wed, 30 Dec 2026 16:03:56 +0200",
    "ts": 1798639436.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404008",
@@ -57,8 +79,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1404008",
    "time": "Wed, 30 Dec 2026 14:02:25 GMT",
    "ts": 1798639345.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404009",
@@ -67,8 +88,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404009",
    "time": "Wed, 30 Dec 2026 14:01:27 GMT",
    "ts": 1798639287.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hkjiiszm7l",
@@ -78,8 +98,7 @@
    "time": "Wed, 30 Dec 2026 16:01:09 +0200",
    "ts": 1798639269.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1404005",
@@ -88,8 +107,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1404005",
    "time": "Wed, 30 Dec 2026 14:00:57 GMT",
    "ts": 1798639257.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404007",
@@ -98,8 +116,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404007",
    "time": "Wed, 30 Dec 2026 14:00:42 GMT",
    "ts": 1798639242.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-byb0kowgmx",
@@ -109,8 +126,7 @@
    "time": "Wed, 30 Dec 2026 16:00:41 +0200",
    "ts": 1798639241.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383968664",
@@ -120,8 +136,7 @@
    "time": "Wed, 30 Dec 2026 13:53:51 GMT",
    "ts": 1798638831.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "maariv-article-1404004",
@@ -130,8 +145,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404004",
    "time": "Wed, 30 Dec 2026 13:53:02 GMT",
    "ts": 1798638782.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968663",
@@ -140,8 +154,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968663",
    "time": "Wed, 30 Dec 2026 13:52:40 GMT",
    "ts": 1798638760.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403999",
@@ -150,8 +163,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403999",
    "time": "Wed, 30 Dec 2026 13:51:13 GMT",
    "ts": 1798638673.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020505-הישג-ליהדות-התורה-הסעיף-שהוכנס-להסכם-עם",
@@ -160,8 +172,7 @@
    "url": "https://www.srugim.co.il/101020505-הישג-ליהדות-התורה-הסעיף-שהוכנס-להסכם-עם",
    "time": "Wed, 30 Dec 2026 13:46:23 GMT",
    "ts": 1798638383.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968661",
@@ -171,8 +182,7 @@
    "time": "Wed, 30 Dec 2026 13:45:20 GMT",
    "ts": 1798638320.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "srugim-101020504-האופוזיציה-לכהנא-רמיסה-שמעולם-לא-הייתה",
@@ -181,8 +191,7 @@
    "url": "https://www.srugim.co.il/101020504-האופוזיציה-לכהנא-רמיסה-שמעולם-לא-הייתה",
    "time": "Wed, 30 Dec 2026 13:44:15 GMT",
    "ts": 1798638255.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-israel-returns-bodies-militants-syria-border",
@@ -191,8 +200,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/israel-returns-bodies-militants-syria-border",
    "time": "Wed, 30 Dec 2026 13:44:15 GMT",
    "ts": 1798638255.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-sjy6qomg7l",
@@ -201,8 +209,7 @@
    "url": "https://www.ynet.co.il/news/article/sjy6qomg7l",
    "time": "Wed, 30 Dec 2026 15:32:17 +0200",
    "ts": 1798637537.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sycwpymg7x",
@@ -211,8 +218,7 @@
    "url": "https://www.ynet.co.il/news/article/sycwpymg7x",
    "time": "Wed, 30 Dec 2026 15:31:57 +0200",
    "ts": 1798637517.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403997",
@@ -221,8 +227,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1403997",
    "time": "Wed, 30 Dec 2026 13:30:28 GMT",
    "ts": 1798637428.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403998",
@@ -231,8 +236,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403998",
    "time": "Wed, 30 Dec 2026 13:27:59 GMT",
    "ts": 1798637279.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403996",
@@ -241,8 +245,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403996",
    "time": "Wed, 30 Dec 2026 13:26:03 GMT",
    "ts": 1798637163.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968659",
@@ -251,8 +254,7 @@
    "url": "https://www.walla.co.il/sheva/israel/383968659",
    "time": "Wed, 30 Dec 2026 13:25:33 GMT",
    "ts": 1798637133.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403995",
@@ -261,8 +263,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1403995",
    "time": "Wed, 30 Dec 2026 13:24:13 GMT",
    "ts": 1798637053.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968658",
@@ -271,8 +272,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968658",
    "time": "Wed, 30 Dec 2026 13:23:34 GMT",
    "ts": 1798637014.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020500-יממה-אחרי-לידת-בתו-הטרגדיה-הקשה-של",
@@ -281,8 +281,7 @@
    "url": "https://www.srugim.co.il/101020500-יממה-אחרי-לידת-בתו-הטרגדיה-הקשה-של",
    "time": "Wed, 30 Dec 2026 13:22:34 GMT",
    "ts": 1798636954.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403993",
@@ -291,8 +290,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1403993",
    "time": "Wed, 30 Dec 2026 13:21:27 GMT",
    "ts": 1798636887.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968657",
@@ -301,8 +299,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968657",
    "time": "Wed, 30 Dec 2026 13:18:32 GMT",
    "ts": 1798636712.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020499-יום-הולדת-שמח-עשרה-דברים-שלא-ידעתם-על",
@@ -311,8 +308,7 @@
    "url": "https://www.srugim.co.il/101020499-יום-הולדת-שמח-עשרה-דברים-שלא-ידעתם-על",
    "time": "Wed, 30 Dec 2026 13:16:58 GMT",
    "ts": 1798636618.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-joint-list-asks-fifa-sanction-beitar-jerusalem",
@@ -321,8 +317,7 @@
    "url": "https://www.i24news.tv/he/news/sport/joint-list-asks-fifa-sanction-beitar-jerusalem",
    "time": "Wed, 30 Dec 2026 13:16:21 GMT",
    "ts": 1798636581.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hydcmffmxx",
@@ -331,8 +326,7 @@
    "url": "https://www.ynet.co.il/news/article/hydcmffmxx",
    "time": "Wed, 30 Dec 2026 15:15:34 +0200",
    "ts": 1798636534.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968656",
@@ -341,8 +335,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968656",
    "time": "Wed, 30 Dec 2026 13:13:39 GMT",
    "ts": 1798636419.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020458-עוגת-שיש-וניל-קלאסית-זה-הסוד-שעושה-אותה",
@@ -351,8 +344,7 @@
    "url": "https://www.srugim.co.il/101020458-עוגת-שיש-וניל-קלאסית-זה-הסוד-שעושה-אותה",
    "time": "Wed, 30 Dec 2026 13:13:00 GMT",
    "ts": 1798636380.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020497-בדיון-החסוי-המתפרעים-בתל-אביב-לא-הגיעו",
@@ -361,8 +353,7 @@
    "url": "https://www.srugim.co.il/101020497-בדיון-החסוי-המתפרעים-בתל-אביב-לא-הגיעו",
    "time": "Wed, 30 Dec 2026 13:12:12 GMT",
    "ts": 1798636332.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403992",
@@ -371,8 +362,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403992",
    "time": "Wed, 30 Dec 2026 13:11:35 GMT",
    "ts": 1798636295.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-s1syadfzxe",
@@ -381,8 +371,7 @@
    "url": "https://www.ynet.co.il/news/article/s1syadfzxe",
    "time": "Wed, 30 Dec 2026 15:10:36 +0200",
    "ts": 1798636236.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968655",
@@ -391,8 +380,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968655",
    "time": "Wed, 30 Dec 2026 13:07:35 GMT",
    "ts": 1798636055.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-santos-goalkeeper-found-dead-boating-accident",
@@ -401,8 +389,7 @@
    "url": "https://www.i24news.tv/he/news/sport/santos-goalkeeper-found-dead-boating-accident",
    "time": "Wed, 30 Dec 2026 13:07:01 GMT",
    "ts": 1798636021.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020495-התפתחות-מפתיעה-בפרשת-הטלפון-של-הפצרית",
@@ -411,8 +398,7 @@
    "url": "https://www.srugim.co.il/101020495-התפתחות-מפתיעה-בפרשת-הטלפון-של-הפצרית",
    "time": "Wed, 30 Dec 2026 13:06:40 GMT",
    "ts": 1798636000.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403987",
@@ -421,8 +407,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403987",
    "time": "Wed, 30 Dec 2026 13:02:47 GMT",
    "ts": 1798635767.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403990",
@@ -431,8 +416,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403990",
    "time": "Wed, 30 Dec 2026 13:00:54 GMT",
    "ts": 1798635654.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hkwhwnezml",
@@ -442,8 +426,7 @@
    "time": "Wed, 30 Dec 2026 15:00:00 +0200",
    "ts": 1798635600.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383968648",
@@ -452,8 +435,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968648",
    "time": "Wed, 30 Dec 2026 13:00:00 GMT",
    "ts": 1798635600.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403979",
@@ -462,8 +444,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403979",
    "time": "Wed, 30 Dec 2026 12:57:34 GMT",
    "ts": 1798635454.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-h1asavmzqe",
@@ -472,8 +453,7 @@
    "url": "https://www.ynet.co.il/news/article/h1asavmzqe",
    "time": "Wed, 30 Dec 2026 14:56:31 +0200",
    "ts": 1798635391.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1ekr00ggmg",
@@ -482,8 +462,7 @@
    "url": "https://www.ynet.co.il/news/article/r1ekr00ggmg",
    "time": "Wed, 30 Dec 2026 14:55:46 +0200",
    "ts": 1798635346.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968651",
@@ -492,8 +471,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968651",
    "time": "Wed, 30 Dec 2026 12:53:37 GMT",
    "ts": 1798635217.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-sjkvadmzme",
@@ -502,8 +480,7 @@
    "url": "https://www.ynet.co.il/news/article/sjkvadmzme",
    "time": "Wed, 30 Dec 2026 14:53:17 +0200",
    "ts": 1798635197.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h18wgxzgme",
@@ -513,8 +490,7 @@
    "time": "Wed, 30 Dec 2026 14:52:46 +0200",
    "ts": 1798635166.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383968650",
@@ -523,8 +499,7 @@
    "url": "https://www.walla.co.il/news/israel/383968650",
    "time": "Wed, 30 Dec 2026 12:52:01 GMT",
    "ts": 1798635121.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hkw7aozf7e",
@@ -533,8 +508,7 @@
    "url": "https://www.ynet.co.il/news/article/hkw7aozf7e",
    "time": "Wed, 30 Dec 2026 14:50:17 +0200",
    "ts": 1798635017.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403986",
@@ -543,8 +517,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1403986",
    "time": "Wed, 30 Dec 2026 12:44:12 GMT",
    "ts": 1798634652.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hjmnjvgg7x",
@@ -553,8 +526,7 @@
    "url": "https://www.ynet.co.il/news/article/hjmnjvgg7x",
    "time": "Wed, 30 Dec 2026 14:44:09 +0200",
    "ts": 1798634649.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020494-בר-כליפא-בתגובה-ראשונה-להורדת-מענקי",
@@ -563,8 +535,7 @@
    "url": "https://www.srugim.co.il/101020494-בר-כליפא-בתגובה-ראשונה-להורדת-מענקי",
    "time": "Wed, 30 Dec 2026 12:44:08 GMT",
    "ts": 1798634648.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968624",
@@ -573,8 +544,7 @@
    "url": "https://www.walla.co.il/sheva/israel/383968624",
    "time": "Wed, 30 Dec 2026 12:43:06 GMT",
    "ts": 1798634586.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968647",
@@ -583,8 +553,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968647",
    "time": "Wed, 30 Dec 2026 12:40:00 GMT",
    "ts": 1798634400.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bytxodzfxe",
@@ -594,8 +563,7 @@
    "time": "Wed, 30 Dec 2026 14:39:24 +0200",
    "ts": 1798634364.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "maariv-article-1403985",
@@ -604,8 +572,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1403985",
    "time": "Wed, 30 Dec 2026 12:38:29 GMT",
    "ts": 1798634309.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403982",
@@ -13703,34 +13670,6 @@
    "time": "Mon, 28 Dec 2026 09:06:38 GMT",
    "ts": 1798448798.0,
    "src": "srugim"
-  },
-  {
-   "id": "maariv-article-1403168",
-   "title": "דודי אמסלם יצא נגדו - אבל חנן יובל לא יכול היה לבקש יותר",
-   "text": "שלוש שנים לאחר שסירב להופיע בכנסת וספג מתקפה מצד השר לשעבר דודי אמסלם, הזמר והיוצר חנן יובל מסתכל על הסערה ההיא דווקא בחיוך. בשיחה עם איריס קול ב-103FM סיפר יובל כיצד העימות המתוקשר עם חבר הכנסת מהליכוד תרם לחשיפה שלו, ואף הודה כי בדיעבד הוא מרוצה מהתוצאה. \"ההתכתבות ביני ובין המפיק של האירוע בכנסת הייתה ביני ובינו. אבל אז הוא אמר לי 'תגיד, אתה מוכן שאני אתן את זה לוועדה, שאני אראה לה את זה?'. אמרתי לו 'בוודאי, אבל אני רוצה גם להראות לכמה מחבריי'. וההתכתבות הזאת תפסה פתאום תאוצה והקיפה את העולם לפי דעתי פעמיים\", שחזר יובל. לאייטם המלא לחצו כאן &gt;&gt;&gt;",
-   "url": "https://www.maariv.co.il/breaking-news/article-1403168",
-   "time": "Mon, 28 Dec 2026 09:02:24 GMT",
-   "ts": 1798448544.0,
-   "src": "maariv"
-  },
-  {
-   "id": "srugim-101020191-אירוויזיון-2027-זו-הדרישה-החדשה-מהיוצרים",
-   "title": "אירוויזיון 2027: זו הדרישה החדשה מהיוצרים לקראת התחרות",
-   "text": "כאן פרסמה קול קורא ותקנון ליוצרים. ההגשה פתוחה עד ה-1 בפברואר 2027",
-   "url": "https://www.srugim.co.il/101020191-אירוויזיון-2027-זו-הדרישה-החדשה-מהיוצרים",
-   "time": "Mon, 28 Dec 2026 09:02:03 GMT",
-   "ts": 1798448523.0,
-   "src": "srugim"
-  },
-  {
-   "id": "walla-383968146",
-   "title": "כל אחד יכול לבנות אפליקציה עם AI. וזה מה שצריך להדאיג אותנו",
-   "text": "אתם ממלאים טופס הרשמה לחוג של הילדים, מוסרים פרטים אישיים למעסיק או נרשמים לשירות של בית עסק. מבחינתכם, מדובר בפעולה שגרתית. אלא שייתכן שהמערכת שאליה מסרתם את המידע נבנתה בתוך דקות באמצעות בינה מלאכותית, על ידי אדם שמעולם לא כתב שורת קוד ואינו יודע כיצד להגן על הפרטים שלכם.",
-   "url": "https://www.walla.co.il/tech/privacy-and-security/383968146",
-   "time": "Mon, 28 Dec 2026 09:01:15 GMT",
-   "ts": 1798448475.0,
-   "src": "walla",
-   "cat": "תרבות"
   }
  ]
 }
