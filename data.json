@@ -1,14 +1,31 @@
 {
  "items": [
   {
+   "id": "ynet-skkozdfgqe",
+   "title": "השר שטרן התפטר, ליאן פולק-דוד תושבע לכנסת",
+   "text": "שר החקלאות אלעזר שטרן התפטר מהכנסת במסגרת החוק הנורווגי. ליאן פולק-דוד תושבע כחברת הכנסת ותצטרף לסיעת ישר במקומו. פולק-דוד היא בת 43, נשואה ואם לשלושה, תושבת תל אביב-יפו, היא מומחית למדיניות חוץ ויועצת אסטרטגית בינלאומית, שותפה-מייסדת של הקואליציה לביטחון אזורי, חברת ועד מנהל בלשכת המסחר ישראל- מדינות המפרץ וזוכת אות פורום דבורה לשנת 2025.",
+   "url": "https://www.ynet.co.il/news/article/skkozdfgqe",
+   "time": "Wed, 30 Dec 2026 13:58:54 +0200",
+   "ts": 1798631934.0,
+   "src": "ynet"
+  },
+  {
+   "id": "i24-iran-blames-israel-scientist-killing-tehran",
+   "title": "איראן מאשימה לראשונה: ישראל אחראית לחיסול המדען סמוך לטהרן",
+   "text": "פיצוץ הרכב התרחש לפני כשבוע, אז דווח בסעודיה כי המדען חוסל בפיצוץ מכונית תופת • מקורות ל\"אל-ערביה\": היעד - התמחה בתקשורת אלחוטית ועבד בחברה שפועלת בתחום טכנולוגיית הגרעין",
+   "url": "https://www.i24news.tv/he/news/international/iran-blames-israel-scientist-killing-tehran",
+   "time": "Wed, 30 Dec 2026 11:56:31 GMT",
+   "ts": 1798631791.0,
+   "src": "i24"
+  },
+  {
    "id": "walla-383968642",
    "title": "השר אלעזר שטרן יתפטר מהכנסת במסגרת החוק הנורווגי, ליאן פולק-דוד תחליף אותו",
    "text": "שר החקלאות אלעזר שטרן יגיש היום (רביעי) את התפטרותו מהכנסת במסגרת החוק הנורווגי, כך הודיעה מפלגת ישר! במקומו תושבע לכנסת ליאן פולק-דוד, בת 43 מתל אביב-יפו, מומחית למדיניות חוץ ויועצת אסטרטגית בינלאומית. פולק-דוד שימשה בעבר בתפקידים במשרד ראש הממשלה, בצוות המשא ומתן הישראלי ובמל\"ל.",
    "url": "https://www.walla.co.il/news/breaking-news/383968642",
    "time": "Wed, 30 Dec 2026 11:54:15 GMT",
    "ts": 1798631655.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403968",
@@ -17,8 +34,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403968",
    "time": "Wed, 30 Dec 2026 11:52:15 GMT",
    "ts": 1798631535.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403971",
@@ -27,18 +43,16 @@
    "url": "https://www.maariv.co.il/news/viral/article-1403971",
    "time": "Wed, 30 Dec 2026 11:50:33 GMT",
    "ts": 1798631433.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-live-news-2026-12-30",
-   "title": "איראן מאשימה: המדען שנהרג בפיצוץ הרכב סמוך לטהרן - חוסל על ידי ישראל",
-   "text": "לשכת רה\"מ: \"אין שיח לגבי פריסת הכוחות בגבול סוריה\" • טורקיה: נפטרנו ממערכות ההגנה האוויריות הרוסיות, כחלק תנאי עסקת ה-F-35 • חמאס האריך את כהונת ראש הארגון: \"כדי להתמודד עם האתגרים החיצוניים\"",
+   "title": "לשכת איזנקוט: אין שיח על נסיגה ישראלית מסוריה",
+   "text": "איראן מאשימה: המדען שנהרג בפיצוץ הרכב סמוך לטהרן - חוסל על ידי ישראל • טורקיה הודיעה: נפטרנו ממערכות ההגנה האוויריות הרוסיות, כחלק תנאי עסקת ה-F-35 • חמאס האריך את כהונת ראש הארגון בשנתיים: \"כדי להתמודד עם האתגרים החיצוניים\"",
    "url": "https://www.i24news.tv/he/news/news/defense-news/live-news-2026-12-30",
    "time": "Wed, 30 Dec 2026 11:50:19 GMT",
    "ts": 1798631419.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020485-היועמשית-דורשת-להדיח-ראש-מועצה-הנאשם",
@@ -47,8 +61,7 @@
    "url": "https://www.srugim.co.il/101020485-היועמשית-דורשת-להדיח-ראש-מועצה-הנאשם",
    "time": "Wed, 30 Dec 2026 11:49:17 GMT",
    "ts": 1798631357.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403973",
@@ -57,8 +70,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403973",
    "time": "Wed, 30 Dec 2026 11:48:24 GMT",
    "ts": 1798631304.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403970",
@@ -67,8 +79,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403970",
    "time": "Wed, 30 Dec 2026 11:47:38 GMT",
    "ts": 1798631258.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968640",
@@ -77,8 +88,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968640",
    "time": "Wed, 30 Dec 2026 11:47:30 GMT",
    "ts": 1798631250.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968639",
@@ -87,8 +97,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968639",
    "time": "Wed, 30 Dec 2026 11:46:20 GMT",
    "ts": 1798631180.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968638",
@@ -97,8 +106,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968638",
    "time": "Wed, 30 Dec 2026 11:46:10 GMT",
    "ts": 1798631170.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403967",
@@ -107,8 +115,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403967",
    "time": "Wed, 30 Dec 2026 11:45:46 GMT",
    "ts": 1798631146.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403966",
@@ -117,8 +124,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1403966",
    "time": "Wed, 30 Dec 2026 11:45:37 GMT",
    "ts": 1798631137.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rkesaimzmx",
@@ -127,8 +133,7 @@
    "url": "https://www.ynet.co.il/news/article/rkesaimzmx",
    "time": "Wed, 30 Dec 2026 13:45:32 +0200",
    "ts": 1798631132.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h10pivzz7g",
@@ -137,8 +142,7 @@
    "url": "https://www.ynet.co.il/news/article/h10pivzz7g",
    "time": "Wed, 30 Dec 2026 13:45:00 +0200",
    "ts": 1798631100.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020484-נתניהו-מכחיש-מעולם-לא-שוחח-עם-טראמפ-על",
@@ -147,8 +151,7 @@
    "url": "https://www.srugim.co.il/101020484-נתניהו-מכחיש-מעולם-לא-שוחח-עם-טראמפ-על",
    "time": "Wed, 30 Dec 2026 11:42:15 GMT",
    "ts": 1798630935.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-ryiatwfmmg",
@@ -157,18 +160,16 @@
    "url": "https://www.ynet.co.il/news/article/ryiatwfmmg",
    "time": "Wed, 30 Dec 2026 13:42:14 +0200",
    "ts": 1798630934.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-constitution-committee-limits-bereaved-families",
-   "title": "יו\"ר ועדת החוקה למשפחות שכולות והלומי קרב: זמן הדיבור שלכם בתחילת ישיבות יוגבל ל-20 דקות",
-   "text": "",
+   "title": "יו\"ר ועדת החוקה להלומי קרב: זמן הדיבור שלכם בתחילת ישיבות יוגבל ל-20 דקות",
+   "text": "חבר הכנסת יאיא פינק הודיע לחברי הוועדה בראשה הוא עומד, כי כל הישיבות ייפתחו בפרק זמן מוגדר, שיוקדש למשפחות שכולות והלומי קרב • הם יוכלו לשאת דברים בדקות הללו בלבד - ולאחריהן צפויה הפסקה קצרה - שתוביל לתחילת הדיון",
    "url": "https://www.i24news.tv/he/news/news/politics/constitution-committee-limits-bereaved-families",
    "time": "Wed, 30 Dec 2026 11:41:40 GMT",
    "ts": 1798630900.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383968632",
@@ -177,8 +178,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968632",
    "time": "Wed, 30 Dec 2026 11:40:00 GMT",
    "ts": 1798630800.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968636",
@@ -187,8 +187,7 @@
    "url": "https://www.walla.co.il/news/israel/383968636",
    "time": "Wed, 30 Dec 2026 11:39:38 GMT",
    "ts": 1798630778.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968634",
@@ -198,8 +197,7 @@
    "time": "Wed, 30 Dec 2026 11:38:47 GMT",
    "ts": 1798630727.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "ynet-ryzk3wgmxe",
@@ -209,8 +207,7 @@
    "time": "Wed, 30 Dec 2026 13:38:01 +0200",
    "ts": 1798630681.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-hj5trwmmmx",
@@ -219,8 +216,7 @@
    "url": "https://www.ynet.co.il/news/article/hj5trwmmmx",
    "time": "Wed, 30 Dec 2026 13:37:36 +0200",
    "ts": 1798630656.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403957",
@@ -229,8 +225,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1403957",
    "time": "Wed, 30 Dec 2026 11:33:39 GMT",
    "ts": 1798630419.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-fatal-crash-yad-mordechai",
@@ -239,8 +234,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/fatal-crash-yad-mordechai",
    "time": "Wed, 30 Dec 2026 11:30:05 GMT",
    "ts": 1798630205.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-bnei-brak-stabbing-suspect-has-schizophrenia",
@@ -249,8 +243,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/bnei-brak-stabbing-suspect-has-schizophrenia",
    "time": "Wed, 30 Dec 2026 11:27:51 GMT",
    "ts": 1798630071.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1403951",
@@ -259,8 +252,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1403951",
    "time": "Wed, 30 Dec 2026 11:24:41 GMT",
    "ts": 1798629881.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-s13eypzgqe",
@@ -269,8 +261,7 @@
    "url": "https://www.ynet.co.il/news/article/s13eypzgqe",
    "time": "Wed, 30 Dec 2026 13:22:55 +0200",
    "ts": 1798629775.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968628",
@@ -279,8 +270,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968628",
    "time": "Wed, 30 Dec 2026 11:20:24 GMT",
    "ts": 1798629624.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020483-מכה-לנהגים-החל-ממחר-זינוק-במחיר-הדלק",
@@ -289,8 +279,7 @@
    "url": "https://www.srugim.co.il/101020483-מכה-לנהגים-החל-ממחר-זינוק-במחיר-הדלק",
    "time": "Wed, 30 Dec 2026 11:20:06 GMT",
    "ts": 1798629606.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bkzyuwmmmg",
@@ -299,8 +288,7 @@
    "url": "https://www.ynet.co.il/news/article/bkzyuwmmmg",
    "time": "Wed, 30 Dec 2026 13:19:09 +0200",
    "ts": 1798629549.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403954",
@@ -309,8 +297,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403954",
    "time": "Wed, 30 Dec 2026 11:18:26 GMT",
    "ts": 1798629506.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020482-בלי-להדליק-תנור-עוגת-ביסקוויטים-עם",
@@ -319,8 +306,7 @@
    "url": "https://www.srugim.co.il/101020482-בלי-להדליק-תנור-עוגת-ביסקוויטים-עם",
    "time": "Wed, 30 Dec 2026 11:16:12 GMT",
    "ts": 1798629372.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-sjr3mmff7g",
@@ -330,8 +316,7 @@
    "time": "Wed, 30 Dec 2026 13:16:08 +0200",
    "ts": 1798629368.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "walla-383968626",
@@ -340,8 +325,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968626",
    "time": "Wed, 30 Dec 2026 11:14:16 GMT",
    "ts": 1798629256.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rydumvzfxl",
@@ -350,8 +334,7 @@
    "url": "https://www.ynet.co.il/news/article/rydumvzfxl",
    "time": "Wed, 30 Dec 2026 13:14:13 +0200",
    "ts": 1798629253.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403953",
@@ -360,8 +343,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403953",
    "time": "Wed, 30 Dec 2026 11:13:58 GMT",
    "ts": 1798629238.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-fuel-price-rises-16-agorot",
@@ -370,8 +352,7 @@
    "url": "https://www.i24news.tv/he/news/economic/consumption/fuel-price-rises-16-agorot",
    "time": "Wed, 30 Dec 2026 11:13:33 GMT",
    "ts": 1798629213.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-rybewwmzqg",
@@ -380,8 +361,7 @@
    "url": "https://www.ynet.co.il/news/article/rybewwmzqg",
    "time": "Wed, 30 Dec 2026 13:13:17 +0200",
    "ts": 1798629197.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020481-שוב-סוער-בגבעת-שמואל-מיליון-שקל-נעלמו",
@@ -390,8 +370,7 @@
    "url": "https://www.srugim.co.il/101020481-שוב-סוער-בגבעת-שמואל-מיליון-שקל-נעלמו",
    "time": "Wed, 30 Dec 2026 11:11:31 GMT",
    "ts": 1798629091.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968623",
@@ -400,8 +379,7 @@
    "url": "https://www.walla.co.il/news/israel/383968623",
    "time": "Wed, 30 Dec 2026 11:09:24 GMT",
    "ts": 1798628964.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968622",
@@ -410,8 +388,7 @@
    "url": "https://www.walla.co.il/news/israel/383968622",
    "time": "Wed, 30 Dec 2026 11:06:40 GMT",
    "ts": 1798628800.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020480-דורפמן-בנאום-הבכורה-אנחנו-כאן-ואנחנו-כאן",
@@ -420,8 +397,7 @@
    "url": "https://www.srugim.co.il/101020480-דורפמן-בנאום-הבכורה-אנחנו-כאן-ואנחנו-כאן",
    "time": "Wed, 30 Dec 2026 11:05:14 GMT",
    "ts": 1798628714.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-h1unpa11gmx",
@@ -430,8 +406,7 @@
    "url": "https://www.ynet.co.il/news/article/h1unpa11gmx",
    "time": "Wed, 30 Dec 2026 13:03:49 +0200",
    "ts": 1798628629.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403946",
@@ -440,8 +415,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403946",
    "time": "Wed, 30 Dec 2026 11:02:37 GMT",
    "ts": 1798628557.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403940",
@@ -450,8 +424,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403940",
    "time": "Wed, 30 Dec 2026 11:02:36 GMT",
    "ts": 1798628556.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hkh0xdgzxe",
@@ -460,8 +433,7 @@
    "url": "https://www.ynet.co.il/news/article/hkh0xdgzxe",
    "time": "Wed, 30 Dec 2026 13:01:37 +0200",
    "ts": 1798628497.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hkkdijzgmg",
@@ -471,8 +443,7 @@
    "time": "Wed, 30 Dec 2026 13:00:02 +0200",
    "ts": 1798628402.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-h1gbiuzzmg",
@@ -481,8 +452,7 @@
    "url": "https://www.ynet.co.il/news/article/h1gbiuzzmg",
    "time": "Wed, 30 Dec 2026 12:59:04 +0200",
    "ts": 1798628344.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403941",
@@ -491,8 +461,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1403941",
    "time": "Wed, 30 Dec 2026 10:58:15 GMT",
    "ts": 1798628295.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403943",
@@ -501,8 +470,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1403943",
    "time": "Wed, 30 Dec 2026 10:58:13 GMT",
    "ts": 1798628293.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020478-בהלה-בתיאטרון-צוות-מדא-הוזעק-לטפל-בטוביה",
@@ -511,8 +479,7 @@
    "url": "https://www.srugim.co.il/101020478-בהלה-בתיאטרון-צוות-מדא-הוזעק-לטפל-בטוביה",
    "time": "Wed, 30 Dec 2026 10:57:57 GMT",
    "ts": 1798628277.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bkr9fpfmme",
@@ -521,8 +488,7 @@
    "url": "https://www.ynet.co.il/news/article/bkr9fpfmme",
    "time": "Wed, 30 Dec 2026 12:57:56 +0200",
    "ts": 1798628276.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020477-יכול-לחייך-בגץ-דחה-את-העתירה-נגד-יונתן",
@@ -531,8 +497,7 @@
    "url": "https://www.srugim.co.il/101020477-יכול-לחייך-בגץ-דחה-את-העתירה-נגד-יונתן",
    "time": "Wed, 30 Dec 2026 10:57:21 GMT",
    "ts": 1798628241.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020476-ירון-אברהם-נגד-איזנקוט-הניסוח-מעט-מפותל",
@@ -541,8 +506,7 @@
    "url": "https://www.srugim.co.il/101020476-ירון-אברהם-נגד-איזנקוט-הניסוח-מעט-מפותל",
    "time": "Wed, 30 Dec 2026 10:50:21 GMT",
    "ts": 1798627821.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403937",
@@ -551,8 +515,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1403937",
    "time": "Wed, 30 Dec 2026 10:48:06 GMT",
    "ts": 1798627686.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hju1f8fmxl",
@@ -561,8 +524,7 @@
    "url": "https://www.ynet.co.il/news/article/hju1f8fmxl",
    "time": "Wed, 30 Dec 2026 12:47:57 +0200",
    "ts": 1798627677.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-meta-ai-executive-embarrassing-recording",
@@ -571,8 +533,7 @@
    "url": "https://www.i24news.tv/he/news/science-and-technology/meta-ai-executive-embarrassing-recording",
    "time": "Wed, 30 Dec 2026 10:41:13 GMT",
    "ts": 1798627273.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-rjqn98mzmg",
@@ -581,8 +542,7 @@
    "url": "https://www.ynet.co.il/news/article/rjqn98mzmg",
    "time": "Wed, 30 Dec 2026 12:41:00 +0200",
    "ts": 1798627260.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403929",
@@ -591,8 +551,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1403929",
    "time": "Wed, 30 Dec 2026 10:40:32 GMT",
    "ts": 1798627232.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1rh0ifg7g",
@@ -602,8 +561,7 @@
    "time": "Wed, 30 Dec 2026 12:39:58 +0200",
    "ts": 1798627198.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383968616",
@@ -13715,24 +13673,6 @@
    "time": "Mon, 28 Dec 2026 09:11:18 +0200",
    "ts": 1798441878.0,
    "src": "ynet"
-  },
-  {
-   "id": "maariv-article-1403076",
-   "title": "מהומת ענק בכנסת - איתמר בן גביר הוצא מהדיון: \"דיקטטורית סותמת פיות\"",
-   "text": "שבוע עמוס מתחיל היום (שני) במשכן הכנסת, המהווה למעשה את יריית הפתיחה לפעילותן הסדירה של ועדות הכנסת הקבועות. זאת לאחר שבשבוע שעבר, בתום תקופה שבה פעלו בכנסת רק הוועדה המסדרת והוועדות הזמניות לכספים ולחוץ וביטחון, אישרה הכנסת את הקמתן של 15 הוועדות הקבועות ושתי הוועדות המיוחדות ואת חלוקת ראשותן - לרבות מינוי חברי כנסת מהסיעות הערביות לראשות ועדת הכלכלה, ועדת הבריאות והוועדה לקידום מעמד האישה, מהלך שלווה בעימותים ובמחלוקות בין הקואליציה לאופוזיציה. במקביל, הדיונים הרבים המתוכננים השבוע בנושאי אלימות, ונדליזם, גזענות והסתה מתקיימים בצל גל ההפגנות הסוער נגד הממשלה בראשות גדי איזנקוט. המחאות, שהחלו על רקע הקמת ממשלת המיעוט בתמיכת רע\"ם ובהימנעות הרשימה המשותפת, הגיעו לשיאים של עימותים חריפים בימים האחרונים, שכללו חסימות בנתיבי איילון, פצועים רבים, בהם עשרות שוטרים ומפגינים, דיווחים על שיחות אזהרה של שב\"כ לפעילים בגין הסתה לאלימות ואף כתב אישום ראשון שהוגש בגין תקיפת שוטר.  את מרב תשומת הלב הכלכלית תופסת השבוע ועדת הכספים, שתתכנס בכל אחד משלושת ימי הדיונים, בראשותו של ח\"כ יצחק פינדרוס. היום (שני) תדון הוועדה בהצעה לקבלת אישור לפי סעיף 10 לחוק החברות הממשלתיות להשקעת בעלים של המדינה בחקר ימים ואגמים לישראל בע\"מ (חל\"צ), וכן בשינויים נוספים בתקציב לשנת 2026. בנוסף, תדון הוועדה בהצעת תקנות מס חברות מזערי בקבוצה רב-לאומית ובהצעת חוק מס רכוש וקרן פיצויים (שיעור ההפרשה לקרן פיצויים בשנת 2026) כהוראת שעה. בהמשך השבוע, ביום שלישי, תעסוק הוועדה בהצעת תקציב משרד מבקר המדינה ונציב תלונות הציבור לשנת 2027 ובשינויים נוספים בתקציב לשנת 2026. ביום רביעי תדון בהצעת תקציב רשות ניירות ערך לשנת 2027.  ועדת הכנסת, שבראשה עומד ח\"כ רועי פולקמן, תתכנס היום לישיבה ארגונית שתכלול ארבעה סעיפים מרכזיים: הקמת ועדה משותפת של ועדת הכספים וועדת החוץ והביטחון לתקציב הביטחון לפי חוק יסודות התקציב, הקמת ועדה משותפת של ועדת הכנסת וועדת הכספים לתקציב הכנסת, הגדלת מספר החברים בוועדת החוץ והביטחון לפי חוק הכנסת והמלצה לבחירת סגנים ליושב ראש הכנסת לפי תקנון הכנסת. מהאלימות בהפגנות ועד ההסתה ברשת: הדיונים שיעמדו במוקד בזירה המשפטית והטכנולוגית תקיים ועדת החוקה, חוק ומשפט, בראשות ח\"כ יאיר (יאיא) פינק, שני דיונים נפרדים ביום שני. הדיון הראשון הוא דיון פיקוח על חקירה והעמדה לדין בעבירות הסתה לגזענות ובעבירות שנאה, והשני יעסוק בשימוש לרעה ברשת, בפרט בהפעלת בוטים ופרופילים פיקטיביים לביצוע עבירות ומבצעי השפעה. במקביל, תעסוק הוועדה לביטחון לאומי, בראשות ח\"כ מירב כהן, ביום שני בהיערכות להתמודדות עם אלימות וונדליזם סביב אירועי מחאה, וזאת לאחר סופי שבוע סוערים של עימותים בין מפגינים לשוטרים בתל אביב ובמוקדים נוספים.  באותו יום תתמקד ועדת הפנים והגנת הסביבה, בראשות ח\"כ יהודה וייספיש, בזיהום אוויר ובמפגעי ריח חמורים הנגרמים כתוצאה משריפות פסולת פיראטיות. נושא האלימות והגזענות ילווה גם את פעילותן של ועדות חברתיות נוספות השבוע. ועדת החינוך, התרבות והספורט, בראשות ח\"כ יבגני סובה, תדון ביום שני בהתמודדות עם תופעת האלימות והגזענות בקרב ילדים ובני נוער, וביום רביעי תציין הוועדה את פתיחת תערוכת הציורים \"לוחמות\". ועדת העבודה והרווחה, בראשות ח\"כ גבי לסקי, תתכנס ביום שלישי לדיון בעובדים שחווים אלימות במקום עבודתם כתוצאה מגזענות, וביום רביעי תקיים ישיבת חשיפה והיכרות עם המוסד לביטוח לאומי, המיועדת לחברי הוועדה בלבד.  לבסוף, בוועדת הכלכלה, שאותה מוביל ח\"כ וליד אלהואשלה, יתקיים דיון בנושא עצירת הקטל בדרכים והצעדים הדרושים למימוש תוכנית לאומית מצילת חיים.",
-   "url": "https://www.maariv.co.il/news/politics/article-1403076",
-   "time": "Mon, 28 Dec 2026 07:10:16 GMT",
-   "ts": 1798441816.0,
-   "src": "maariv"
-  },
-  {
-   "id": "srugim-101020170-שנה-לפרוץ-המחאות-ליברמן-במסר-לעם-האיראני",
-   "title": "שנה לפרוץ המחאות: ליברמן במסר לעם האיראני",
-   "text": "שר הביטחון אביגדור ליברמן ציין שנה לפרוץ המחאות באיראן נגד משטר האייתוללות כששלח מסר מיוחד לעם האיראני",
-   "url": "https://www.srugim.co.il/101020170-שנה-לפרוץ-המחאות-ליברמן-במסר-לעם-האיראני",
-   "time": "Mon, 28 Dec 2026 07:08:27 GMT",
-   "ts": 1798441707.0,
-   "src": "srugim"
   }
  ]
 }
