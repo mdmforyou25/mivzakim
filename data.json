@@ -1,24 +1,31 @@
 {
  "items": [
   {
+   "id": "walla-383968657",
+   "title": "רוסיה ואוקראינה שחררו 700 שבויי מלחמה במסגרת עסקת החילופים",
+   "text": "רוסיה ואוקראינה שחררו היום (רביעי) 350 אנשי צבא מכל צד, ביומה הראשון של עסקת חילופי שבויים שתימשך יומיים - כך דיווחה סוכנות הידיעות אינטרפקס מפי משרד ההגנה הרוסי. שתי המדינות הסכימו על חילופי כ-3,400 שבויים בעקבות שיחות תלת-צדדיות שהתקיימו באבו דאבי בנובמבר.",
+   "url": "https://www.walla.co.il/news/breaking-news/383968657",
+   "time": "Wed, 30 Dec 2026 13:18:32 GMT",
+   "ts": 1798636712.0,
+   "src": "walla"
+  },
+  {
    "id": "i24-joint-list-asks-fifa-sanction-beitar-jerusalem",
    "title": "לאחר הנפת ראש חזיר בכאפייה: הרשימה המשותפת פנתה לפיפ\"א בדרישה לסקנציות על בית\"ר ירושלים",
    "text": "מפלגתו של אחמד טיבי פנתה להתאחדות הבינלאומית לכדורגל ודרשה \"פתיחת חקירה בדבר הכישלון של גופים בתחום הספורט במניעת מתקפות גזעניות נגד ערבים\" • \"מדובר בביטוי מטריד נוסף לאיסלאמופוביה באצטדיוני הכדורגל בישראל\"",
    "url": "https://www.i24news.tv/he/news/sport/joint-list-asks-fifa-sanction-beitar-jerusalem",
    "time": "Wed, 30 Dec 2026 13:16:21 GMT",
    "ts": 1798636581.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hydcmffmxx",
-   "title": "רעידת אדמה התרחשה בגבול צ'ילה וארגנטינה",
+   "title": "רעידת אדמה הכתה בגבול צ'ילה וארגנטינה",
    "text": "רעידת אדמה בעוצמה 5.81 התרחשה סמוך לגבול צ'ילה וארגנטינה.",
    "url": "https://www.ynet.co.il/news/article/hydcmffmxx",
    "time": "Wed, 30 Dec 2026 15:15:34 +0200",
    "ts": 1798636534.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968656",
@@ -27,8 +34,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968656",
    "time": "Wed, 30 Dec 2026 13:13:39 GMT",
    "ts": 1798636419.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020458-עוגת-שיש-וניל-קלאסית-זה-הסוד-שעושה-אותה",
@@ -37,8 +43,7 @@
    "url": "https://www.srugim.co.il/101020458-עוגת-שיש-וניל-קלאסית-זה-הסוד-שעושה-אותה",
    "time": "Wed, 30 Dec 2026 13:13:00 GMT",
    "ts": 1798636380.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020497-בדיון-החסוי-המתפרעים-בתל-אביב-לא-הגיעו",
@@ -47,8 +52,7 @@
    "url": "https://www.srugim.co.il/101020497-בדיון-החסוי-המתפרעים-בתל-אביב-לא-הגיעו",
    "time": "Wed, 30 Dec 2026 13:12:12 GMT",
    "ts": 1798636332.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403992",
@@ -57,8 +61,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403992",
    "time": "Wed, 30 Dec 2026 13:11:35 GMT",
    "ts": 1798636295.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-s1syadfzxe",
@@ -67,8 +70,7 @@
    "url": "https://www.ynet.co.il/news/article/s1syadfzxe",
    "time": "Wed, 30 Dec 2026 15:10:36 +0200",
    "ts": 1798636236.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968655",
@@ -77,8 +79,16 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968655",
    "time": "Wed, 30 Dec 2026 13:07:35 GMT",
    "ts": 1798636055.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
+  },
+  {
+   "id": "i24-santos-goalkeeper-found-dead-boating-accident",
+   "title": "טרגדיה בברזיל: אותרה גופתו של שוער סנטוס; אמו ובנו התינוק נספו עמו בתאונת שיט",
+   "text": "בתום שעות ארוכות של חיפושים בהשתתפות חיל הים, צוללנים ורחפנים - אושר היום מותו של דיוגנס ויניסיוס דה סילבה, בן 25, לאחר שסירה ששכרה משפחתו התהפכה סמוך לחוף • באסון הכבד נספו גם אמו, בנו מיגל בן 11 החודשים והמטפלת של המשפחה • על פי דיווחים, חברו לקבוצה ניימאר הציע את המסוק שלו לטובת החיפושים",
+   "url": "https://www.i24news.tv/he/news/sport/santos-goalkeeper-found-dead-boating-accident",
+   "time": "Wed, 30 Dec 2026 13:07:01 GMT",
+   "ts": 1798636021.0,
+   "src": "i24"
   },
   {
    "id": "srugim-101020495-התפתחות-מפתיעה-בפרשת-הטלפון-של-הפצרית",
@@ -87,8 +97,7 @@
    "url": "https://www.srugim.co.il/101020495-התפתחות-מפתיעה-בפרשת-הטלפון-של-הפצרית",
    "time": "Wed, 30 Dec 2026 13:06:40 GMT",
    "ts": 1798636000.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403987",
@@ -97,8 +106,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403987",
    "time": "Wed, 30 Dec 2026 13:02:47 GMT",
    "ts": 1798635767.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403990",
@@ -107,8 +115,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403990",
    "time": "Wed, 30 Dec 2026 13:00:54 GMT",
    "ts": 1798635654.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hkwhwnezml",
@@ -118,8 +125,7 @@
    "time": "Wed, 30 Dec 2026 15:00:00 +0200",
    "ts": 1798635600.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383968648",
@@ -128,8 +134,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968648",
    "time": "Wed, 30 Dec 2026 13:00:00 GMT",
    "ts": 1798635600.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403979",
@@ -138,8 +143,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403979",
    "time": "Wed, 30 Dec 2026 12:57:34 GMT",
    "ts": 1798635454.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-h1asavmzqe",
@@ -148,8 +152,7 @@
    "url": "https://www.ynet.co.il/news/article/h1asavmzqe",
    "time": "Wed, 30 Dec 2026 14:56:31 +0200",
    "ts": 1798635391.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1ekr00ggmg",
@@ -158,8 +161,7 @@
    "url": "https://www.ynet.co.il/news/article/r1ekr00ggmg",
    "time": "Wed, 30 Dec 2026 14:55:46 +0200",
    "ts": 1798635346.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968651",
@@ -168,8 +170,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968651",
    "time": "Wed, 30 Dec 2026 12:53:37 GMT",
    "ts": 1798635217.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-sjkvadmzme",
@@ -178,8 +179,7 @@
    "url": "https://www.ynet.co.il/news/article/sjkvadmzme",
    "time": "Wed, 30 Dec 2026 14:53:17 +0200",
    "ts": 1798635197.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h18wgxzgme",
@@ -189,8 +189,7 @@
    "time": "Wed, 30 Dec 2026 14:52:46 +0200",
    "ts": 1798635166.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383968650",
@@ -199,8 +198,7 @@
    "url": "https://www.walla.co.il/news/israel/383968650",
    "time": "Wed, 30 Dec 2026 12:52:01 GMT",
    "ts": 1798635121.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hkw7aozf7e",
@@ -209,8 +207,7 @@
    "url": "https://www.ynet.co.il/news/article/hkw7aozf7e",
    "time": "Wed, 30 Dec 2026 14:50:17 +0200",
    "ts": 1798635017.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403986",
@@ -219,8 +216,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1403986",
    "time": "Wed, 30 Dec 2026 12:44:12 GMT",
    "ts": 1798634652.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hjmnjvgg7x",
@@ -229,8 +225,7 @@
    "url": "https://www.ynet.co.il/news/article/hjmnjvgg7x",
    "time": "Wed, 30 Dec 2026 14:44:09 +0200",
    "ts": 1798634649.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020494-בר-כליפא-בתגובה-ראשונה-להורדת-מענקי",
@@ -239,8 +234,7 @@
    "url": "https://www.srugim.co.il/101020494-בר-כליפא-בתגובה-ראשונה-להורדת-מענקי",
    "time": "Wed, 30 Dec 2026 12:44:08 GMT",
    "ts": 1798634648.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968624",
@@ -249,8 +243,7 @@
    "url": "https://www.walla.co.il/sheva/israel/383968624",
    "time": "Wed, 30 Dec 2026 12:43:06 GMT",
    "ts": 1798634586.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968647",
@@ -259,8 +252,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968647",
    "time": "Wed, 30 Dec 2026 12:40:00 GMT",
    "ts": 1798634400.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bytxodzfxe",
@@ -270,8 +262,7 @@
    "time": "Wed, 30 Dec 2026 14:39:24 +0200",
    "ts": 1798634364.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "maariv-article-1403985",
@@ -280,8 +271,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1403985",
    "time": "Wed, 30 Dec 2026 12:38:29 GMT",
    "ts": 1798634309.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403982",
@@ -290,8 +280,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403982",
    "time": "Wed, 30 Dec 2026 12:35:24 GMT",
    "ts": 1798634124.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403981",
@@ -300,8 +289,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1403981",
    "time": "Wed, 30 Dec 2026 12:34:25 GMT",
    "ts": 1798634065.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rjrbdqgzmx",
@@ -311,8 +299,7 @@
    "time": "Wed, 30 Dec 2026 14:30:36 +0200",
    "ts": 1798633836.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-s1r1ydmmmx",
@@ -321,8 +308,7 @@
    "url": "https://www.ynet.co.il/news/article/s1r1ydmmmx",
    "time": "Wed, 30 Dec 2026 14:30:05 +0200",
    "ts": 1798633805.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020493-הצעת-חוק-של-פייגלין-ראש-הממשלה-חייב",
@@ -331,8 +317,7 @@
    "url": "https://www.srugim.co.il/101020493-הצעת-חוק-של-פייגלין-ראש-הממשלה-חייב",
    "time": "Wed, 30 Dec 2026 12:29:17 GMT",
    "ts": 1798633757.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-israel-influencers-face-licensing-requirement",
@@ -341,8 +326,7 @@
    "url": "https://www.i24news.tv/he/news/economic/israel-influencers-face-licensing-requirement",
    "time": "Wed, 30 Dec 2026 12:29:17 GMT",
    "ts": 1798633757.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020492-עתירה-דחופה-לבגץ-נגד-ממשלת-איזנקוט",
@@ -351,8 +335,7 @@
    "url": "https://www.srugim.co.il/101020492-עתירה-דחופה-לבגץ-נגד-ממשלת-איזנקוט",
    "time": "Wed, 30 Dec 2026 12:23:05 GMT",
    "ts": 1798633385.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403977",
@@ -361,8 +344,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1403977",
    "time": "Wed, 30 Dec 2026 12:21:17 GMT",
    "ts": 1798633277.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sknvi00fz7x",
@@ -371,8 +353,7 @@
    "url": "https://www.ynet.co.il/news/article/sknvi00fz7x",
    "time": "Wed, 30 Dec 2026 14:18:17 +0200",
    "ts": 1798633097.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hytejozzql",
@@ -381,8 +362,7 @@
    "url": "https://www.ynet.co.il/news/article/hytejozzql",
    "time": "Wed, 30 Dec 2026 14:18:03 +0200",
    "ts": 1798633083.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968645",
@@ -391,8 +371,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968645",
    "time": "Wed, 30 Dec 2026 12:13:10 GMT",
    "ts": 1798632790.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403976",
@@ -401,8 +380,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1403976",
    "time": "Wed, 30 Dec 2026 12:08:36 GMT",
    "ts": 1798632516.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020490-דרמה-בטלוויזיה-המנחה-המוכר-עוזב-את-13",
@@ -411,8 +389,7 @@
    "url": "https://www.srugim.co.il/101020490-דרמה-בטלוויזיה-המנחה-המוכר-עוזב-את-13",
    "time": "Wed, 30 Dec 2026 12:07:19 GMT",
    "ts": 1798632439.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403975",
@@ -421,8 +398,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403975",
    "time": "Wed, 30 Dec 2026 12:04:17 GMT",
    "ts": 1798632257.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020487-שופט-בגץ-חאלד-כבוב-מודה-אני-חושש-מזה",
@@ -431,8 +407,7 @@
    "url": "https://www.srugim.co.il/101020487-שופט-בגץ-חאלד-כבוב-מודה-אני-חושש-מזה",
    "time": "Wed, 30 Dec 2026 12:03:24 GMT",
    "ts": 1798632204.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020489-ברוך-דיין-האמת-אחיה-של-כתבת-חדשות-14-הלך",
@@ -441,8 +416,7 @@
    "url": "https://www.srugim.co.il/101020489-ברוך-דיין-האמת-אחיה-של-כתבת-חדשות-14-הלך",
    "time": "Wed, 30 Dec 2026 12:02:35 GMT",
    "ts": 1798632155.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hyq5rwmzxe",
@@ -451,8 +425,7 @@
    "url": "https://www.ynet.co.il/news/article/hyq5rwmzxe",
    "time": "Wed, 30 Dec 2026 14:02:23 +0200",
    "ts": 1798632143.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968643",
@@ -461,8 +434,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968643",
    "time": "Wed, 30 Dec 2026 12:02:10 GMT",
    "ts": 1798632130.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020488-יאיא-פינק-סותם-את-הפה-למשפחות-השכולות",
@@ -471,8 +443,7 @@
    "url": "https://www.srugim.co.il/101020488-יאיא-פינק-סותם-את-הפה-למשפחות-השכולות",
    "time": "Wed, 30 Dec 2026 11:59:20 GMT",
    "ts": 1798631960.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-skkozdfgqe",
@@ -481,8 +452,7 @@
    "url": "https://www.ynet.co.il/news/article/skkozdfgqe",
    "time": "Wed, 30 Dec 2026 13:58:54 +0200",
    "ts": 1798631934.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-iran-blames-israel-scientist-killing-tehran",
@@ -491,8 +461,7 @@
    "url": "https://www.i24news.tv/he/news/international/iran-blames-israel-scientist-killing-tehran",
    "time": "Wed, 30 Dec 2026 11:56:31 GMT",
    "ts": 1798631791.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383968642",
@@ -501,8 +470,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968642",
    "time": "Wed, 30 Dec 2026 11:54:15 GMT",
    "ts": 1798631655.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-syl998ffqx",
@@ -512,8 +480,7 @@
    "time": "Wed, 30 Dec 2026 13:52:23 +0200",
    "ts": 1798631543.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "maariv-article-1403968",
@@ -522,8 +489,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403968",
    "time": "Wed, 30 Dec 2026 11:52:15 GMT",
    "ts": 1798631535.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403971",
@@ -532,8 +498,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1403971",
    "time": "Wed, 30 Dec 2026 11:50:33 GMT",
    "ts": 1798631433.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-live-news-2026-12-30",
@@ -542,8 +507,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/live-news-2026-12-30",
    "time": "Wed, 30 Dec 2026 11:50:19 GMT",
    "ts": 1798631419.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020485-היועמשית-דורשת-להדיח-ראש-מועצה-הנאשם",
@@ -552,8 +516,7 @@
    "url": "https://www.srugim.co.il/101020485-היועמשית-דורשת-להדיח-ראש-מועצה-הנאשם",
    "time": "Wed, 30 Dec 2026 11:49:17 GMT",
    "ts": 1798631357.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403973",
@@ -562,8 +525,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403973",
    "time": "Wed, 30 Dec 2026 11:48:24 GMT",
    "ts": 1798631304.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403970",
@@ -572,8 +534,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403970",
    "time": "Wed, 30 Dec 2026 11:47:38 GMT",
    "ts": 1798631258.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968640",
@@ -582,8 +543,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968640",
    "time": "Wed, 30 Dec 2026 11:47:30 GMT",
    "ts": 1798631250.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968639",
@@ -592,8 +552,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968639",
    "time": "Wed, 30 Dec 2026 11:46:20 GMT",
    "ts": 1798631180.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968638",
@@ -602,8 +561,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968638",
    "time": "Wed, 30 Dec 2026 11:46:10 GMT",
    "ts": 1798631170.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403967",
@@ -13713,24 +13671,6 @@
    "ts": 1798446484.0,
    "src": "ynet",
    "cat": "כלכלה"
-  },
-  {
-   "id": "maariv-article-1403147",
-   "title": "במשך ארבע שנים תלתה את התמונה הפוך - ואז גילתה את שוויה האמיתי",
-   "text": "כשאריאל איזבל עברה מפלורידה לניו יורק לפני כארבע שנים, היא נדרשה לעצב את דירתה הקטנה בתקציב מצומצם. בנובמבר 2022, במהלך ביקור בחנות יד שנייה של ארגון צבא הישע במנהטן, הבחינה בתמונה גדולה וממוסגרת שמשכה את תשומת לבה. הצבעים העזים והשילוב ביניהם התאימו לטעמה האישי, ומחירה עמד על 29.99 דולר בלבד. איזבל, כיום בת 28, רכשה את התמונה, נשאה אותה ברכבת התחתית לביתה ותלתה אותה על הקיר. באותה העת היא לא התעניינה בזהות האמן או בהיסטוריה של היצירה. מבחינתה, היה מדובר בפריט עיצובי שמצאה במחיר משתלם. במשך ארבע שנים התמונה נשארה בביתה, מבלי שידעה את ערכה האמיתי.  לאחרונה, כשהחלה להתכונן למעבר לדירה קטנה יותר עם בן זוגה, החליטה איזבל להיפרד מכמה מחפציה. בין היתר, היא פרסמה את התמונה למכירה בפייסבוק וביקשה תמורתה 100 דולר - יותר מפי שלושה מהמחיר ששילמה עליה. אלא שתחושת בטן גרמה לה לעצור ולבדוק אם יש מידע נוסף על היצירה. באמצעות חיפוש תמונות בגוגל היא הצליחה לאתר תצלום התואם לתמונה שבבעלותה, וגילתה כי מאחוריה עומד ביל ארמסטרונג, צלם אמנות אמריקאי מוערך שעבודותיו הוצגו במוזיאונים ובגלריות ברחבי העולם. התגלית שהסתתרה מאחורי המסגרת אולם זו לא הייתה ההפתעה היחידה שחיכתה לה. במהלך החיפוש גילתה איזבל כי במשך ארבע שנים תמימות תלתה את התמונה הפוך. רק כשהביטה בה מהזווית הנכונה, הבחינה לראשונה בדמות של אדם הולך בתוך שלל הצבעים המטושטשים המרכיבים את היצירה. כעת, כשהתעורר החשד כי מדובר ביצירה מקורית, החליטה איזבל להסיר בזהירות את המסגרת. באחת הפינות גילתה את חתימתו של ארמסטרונג, תאריך ופרט נוסף שהעיד על נדירותה: התצלום השתייך למהדורה מוגבלת של חמישה עותקים בלבד.  ארמסטרונג, יליד 1952, מוכר בזכות עבודות הצילום המופשטות והצבעוניות שלו. במסגרת עבודתו הוא משתמש בין היתר בקולאז'ים שאותם הוא מצלם באופן היוצר טשטוש מכוון. כדי לברר אם היצירה שבידיה אכן מקורית, הגיעה איזבל לגלריית CLAMP בניו יורק, שעובדת עם ארמסטרונג כבר יותר משני עשורים. בעל הגלריה בחן את התצלום והבטיח לחזור אליה עם מידע נוסף. פי 243 ממחיר הרכישה כשהגיעה לבסוף הערכת השווי מהגלריה, התקשתה איזבל להאמין: היצירה שעליה שילמה פחות מ-30 דולר הוערכה ב-7,300 דולר - יותר מפי 243 ממחיר הרכישה ופי 73 מהסכום שביקשה תמורתה בפייסבוק. למרות האפשרות להרוויח אלפי דולרים, החליטה איזבל שלא למכור את התמונה. במקום זאת, היא פועלת למסגר אותה מחדש באופן מקצועי כדי לשמור על מצבה. בריאיון למגזין האמריקאי \"פיפל\" סיפרה כי בעקבות המקרה החלה לתהות אם ברשותה פריטים יקרי ערך נוספים, או שמא כבר מסרה בעבר חפצים מבלי לדעת מהו שוויים האמיתי. איזבל, שמתכננת לפתוח חנות וינטג' משלה בשנת 2027, מתכוונת להמשיך לבקר בחנויות יד שנייה. את היצירה שהפכה במקרה לאחד הפריטים היקרים שברשותה היא מתכוונת לשמור לעצמה - והפעם גם לתלות אותה בכיוון הנכון.",
-   "url": "https://www.maariv.co.il/news/viral/article-1403147",
-   "time": "Mon, 28 Dec 2026 08:27:57 GMT",
-   "ts": 1798446477.0,
-   "src": "maariv"
-  },
-  {
-   "id": "srugim-101020186-החלטת-שרת-החינוך-עדי-אלטשולר-ביקורות-פתע",
-   "title": "החלטת שרת החינוך עדי אלטשולר: ביקורות פתע בכל מעונות היום עד סוף ינואר",
-   "text": "בעקבות גל התלונות על פגיעה בפעוטות, שרת החינוך עדי אלטשולר מובילה מעבר ממדיניות של תגובה לאכיפה יזומה בשטח – הכוללת ביקורות פתע פיזיות והסדרת מערך המצלמות",
-   "url": "https://www.srugim.co.il/101020186-החלטת-שרת-החינוך-עדי-אלטשולר-ביקורות-פתע",
-   "time": "Mon, 28 Dec 2026 08:26:09 GMT",
-   "ts": 1798446369.0,
-   "src": "srugim"
   }
  ]
 }
