@@ -1,14 +1,22 @@
 {
  "items": [
   {
+   "id": "ynet-sylneegm7l",
+   "title": "רכבת ישראל: תוקנה התקלה, תנועת הרכבות חוזרת לסדרה",
+   "text": "רכבת ישראל הודיעה כי התקלה סודרה וכי תנועת הרכבות חוזרת לסדרה.",
+   "url": "https://www.ynet.co.il/news/article/sylneegm7l",
+   "time": "Wed, 30 Dec 2026 09:18:45 +0200",
+   "ts": 1798615125.0,
+   "src": "ynet"
+  },
+  {
    "id": "srugim-101020451-מארק-צוקרברג-חוזר-למסורת-התמונה-המשפחתית",
    "title": "מארק צוקרברג חוזר למסורת? התמונה המשפחתית שכולם מדברים עליה",
    "text": "מייסד מטא שיתף קרוסלת תמונות לסיכום השנה החולפת, ובה תיעוד משפחתי אינטימי במיוחד: הוא ורעייתו חובקים רך נולד, כששניהם – האב והתינוק – חובשים כיפה",
    "url": "https://www.srugim.co.il/101020451-מארק-צוקרברג-חוזר-למסורת-התמונה-המשפחתית",
    "time": "Wed, 30 Dec 2026 07:16:47 GMT",
    "ts": 1798615007.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403834",
@@ -17,8 +25,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1403834",
    "time": "Wed, 30 Dec 2026 07:15:54 GMT",
    "ts": 1798614954.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968553",
@@ -27,8 +34,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968553",
    "time": "Wed, 30 Dec 2026 07:15:34 GMT",
    "ts": 1798614934.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403836",
@@ -37,8 +43,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403836",
    "time": "Wed, 30 Dec 2026 07:13:06 GMT",
    "ts": 1798614786.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968552",
@@ -47,8 +52,7 @@
    "url": "https://www.walla.co.il/news/israel/383968552",
    "time": "Wed, 30 Dec 2026 07:12:56 GMT",
    "ts": 1798614776.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hjnjpqgzme",
@@ -57,8 +61,7 @@
    "url": "https://www.ynet.co.il/news/article/hjnjpqgzme",
    "time": "Wed, 30 Dec 2026 09:10:01 +0200",
    "ts": 1798614601.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403835",
@@ -67,8 +70,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403835",
    "time": "Wed, 30 Dec 2026 07:09:43 GMT",
    "ts": 1798614583.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bkvvnxmmxe",
@@ -77,8 +79,7 @@
    "url": "https://www.ynet.co.il/news/article/bkvvnxmmxe",
    "time": "Wed, 30 Dec 2026 09:02:41 +0200",
    "ts": 1798614161.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968548",
@@ -87,8 +88,7 @@
    "url": "https://www.walla.co.il/news/israel/383968548",
    "time": "Wed, 30 Dec 2026 07:02:06 GMT",
    "ts": 1798614126.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020450-אחרי-הלהיט-על-טיבי-טלי-גוטליב-בשיר-חדש",
@@ -97,8 +97,7 @@
    "url": "https://www.srugim.co.il/101020450-אחרי-הלהיט-על-טיבי-טלי-גוטליב-בשיר-חדש",
    "time": "Wed, 30 Dec 2026 07:01:18 GMT",
    "ts": 1798614078.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968547",
@@ -107,8 +106,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968547",
    "time": "Wed, 30 Dec 2026 07:00:53 GMT",
    "ts": 1798614053.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403745",
@@ -128,8 +126,7 @@
    "time": "Wed, 30 Dec 2026 08:59:57 +0200",
    "ts": 1798613997.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "srugim-101020449-מה-עושים-ביום-השפה-העברית",
@@ -138,8 +135,7 @@
    "url": "https://www.srugim.co.il/101020449-מה-עושים-ביום-השפה-העברית",
    "time": "Wed, 30 Dec 2026 06:58:44 GMT",
    "ts": 1798613924.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968514",
@@ -148,8 +144,7 @@
    "url": "https://www.walla.co.il/news/israel/383968514",
    "time": "Wed, 30 Dec 2026 06:57:56 GMT",
    "ts": 1798613876.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-h1o1sxfgxg",
@@ -158,8 +153,7 @@
    "url": "https://www.ynet.co.il/news/article/h1o1sxfgxg",
    "time": "Wed, 30 Dec 2026 08:57:53 +0200",
    "ts": 1798613873.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403829",
@@ -168,8 +162,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403829",
    "time": "Wed, 30 Dec 2026 06:56:02 GMT",
    "ts": 1798613762.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403824",
@@ -178,8 +171,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1403824",
    "time": "Wed, 30 Dec 2026 06:52:26 GMT",
    "ts": 1798613546.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bjt11f7fgme",
@@ -188,8 +180,7 @@
    "url": "https://www.ynet.co.il/news/article/bjt11f7fgme",
    "time": "Wed, 30 Dec 2026 08:49:30 +0200",
    "ts": 1798613370.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968545",
@@ -198,8 +189,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968545",
    "time": "Wed, 30 Dec 2026 06:48:43 GMT",
    "ts": 1798613323.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-beitar-jerusalem-apologizes-golan-sign",
@@ -208,8 +198,7 @@
    "url": "https://www.i24news.tv/he/news/sport/beitar-jerusalem-apologizes-golan-sign",
    "time": "Wed, 30 Dec 2026 06:48:01 GMT",
    "ts": 1798613281.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-rjrbdqgzmx",
@@ -219,8 +208,7 @@
    "time": "Wed, 30 Dec 2026 08:47:51 +0200",
    "ts": 1798613271.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101020447-חגי-לובר-מסביר-על-זה-אני-מפגין",
@@ -229,8 +217,7 @@
    "url": "https://www.srugim.co.il/101020447-חגי-לובר-מסביר-על-זה-אני-מפגין",
    "time": "Wed, 30 Dec 2026 06:44:50 GMT",
    "ts": 1798613090.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403818",
@@ -239,8 +226,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403818",
    "time": "Wed, 30 Dec 2026 06:44:16 GMT",
    "ts": 1798613056.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020448-נסיון-בלימה-של-איזנקוט-טל-אוחנה-תקבל",
@@ -249,8 +235,7 @@
    "url": "https://www.srugim.co.il/101020448-נסיון-בלימה-של-איזנקוט-טל-אוחנה-תקבל",
    "time": "Wed, 30 Dec 2026 06:42:07 GMT",
    "ts": 1798612927.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-new-years-eve-guide-israeli-tourists",
@@ -259,8 +244,7 @@
    "url": "https://www.i24news.tv/he/news/tourism/new-years-eve-guide-israeli-tourists",
    "time": "Wed, 30 Dec 2026 06:38:36 GMT",
    "ts": 1798612716.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383968544",
@@ -269,8 +253,7 @@
    "url": "https://www.walla.co.il/news/israel/383968544",
    "time": "Wed, 30 Dec 2026 06:37:00 GMT",
    "ts": 1798612620.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020444-זלנסקי-צפוי-להיפגש-עם-איזנקוט-זה-התאריך",
@@ -279,8 +262,7 @@
    "url": "https://www.srugim.co.il/101020444-זלנסקי-צפוי-להיפגש-עם-איזנקוט-זה-התאריך",
    "time": "Wed, 30 Dec 2026 06:32:54 GMT",
    "ts": 1798612374.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-israelis-indicted-license-plate-swap-west-bank",
@@ -289,8 +271,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/israelis-indicted-license-plate-swap-west-bank",
    "time": "Wed, 30 Dec 2026 06:32:46 GMT",
    "ts": 1798612366.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-coffee-carts-stay-open-winter-rain",
@@ -299,8 +280,7 @@
    "url": "https://www.i24news.tv/he/general/coffee-carts-stay-open-winter-rain",
    "time": "Wed, 30 Dec 2026 06:30:00 GMT",
    "ts": 1798612200.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020446-שוקו-חם-חורפי-מתכון-לכוס-גדולה-ליום-גשום",
@@ -309,8 +289,7 @@
    "url": "https://www.srugim.co.il/101020446-שוקו-חם-חורפי-מתכון-לכוס-גדולה-ליום-גשום",
    "time": "Wed, 30 Dec 2026 06:26:58 GMT",
    "ts": 1798612018.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-b180m7gmmg",
@@ -320,8 +299,7 @@
    "time": "Wed, 30 Dec 2026 08:26:13 +0200",
    "ts": 1798611973.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "maariv-article-1403816",
@@ -330,8 +308,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403816",
    "time": "Wed, 30 Dec 2026 06:26:00 GMT",
    "ts": 1798611960.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sjpc117fgml",
@@ -341,8 +318,7 @@
    "time": "Wed, 30 Dec 2026 08:25:47 +0200",
    "ts": 1798611947.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-hkthlxzfxg",
@@ -352,8 +328,7 @@
    "time": "Wed, 30 Dec 2026 08:25:17 +0200",
    "ts": 1798611917.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "srugim-101020445-כך-איראן-מתדלקת-את-ההפגנות-בישראל",
@@ -362,8 +337,7 @@
    "url": "https://www.srugim.co.il/101020445-כך-איראן-מתדלקת-את-ההפגנות-בישראל",
    "time": "Wed, 30 Dec 2026 06:21:57 GMT",
    "ts": 1798611717.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968543",
@@ -372,8 +346,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968543",
    "time": "Wed, 30 Dec 2026 06:21:04 GMT",
    "ts": 1798611664.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bkgoczmfme",
@@ -382,8 +355,7 @@
    "url": "https://www.ynet.co.il/news/article/bkgoczmfme",
    "time": "Wed, 30 Dec 2026 08:18:09 +0200",
    "ts": 1798611489.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403786",
@@ -392,8 +364,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1403786",
    "time": "Wed, 30 Dec 2026 06:16:13 GMT",
    "ts": 1798611373.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bjztlmmf7l",
@@ -402,8 +373,7 @@
    "url": "https://www.ynet.co.il/news/article/bjztlmmf7l",
    "time": "Wed, 30 Dec 2026 08:15:06 +0200",
    "ts": 1798611306.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hk4mewzm7g",
@@ -412,8 +382,7 @@
    "url": "https://www.ynet.co.il/news/article/hk4mewzm7g",
    "time": "Wed, 30 Dec 2026 08:15:03 +0200",
    "ts": 1798611303.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403809",
@@ -422,8 +391,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1403809",
    "time": "Wed, 30 Dec 2026 06:13:54 GMT",
    "ts": 1798611234.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-israel-ptsd-diagnoses-surge-depression-rises",
@@ -432,8 +400,7 @@
    "url": "https://www.i24news.tv/he/news/news/health/israel-ptsd-diagnoses-surge-depression-rises",
    "time": "Wed, 30 Dec 2026 06:13:42 GMT",
    "ts": 1798611222.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1403814",
@@ -442,8 +409,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403814",
    "time": "Wed, 30 Dec 2026 06:12:25 GMT",
    "ts": 1798611145.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403813",
@@ -452,8 +418,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403813",
    "time": "Wed, 30 Dec 2026 06:10:52 GMT",
    "ts": 1798611052.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403812",
@@ -462,8 +427,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403812",
    "time": "Wed, 30 Dec 2026 06:10:49 GMT",
    "ts": 1798611049.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403810",
@@ -472,8 +436,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1403810",
    "time": "Wed, 30 Dec 2026 06:08:49 GMT",
    "ts": 1798610929.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rjdb1mzmme",
@@ -482,8 +445,7 @@
    "url": "https://www.ynet.co.il/news/article/rjdb1mzmme",
    "time": "Wed, 30 Dec 2026 08:07:14 +0200",
    "ts": 1798610834.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020443-צהל-מאשר-חוסל-ראש-חוליית-חמאס-שהחזיק",
@@ -492,8 +454,7 @@
    "url": "https://www.srugim.co.il/101020443-צהל-מאשר-חוסל-ראש-חוליית-חמאס-שהחזיק",
    "time": "Wed, 30 Dec 2026 06:06:40 GMT",
    "ts": 1798610800.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968541",
@@ -502,8 +463,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968541",
    "time": "Wed, 30 Dec 2026 06:05:57 GMT",
    "ts": 1798610757.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-live-news-2026-12-30",
@@ -512,8 +472,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/live-news-2026-12-30",
    "time": "Wed, 30 Dec 2026 06:03:41 GMT",
    "ts": 1798610621.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-israel-restaurants-new-year-eve",
@@ -522,8 +481,7 @@
    "url": "https://www.i24news.tv/he/news/lifestyle/israel-restaurants-new-year-eve",
    "time": "Wed, 30 Dec 2026 06:00:00 GMT",
    "ts": 1798610400.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383968540",
@@ -532,8 +490,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968540",
    "time": "Wed, 30 Dec 2026 06:00:00 GMT",
    "ts": 1798610400.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403805",
@@ -542,8 +499,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1403805",
    "time": "Wed, 30 Dec 2026 05:47:05 GMT",
    "ts": 1798609625.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403802",
@@ -552,8 +508,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1403802",
    "time": "Wed, 30 Dec 2026 05:45:19 GMT",
    "ts": 1798609519.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968539",
@@ -562,8 +517,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968539",
    "time": "Wed, 30 Dec 2026 05:45:00 GMT",
    "ts": 1798609500.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403804",
@@ -572,8 +526,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403804",
    "time": "Wed, 30 Dec 2026 05:41:56 GMT",
    "ts": 1798609316.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sjc0os11zml",
@@ -582,8 +535,7 @@
    "url": "https://www.ynet.co.il/news/article/sjc0os11zml",
    "time": "Wed, 30 Dec 2026 07:40:45 +0200",
    "ts": 1798609245.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r111cvzgmqx",
@@ -592,8 +544,7 @@
    "url": "https://www.ynet.co.il/news/article/r111cvzgmqx",
    "time": "Wed, 30 Dec 2026 07:35:48 +0200",
    "ts": 1798608948.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hk3qwzmgqg",
@@ -602,8 +553,7 @@
    "url": "https://www.ynet.co.il/news/article/hk3qwzmgqg",
    "time": "Wed, 30 Dec 2026 07:34:48 +0200",
    "ts": 1798608888.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968538",
@@ -13731,15 +13681,6 @@
    "time": "Sun, 27 Dec 2026 19:26:10 GMT",
    "ts": 1798399570.0,
    "src": "walla"
-  },
-  {
-   "id": "i24-stones-thrown-at-buses-modiin-illit",
-   "title": "אבנים הושלכו על אוטובוסים במודיעין עילית; נהגים מאיימים בשביתה: \"לא מקבלים תשובות\"",
-   "text": "לפי ארגון הנהגים, שלושה אוטובוסים נפגעו מיידוי אבנים • השירות לשכונה בה אירע האירוע הופסק • בהסתדרות מאיימים בשביתה לאחר פגישה עם מנכ\"ל משרד התחבורה",
-   "url": "https://www.i24news.tv/he/news/news/transport/stones-thrown-at-buses-modiin-illit",
-   "time": "Sun, 27 Dec 2026 19:25:31 GMT",
-   "ts": 1798399531.0,
-   "src": "i24"
   }
  ]
 }
