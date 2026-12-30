@@ -1,14 +1,40 @@
 {
  "items": [
   {
+   "id": "walla-383968681",
+   "title": "צעיר בן 21 נפצע קשה בתאונת דרכים סמוך לחורה",
+   "text": "צעיר בן 21 נפצע היום (רביעי) באורח קשה בתאונת דרכים בשטח פתוח סמוך לחורה שבנגב. צוותי מד\"א העניקו לו טיפול רפואי ופינו אותו לבית החולים סורוקה בבאר שבע, כשהוא בהכרה וסובל מחבלה רב-מערכתית.",
+   "url": "https://www.walla.co.il/news/breaking-news/383968681",
+   "time": "Wed, 30 Dec 2026 15:07:29 GMT",
+   "ts": 1798643249.0,
+   "src": "walla"
+  },
+  {
+   "id": "maariv-article-1404034",
+   "title": "בן 21 נפצע קשה בתאונת דרכים סמוך לחורה",
+   "text": "צעיר בן 21 נפצע באורח קשה בתאונת דרכים בשטח פתוח סמוך לחורה. חובשים ופרמדיקים של מד\"א העניקו לו טיפול רפואי ופינו אותו לבית החולים סורוקה, כשהוא בהכרה וסובל מחבלה רב-מערכתית. חובש מד\"א ויסאם אבו סעד, סיפר: \"כשהגענו למקום ראינו את הפצוע שוכב על הרצפה כשהוא בהכרה מלאה וסובל מחבלות קשות בגופו, לאחר שהיה מעורב בתאונת דרכים. הענקנו לו טיפול רפואי מציל חיים ופינינו אותו בניידת טיפול נמרץ של מד\"א לבית החולים כשמצבו קשה\".",
+   "url": "https://www.maariv.co.il/breaking-news/article-1404034",
+   "time": "Wed, 30 Dec 2026 15:06:57 GMT",
+   "ts": 1798643217.0,
+   "src": "maariv"
+  },
+  {
+   "id": "srugim-101020498-פשטידת-גבינות-עם-פסטה-ושמנת-ארוחת-ערב",
+   "title": "פשטידת גבינות עם פסטה ושמנת: ארוחת ערב מושחתת",
+   "text": "פסטה, שמנת ושתי גבינות בתבנית אחת. מתכון משפחתי ל-4 עד 6 סועדים",
+   "url": "https://www.srugim.co.il/101020498-פשטידת-גבינות-עם-פסטה-ושמנת-ארוחת-ערב",
+   "time": "Wed, 30 Dec 2026 15:06:00 GMT",
+   "ts": 1798643160.0,
+   "src": "srugim"
+  },
+  {
    "id": "srugim-101020514-צהל-תקף-באופן-חריג-בצפון-לבנון",
    "title": "צה\"ל בתקיפה חריגה בצפון לבנון",
    "text": "באופן חריג: צה\"ל תקף בצפון לבנון, משלוח של העברת אמצעי לחימה בלבנון שיועדו לארגון הטרור חיזבאללה",
    "url": "https://www.srugim.co.il/101020514-צהל-תקף-באופן-חריג-בצפון-לבנון",
    "time": "Wed, 30 Dec 2026 15:01:00 GMT",
    "ts": 1798642860.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-tiberias-municipality-double-contracts-probe-ends",
@@ -17,8 +43,16 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/tiberias-municipality-double-contracts-probe-ends",
    "time": "Wed, 30 Dec 2026 14:56:24 GMT",
    "ts": 1798642584.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
+  },
+  {
+   "id": "i24-eilat-vat-exemption-ends-arrangements-law",
+   "title": "הפטור ממע\"מ באילת בחוץ - \"מס נטפליקס\" ורפורמת החלב בפנים: הכרעות בחוק ההסדרים",
+   "text": "ל-i24NEWS נודע כי לקראת פרסום חוק ההסדרים עד מוצאי השבת, הוסרו ההצעות לביטול הפטורים באילת וביבוא האישי • מנגד, ביטול הפטור ממע\"מ לתיירים ומיסוי שירותי הסטרימינג נכנסו • עיקרי הרפורמות בחקלאות, בחלב ובביצים",
+   "url": "https://www.i24news.tv/he/news/economic/eilat-vat-exemption-ends-arrangements-law",
+   "time": "Wed, 30 Dec 2026 14:52:46 GMT",
+   "ts": 1798642366.0,
+   "src": "i24"
   },
   {
    "id": "srugim-101020516-איזנקוט-מתקפל-ישראל-החזירה-את-גופות",
@@ -27,8 +61,16 @@
    "url": "https://www.srugim.co.il/101020516-איזנקוט-מתקפל-ישראל-החזירה-את-גופות",
    "time": "Wed, 30 Dec 2026 14:51:39 GMT",
    "ts": 1798642299.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
+  },
+  {
+   "id": "srugim-101020515-20-שנה-להוצאתו-להורג-10-דברים-שלא-ידעתם",
+   "title": "20 שנה להוצאתו להורג: 10 דברים שלא ידעתם על סדאם חוסיין",
+   "text": "הילדות הקשה, הניסיון להתנקש בראש ממשלת עיראק, הרומנים שכתב והמלחמה שבה הכניס מיליוני ישראלים לחדרים האטומים. בדיוק 20 שנה אחרי הוצאתו להורג של סדאם חוסיין, חזרנו לעשרה דברים שאולי לא ידעתם על שליט עיראק לשעבר",
+   "url": "https://www.srugim.co.il/101020515-20-שנה-להוצאתו-להורג-10-דברים-שלא-ידעתם",
+   "time": "Wed, 30 Dec 2026 14:50:07 GMT",
+   "ts": 1798642207.0,
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1404019",
@@ -37,8 +79,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1404019",
    "time": "Wed, 30 Dec 2026 14:47:16 GMT",
    "ts": 1798642036.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sjx00xwgz7x",
@@ -47,8 +88,7 @@
    "url": "https://www.ynet.co.il/news/article/sjx00xwgz7x",
    "time": "Wed, 30 Dec 2026 16:46:30 +0200",
    "ts": 1798641990.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-skqoo9zgql",
@@ -57,8 +97,7 @@
    "url": "https://www.ynet.co.il/news/article/skqoo9zgql",
    "time": "Wed, 30 Dec 2026 16:46:17 +0200",
    "ts": 1798641977.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968677",
@@ -67,8 +106,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968677",
    "time": "Wed, 30 Dec 2026 14:45:52 GMT",
    "ts": 1798641952.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404020",
@@ -77,8 +115,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1404020",
    "time": "Wed, 30 Dec 2026 14:45:11 GMT",
    "ts": 1798641911.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404029",
@@ -87,8 +124,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404029",
    "time": "Wed, 30 Dec 2026 14:43:50 GMT",
    "ts": 1798641830.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404025",
@@ -97,8 +133,7 @@
    "url": "https://www.maariv.co.il/news/health/article-1404025",
    "time": "Wed, 30 Dec 2026 14:40:51 GMT",
    "ts": 1798641651.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968675",
@@ -107,8 +142,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968675",
    "time": "Wed, 30 Dec 2026 14:40:02 GMT",
    "ts": 1798641602.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-ryxdi5mf7x",
@@ -117,8 +151,7 @@
    "url": "https://www.ynet.co.il/news/article/ryxdi5mf7x",
    "time": "Wed, 30 Dec 2026 16:39:28 +0200",
    "ts": 1798641568.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404024",
@@ -127,8 +160,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1404024",
    "time": "Wed, 30 Dec 2026 14:38:43 GMT",
    "ts": 1798641523.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-r1gtb5mf7e",
@@ -138,8 +170,7 @@
    "time": "Wed, 30 Dec 2026 16:37:48 +0200",
    "ts": 1798641468.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-rkfvu9ffxe",
@@ -148,8 +179,7 @@
    "url": "https://www.ynet.co.il/news/article/rkfvu9ffxe",
    "time": "Wed, 30 Dec 2026 16:37:34 +0200",
    "ts": 1798641454.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404023",
@@ -158,8 +188,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404023",
    "time": "Wed, 30 Dec 2026 14:37:10 GMT",
    "ts": 1798641430.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968674",
@@ -168,8 +197,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968674",
    "time": "Wed, 30 Dec 2026 14:36:07 GMT",
    "ts": 1798641367.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020512-עיתונאי-ערוץ-13-יוצא-להגנת-היועץ-שפוטר",
@@ -178,8 +206,7 @@
    "url": "https://www.srugim.co.il/101020512-עיתונאי-ערוץ-13-יוצא-להגנת-היועץ-שפוטר",
    "time": "Wed, 30 Dec 2026 14:35:38 GMT",
    "ts": 1798641338.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-BJc5LqzMXl",
@@ -188,8 +215,7 @@
    "url": "https://www.ynet.co.il/news/article/BJc5LqzMXl",
    "time": "Wed, 30 Dec 2026 16:34:57 +0200",
    "ts": 1798641297.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020513-מאות-נחקרו-חקירת-ענק-נגד-קבוצה-מליגת-העל",
@@ -198,8 +224,7 @@
    "url": "https://www.srugim.co.il/101020513-מאות-נחקרו-חקירת-ענק-נגד-קבוצה-מליגת-העל",
    "time": "Wed, 30 Dec 2026 14:32:06 GMT",
    "ts": 1798641126.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403984",
@@ -208,8 +233,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1403984",
    "time": "Wed, 30 Dec 2026 14:30:53 GMT",
    "ts": 1798641053.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968673",
@@ -218,8 +242,7 @@
    "url": "https://www.walla.co.il/news/israel/383968673",
    "time": "Wed, 30 Dec 2026 14:30:43 GMT",
    "ts": 1798641043.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rji4n5ggql",
@@ -228,8 +251,7 @@
    "url": "https://www.ynet.co.il/news/article/rji4n5ggql",
    "time": "Wed, 30 Dec 2026 16:28:16 +0200",
    "ts": 1798640896.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404014",
@@ -238,8 +260,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1404014",
    "time": "Wed, 30 Dec 2026 14:28:05 GMT",
    "ts": 1798640885.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hjqz7qfzmx",
@@ -248,8 +269,7 @@
    "url": "https://www.ynet.co.il/news/article/hjqz7qfzmx",
    "time": "Wed, 30 Dec 2026 16:24:47 +0200",
    "ts": 1798640687.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968671",
@@ -258,8 +278,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968671",
    "time": "Wed, 30 Dec 2026 14:23:22 GMT",
    "ts": 1798640602.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404002",
@@ -268,8 +287,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1404002",
    "time": "Wed, 30 Dec 2026 14:23:13 GMT",
    "ts": 1798640593.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404016",
@@ -278,8 +296,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404016",
    "time": "Wed, 30 Dec 2026 14:21:50 GMT",
    "ts": 1798640510.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-syock9gmmx",
@@ -289,8 +306,7 @@
    "time": "Wed, 30 Dec 2026 16:21:23 +0200",
    "ts": 1798640483.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101020510-רביב-דרוקר-סולד-מנפתלי-בנט-עלתה-לי-בחילה",
@@ -299,8 +315,7 @@
    "url": "https://www.srugim.co.il/101020510-רביב-דרוקר-סולד-מנפתלי-בנט-עלתה-לי-בחילה",
    "time": "Wed, 30 Dec 2026 14:20:16 GMT",
    "ts": 1798640416.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020511-לוסי-אהריש-חושפת-זה-מה-שנאמר-לה-על-עתידה",
@@ -309,8 +324,7 @@
    "url": "https://www.srugim.co.il/101020511-לוסי-אהריש-חושפת-זה-מה-שנאמר-לה-על-עתידה",
    "time": "Wed, 30 Dec 2026 14:19:34 GMT",
    "ts": 1798640374.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1404015",
@@ -319,8 +333,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404015",
    "time": "Wed, 30 Dec 2026 14:18:53 GMT",
    "ts": 1798640333.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968669",
@@ -329,8 +342,7 @@
    "url": "https://www.walla.co.il/sheva/israel/383968669",
    "time": "Wed, 30 Dec 2026 14:17:52 GMT",
    "ts": 1798640272.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020506-החכ-מהקואליציה-מנחית-מכה-על-איזנקוט-יש",
@@ -339,8 +351,7 @@
    "url": "https://www.srugim.co.il/101020506-החכ-מהקואליציה-מנחית-מכה-על-איזנקוט-יש",
    "time": "Wed, 30 Dec 2026 14:14:29 GMT",
    "ts": 1798640069.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1404013",
@@ -349,8 +360,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404013",
    "time": "Wed, 30 Dec 2026 14:13:17 GMT",
    "ts": 1798639997.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-iran-retained-70-percent-weapons-capabilities",
@@ -359,8 +369,7 @@
    "url": "https://www.i24news.tv/he/news/international/middle-east/iran-retained-70-percent-weapons-capabilities",
    "time": "Wed, 30 Dec 2026 14:10:32 GMT",
    "ts": 1798639832.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-h1sxe5fgmx",
@@ -369,8 +378,7 @@
    "url": "https://www.ynet.co.il/news/article/h1sxe5fgmx",
    "time": "Wed, 30 Dec 2026 16:09:22 +0200",
    "ts": 1798639762.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020508-כמו-במסעדה-מרק-עגבניות-צלויות-עם-שום",
@@ -379,8 +387,7 @@
    "url": "https://www.srugim.co.il/101020508-כמו-במסעדה-מרק-עגבניות-צלויות-עם-שום",
    "time": "Wed, 30 Dec 2026 14:08:50 GMT",
    "ts": 1798639730.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-h11wotzmql",
@@ -389,8 +396,7 @@
    "url": "https://www.ynet.co.il/news/article/h11wotzmql",
    "time": "Wed, 30 Dec 2026 16:06:53 +0200",
    "ts": 1798639613.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bktbcfzzxe",
@@ -399,8 +405,7 @@
    "url": "https://www.ynet.co.il/news/article/bktbcfzzxe",
    "time": "Wed, 30 Dec 2026 16:05:49 +0200",
    "ts": 1798639549.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra15006084",
@@ -409,8 +414,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra15006084",
    "time": "Wed, 30 Dec 2026 16:03:56 +0200",
    "ts": 1798639436.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404008",
@@ -419,8 +423,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1404008",
    "time": "Wed, 30 Dec 2026 14:02:25 GMT",
    "ts": 1798639345.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404009",
@@ -429,8 +432,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404009",
    "time": "Wed, 30 Dec 2026 14:01:27 GMT",
    "ts": 1798639287.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hkjiiszm7l",
@@ -440,8 +442,7 @@
    "time": "Wed, 30 Dec 2026 16:01:09 +0200",
    "ts": 1798639269.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1404005",
@@ -450,8 +451,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1404005",
    "time": "Wed, 30 Dec 2026 14:00:57 GMT",
    "ts": 1798639257.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404007",
@@ -460,8 +460,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404007",
    "time": "Wed, 30 Dec 2026 14:00:42 GMT",
    "ts": 1798639242.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-byb0kowgmx",
@@ -471,8 +470,7 @@
    "time": "Wed, 30 Dec 2026 16:00:41 +0200",
    "ts": 1798639241.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383968664",
@@ -482,8 +480,7 @@
    "time": "Wed, 30 Dec 2026 13:53:51 GMT",
    "ts": 1798638831.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "maariv-article-1404004",
@@ -492,8 +489,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404004",
    "time": "Wed, 30 Dec 2026 13:53:02 GMT",
    "ts": 1798638782.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968663",
@@ -502,8 +498,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968663",
    "time": "Wed, 30 Dec 2026 13:52:40 GMT",
    "ts": 1798638760.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403999",
@@ -512,8 +507,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403999",
    "time": "Wed, 30 Dec 2026 13:51:13 GMT",
    "ts": 1798638673.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020505-הישג-ליהדות-התורה-הסעיף-שהוכנס-להסכם-עם",
@@ -522,8 +516,7 @@
    "url": "https://www.srugim.co.il/101020505-הישג-ליהדות-התורה-הסעיף-שהוכנס-להסכם-עם",
    "time": "Wed, 30 Dec 2026 13:46:23 GMT",
    "ts": 1798638383.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968661",
@@ -533,8 +526,7 @@
    "time": "Wed, 30 Dec 2026 13:45:20 GMT",
    "ts": 1798638320.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "srugim-101020504-האופוזיציה-לכהנא-רמיסה-שמעולם-לא-הייתה",
@@ -543,8 +535,7 @@
    "url": "https://www.srugim.co.il/101020504-האופוזיציה-לכהנא-רמיסה-שמעולם-לא-הייתה",
    "time": "Wed, 30 Dec 2026 13:44:15 GMT",
    "ts": 1798638255.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-israel-returns-bodies-militants-syria-border",
@@ -553,8 +544,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/israel-returns-bodies-militants-syria-border",
    "time": "Wed, 30 Dec 2026 13:44:15 GMT",
    "ts": 1798638255.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-sjy6qomg7l",
@@ -563,8 +553,7 @@
    "url": "https://www.ynet.co.il/news/article/sjy6qomg7l",
    "time": "Wed, 30 Dec 2026 15:32:17 +0200",
    "ts": 1798637537.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sycwpymg7x",
@@ -573,8 +562,7 @@
    "url": "https://www.ynet.co.il/news/article/sycwpymg7x",
    "time": "Wed, 30 Dec 2026 15:31:57 +0200",
    "ts": 1798637517.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403997",
@@ -583,8 +571,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1403997",
    "time": "Wed, 30 Dec 2026 13:30:28 GMT",
    "ts": 1798637428.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403998",
@@ -593,8 +580,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403998",
    "time": "Wed, 30 Dec 2026 13:27:59 GMT",
    "ts": 1798637279.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403996",
@@ -603,8 +589,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403996",
    "time": "Wed, 30 Dec 2026 13:26:03 GMT",
    "ts": 1798637163.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968659",
@@ -13685,51 +13670,6 @@
    "time": "Mon, 28 Dec 2026 09:49:47 GMT",
    "ts": 1798451387.0,
    "src": "srugim"
-  },
-  {
-   "id": "srugim-101020205-פרגיות-צרובות-ברוטב-שום-לימון-ועשבי",
-   "title": "פרגיות צרובות ברוטב שום לימון ועשבי תיבול",
-   "text": "מתכון טעים ומהיר לארוחה ב-30 דקות. מתאים לפיתה, לאורז או לפירה",
-   "url": "https://www.srugim.co.il/101020205-פרגיות-צרובות-ברוטב-שום-לימון-ועשבי",
-   "time": "Mon, 28 Dec 2026 09:47:24 GMT",
-   "ts": 1798451244.0,
-   "src": "srugim"
-  },
-  {
-   "id": "maariv-article-1403191",
-   "title": "כולל מספר וואטסאפ: ג'יי די ואנס בפנייה חריגה לצד האיראני",
-   "text": "בטהראן הגיבו היום (שני) בביטול לדיווחים על המכתב ששיגרו סגן נשיא ארצות הברית, ג'יי די ואנס, ושר האוצר האמריקני, סקוט בסנט, ובו הצעה לפתוח בשיחות ישירות ללא מתווכים. דובר משרד החוץ האיראני, אסמאעיל בגאאי, אישר במסיבת עיתונאים כי התקבלה פנייה מוושינגטון, אך דחה את הטענה כי מדובר במכתב רשמי והאשים את הממשל האמריקני בניהול לוחמה תודעתית. \"לא מדובר במכתב, אלא במסר ששלחו בכירים אמריקנים לאיראן לפני כשלושה שבועות\", אמר בגאאי. הוא תקף בחריפות את פרסום תוכן הפנייה בתקשורת והוסיף: \"עצם שליחת המסר הזה ולאחר מכן הדלפתו אינם אלא לוחמה תודעתית ופסיכולוגית שמנהלת ארצות הברית\". לדבריו, \"להציג באופן כזה כאילו האמריקנים שואפים לדיפלומטיה בעוד איראן מסרבת, זו דוגמה מובהקת להיפוך המציאות על פיה\". בגאאי הבהיר כי דרישותיה של איראן ברורות וכי לא יתקיימו שיחות ישירות עם וושינגטון כל עוד תנאיה לא ימולאו, וציין כי אם האמריקנים מעוניינים בדיפלומטיה, ההצעה הכתובה של טהראן עדיין קיימת ועשויה לשמש נקודת פתיחה שתוביל לתוצאה סבירה.  תגובת משרד החוץ האיראני הגיעה בעקבות חשיפה בחדשות 12 ובאתר החדשות אקסיוס, שלפיה ואנס ובסנט שלחו ב־5 בדצמבר מכתב לטהראן ובו קראו לקיים משא ומתן ישיר \"בתוך ימים\" כדי \"למנוע הסלמה ולצאת ממצב הקיפאון הנוכחי של לא שלום ולא מלחמה\". במסמך הבהירו השניים כי \"נשיא ארצות הברית הסמיך את סגן הנשיא ואת שר האוצר לייצג את העמדה האחידה של ממשלת ארצות הברית\", והוסיפו כי הם מבקשים מטהראן להבהיר מי בממשלתה מייצג את העמדה האחידה של הרפובליקה האסלאמית. עוד צוין כי וושינגטון לא תנהל עוד שיחות באמצעות מתווכים ואינה מציעה הקלה מוקדמת בסנקציות או במצור הימי האמריקני. לפי דיווח בסוכנות הידיעות רויטרס, הפנייה שהעביר ואנס כללה גם מספר וואטסאפ שנועד לאפשר לצד האיראני ליצור קשר ישיר עם נציגי ארצות הברית. בטהראן הבהירו בשבועות האחרונים כי לא יסירו את ההגבלות על השיט במצר הורמוז ולא יחדשו את המשא ומתן עד שימולאו שבעה תנאים, ובהם סיום הלחימה בכל החזיתות, הסרת המצור הימי האמריקני על נמלי איראן, ביטול הסנקציות על יצוא הנפט האיראני ושחרור נכסים איראניים מוקפאים. עשרה חודשים לאחר תחילת התקיפות האמריקניות והישראליות ב־28 בפברואר, העימות בין הצדדים מצוי בקיפאון, לאחר שהסכם מסגרת שהושג ביוני בתיווך פקיסטן קרס ביולי. מהבית הלבן, מלשכת סגן הנשיא וממשרד האוצר האמריקני לא נמסרה תגובה מיידית.",
-   "url": "https://www.maariv.co.il/news/world/article-1403191",
-   "time": "Mon, 28 Dec 2026 09:46:34 GMT",
-   "ts": 1798451194.0,
-   "src": "maariv"
-  },
-  {
-   "id": "srugim-101020204-סלמון-בציפוי-שום-דבש-ושומשום-על-מצע-אורז",
-   "title": "סלמון בציפוי שום, דבש ושומשום על מצע אורז",
-   "text": "לפני שאתם מזמינים אוכל מהמסעדה האסייתית האהובה עליכם, נסו את המתכון הזה: סלמון עסיסי בציפוי דבש, שום ושומשום, שמוגש על מצע אורז ומוכן תוך פחות מחצי שעה",
-   "url": "https://www.srugim.co.il/101020204-סלמון-בציפוי-שום-דבש-ושומשום-על-מצע-אורז",
-   "time": "Mon, 28 Dec 2026 09:43:50 GMT",
-   "ts": 1798451030.0,
-   "src": "srugim"
-  },
-  {
-   "id": "i24-knesset-committee-uproar-bar-chair-veterans",
-   "title": "מהומת ענק בוועדה לביטחון לאומי: יו\"ר לשכת עורכי הדין להלומי קרב - \"אתם לא יהודים\" | צפו",
-   "text": "סערה נוספת נרשמה במהלך דיון בוועדה לביטחון לאומי, כאשר יושב ראש לשכת עורכי הדין, עמית בכר, הטיח בהלומי הקרב שהגיעו לדיון: \"אתם לא יהודים\" • בתגובה, הוטחו בו צעקות: \"תתבייש לך\" ו\"פושע\"",
-   "url": "https://www.i24news.tv/he/news/news/politics/knesset-committee-uproar-bar-chair-veterans",
-   "time": "Mon, 28 Dec 2026 09:43:49 GMT",
-   "ts": 1798451029.0,
-   "src": "i24"
-  },
-  {
-   "id": "walla-383968159",
-   "title": "בקרים, מצלמות ושיפור הטיפול בתלונות הורים: הצעדים המיידיים לטיפול באלימות גננות וסייעות",
-   "text": "בעקבות רצף מקרי ההתעללות מצד גננות וסייעות בילדי גנים ופעוטונים, סוכמו אתמול (ראשון) בדיון חירום בהנחיית שרת החינוך עדי אלטשולר צעדים למאבק בהתעללות בגיל הרך. בין ההנחיות החדשות: קביעת סטנדרט אחיד למצלמות ושיפור הטיפול בתלונות הורים. במקביל, המשרד מגבש תוכנית להרחבת ההדרכה לצוותים ולהגברת הפיקוח.",
-   "url": "https://www.walla.co.il/news/breaking-news/383968159",
-   "time": "Mon, 28 Dec 2026 09:43:44 GMT",
-   "ts": 1798451024.0,
-   "src": "walla"
   }
  ]
 }
