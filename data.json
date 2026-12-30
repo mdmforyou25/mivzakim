@@ -1,14 +1,31 @@
 {
  "items": [
   {
+   "id": "walla-383968658",
+   "title": "דיווח: גורמים מתוך המשטר הקובני העבירו לארה״ב תיעוד של הנשק בקובה",
+   "text": "גורמים מתוך המשטר הקובני העבירו לארצות הברית תמונות של רחפנים ואמצעי לחימה בקובה, ולא מרגלים אמריקנים השיגו את התיעוד. כך דיווחה היום (רביעי) רשת פוקס ניוז מפי בכיר בממשל האמריקני. ״יש אנשים במערכת שלהם שרוצים בבירור שינוי ומנסים למצוא אירועים שיאלצו את אנשי ההנהגה הוותיקה להבין שאי אפשר להמשיך לשחק את אותו המשחק״, אמר הבכיר. לפי הדיווח, תמונות וסרטונים נוספים לא פורסמו לציבור בשל סיווגם הביטחוני.",
+   "url": "https://www.walla.co.il/news/breaking-news/383968658",
+   "time": "Wed, 30 Dec 2026 13:23:34 GMT",
+   "ts": 1798637014.0,
+   "src": "walla"
+  },
+  {
+   "id": "srugim-101020500-יממה-אחרי-לידת-בתו-הטרגדיה-הקשה-של",
+   "title": "יממה אחרי לידת בתו: הטרגדיה הקשה של ניימאר",
+   "text": "רק אתמול חגג ניימאר את הולדת בתו, אלא שבמקביל הוא התבשר על תאונה קשה שבה היה מעורב חברו לקבוצה. במשך שעות הוא קיווה לנס, אך היום התקבלה הבשורה שממנה כולם חששו",
+   "url": "https://www.srugim.co.il/101020500-יממה-אחרי-לידת-בתו-הטרגדיה-הקשה-של",
+   "time": "Wed, 30 Dec 2026 13:22:34 GMT",
+   "ts": 1798636954.0,
+   "src": "srugim"
+  },
+  {
    "id": "walla-383968657",
    "title": "רוסיה ואוקראינה שחררו 700 שבויי מלחמה במסגרת עסקת החילופים",
    "text": "רוסיה ואוקראינה שחררו היום (רביעי) 350 אנשי צבא מכל צד, ביומה הראשון של עסקת חילופי שבויים שתימשך יומיים - כך דיווחה סוכנות הידיעות אינטרפקס מפי משרד ההגנה הרוסי. שתי המדינות הסכימו על חילופי כ-3,400 שבויים בעקבות שיחות תלת-צדדיות שהתקיימו באבו דאבי בנובמבר.",
    "url": "https://www.walla.co.il/news/breaking-news/383968657",
    "time": "Wed, 30 Dec 2026 13:18:32 GMT",
    "ts": 1798636712.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-joint-list-asks-fifa-sanction-beitar-jerusalem",
@@ -17,8 +34,7 @@
    "url": "https://www.i24news.tv/he/news/sport/joint-list-asks-fifa-sanction-beitar-jerusalem",
    "time": "Wed, 30 Dec 2026 13:16:21 GMT",
    "ts": 1798636581.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hydcmffmxx",
@@ -27,8 +43,7 @@
    "url": "https://www.ynet.co.il/news/article/hydcmffmxx",
    "time": "Wed, 30 Dec 2026 15:15:34 +0200",
    "ts": 1798636534.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968656",
@@ -37,8 +52,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968656",
    "time": "Wed, 30 Dec 2026 13:13:39 GMT",
    "ts": 1798636419.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020458-עוגת-שיש-וניל-קלאסית-זה-הסוד-שעושה-אותה",
@@ -47,8 +61,7 @@
    "url": "https://www.srugim.co.il/101020458-עוגת-שיש-וניל-קלאסית-זה-הסוד-שעושה-אותה",
    "time": "Wed, 30 Dec 2026 13:13:00 GMT",
    "ts": 1798636380.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020497-בדיון-החסוי-המתפרעים-בתל-אביב-לא-הגיעו",
@@ -57,8 +70,7 @@
    "url": "https://www.srugim.co.il/101020497-בדיון-החסוי-המתפרעים-בתל-אביב-לא-הגיעו",
    "time": "Wed, 30 Dec 2026 13:12:12 GMT",
    "ts": 1798636332.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403992",
@@ -77,8 +89,7 @@
    "url": "https://www.ynet.co.il/news/article/s1syadfzxe",
    "time": "Wed, 30 Dec 2026 15:10:36 +0200",
    "ts": 1798636236.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968655",
@@ -87,8 +98,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968655",
    "time": "Wed, 30 Dec 2026 13:07:35 GMT",
    "ts": 1798636055.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-santos-goalkeeper-found-dead-boating-accident",
@@ -97,8 +107,7 @@
    "url": "https://www.i24news.tv/he/news/sport/santos-goalkeeper-found-dead-boating-accident",
    "time": "Wed, 30 Dec 2026 13:07:01 GMT",
    "ts": 1798636021.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020495-התפתחות-מפתיעה-בפרשת-הטלפון-של-הפצרית",
@@ -107,8 +116,7 @@
    "url": "https://www.srugim.co.il/101020495-התפתחות-מפתיעה-בפרשת-הטלפון-של-הפצרית",
    "time": "Wed, 30 Dec 2026 13:06:40 GMT",
    "ts": 1798636000.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403987",
@@ -138,8 +146,7 @@
    "time": "Wed, 30 Dec 2026 15:00:00 +0200",
    "ts": 1798635600.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383968648",
@@ -148,8 +155,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968648",
    "time": "Wed, 30 Dec 2026 13:00:00 GMT",
    "ts": 1798635600.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403979",
@@ -168,8 +174,7 @@
    "url": "https://www.ynet.co.il/news/article/h1asavmzqe",
    "time": "Wed, 30 Dec 2026 14:56:31 +0200",
    "ts": 1798635391.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1ekr00ggmg",
@@ -178,8 +183,7 @@
    "url": "https://www.ynet.co.il/news/article/r1ekr00ggmg",
    "time": "Wed, 30 Dec 2026 14:55:46 +0200",
    "ts": 1798635346.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968651",
@@ -188,8 +192,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968651",
    "time": "Wed, 30 Dec 2026 12:53:37 GMT",
    "ts": 1798635217.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-sjkvadmzme",
@@ -198,8 +201,7 @@
    "url": "https://www.ynet.co.il/news/article/sjkvadmzme",
    "time": "Wed, 30 Dec 2026 14:53:17 +0200",
    "ts": 1798635197.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h18wgxzgme",
@@ -209,8 +211,7 @@
    "time": "Wed, 30 Dec 2026 14:52:46 +0200",
    "ts": 1798635166.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383968650",
@@ -219,8 +220,7 @@
    "url": "https://www.walla.co.il/news/israel/383968650",
    "time": "Wed, 30 Dec 2026 12:52:01 GMT",
    "ts": 1798635121.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hkw7aozf7e",
@@ -229,8 +229,7 @@
    "url": "https://www.ynet.co.il/news/article/hkw7aozf7e",
    "time": "Wed, 30 Dec 2026 14:50:17 +0200",
    "ts": 1798635017.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403986",
@@ -249,8 +248,7 @@
    "url": "https://www.ynet.co.il/news/article/hjmnjvgg7x",
    "time": "Wed, 30 Dec 2026 14:44:09 +0200",
    "ts": 1798634649.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020494-בר-כליפא-בתגובה-ראשונה-להורדת-מענקי",
@@ -259,8 +257,7 @@
    "url": "https://www.srugim.co.il/101020494-בר-כליפא-בתגובה-ראשונה-להורדת-מענקי",
    "time": "Wed, 30 Dec 2026 12:44:08 GMT",
    "ts": 1798634648.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968624",
@@ -269,8 +266,7 @@
    "url": "https://www.walla.co.il/sheva/israel/383968624",
    "time": "Wed, 30 Dec 2026 12:43:06 GMT",
    "ts": 1798634586.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968647",
@@ -279,8 +275,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968647",
    "time": "Wed, 30 Dec 2026 12:40:00 GMT",
    "ts": 1798634400.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bytxodzfxe",
@@ -290,8 +285,7 @@
    "time": "Wed, 30 Dec 2026 14:39:24 +0200",
    "ts": 1798634364.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "maariv-article-1403985",
@@ -331,8 +325,7 @@
    "time": "Wed, 30 Dec 2026 14:30:36 +0200",
    "ts": 1798633836.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-s1r1ydmmmx",
@@ -341,8 +334,7 @@
    "url": "https://www.ynet.co.il/news/article/s1r1ydmmmx",
    "time": "Wed, 30 Dec 2026 14:30:05 +0200",
    "ts": 1798633805.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020493-הצעת-חוק-של-פייגלין-ראש-הממשלה-חייב",
@@ -351,8 +343,7 @@
    "url": "https://www.srugim.co.il/101020493-הצעת-חוק-של-פייגלין-ראש-הממשלה-חייב",
    "time": "Wed, 30 Dec 2026 12:29:17 GMT",
    "ts": 1798633757.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-israel-influencers-face-licensing-requirement",
@@ -361,8 +352,7 @@
    "url": "https://www.i24news.tv/he/news/economic/israel-influencers-face-licensing-requirement",
    "time": "Wed, 30 Dec 2026 12:29:17 GMT",
    "ts": 1798633757.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020492-עתירה-דחופה-לבגץ-נגד-ממשלת-איזנקוט",
@@ -371,8 +361,7 @@
    "url": "https://www.srugim.co.il/101020492-עתירה-דחופה-לבגץ-נגד-ממשלת-איזנקוט",
    "time": "Wed, 30 Dec 2026 12:23:05 GMT",
    "ts": 1798633385.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403977",
@@ -391,8 +380,7 @@
    "url": "https://www.ynet.co.il/news/article/sknvi00fz7x",
    "time": "Wed, 30 Dec 2026 14:18:17 +0200",
    "ts": 1798633097.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hytejozzql",
@@ -401,8 +389,7 @@
    "url": "https://www.ynet.co.il/news/article/hytejozzql",
    "time": "Wed, 30 Dec 2026 14:18:03 +0200",
    "ts": 1798633083.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968645",
@@ -411,8 +398,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968645",
    "time": "Wed, 30 Dec 2026 12:13:10 GMT",
    "ts": 1798632790.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403976",
@@ -431,8 +417,7 @@
    "url": "https://www.srugim.co.il/101020490-דרמה-בטלוויזיה-המנחה-המוכר-עוזב-את-13",
    "time": "Wed, 30 Dec 2026 12:07:19 GMT",
    "ts": 1798632439.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403975",
@@ -451,8 +436,7 @@
    "url": "https://www.srugim.co.il/101020487-שופט-בגץ-חאלד-כבוב-מודה-אני-חושש-מזה",
    "time": "Wed, 30 Dec 2026 12:03:24 GMT",
    "ts": 1798632204.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020489-ברוך-דיין-האמת-אחיה-של-כתבת-חדשות-14-הלך",
@@ -461,8 +445,7 @@
    "url": "https://www.srugim.co.il/101020489-ברוך-דיין-האמת-אחיה-של-כתבת-חדשות-14-הלך",
    "time": "Wed, 30 Dec 2026 12:02:35 GMT",
    "ts": 1798632155.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hyq5rwmzxe",
@@ -471,8 +454,7 @@
    "url": "https://www.ynet.co.il/news/article/hyq5rwmzxe",
    "time": "Wed, 30 Dec 2026 14:02:23 +0200",
    "ts": 1798632143.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968643",
@@ -481,8 +463,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968643",
    "time": "Wed, 30 Dec 2026 12:02:10 GMT",
    "ts": 1798632130.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020488-יאיא-פינק-סותם-את-הפה-למשפחות-השכולות",
@@ -491,8 +472,7 @@
    "url": "https://www.srugim.co.il/101020488-יאיא-פינק-סותם-את-הפה-למשפחות-השכולות",
    "time": "Wed, 30 Dec 2026 11:59:20 GMT",
    "ts": 1798631960.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-skkozdfgqe",
@@ -501,8 +481,7 @@
    "url": "https://www.ynet.co.il/news/article/skkozdfgqe",
    "time": "Wed, 30 Dec 2026 13:58:54 +0200",
    "ts": 1798631934.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-iran-blames-israel-scientist-killing-tehran",
@@ -511,8 +490,7 @@
    "url": "https://www.i24news.tv/he/news/international/iran-blames-israel-scientist-killing-tehran",
    "time": "Wed, 30 Dec 2026 11:56:31 GMT",
    "ts": 1798631791.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383968642",
@@ -521,8 +499,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968642",
    "time": "Wed, 30 Dec 2026 11:54:15 GMT",
    "ts": 1798631655.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-syl998ffqx",
@@ -532,8 +509,7 @@
    "time": "Wed, 30 Dec 2026 13:52:23 +0200",
    "ts": 1798631543.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "maariv-article-1403968",
@@ -562,8 +538,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/live-news-2026-12-30",
    "time": "Wed, 30 Dec 2026 11:50:19 GMT",
    "ts": 1798631419.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020485-היועמשית-דורשת-להדיח-ראש-מועצה-הנאשם",
@@ -572,8 +547,7 @@
    "url": "https://www.srugim.co.il/101020485-היועמשית-דורשת-להדיח-ראש-מועצה-הנאשם",
    "time": "Wed, 30 Dec 2026 11:49:17 GMT",
    "ts": 1798631357.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403973",
@@ -602,8 +576,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968640",
    "time": "Wed, 30 Dec 2026 11:47:30 GMT",
    "ts": 1798631250.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968639",
@@ -13712,25 +13685,6 @@
    "time": "Mon, 28 Dec 2026 10:28:32 +0200",
    "ts": 1798446512.0,
    "src": "ynet"
-  },
-  {
-   "id": "srugim-101020185-השלג-כבר-פה-הסערה-הגדולה-בדרך",
-   "title": "השלג כבר פה; הסערה הגדולה בדרך",
-   "text": "ערפל כבד, גשמים וטמפרטורה של מעלה אחת במפלס התחתון; האטרקציות ייפתחו בהתאם לתנאי מזג האוויר",
-   "url": "https://www.srugim.co.il/101020185-השלג-כבר-פה-הסערה-הגדולה-בדרך",
-   "time": "Mon, 28 Dec 2026 08:28:25 GMT",
-   "ts": 1798446505.0,
-   "src": "srugim"
-  },
-  {
-   "id": "ynet-bywnh51m7x",
-   "title": "פשרה בייצוגית: סופר פארם תחלק שוברי קנייה לעשרות אלפי לקוחות",
-   "text": "האם גם לכם מגיע שוברי קניה מסופר פארם? החודש הוגשה בקשה לבית המשפט המחוזי בתל אביב לאישור הסדר פשרה בהיקף מוערך של 1.59 מיליון שקל במסגרת בקשה לאישור ייצוגית נגד סופר פארם. אישור הבקשה כפוף לאישור השופטת עידית ברקוביץ. בבקשה לאישור ייצוגית נטען כי סופר פארם (ישראל) שלחה ללקוחותיה התראות דחיפה (Push) שיווקיות אף לאחר שביקשו להפסיק לקבלן, בניגוד לחוק התקשורת ולחוק הגנת הפרטיות. מנגד טענה סופר פארם כי מדובר היה בתקלה טכנית נקודתית שתוקנה בעקבות הגשת התובענה וכי התראות דחיפה אינן נכללות באמצעי התקשורת אליהם מתייחס חוק התקשורת.   בסופו של יום הצדדים הגיעו לפשרה במסגרת הליך גישור, לפיה, סופר פארם תפצה כ–53 אלף לקוחות שביקשו להסיר את ההתראות והמשיכו לקבלן עד לתיקון מנגנון ההסרה (למעט תובעים פורשים ומי שתביעתו הפרטנית בנושא הסתיימה בפסק דין או בפשרה). בנוסף, הרשת הצהירה כי תיקנה את מנגנון ההסרה באפליקציה למניעת סתירה מול הגדרות הטלפון ולמניעת משלוח התראות למי שביקש להפסיקן, והתחייבה להציג באזור האישי הודעה על שינוי ההגדרה במכשיר, ולאפשר גם למסירים להמשיך לקבל עדכוני רכישה ושירות. על פי הסדר הפשרה, כל זכאי יקבל הודעת SMS עם פרטי ההטבה והפניה לשובר אישי חד פעמי בסך 30 שקל באפליקציה ו/או באתר סופר פארם. לאחר 30 יום תישלח הודעת תזכורת למי שטרם מימש. השובר בתוקף לשישה חודשים בסניפים ובאתר, ללא צורך ברכישה נוספת (באתר – ברכישת מוצרים מ–30 שקל ומעלה). אם יישארו שוברים שלא מומשו בתום התקופה, היתרה תחולק כהטבה בסך 10 שקל לכל לקוח שיבצע רכישה מעל 50 שקל (לאחר ההטבה) באתר או באפליקציה, עד למיצוי מלא של הסכום. את המבקשת מייצגת עו\"ד קרין וינד ממשרד קלעי, רוזן ושות'.",
-   "url": "https://www.ynet.co.il/economy/article/bywnh51m7x",
-   "time": "Mon, 28 Dec 2026 10:28:04 +0200",
-   "ts": 1798446484.0,
-   "src": "ynet",
-   "cat": "כלכלה"
   }
  ]
 }
