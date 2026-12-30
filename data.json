@@ -1,14 +1,22 @@
 {
  "items": [
   {
+   "id": "walla-383968623",
+   "title": "טראמפ דוחף לנורמליזציה, אבל בסוריה חיים בפרנויה: \"בכל רגע ישראל תגיע עד דמשק\"",
+   "text": "המעורבות האמריקנית במגעים בין ישראל לסוריה מעוררת אופטימיות זהירה באשר לאפשרות של חידוש המשא ומתן בין המדינות, אולם הפערים בין הצדדים עדיין משמעותיים. בריאיון היום (רביעי) לגדעון אוקו ועמיחי אתאלי ב-103fm, התייחסה כרמית ולנסי, ראש תחום סוריה במכון למחקרי ביטחון לאומי (INSS), למאמצי התיווך של ממשל טראמפ, להבדלים בין הציפיות בוושינגטון ובעמדות בדמשק ולמחיר של המשך הנוכחות הצבאית הישראלית בשטח סוריה.",
+   "url": "https://www.walla.co.il/news/israel/383968623",
+   "time": "Wed, 30 Dec 2026 11:09:24 GMT",
+   "ts": 1798628964.0,
+   "src": "walla"
+  },
+  {
    "id": "walla-383968622",
    "title": "מרידור נגד אליסף פרץ: \"תתעלמו מקולות שמנסים להוציא כל מיני דברים בשביל רווח פוליטי אישי\"",
    "text": "שר הכלכלה והתעשייה שאול מרידור מתח היום (רביעי) ביקורת מרומזת על חברו למפלגת ישר!, ח\"כ אליסף פרץ, בעקבות הדלפת ההתכתבויות מקבוצת הוואטסאפ המפלגתית בנוגע לינאל ג'בארין, דוברו המתפטר של סגן השר לביטחון הפנים נמרוד שפר.\n\n \"קראתי הבוקר כל מיני דברים שיצאו מתוך קבוצות וואטסאפ, ואני אבקש מכם פשוט להתעלם מקולות שמנסים להוציא כל מיני דברים בשביל איזה רווח פוליטי אישי. הכלכלה מתפקדת מעולה. אנחנו פה לארבע שנים\", אמר מרידור, מבלי לנקוב בשמו של פרץ.",
    "url": "https://www.walla.co.il/news/israel/383968622",
    "time": "Wed, 30 Dec 2026 11:06:40 GMT",
    "ts": 1798628800.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020480-דורפמן-בנאום-הבכורה-אנחנו-כאן-ואנחנו-כאן",
@@ -17,8 +25,16 @@
    "url": "https://www.srugim.co.il/101020480-דורפמן-בנאום-הבכורה-אנחנו-כאן-ואנחנו-כאן",
    "time": "Wed, 30 Dec 2026 11:05:14 GMT",
    "ts": 1798628714.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
+  },
+  {
+   "id": "ynet-h1unpa11gmx",
+   "title": "\"תאונה מזעזעת\": אב ובנו נהרגו בהתהפכות רכב בעוטף עזה",
+   "text": "נער בן 16 וגבר בשנות ה-60 לחייו נהרגו בהתהפכות שני כלי רכב בכביש 34 סמוך לצומת יד מרדכי, ליד אשקלון. צוותי מד\"א קבעו את מותם במקום ופינו לבית החולים ברזילי באשקלון גבר נוסף בשנות ה-60 לחייו שנפצע באורח קשה וצעיר בשנות ה-20 לחייו שנפצע באורח בינוני.   הדיווח על התאונה התקבל במוקד מד\"א סמוך לשעה 02:00, הפראמדיקים ירין בניטה ואריאל אלבז, וחובש רפואת החירום אנדריי וולקוב תיארו את הזירה: \"מדובר בתאונה מזעזעת. שני הרכבים היו הפוכים לאחר שהתנגשו, בתוך אחד הרכבים היו לכודים גבר כבן 60 ונער כבן 16 כשהם מחוסרי הכרה, ללא דופק וללא נשימה, ולאחר בדיקות רפואיות נאלצנו לקבוע את מותם במקום. בנוסף הענקנו טיפול רפואי ופינינו בניידות טיפול נמרץ לבית החולים פצוע קשה עם חבלה רב מערכתית, וגבר נוסף במצב בינוני\".",
+   "url": "https://www.ynet.co.il/news/article/h1unpa11gmx",
+   "time": "Wed, 30 Dec 2026 13:03:49 +0200",
+   "ts": 1798628629.0,
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403946",
@@ -27,8 +43,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403946",
    "time": "Wed, 30 Dec 2026 11:02:37 GMT",
    "ts": 1798628557.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403940",
@@ -37,8 +52,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403940",
    "time": "Wed, 30 Dec 2026 11:02:36 GMT",
    "ts": 1798628556.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-fatal-crash-yad-mordechai",
@@ -47,8 +61,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/fatal-crash-yad-mordechai",
    "time": "Wed, 30 Dec 2026 11:02:14 GMT",
    "ts": 1798628534.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hkh0xdgzxe",
@@ -57,8 +70,7 @@
    "url": "https://www.ynet.co.il/news/article/hkh0xdgzxe",
    "time": "Wed, 30 Dec 2026 13:01:37 +0200",
    "ts": 1798628497.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hkkdijzgmg",
@@ -68,8 +80,7 @@
    "time": "Wed, 30 Dec 2026 13:00:02 +0200",
    "ts": 1798628402.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-h1gbiuzzmg",
@@ -78,8 +89,7 @@
    "url": "https://www.ynet.co.il/news/article/h1gbiuzzmg",
    "time": "Wed, 30 Dec 2026 12:59:04 +0200",
    "ts": 1798628344.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403941",
@@ -88,8 +98,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1403941",
    "time": "Wed, 30 Dec 2026 10:58:15 GMT",
    "ts": 1798628295.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403943",
@@ -98,8 +107,16 @@
    "url": "https://www.maariv.co.il/news/law/article-1403943",
    "time": "Wed, 30 Dec 2026 10:58:13 GMT",
    "ts": 1798628293.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
+  },
+  {
+   "id": "srugim-101020478-בהלה-בתיאטרון-צוות-מדא-הוזעק-לטפל-בטוביה",
+   "title": "בהלה בתיאטרון: צוות מד״א הוזעק לטפל בטוביה צפיר",
+   "text": "רגע לפני שהיה אמור לעלות לבמה בתיאטרון הבימה, טוביה צפיר מעד ונפל מאחורי הקלעים. למרות הנפילה והטיפול הרפואי שקיבל, השחקן הוותיק לא התכוון לוותר על ההצגה",
+   "url": "https://www.srugim.co.il/101020478-בהלה-בתיאטרון-צוות-מדא-הוזעק-לטפל-בטוביה",
+   "time": "Wed, 30 Dec 2026 10:57:57 GMT",
+   "ts": 1798628277.0,
+   "src": "srugim"
   },
   {
    "id": "ynet-bkr9fpfmme",
@@ -108,8 +125,7 @@
    "url": "https://www.ynet.co.il/news/article/bkr9fpfmme",
    "time": "Wed, 30 Dec 2026 12:57:56 +0200",
    "ts": 1798628276.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020477-יכול-לחייך-בגץ-דחה-את-העתירה-נגד-יונתן",
@@ -118,8 +134,7 @@
    "url": "https://www.srugim.co.il/101020477-יכול-לחייך-בגץ-דחה-את-העתירה-נגד-יונתן",
    "time": "Wed, 30 Dec 2026 10:57:21 GMT",
    "ts": 1798628241.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020476-ירון-אברהם-נגד-איזנקוט-הניסוח-מעט-מפותל",
@@ -128,8 +143,7 @@
    "url": "https://www.srugim.co.il/101020476-ירון-אברהם-נגד-איזנקוט-הניסוח-מעט-מפותל",
    "time": "Wed, 30 Dec 2026 10:50:21 GMT",
    "ts": 1798627821.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403937",
@@ -138,8 +152,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1403937",
    "time": "Wed, 30 Dec 2026 10:48:06 GMT",
    "ts": 1798627686.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hju1f8fmxl",
@@ -148,8 +161,7 @@
    "url": "https://www.ynet.co.il/news/article/hju1f8fmxl",
    "time": "Wed, 30 Dec 2026 12:47:57 +0200",
    "ts": 1798627677.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-meta-ai-executive-embarrassing-recording",
@@ -158,8 +170,7 @@
    "url": "https://www.i24news.tv/he/news/science-and-technology/meta-ai-executive-embarrassing-recording",
    "time": "Wed, 30 Dec 2026 10:41:13 GMT",
    "ts": 1798627273.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-rjqn98mzmg",
@@ -168,8 +179,7 @@
    "url": "https://www.ynet.co.il/news/article/rjqn98mzmg",
    "time": "Wed, 30 Dec 2026 12:41:00 +0200",
    "ts": 1798627260.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403929",
@@ -178,8 +188,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1403929",
    "time": "Wed, 30 Dec 2026 10:40:32 GMT",
    "ts": 1798627232.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1rh0ifg7g",
@@ -189,8 +198,7 @@
    "time": "Wed, 30 Dec 2026 12:39:58 +0200",
    "ts": 1798627198.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383968616",
@@ -199,8 +207,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968616",
    "time": "Wed, 30 Dec 2026 10:36:14 GMT",
    "ts": 1798626974.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020475-איזנקוט-מבהיר-לא-התקיים-ולא-מתקיים-שיח",
@@ -209,8 +216,7 @@
    "url": "https://www.srugim.co.il/101020475-איזנקוט-מבהיר-לא-התקיים-ולא-מתקיים-שיח",
    "time": "Wed, 30 Dec 2026 10:36:06 GMT",
    "ts": 1798626966.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-skrptigzxx",
@@ -219,8 +225,7 @@
    "url": "https://www.ynet.co.il/news/article/skrptigzxx",
    "time": "Wed, 30 Dec 2026 12:33:54 +0200",
    "ts": 1798626834.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403931",
@@ -229,8 +234,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403931",
    "time": "Wed, 30 Dec 2026 10:33:39 GMT",
    "ts": 1798626819.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968615",
@@ -240,8 +244,7 @@
    "time": "Wed, 30 Dec 2026 10:33:20 GMT",
    "ts": 1798626800.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "maariv-article-1403930",
@@ -250,8 +253,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1403930",
    "time": "Wed, 30 Dec 2026 10:28:09 GMT",
    "ts": 1798626489.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-police-officer-indicted-violent-arrest-phone-theft",
@@ -260,8 +262,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/police-officer-indicted-violent-arrest-phone-theft",
    "time": "Wed, 30 Dec 2026 10:25:27 GMT",
    "ts": 1798626327.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hypayifgxe",
@@ -270,8 +271,7 @@
    "url": "https://www.ynet.co.il/news/article/hypayifgxe",
    "time": "Wed, 30 Dec 2026 12:18:37 +0200",
    "ts": 1798625917.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403911",
@@ -280,8 +280,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1403911",
    "time": "Wed, 30 Dec 2026 10:18:02 GMT",
    "ts": 1798625882.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-health-ministry-no-child-cancer-excess-herzliya",
@@ -290,8 +289,7 @@
    "url": "https://www.i24news.tv/he/news/news/health/health-ministry-no-child-cancer-excess-herzliya",
    "time": "Wed, 30 Dec 2026 10:15:51 GMT",
    "ts": 1798625751.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hjnffigg7e",
@@ -300,8 +298,7 @@
    "url": "https://www.ynet.co.il/news/article/hjnffigg7e",
    "time": "Wed, 30 Dec 2026 12:15:10 +0200",
    "ts": 1798625710.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403920",
@@ -310,8 +307,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403920",
    "time": "Wed, 30 Dec 2026 10:13:26 GMT",
    "ts": 1798625606.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403924",
@@ -320,8 +316,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403924",
    "time": "Wed, 30 Dec 2026 10:11:00 GMT",
    "ts": 1798625460.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968614",
@@ -330,8 +325,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968614",
    "time": "Wed, 30 Dec 2026 10:11:00 GMT",
    "ts": 1798625460.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403922",
@@ -340,8 +334,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403922",
    "time": "Wed, 30 Dec 2026 10:10:10 GMT",
    "ts": 1798625410.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rj005hizmxx",
@@ -350,8 +343,7 @@
    "url": "https://www.ynet.co.il/news/article/rj005hizmxx",
    "time": "Wed, 30 Dec 2026 12:09:20 +0200",
    "ts": 1798625360.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968611",
@@ -360,8 +352,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968611",
    "time": "Wed, 30 Dec 2026 10:02:58 GMT",
    "ts": 1798624978.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403919",
@@ -370,8 +361,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403919",
    "time": "Wed, 30 Dec 2026 10:02:41 GMT",
    "ts": 1798624961.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403918",
@@ -380,8 +370,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403918",
    "time": "Wed, 30 Dec 2026 10:02:22 GMT",
    "ts": 1798624942.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020474-סיכום-2026-זה-היעד-בחול-שישראלים-טסו",
@@ -390,8 +379,7 @@
    "url": "https://www.srugim.co.il/101020474-סיכום-2026-זה-היעד-בחול-שישראלים-טסו",
    "time": "Wed, 30 Dec 2026 10:01:11 GMT",
    "ts": 1798624871.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968608",
@@ -400,8 +388,7 @@
    "url": "https://www.walla.co.il/news/israel/383968608",
    "time": "Wed, 30 Dec 2026 09:58:26 GMT",
    "ts": 1798624706.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020461-מהיר-וטעים-נודלס-עוף-מוקפץ-שמוכן-בפחות",
@@ -410,8 +397,7 @@
    "url": "https://www.srugim.co.il/101020461-מהיר-וטעים-נודלס-עוף-מוקפץ-שמוכן-בפחות",
    "time": "Wed, 30 Dec 2026 09:58:00 GMT",
    "ts": 1798624680.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403916",
@@ -420,8 +406,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403916",
    "time": "Wed, 30 Dec 2026 09:57:41 GMT",
    "ts": 1798624661.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rjemnlmmmg",
@@ -430,8 +415,7 @@
    "url": "https://www.ynet.co.il/news/article/rjemnlmmmg",
    "time": "Wed, 30 Dec 2026 11:52:35 +0200",
    "ts": 1798624355.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403910",
@@ -440,8 +424,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1403910",
    "time": "Wed, 30 Dec 2026 09:52:14 GMT",
    "ts": 1798624334.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403905",
@@ -450,8 +433,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403905",
    "time": "Wed, 30 Dec 2026 09:52:06 GMT",
    "ts": 1798624326.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020473-הדרישה-של-בנט-מממשלת-איזנקוט-רוצה-שישראל",
@@ -460,8 +442,7 @@
    "url": "https://www.srugim.co.il/101020473-הדרישה-של-בנט-מממשלת-איזנקוט-רוצה-שישראל",
    "time": "Wed, 30 Dec 2026 09:45:40 GMT",
    "ts": 1798623940.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968605",
@@ -471,8 +452,7 @@
    "time": "Wed, 30 Dec 2026 09:44:33 GMT",
    "ts": 1798623873.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "walla-383968602",
@@ -481,8 +461,7 @@
    "url": "https://www.walla.co.il/news/israel/383968602",
    "time": "Wed, 30 Dec 2026 09:40:49 GMT",
    "ts": 1798623649.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020472-אחרי-הפרידה-משרה-יונה-מווארט-נפגש-עם",
@@ -491,8 +470,7 @@
    "url": "https://www.srugim.co.il/101020472-אחרי-הפרידה-משרה-יונה-מווארט-נפגש-עם",
    "time": "Wed, 30 Dec 2026 09:33:23 GMT",
    "ts": 1798623203.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968600",
@@ -501,8 +479,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968600",
    "time": "Wed, 30 Dec 2026 09:33:18 GMT",
    "ts": 1798623198.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403896",
@@ -511,8 +488,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403896",
    "time": "Wed, 30 Dec 2026 09:31:38 GMT",
    "ts": 1798623098.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403893",
@@ -521,8 +497,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1403893",
    "time": "Wed, 30 Dec 2026 09:27:28 GMT",
    "ts": 1798622848.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020471-הקינוח-שתתמכרו-אליו-מאפינס-שוקולד-עם",
@@ -531,8 +506,7 @@
    "url": "https://www.srugim.co.il/101020471-הקינוח-שתתמכרו-אליו-מאפינס-שוקולד-עם",
    "time": "Wed, 30 Dec 2026 09:25:49 GMT",
    "ts": 1798622749.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968597",
@@ -541,8 +515,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968597",
    "time": "Wed, 30 Dec 2026 09:24:06 GMT",
    "ts": 1798622646.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403898",
@@ -551,8 +524,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1403898",
    "time": "Wed, 30 Dec 2026 09:22:25 GMT",
    "ts": 1798622545.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968593",
@@ -562,8 +534,7 @@
    "time": "Wed, 30 Dec 2026 09:19:20 GMT",
    "ts": 1798622360.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "walla-383968592",
@@ -572,8 +543,7 @@
    "url": "https://www.walla.co.il/sheva/israel/383968592",
    "time": "Wed, 30 Dec 2026 09:19:10 GMT",
    "ts": 1798622350.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968591",
@@ -582,8 +552,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968591",
    "time": "Wed, 30 Dec 2026 09:18:50 GMT",
    "ts": 1798622330.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968590",
@@ -592,8 +561,7 @@
    "url": "https://www.walla.co.il/news/israel/383968590",
    "time": "Wed, 30 Dec 2026 09:18:08 GMT",
    "ts": 1798622288.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020470-סקר-oecd-מפתיע-זה-מקומה-של-ישראל-בשימוש",
@@ -602,8 +570,7 @@
    "url": "https://www.srugim.co.il/101020470-סקר-oecd-מפתיע-זה-מקומה-של-ישראל-בשימוש",
    "time": "Wed, 30 Dec 2026 09:16:40 GMT",
    "ts": 1798622200.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hydbx11ffxg",
@@ -2901,15 +2868,6 @@
    "time": "Wed, 30 Dec 2026 01:21:08 GMT",
    "ts": 1798593668.0,
    "src": "walla"
-  },
-  {
-   "id": "ynet-h1unpa11gmx",
-   "title": "\"תאונה מזעזעת\": אב ובנו נהרגו בהתהפכות רכב בעוטף עזה",
-   "text": "נער בן 16 וגבר בשנות ה-60 לחייו נהרגו בהתהפכות שני כלי רכב בכביש 34 סמוך לצומת יד מרדכי, ליד אשקלון. צוותי מד\"א קבעו את מותם במקום ופינו לבית החולים ברזילי באשקלון גבר נוסף בשנות ה-60 לחייו שנפצע באורח קשה וצעיר בשנות ה-20 לחייו שנפצע באורח בינוני.   הדיווח על התאונה התקבל במוקד מד\"א סמוך לשעה 02:00, הפראמדיקים ירין בניטה ואריאל אלבז, וחובש רפואת החירום אנדריי וולקוב תיארו את הזירה: \"מדובר בתאונה מזעזעת. שני הרכבים היו הפוכים לאחר שהתנגשו, בתוך אחד הרכבים היו לכודים גבר כבן 60 ונער כבן 16 כשהם מחוסרי הכרה, ללא דופק וללא נשימה, ולאחר בדיקות רפואיות נאלצנו לקבוע את מותם במקום. בנוסף הענקנו טיפול רפואי ופינינו בניידות טיפול נמרץ לבית החולים פצוע קשה עם חבלה רב מערכתית, וגבר נוסף במצב בינוני\".",
-   "url": "https://www.ynet.co.il/news/article/h1unpa11gmx",
-   "time": "Wed, 30 Dec 2026 03:07:56 +0200",
-   "ts": 1798592876.0,
-   "src": "ynet"
   },
   {
    "id": "walla-383968527",
@@ -13714,24 +13672,6 @@
    "time": "Mon, 28 Dec 2026 08:05:02 +0200",
    "ts": 1798437902.0,
    "src": "ynet"
-  },
-  {
-   "id": "maariv-article-1403108",
-   "title": "9 שקלים לנסיעה: ההתייקרות שאף פוליטיקאי לא באמת יכול להעלים",
-   "text": "ח\"כ אוריאל בוסו הגיש ביום חמישי האחרון הצעה לדיון מהיר בוועדת הכלכלה, במטרה למנוע את ההתייקרות הצפויה בתחבורה הציבורית. \"בעוד כחודש צפויה עלייה נוספת, שתייקר את הנסיעה הבודדת בתוך העיר ל-9 ש\"ח. חייבים לעצור את ההתייקרות לפני שיהיה מאוחר\", הוא צוטט ב-JDN. זה הזכיר לי את הבדיחה על הפרסי שחזר הביתה מבסוט וסיפר לאשתו שחסך שמונה שקלים, כי פספס אוטובוס וחזר ברגל. \"אידיוט, היית צריך לפספס מונית\", היא ענתה לו, \"ככה היינו חוסכים 50 שקל\". לא חראם, חבר הכנסת בוסו, לבזבז את כוח העל שלך לעצור התייקרויות על שקל ברב-קו? איפה היית כשמחירי הנדל\"ן התחילו לטפס? היינו חוסכים מיליונים. הרי ח\"כ בוסו לא באמת יכול להעלים את התייקרות התחבורה הציבורית, לא יותר משהוא יכול לעצור את האינפלציה, הדבר היחיד שהוא יכול לעשות הוא לעצור את העלייה במחיר למצביעים שלו - וזה, תסכימו איתי, דבר שונה מאוד. לטור המלאה של אריאל פייגלין על השתלשלות האירועים בנוגע למחירי התחבורה הציבורית והרב קו לחצו כאן&gt;&gt;&gt;",
-   "url": "https://www.maariv.co.il/breaking-news/article-1403108",
-   "time": "Mon, 28 Dec 2026 06:03:42 GMT",
-   "ts": 1798437822.0,
-   "src": "maariv"
-  },
-  {
-   "id": "i24-northern-israel-teen-stabbed-to-death",
-   "title": "חקירת רצח הנער בצפון: בן 17 נדקר בלבו והתמוטט בחצר בית סבו",
-   "text": "האשם חמד, בן 17 מעילוט, הותקף בדרכו לביתו בידי כמה בני אדם שיצאו מרכב • הוא הצליח להגיע לחצר בית סבו, שם התמוטט ומת מפצעיו • במקביל, סוף שבוע קטלני בחברה הערבית עם שלושה נפגעים נוספים מירי",
-   "url": "https://www.i24news.tv/he/news/news/criminal/northern-israel-teen-stabbed-to-death",
-   "time": "Mon, 28 Dec 2026 06:00:00 GMT",
-   "ts": 1798437600.0,
-   "src": "i24"
   }
  ]
 }
