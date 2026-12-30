@@ -1,14 +1,22 @@
 {
  "items": [
   {
+   "id": "ynet-rj005hizmxx",
+   "title": "צה\"ל: הושמדה בלבנון דירת המסתור של מפקד בחיזבאללה שהשתתף בחטיפת החיילים ב-2006",
+   "text": "דובר צה\"ל עדכן כי כוחות חטיבת כפיר השלימו את משימתם בדרום לבנון וביהודה ושומרון, וכעת יעברו לאימון. במהלך התעסוקה המבצעית, כך לפי צה\"ל, הכוחות השמידו בדרום לבנון את דירתו של המחבל אבו נעמה נאסר, שפיקד על יחידת עזיז בחיזבאללה ולקח חלק בחטיפתם של אלדד רגב ז\"ל ואהוד גולדווסר ז\"ל ב-2006.",
+   "url": "https://www.ynet.co.il/news/article/rj005hizmxx",
+   "time": "Wed, 30 Dec 2026 12:09:20 +0200",
+   "ts": 1798625360.0,
+   "src": "ynet"
+  },
+  {
    "id": "walla-383968611",
    "title": "שני חשודים נוספים נעצרו בחשד למעורבות בהתפרעות בבת עין",
    "text": "המשטרה עצרה הבוקר (רביעי) שני תושבי בת עין בני 16 ו-18, בחשד למעורבות בהתפרעות שהתרחשה ביישוב בשבת האחרונה, במהלכה יודו אבנים וחפצים לעבר כוחות הביטחון. באירוע נפצעה לוחמת מג\"ב באורח קל ונגרם נזק לניידת משטרה. ארבעה חשודים נוספים שנעצרו במהלך ההתפרעות שוחררו למעצר בית בתנאים מגבילים. שני החשודים שנעצרו הבוקר הועברו לחקירה ויובאו בהמשך לדיון בבית המשפט.",
    "url": "https://www.walla.co.il/news/breaking-news/383968611",
    "time": "Wed, 30 Dec 2026 10:02:58 GMT",
    "ts": 1798624978.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403919",
@@ -17,8 +25,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403919",
    "time": "Wed, 30 Dec 2026 10:02:41 GMT",
    "ts": 1798624961.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403918",
@@ -27,8 +34,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403918",
    "time": "Wed, 30 Dec 2026 10:02:22 GMT",
    "ts": 1798624942.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020474-סיכום-2026-זה-היעד-בחול-שישראלים-טסו",
@@ -37,8 +43,7 @@
    "url": "https://www.srugim.co.il/101020474-סיכום-2026-זה-היעד-בחול-שישראלים-טסו",
    "time": "Wed, 30 Dec 2026 10:01:11 GMT",
    "ts": 1798624871.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968608",
@@ -47,8 +52,7 @@
    "url": "https://www.walla.co.il/news/israel/383968608",
    "time": "Wed, 30 Dec 2026 09:58:26 GMT",
    "ts": 1798624706.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020461-מהיר-וטעים-נודלס-עוף-מוקפץ-שמוכן-בפחות",
@@ -57,8 +61,7 @@
    "url": "https://www.srugim.co.il/101020461-מהיר-וטעים-נודלס-עוף-מוקפץ-שמוכן-בפחות",
    "time": "Wed, 30 Dec 2026 09:58:00 GMT",
    "ts": 1798624680.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403916",
@@ -67,8 +70,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403916",
    "time": "Wed, 30 Dec 2026 09:57:41 GMT",
    "ts": 1798624661.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rjemnlmmmg",
@@ -77,8 +79,7 @@
    "url": "https://www.ynet.co.il/news/article/rjemnlmmmg",
    "time": "Wed, 30 Dec 2026 11:52:35 +0200",
    "ts": 1798624355.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403910",
@@ -87,8 +88,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1403910",
    "time": "Wed, 30 Dec 2026 09:52:14 GMT",
    "ts": 1798624334.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403905",
@@ -97,8 +97,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403905",
    "time": "Wed, 30 Dec 2026 09:52:06 GMT",
    "ts": 1798624326.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020473-הדרישה-של-בנט-מממשלת-איזנקוט-רוצה-שישראל",
@@ -107,8 +106,7 @@
    "url": "https://www.srugim.co.il/101020473-הדרישה-של-בנט-מממשלת-איזנקוט-רוצה-שישראל",
    "time": "Wed, 30 Dec 2026 09:45:40 GMT",
    "ts": 1798623940.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968605",
@@ -118,8 +116,7 @@
    "time": "Wed, 30 Dec 2026 09:44:33 GMT",
    "ts": 1798623873.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "walla-383968602",
@@ -128,8 +125,7 @@
    "url": "https://www.walla.co.il/news/israel/383968602",
    "time": "Wed, 30 Dec 2026 09:40:49 GMT",
    "ts": 1798623649.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020472-אחרי-הפרידה-משרה-יונה-מווארט-נפגש-עם",
@@ -138,8 +134,7 @@
    "url": "https://www.srugim.co.il/101020472-אחרי-הפרידה-משרה-יונה-מווארט-נפגש-עם",
    "time": "Wed, 30 Dec 2026 09:33:23 GMT",
    "ts": 1798623203.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968600",
@@ -148,8 +143,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968600",
    "time": "Wed, 30 Dec 2026 09:33:18 GMT",
    "ts": 1798623198.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403896",
@@ -158,8 +152,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403896",
    "time": "Wed, 30 Dec 2026 09:31:38 GMT",
    "ts": 1798623098.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403893",
@@ -168,8 +161,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1403893",
    "time": "Wed, 30 Dec 2026 09:27:28 GMT",
    "ts": 1798622848.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020471-הקינוח-שתתמכרו-אליו-מאפינס-שוקולד-עם",
@@ -178,8 +170,7 @@
    "url": "https://www.srugim.co.il/101020471-הקינוח-שתתמכרו-אליו-מאפינס-שוקולד-עם",
    "time": "Wed, 30 Dec 2026 09:25:49 GMT",
    "ts": 1798622749.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968597",
@@ -188,8 +179,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968597",
    "time": "Wed, 30 Dec 2026 09:24:06 GMT",
    "ts": 1798622646.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403898",
@@ -198,8 +188,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1403898",
    "time": "Wed, 30 Dec 2026 09:22:25 GMT",
    "ts": 1798622545.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968593",
@@ -209,8 +198,7 @@
    "time": "Wed, 30 Dec 2026 09:19:20 GMT",
    "ts": 1798622360.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "walla-383968592",
@@ -219,8 +207,7 @@
    "url": "https://www.walla.co.il/sheva/israel/383968592",
    "time": "Wed, 30 Dec 2026 09:19:10 GMT",
    "ts": 1798622350.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968591",
@@ -229,8 +216,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968591",
    "time": "Wed, 30 Dec 2026 09:18:50 GMT",
    "ts": 1798622330.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968590",
@@ -239,8 +225,7 @@
    "url": "https://www.walla.co.il/news/israel/383968590",
    "time": "Wed, 30 Dec 2026 09:18:08 GMT",
    "ts": 1798622288.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020470-סקר-oecd-מפתיע-זה-מקומה-של-ישראל-בשימוש",
@@ -249,8 +234,7 @@
    "url": "https://www.srugim.co.il/101020470-סקר-oecd-מפתיע-זה-מקומה-של-ישראל-בשימוש",
    "time": "Wed, 30 Dec 2026 09:16:40 GMT",
    "ts": 1798622200.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hydbx11ffxg",
@@ -260,8 +244,7 @@
    "time": "Wed, 30 Dec 2026 11:16:01 +0200",
    "ts": 1798622161.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "i24-flydubai-pilot-charged-with-terrorism",
@@ -270,8 +253,7 @@
    "url": "https://www.i24news.tv/he/news/international/middle-east/flydubai-pilot-charged-with-terrorism",
    "time": "Wed, 30 Dec 2026 09:14:11 GMT",
    "ts": 1798622051.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-rkwyorzgxe",
@@ -280,8 +262,7 @@
    "url": "https://www.ynet.co.il/news/article/rkwyorzgxe",
    "time": "Wed, 30 Dec 2026 11:12:59 +0200",
    "ts": 1798621979.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020468-טייס-פליי-דובאי-מואשם-בניסיון-רצח-וקידום",
@@ -290,8 +271,7 @@
    "url": "https://www.srugim.co.il/101020468-טייס-פליי-דובאי-מואשם-בניסיון-רצח-וקידום",
    "time": "Wed, 30 Dec 2026 09:09:13 GMT",
    "ts": 1798621753.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403895",
@@ -300,8 +280,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1403895",
    "time": "Wed, 30 Dec 2026 09:08:52 GMT",
    "ts": 1798621732.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020469-מסכמים-את-2026-אלה-הסדרות-והסרטים",
@@ -310,8 +289,7 @@
    "url": "https://www.srugim.co.il/101020469-מסכמים-את-2026-אלה-הסדרות-והסרטים",
    "time": "Wed, 30 Dec 2026 09:08:39 GMT",
    "ts": 1798621719.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020467-מזל-טוב-ריף-נאמן-בבשורה-משמחת",
@@ -320,8 +298,7 @@
    "url": "https://www.srugim.co.il/101020467-מזל-טוב-ריף-נאמן-בבשורה-משמחת",
    "time": "Wed, 30 Dec 2026 09:08:21 GMT",
    "ts": 1798621701.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bjginszzml",
@@ -330,8 +307,7 @@
    "url": "https://www.ynet.co.il/news/article/bjginszzml",
    "time": "Wed, 30 Dec 2026 11:07:06 +0200",
    "ts": 1798621626.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403894",
@@ -340,8 +316,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403894",
    "time": "Wed, 30 Dec 2026 09:05:37 GMT",
    "ts": 1798621537.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968588",
@@ -350,8 +325,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968588",
    "time": "Wed, 30 Dec 2026 09:04:51 GMT",
    "ts": 1798621491.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-signal-failure-disrupts-tel-aviv-train-service",
@@ -360,8 +334,7 @@
    "url": "https://www.i24news.tv/he/news/news/transport/signal-failure-disrupts-tel-aviv-train-service",
    "time": "Wed, 30 Dec 2026 09:04:03 GMT",
    "ts": 1798621443.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383968586",
@@ -370,8 +343,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968586",
    "time": "Wed, 30 Dec 2026 09:00:53 GMT",
    "ts": 1798621253.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hk9uwrzgml",
@@ -380,8 +352,7 @@
    "url": "https://www.ynet.co.il/news/article/hk9uwrzgml",
    "time": "Wed, 30 Dec 2026 11:00:18 +0200",
    "ts": 1798621218.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-skogdrfgqg",
@@ -390,8 +361,7 @@
    "url": "https://www.ynet.co.il/news/article/skogdrfgqg",
    "time": "Wed, 30 Dec 2026 10:59:17 +0200",
    "ts": 1798621157.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403891",
@@ -400,18 +370,16 @@
    "url": "https://www.maariv.co.il/news/world/article-1403891",
    "time": "Wed, 30 Dec 2026 08:59:08 GMT",
    "ts": 1798621148.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403888",
-   "title": "ראש עיריית גבעתיים לא אופטימי: \"זה לא ייגמר במוצאי השבת הקרובה\"",
+   "title": "עיר בישראל תחת אנרכיה: \"שורפים פחי אשפה, הם באו לדעתי פעם ראשונה\"",
    "text": "בגוש דן נערכים בחשש להפגנות מוצאי השבת. ראשי רשויות סמוכות לנתיבי איילון דורשים שייתנו כלים להתמודד עם הפורעים בתוך שכונות המגורים בעריהם. ראש עיריית גבעתיים רן קוניק שוחח עם שוחח עם עמיחי אתאלי וגדעון אוקו בתוכניתם ב-103fm, וקרא להוצאה של תקנות לשעות חירום. מתי מצב החירום הזה יסתיים? כאן, יש לו תחזית לא אופטימית.  (function(){const e=document.querySelector('iframe[src*=\"103\"]');let t=!1;const n={title:document.title,url:window.location.href,referrer:document.referrer};e&&!t&&\"postMessage\"in window&&(e.onload=function(){e.contentWindow.postMessage(n,\"https://103embed.maariv.co.il\"),t=!0})})();  \"צריך להכריז על השנה הזו כשנת מאבק באלימות\" \"זה לא ייגמר כנראה במוצאי השבת הקרובה, אנחנו הולכים פה כנראה לאיזשהו תהליך של שנה לפחות\", כך העריך קוניק את משך התקופה הזו. \"אני מקווה שאני טועה, אבל ככה זה נראה. צריך להכריז על השנה הזאת כשנת מאבק באלימות, הפרעות סדר, גזענות, לא משנה כרגע השם, ולחוקק או לתקן תקנות מיוחדות כדי להתגבר על זה\". עם זאת הוא יצא ממפגש ראשי הרשויות עם השר לביטחון הפנים יאיר גולן ועם צמרת המשטרה מעודד. \"אני לא חושש. דווקא התרשמתי אתמול מהפגישה שהייתה\", אמר. \"הפגישה לא מובנת מאליו. אנחנו לא רגילים לשיתוף ראשי רשויות בכל מיני תחומים, בטח לא בתחום המשטרה.\" ראש עיריית גבעתיים המשיך לספר: \"התרשמתי שהמשטרה מבינה את גודל האירוע, וגם מבינה את השיטה שבה חלק מהמפגינים נוקט - אחרי ההפגנה להסתער על שכונות מגורים ליד אזור ההפגנה בקפלן. התרשמתי שהיא מפיקה לקחים, לומדת, וגם משתפת אותנו עכשיו. אגיד לך שזה ימנע לגמרי את מה שראינו במוצאי שבת האחרון? אני לא יודע, אני מקווה שכן, הפריסה שלהם כנראה תהיה שונה, וגם הצורה שבה הם יעבירו מידע גם אלינו. זאת הייתה אחת הבקשות שלנו\".  \"אתה אפילו לא יכול לתת קנס לקטין שאתה עוצר\" לפני סיום, ראש עיריית גבעתיים שיתף את דעתו: \"אמרתי שם את דעתי, שצריך להוציא תקנות לשעת חירום כמו שעשו בקורונה וכמו שעשו במלחמה, כדי שיאפשרו גם להם לפעול. גם המשטרה, ידיה היום כבולות. אתה אפילו לא יכול לתת קנס לקטין שאתה עוצר. ואני לא יודע אם אתם יודעים, מעל 50% מהעצורים שם הם קטינים. עכשיו, יש אמצעים טכנולוגיים שאני חושב שצריך להתחיל להשתמש בהם, וגם להעביר אלינו, או לממן לנו אותם, או להשאיל לנו אותם\".",
    "url": "https://www.maariv.co.il/news/politics/article-1403888",
    "time": "Wed, 30 Dec 2026 08:58:53 GMT",
    "ts": 1798621133.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020466-בגיל-34-ניימאר-בבשורה-משמחת-במיוחד",
@@ -420,8 +388,7 @@
    "url": "https://www.srugim.co.il/101020466-בגיל-34-ניימאר-בבשורה-משמחת-במיוחד",
    "time": "Wed, 30 Dec 2026 08:55:39 GMT",
    "ts": 1798620939.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020465-בגלל-תקלת-איתות-אלפי-נוסעים-נתקעו-ברכבת",
@@ -430,8 +397,7 @@
    "url": "https://www.srugim.co.il/101020465-בגלל-תקלת-איתות-אלפי-נוסעים-נתקעו-ברכבת",
    "time": "Wed, 30 Dec 2026 08:55:23 GMT",
    "ts": 1798620923.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968583",
@@ -440,8 +406,7 @@
    "url": "https://www.walla.co.il/sheva/israel/383968583",
    "time": "Wed, 30 Dec 2026 08:53:40 GMT",
    "ts": 1798620820.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020463-שר-נוסף-ממפלגתו-של-איזנקוט-יתפטר-מהכנסת",
@@ -450,8 +415,7 @@
    "url": "https://www.srugim.co.il/101020463-שר-נוסף-ממפלגתו-של-איזנקוט-יתפטר-מהכנסת",
    "time": "Wed, 30 Dec 2026 08:52:37 GMT",
    "ts": 1798620757.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-sylvrhmzxg",
@@ -460,8 +424,7 @@
    "url": "https://www.ynet.co.il/news/article/sylvrhmzxg",
    "time": "Wed, 30 Dec 2026 10:52:34 +0200",
    "ts": 1798620754.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hj6hrsmf7l",
@@ -470,8 +433,7 @@
    "url": "https://www.ynet.co.il/news/article/hj6hrsmf7l",
    "time": "Wed, 30 Dec 2026 10:51:24 +0200",
    "ts": 1798620684.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-b1l8rngmqg",
@@ -480,8 +442,7 @@
    "url": "https://www.ynet.co.il/news/article/b1l8rngmqg",
    "time": "Wed, 30 Dec 2026 10:49:51 +0200",
    "ts": 1798620591.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403886",
@@ -490,8 +451,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403886",
    "time": "Wed, 30 Dec 2026 08:48:23 GMT",
    "ts": 1798620503.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020464-אם-תרצו-עתרה-דיקטטורת-יאיר-גולן-לא-תקום",
@@ -500,8 +460,7 @@
    "url": "https://www.srugim.co.il/101020464-אם-תרצו-עתרה-דיקטטורת-יאיר-גולן-לא-תקום",
    "time": "Wed, 30 Dec 2026 08:47:57 GMT",
    "ts": 1798620477.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403885",
@@ -510,8 +469,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403885",
    "time": "Wed, 30 Dec 2026 08:47:50 GMT",
    "ts": 1798620470.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403884",
@@ -520,8 +478,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403884",
    "time": "Wed, 30 Dec 2026 08:45:53 GMT",
    "ts": 1798620353.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403883",
@@ -530,8 +487,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403883",
    "time": "Wed, 30 Dec 2026 08:44:57 GMT",
    "ts": 1798620297.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403882",
@@ -540,8 +496,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403882",
    "time": "Wed, 30 Dec 2026 08:44:09 GMT",
    "ts": 1798620249.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b16xbsfzmg",
@@ -551,8 +506,7 @@
    "time": "Wed, 30 Dec 2026 10:39:45 +0200",
    "ts": 1798619985.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "maariv-article-1403874",
@@ -561,8 +515,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1403874",
    "time": "Wed, 30 Dec 2026 08:39:41 GMT",
    "ts": 1798619981.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-live-news-2026-12-30",
@@ -571,8 +524,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/live-news-2026-12-30",
    "time": "Wed, 30 Dec 2026 08:38:19 GMT",
    "ts": 1798619899.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383968577",
@@ -581,8 +533,7 @@
    "url": "https://www.walla.co.il/news/israel/383968577",
    "time": "Wed, 30 Dec 2026 08:37:58 GMT",
    "ts": 1798619878.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020462-בגיל-98-השחקנית-הישראלית-נינט-דינר-הלכה",
@@ -591,8 +542,7 @@
    "url": "https://www.srugim.co.il/101020462-בגיל-98-השחקנית-הישראלית-נינט-דינר-הלכה",
    "time": "Wed, 30 Dec 2026 08:37:23 GMT",
    "ts": 1798619843.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-ryu1svmg7e",
@@ -602,8 +552,7 @@
    "time": "Wed, 30 Dec 2026 10:36:40 +0200",
    "ts": 1798619800.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-rksb11hgmxe",
@@ -13732,15 +13681,6 @@
    "ts": 1798434083.0,
    "src": "ynet",
    "cat": "ספורט"
-  },
-  {
-   "id": "i24-haredi-men-combine-torah-study-and-military",
-   "title": "\"לא חלמתי שאהיה חייל\": האברכים החרדים שמשלבים תורה וצבא",
-   "text": "על רקע המחסור באלפי לוחמים והוויכוח על גיוס חרדים, כ-20 אברכים, רובם כבני 30 ואבות לילדים, התגייסו לצה\"ל במסלול שמאפשר להם לשלב שירות צבאי עם לימוד תורה • פגשנו את יהודה שוורצמן, שהוגדר כמשתמט במשך עשר שנים והחליט לשנות כיוון",
-   "url": "https://www.i24news.tv/he/news/news/local/haredi-men-combine-torah-study-and-military",
-   "time": "Mon, 28 Dec 2026 05:00:00 GMT",
-   "ts": 1798434000.0,
-   "src": "i24"
   }
  ]
 }
