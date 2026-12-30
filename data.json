@@ -1,14 +1,40 @@
 {
  "items": [
   {
+   "id": "maariv-article-1403836",
+   "title": "המע\"מ עלה ב־1%, אז למה סל המוצרים התייקר ב־3%?",
+   "text": "עוד לפני פתיחת שנת 2027, יוקר המחיה שוב עולה לכותרות. החשמל, המים והארנונה מתייקרים, עליית המע״מ חוזרת לשולחן הדיונים ומס נסועה לרכב חשמלי נבחן. אבל ייתכן שהבעיה הגדולה ביותר אינה הגזירות עצמן. לניתוח המלא של ד\"ר חזי גור מזרחי לחצו כאן",
+   "url": "https://www.maariv.co.il/breaking-news/article-1403836",
+   "time": "Wed, 30 Dec 2026 07:13:06 GMT",
+   "ts": 1798614786.0,
+   "src": "maariv"
+  },
+  {
+   "id": "walla-383968552",
+   "title": "אלפים מאחרים לעבודה: תקלה במערכת האיתות של הרכבת בת\"א גורמת לעיכובים כבדים",
+   "text": "אלפי נוסעים צפויים לאחר הבוקר (רביעי) לעבודה בעקבות תקלה במערכת האיתות של רכבת ישראל בתל אביב, הגורמת לעיכובים כבדים בתנועת הרכבות בציר איילון.\n\n בעקבות התקלה מבצעת רכבת ישראל שינויים בתנועת הרכבות בקו הרצליה-באר שבע (טבעת השרון והקו המערבי). נוסעים בקו נאלצים להחליף רכבות ולהמשיך בנסיעתם באיחור של יותר מ-20 דקות.",
+   "url": "https://www.walla.co.il/news/israel/383968552",
+   "time": "Wed, 30 Dec 2026 07:12:56 GMT",
+   "ts": 1798614776.0,
+   "src": "walla"
+  },
+  {
    "id": "ynet-hjnjpqgzme",
    "title": "משרד הביטחון הודיע: נכפיל את התקציב השנתי למטופל באגף השיקום",
    "text": "משרד הביטחון הודיע כי ירחיב את הטיפולים המשלימים ופעילויות הספורט לפצועי צה\"ל ומערכת הביטחון ומכפיל את התקציב השנתי ל-12 אלף שקלים למטופל במסגרת יישום המלצות הוועדה הציבורית בראשות פרופסור מור יוסף. החל מ-1 בינואר 2027, לראשונה, גם פצועי צה\"ל ומערכת הביטחון המטופלים באגף השיקום בשל פציעות פיזיות יוכלו לממש את ההטבה.",
    "url": "https://www.ynet.co.il/news/article/hjnjpqgzme",
-   "time": "Wed, 30 Dec 2026 09:07:22 +0200",
-   "ts": 1798614442.0,
-   "src": "ynet",
-   "audio": 1
+   "time": "Wed, 30 Dec 2026 09:10:01 +0200",
+   "ts": 1798614601.0,
+   "src": "ynet"
+  },
+  {
+   "id": "maariv-article-1403835",
+   "title": "שנים ביקשו מישראל הגנה אווירית - עכשיו למדינה האירופאית יש מה להציע לה",
+   "text": "גורם אוקראיני בכיר ל\"מעריב\": בקייב מכוונים לפגישה בין זלנסקי לאיזנקוט עד סוף מרץ, לאחר שראש הממשלה החליט שלא להגיע לדאבוס. על הפרק: ביקור ראשון של זלנסקי בישראל מאז 2020 והרחבת שיתוף הפעולה הביטחוני. לכתבה המלאה של הכתבת המדינית אנה ברסקי לחצו כאן",
+   "url": "https://www.maariv.co.il/breaking-news/article-1403835",
+   "time": "Wed, 30 Dec 2026 07:09:43 GMT",
+   "ts": 1798614583.0,
+   "src": "maariv"
   },
   {
    "id": "ynet-bkvvnxmmxe",
@@ -17,8 +43,7 @@
    "url": "https://www.ynet.co.il/news/article/bkvvnxmmxe",
    "time": "Wed, 30 Dec 2026 09:02:41 +0200",
    "ts": 1798614161.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968548",
@@ -27,8 +52,7 @@
    "url": "https://www.walla.co.il/news/israel/383968548",
    "time": "Wed, 30 Dec 2026 07:02:06 GMT",
    "ts": 1798614126.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020450-אחרי-הלהיט-על-טיבי-טלי-גוטליב-בשיר-חדש",
@@ -37,8 +61,7 @@
    "url": "https://www.srugim.co.il/101020450-אחרי-הלהיט-על-טיבי-טלי-גוטליב-בשיר-חדש",
    "time": "Wed, 30 Dec 2026 07:01:18 GMT",
    "ts": 1798614078.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968547",
@@ -47,8 +70,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968547",
    "time": "Wed, 30 Dec 2026 07:00:53 GMT",
    "ts": 1798614053.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403745",
@@ -57,8 +79,7 @@
    "url": "https://www.maariv.co.il/news/health/article-1403745",
    "time": "Wed, 30 Dec 2026 07:00:38 GMT",
    "ts": 1798614038.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rkr0cqfgql",
@@ -68,8 +89,7 @@
    "time": "Wed, 30 Dec 2026 08:59:57 +0200",
    "ts": 1798613997.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "srugim-101020449-מה-עושים-ביום-השפה-העברית",
@@ -78,8 +98,7 @@
    "url": "https://www.srugim.co.il/101020449-מה-עושים-ביום-השפה-העברית",
    "time": "Wed, 30 Dec 2026 06:58:44 GMT",
    "ts": 1798613924.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968514",
@@ -88,8 +107,7 @@
    "url": "https://www.walla.co.il/news/israel/383968514",
    "time": "Wed, 30 Dec 2026 06:57:56 GMT",
    "ts": 1798613876.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-h1o1sxfgxg",
@@ -98,8 +116,7 @@
    "url": "https://www.ynet.co.il/news/article/h1o1sxfgxg",
    "time": "Wed, 30 Dec 2026 08:57:53 +0200",
    "ts": 1798613873.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403829",
@@ -108,8 +125,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403829",
    "time": "Wed, 30 Dec 2026 06:56:02 GMT",
    "ts": 1798613762.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403824",
@@ -118,8 +134,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1403824",
    "time": "Wed, 30 Dec 2026 06:52:26 GMT",
    "ts": 1798613546.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bjt11f7fgme",
@@ -128,8 +143,7 @@
    "url": "https://www.ynet.co.il/news/article/bjt11f7fgme",
    "time": "Wed, 30 Dec 2026 08:49:30 +0200",
    "ts": 1798613370.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968545",
@@ -138,8 +152,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968545",
    "time": "Wed, 30 Dec 2026 06:48:43 GMT",
    "ts": 1798613323.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-beitar-jerusalem-apologizes-golan-sign",
@@ -148,8 +161,7 @@
    "url": "https://www.i24news.tv/he/news/sport/beitar-jerusalem-apologizes-golan-sign",
    "time": "Wed, 30 Dec 2026 06:48:01 GMT",
    "ts": 1798613281.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-rjrbdqgzmx",
@@ -159,8 +171,7 @@
    "time": "Wed, 30 Dec 2026 08:47:51 +0200",
    "ts": 1798613271.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101020447-חגי-לובר-מסביר-על-זה-אני-מפגין",
@@ -169,8 +180,7 @@
    "url": "https://www.srugim.co.il/101020447-חגי-לובר-מסביר-על-זה-אני-מפגין",
    "time": "Wed, 30 Dec 2026 06:44:50 GMT",
    "ts": 1798613090.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1403818",
@@ -179,8 +189,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1403818",
    "time": "Wed, 30 Dec 2026 06:44:16 GMT",
    "ts": 1798613056.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020448-נסיון-בלימה-של-איזנקוט-טל-אוחנה-תקבל",
@@ -189,8 +198,7 @@
    "url": "https://www.srugim.co.il/101020448-נסיון-בלימה-של-איזנקוט-טל-אוחנה-תקבל",
    "time": "Wed, 30 Dec 2026 06:42:07 GMT",
    "ts": 1798612927.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968544",
@@ -199,8 +207,7 @@
    "url": "https://www.walla.co.il/news/israel/383968544",
    "time": "Wed, 30 Dec 2026 06:37:00 GMT",
    "ts": 1798612620.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020444-זלנסקי-צפוי-להיפגש-עם-איזנקוט-זה-התאריך",
@@ -209,8 +216,7 @@
    "url": "https://www.srugim.co.il/101020444-זלנסקי-צפוי-להיפגש-עם-איזנקוט-זה-התאריך",
    "time": "Wed, 30 Dec 2026 06:32:54 GMT",
    "ts": 1798612374.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-israelis-indicted-license-plate-swap-west-bank",
@@ -219,8 +225,7 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/israelis-indicted-license-plate-swap-west-bank",
    "time": "Wed, 30 Dec 2026 06:32:46 GMT",
    "ts": 1798612366.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-coffee-carts-stay-open-winter-rain",
@@ -229,8 +234,7 @@
    "url": "https://www.i24news.tv/he/general/coffee-carts-stay-open-winter-rain",
    "time": "Wed, 30 Dec 2026 06:30:00 GMT",
    "ts": 1798612200.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020446-שוקו-חם-חורפי-מתכון-לכוס-גדולה-ליום-גשום",
@@ -239,8 +243,7 @@
    "url": "https://www.srugim.co.il/101020446-שוקו-חם-חורפי-מתכון-לכוס-גדולה-ליום-גשום",
    "time": "Wed, 30 Dec 2026 06:26:58 GMT",
    "ts": 1798612018.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-b180m7gmmg",
@@ -250,8 +253,7 @@
    "time": "Wed, 30 Dec 2026 08:26:13 +0200",
    "ts": 1798611973.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "maariv-article-1403816",
@@ -260,8 +262,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403816",
    "time": "Wed, 30 Dec 2026 06:26:00 GMT",
    "ts": 1798611960.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sjpc117fgml",
@@ -271,8 +272,7 @@
    "time": "Wed, 30 Dec 2026 08:25:47 +0200",
    "ts": 1798611947.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-hkthlxzfxg",
@@ -282,8 +282,7 @@
    "time": "Wed, 30 Dec 2026 08:25:17 +0200",
    "ts": 1798611917.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "srugim-101020445-כך-איראן-מתדלקת-את-ההפגנות-בישראל",
@@ -292,8 +291,7 @@
    "url": "https://www.srugim.co.il/101020445-כך-איראן-מתדלקת-את-ההפגנות-בישראל",
    "time": "Wed, 30 Dec 2026 06:21:57 GMT",
    "ts": 1798611717.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968543",
@@ -302,8 +300,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968543",
    "time": "Wed, 30 Dec 2026 06:21:04 GMT",
    "ts": 1798611664.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bkgoczmfme",
@@ -312,8 +309,7 @@
    "url": "https://www.ynet.co.il/news/article/bkgoczmfme",
    "time": "Wed, 30 Dec 2026 08:18:09 +0200",
    "ts": 1798611489.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403786",
@@ -322,8 +318,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1403786",
    "time": "Wed, 30 Dec 2026 06:16:13 GMT",
    "ts": 1798611373.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bjztlmmf7l",
@@ -332,8 +327,7 @@
    "url": "https://www.ynet.co.il/news/article/bjztlmmf7l",
    "time": "Wed, 30 Dec 2026 08:15:06 +0200",
    "ts": 1798611306.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hk4mewzm7g",
@@ -342,8 +336,7 @@
    "url": "https://www.ynet.co.il/news/article/hk4mewzm7g",
    "time": "Wed, 30 Dec 2026 08:15:03 +0200",
    "ts": 1798611303.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403809",
@@ -352,8 +345,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1403809",
    "time": "Wed, 30 Dec 2026 06:13:54 GMT",
    "ts": 1798611234.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-israel-ptsd-diagnoses-surge-depression-rises",
@@ -362,8 +354,7 @@
    "url": "https://www.i24news.tv/he/news/news/health/israel-ptsd-diagnoses-surge-depression-rises",
    "time": "Wed, 30 Dec 2026 06:13:42 GMT",
    "ts": 1798611222.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1403814",
@@ -372,8 +363,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403814",
    "time": "Wed, 30 Dec 2026 06:12:25 GMT",
    "ts": 1798611145.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403813",
@@ -382,8 +372,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403813",
    "time": "Wed, 30 Dec 2026 06:10:52 GMT",
    "ts": 1798611052.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403812",
@@ -392,8 +381,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403812",
    "time": "Wed, 30 Dec 2026 06:10:49 GMT",
    "ts": 1798611049.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403810",
@@ -402,8 +390,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1403810",
    "time": "Wed, 30 Dec 2026 06:08:49 GMT",
    "ts": 1798610929.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rjdb1mzmme",
@@ -412,8 +399,7 @@
    "url": "https://www.ynet.co.il/news/article/rjdb1mzmme",
    "time": "Wed, 30 Dec 2026 08:07:14 +0200",
    "ts": 1798610834.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020443-צהל-מאשר-חוסל-ראש-חוליית-חמאס-שהחזיק",
@@ -422,8 +408,7 @@
    "url": "https://www.srugim.co.il/101020443-צהל-מאשר-חוסל-ראש-חוליית-חמאס-שהחזיק",
    "time": "Wed, 30 Dec 2026 06:06:40 GMT",
    "ts": 1798610800.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968541",
@@ -432,8 +417,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968541",
    "time": "Wed, 30 Dec 2026 06:05:57 GMT",
    "ts": 1798610757.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-live-news-2026-12-30",
@@ -442,8 +426,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/live-news-2026-12-30",
    "time": "Wed, 30 Dec 2026 06:03:41 GMT",
    "ts": 1798610621.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-israel-restaurants-new-year-eve",
@@ -452,8 +435,7 @@
    "url": "https://www.i24news.tv/he/news/lifestyle/israel-restaurants-new-year-eve",
    "time": "Wed, 30 Dec 2026 06:00:00 GMT",
    "ts": 1798610400.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383968540",
@@ -462,8 +444,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968540",
    "time": "Wed, 30 Dec 2026 06:00:00 GMT",
    "ts": 1798610400.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403805",
@@ -472,8 +453,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1403805",
    "time": "Wed, 30 Dec 2026 05:47:05 GMT",
    "ts": 1798609625.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1403802",
@@ -482,8 +462,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1403802",
    "time": "Wed, 30 Dec 2026 05:45:19 GMT",
    "ts": 1798609519.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968539",
@@ -492,8 +471,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968539",
    "time": "Wed, 30 Dec 2026 05:45:00 GMT",
    "ts": 1798609500.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1403804",
@@ -502,8 +480,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403804",
    "time": "Wed, 30 Dec 2026 05:41:56 GMT",
    "ts": 1798609316.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sjc0os11zml",
@@ -512,8 +489,7 @@
    "url": "https://www.ynet.co.il/news/article/sjc0os11zml",
    "time": "Wed, 30 Dec 2026 07:40:45 +0200",
    "ts": 1798609245.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r111cvzgmqx",
@@ -522,8 +498,7 @@
    "url": "https://www.ynet.co.il/news/article/r111cvzgmqx",
    "time": "Wed, 30 Dec 2026 07:35:48 +0200",
    "ts": 1798608948.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hk3qwzmgqg",
@@ -532,8 +507,7 @@
    "url": "https://www.ynet.co.il/news/article/hk3qwzmgqg",
    "time": "Wed, 30 Dec 2026 07:34:48 +0200",
    "ts": 1798608888.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968538",
@@ -542,8 +516,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968538",
    "time": "Wed, 30 Dec 2026 05:33:49 GMT",
    "ts": 1798608829.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-spanish-airline-resumes-madrid-tel-aviv-flights",
@@ -552,8 +525,7 @@
    "url": "https://www.i24news.tv/he/news/tourism/spanish-airline-resumes-madrid-tel-aviv-flights",
    "time": "Wed, 30 Dec 2026 05:31:05 GMT",
    "ts": 1798608665.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-retatrutide-black-market-warning",
@@ -562,8 +534,7 @@
    "url": "https://www.i24news.tv/he/news/news/health/retatrutide-black-market-warning",
    "time": "Wed, 30 Dec 2026 05:30:00 GMT",
    "ts": 1798608600.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-syi6hfzfxg",
@@ -572,8 +543,7 @@
    "url": "https://www.ynet.co.il/news/article/syi6hfzfxg",
    "time": "Wed, 30 Dec 2026 07:27:50 +0200",
    "ts": 1798608470.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1403800",
@@ -582,8 +552,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1403800",
    "time": "Wed, 30 Dec 2026 05:24:45 GMT",
    "ts": 1798608285.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rji64ozgzqg",
@@ -593,8 +562,7 @@
    "time": "Wed, 30 Dec 2026 07:23:23 +0200",
    "ts": 1798608203.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383968537",
@@ -603,8 +571,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968537",
    "time": "Wed, 30 Dec 2026 05:22:43 GMT",
    "ts": 1798608163.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-s1tm6i11mxe",
@@ -1775,7 +1742,7 @@
   },
   {
    "id": "maariv-article-1403775",
-   "title": "המינוי שהצליח להדליק את מפלגתו של איזנקוט: \"שופכים דלק למדורה\"",
+   "title": "המינוי שהצליח לפצל את חדר ההלבשה של איזנקוט: \"שופכים דלק למדורה\"",
    "text": "סערה במפלגת השלטון בעקבות מינויו של ינאל ג'בארין לדוברו של סגן השר לביטחון הפנים, נמרוד שפר ממפלגת הדמוקרטים. בעקבות חשיפת התבטאויות עבר של ג'בארין ברשתות החברתיות, כמה מחברי מפלגת ישר הביעו הערב (שלישי) התנגדות למינוי במסגרת התכתבות בקבוצת הוואטסאפ הפנימית של המפלגה, שחשף כתב כאן חדשות מיכאל שמש.  מי שהשמיע את הביקורת החריפה ביותר היה ח\"כ אליסף פרץ, שכבר הצביע נגד הקמת ממשלת איזנקוט בניגוד לעמדת סיעתו. \"אם נכון הפרסום על מינוי הדובר שהילל מחבלים לדובר סגן השר לבט\"פ, צריך למנוע ממנו לדרוך בכנסת ישראל. זה תומך טרור מתועב! ביזיון! הוא מטמא את הבית הזה\", כתב פרץ.  גם חברת מפלגתו, שירה שפירא, הביעה חשש מפני ההשלכות הפוליטיות של המינוי. \"מותחים את החבל. שופכים דלק למדורה. הרי יש לנו מטרה גדולה. למה לסכן אותה?\", כתבה. טל אוחנה הוסיפה: \"חייבים למנוע את המינוי הזה בגלוי. אנחנו לא שק החבטות שלו\". השר אלעזר שטרן הצטרף לקריאה לבחינת המינוי.   ברקע הסערה עומדים פרסומים על התבטאויותיו של ג'בארין בעבר. על פי דיווחים שונים, במהלך מבצע \"שומר החומות\" בשנת 2021 פרסם ג'בארין פוסט בערבית שבו התייחס ל\"פלסטין השלמה, מהנהר ועד הים\". ג'בארין שימש בעבר כתב וסגן עורך בדמוקרט TV, ובמהלך מערכת הבחירות האחרונה היה חלק ממערך התקשורת והדוברות של הרשימה המשותפת.  הכירו את ינאל ג׳בארין, יועצו של סגן שר המשטרה החדש. בתמונה עם ראאד סלאח. מה אתה עושה איתו ינאל??? https://t.co/KbFyaOVONZ &mdash; Yakov Sela (@YakovSela) December 29, 2026    יממה אחרי חשיפת ההקלטות של פרץ העימות סביב מינויו של ג'בארין מגיע יממה בלבד לאחר חשיפת הקלטות שבהן נשמע ח\"כ פרץ מותח ביקורת על האפשרות שנציגי המפלגות הערביות והחרדיות ישפיעו על פעילותו של צה\"ל. בהקלטות מפגישה שקיים עם נציגי ארגוני המשרתים והמילואים, שחשף אתמול יובל שגב בחדשות 13, הבהיר פרץ כי לא יסכים למצב שבו אחמד טיבי או יצחק גולדקנופף יקבעו את משימותיהם של חיילי צה\"ל. עוד העריך פרץ כי ישנם חברים נוספים במפלגת ישר השותפים לעמדתו.  בהקלטות מפגישה שקיים עם נציגי ארגוני המשרתים והמילואים, שחשף אתמול יובל שגב בחדשות 13, הבהיר פרץ כי לא יסכים למצב שבו אחמד טיבי או יצחק גולדקנופף יקבעו את משימותיהם של חיילי צה\"ל. עוד העריך פרץ כי ישנם חברים נוספים במפלגת ישר השותפים לעמדתו. בשבוע שעבר התעמת פרץ עם הנהגת מפלגתו גם סביב מתווה הגיוס שמקדמת הממשלה. במהלך ישיבת הסיעה ביקש מראש הממשלה להתייחס לחוות הדעת של גורמי המקצוע במשרד האוצר, שלפיה המתווה לא יביא לגיוס חרדים, והסתייג מהביקורת שהשמיע שר הביטחון אביגדור ליברמן כלפי אנשי המשרד. כזכור, פרץ היה חבר הכנסת היחיד ממפלגתו של ראש הממשלה שהצביע נגד כינון הממשלה. לאחר ההצבעה הבהיר כי בכוונתו להישאר במפלגה ולפעול תחת המשמעת הקואליציונית. אלא שבניגוד לעימותים הקודמים שבהם בלטה התנגדותו של פרץ, הפעם הצטרפו לביקורת גם חברים נוספים במפלגתו של איזנקוט, וחלקם דורשים לפעול בפומבי למניעת המינוי.",
    "url": "https://www.maariv.co.il/news/politics/article-1403775",
    "time": "Tue, 29 Dec 2026 21:40:03 GMT",
@@ -13712,33 +13679,6 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968079",
    "time": "Sun, 27 Dec 2026 19:05:37 GMT",
    "ts": 1798398337.0,
-   "src": "walla"
-  },
-  {
-   "id": "srugim-101020145-מכשול-חדש-לאיזנקוט-זו-הדרישה-של-יהדות",
-   "title": "מכשול חדש לאיזנקוט: זו הדרישה של יהדות התורה",
-   "text": "מחלוקת חדשה בין יהדות התורה למפלגות הקואליציה סביב סעיף בהסכמים הקואליציוניים שעשוי להשפיע על הכיס של הציבור הישראלי",
-   "url": "https://www.srugim.co.il/101020145-מכשול-חדש-לאיזנקוט-זו-הדרישה-של-יהדות",
-   "time": "Sun, 27 Dec 2026 19:04:53 GMT",
-   "ts": 1798398293.0,
-   "src": "srugim"
-  },
-  {
-   "id": "maariv-article-1403044",
-   "title": "הממשלה מקדמת מהפך בסיגריות האלקטרוניות: ההגבלות שבדרך",
-   "text": "הממשלה אישרה היום (ראשון) את הצעת שרת האוצר, לירן אבישר בן חורין ושר הבריאות, איתן גינזבורג להמשך קידום הצעת החוק לפיקוח על מוצרי עישון לצורכי מס, באמצעות החלת דין רציפות, כך נמסר בהדעה משותפת של משרד האוצר ומשרד הבריאות. המהלך הוא חלק ממדיניות משרדי האוצר והבריאות לצמצום נזקי העישון, למניעת התחלת עישון בקרב ילדים ובני נוער ולהתמודדות עם הסחר הבלתי חוקי במוצרי עישון, על רקע העלייה בשימוש בסיגריות אלקטרוניות בקרב בני נוער.  הצעת החוק גובשה בהמשך להמלצות הוועדה לבחינת מדיניות רשות המסים בתחום הסיגריות האלקטרוניות ותחליפי מוצרי עישון, בשיתוף משרד הבריאות. במסגרת הצעת החוק מוצע להסדיר את כלל שרשרת הסחר במוצרי עישון באמצעות חובות רישוי, רישום ודיווח, להרחיב את סמכויות הפיקוח והאכיפה ולהחיל את הוראות החוק על כלל המוצרים המכילים טבק או ניקוטין, מכל מקור שהוא. לצד זאת, הצעת החוק כוללת שינויים במתווה המיסוי על סיגריות אלקטרוניות, כחלק מההתמודדות עם הסחר הבלתי חוקי במוצרים אלו. כמו כן, מוצע לקבוע צבע אחיד (שחור) לסיגריות אלקטרוניות ולהגביל את נפח נוזל האידוי ל-2 מ\"ל במוצר ול-10 מ\"ל בבקבוק מילוי.",
-   "url": "https://www.maariv.co.il/news/health/article-1403044",
-   "time": "Sun, 27 Dec 2026 19:04:00 GMT",
-   "ts": 1798398240.0,
-   "src": "maariv"
-  },
-  {
-   "id": "walla-383968078",
-   "title": "סוף לסיגריות האלקטרוניות? הממשלה אישרה את המשך קידום החוק",
-   "text": "הממשלה אישרה היום (ראשון) את המשך קידומה של הצעת החוק לפיקוח על מוצרי עישון, הכוללת שורת הגבלות על שיווק סיגריות אלקטרוניות, שינויים במיסוי והרחבת סמכויות האכיפה. ההצעה, שמקדמים שר הבריאות איתן גינזבורג ושרת האוצר לירן אבישר בן חורין, תמשיך בהליך החקיקה באמצעות החלת דין רציפות.",
-   "url": "https://www.walla.co.il/news/israel/383968078",
-   "time": "Sun, 27 Dec 2026 19:03:33 GMT",
-   "ts": 1798398213.0,
    "src": "walla"
   }
  ]
