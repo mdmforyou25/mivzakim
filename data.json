@@ -1,14 +1,31 @@
 {
  "items": [
   {
+   "id": "maariv-article-1404470",
+   "title": "גבר בן 61 במצב קשה פונה לביה\"ח פוריה לאחר אירוע אלימות בטבריה",
+   "text": "בשעה 20:11 התקבל דיווח במוקד 101 של מד\"א במרחב ירדן על גבר בן 61 שנפצע באירוע אלימות ברחוב סיני בטבריה. חובשים ופרמדיקים של מד\"א העניקו טיפול רפואי ופינו למרכז הרפואי צפון (פוריה), כאשר הוא במצב קשה, עם פציעה חודרת. *פרמדיקית מד\"א אוריה שלמה וחובש רפואת חירום במד\"א אוראל ביטון סיפרו: \"כשהגענו למקום הבחנו בגבר בן 61, שסובל מפציעה חודרת בגופו. הענקנו לו טיפול רפואי שכלל עצירת דימומים ומתן תרופות ופינינו אותו בניידת טיפול נמרץ של מד\"א לבית החולים כשמצבו קשה ויציב והוא בהכרה מלאה\".",
+   "url": "https://www.maariv.co.il/breaking-news/article-1404470",
+   "time": "Thu, 31 Dec 2026 18:39:00 GMT",
+   "ts": 1798742340.0,
+   "src": "maariv"
+  },
+  {
+   "id": "ynet-hknwxmnz7l",
+   "title": "גבר נדקר בטבריה, מצבו קשה",
+   "text": "גבר כבן 61 נדקר ברחוב סיני בטבריה ונפצע באורח קשה. צוות מד\"א פינה אותו למרכז הרפואי פוריה בעיר.",
+   "url": "https://www.ynet.co.il/news/article/hknwxmnz7l",
+   "time": "Thu, 31 Dec 2026 20:34:27 +0200",
+   "ts": 1798742067.0,
+   "src": "ynet"
+  },
+  {
    "id": "walla-383968925",
    "title": "גבר בן 61 נפצע קשה באירוע אלימות בטבריה",
    "text": "גבר בן 61 נפצע הערב (חמישי) באורח קשה באירוע אלימות ברחוב סיני בטבריה. צוותי מד\"א העניקו לו טיפול רפואי ופינו אותו למרכז הרפואי צפון (פוריה) כשהוא בהכרה מלאה, במצב קשה ויציב וסובל מפציעה חודרת.",
    "url": "https://www.walla.co.il/news/breaking-news/383968925",
    "time": "Thu, 31 Dec 2026 18:34:05 GMT",
    "ts": 1798742045.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404469",
@@ -17,8 +34,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404469",
    "time": "Thu, 31 Dec 2026 18:29:57 GMT",
    "ts": 1798741797.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rk0000znzmg",
@@ -27,8 +43,7 @@
    "url": "https://www.ynet.co.il/news/article/rk0000znzmg",
    "time": "Thu, 31 Dec 2026 20:29:10 +0200",
    "ts": 1798741750.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968924",
@@ -37,8 +52,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968924",
    "time": "Thu, 31 Dec 2026 18:28:56 GMT",
    "ts": 1798741736.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968923",
@@ -47,8 +61,7 @@
    "url": "https://www.walla.co.il/news/israel/383968923",
    "time": "Thu, 31 Dec 2026 18:28:41 GMT",
    "ts": 1798741721.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bjmzna7mxg",
@@ -57,8 +70,7 @@
    "url": "https://www.ynet.co.il/news/article/bjmzna7mxg",
    "time": "Thu, 31 Dec 2026 20:27:41 +0200",
    "ts": 1798741661.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020629-אפרת-קרסנר-יונה-קראוס",
@@ -67,8 +79,7 @@
    "url": "https://www.srugim.co.il/101020629-אפרת-קרסנר-יונה-קראוס",
    "time": "Thu, 31 Dec 2026 18:26:12 GMT",
    "ts": 1798741572.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020675-טראמפ-יחליט-בתוך-ימים-ספורים-אם-לתקוף",
@@ -77,8 +88,7 @@
    "url": "https://www.srugim.co.il/101020675-טראמפ-יחליט-בתוך-ימים-ספורים-אם-לתקוף",
    "time": "Thu, 31 Dec 2026 18:25:18 GMT",
    "ts": 1798741518.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-r1xbm9xgqx",
@@ -87,8 +97,7 @@
    "url": "https://www.ynet.co.il/news/article/r1xbm9xgqx",
    "time": "Thu, 31 Dec 2026 20:22:20 +0200",
    "ts": 1798741340.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hy0atznz7e",
@@ -97,8 +106,7 @@
    "url": "https://www.ynet.co.il/news/article/hy0atznz7e",
    "time": "Thu, 31 Dec 2026 20:18:44 +0200",
    "ts": 1798741124.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-us-officials-trump-decide-iran-strike-days",
@@ -107,8 +115,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/us-officials-trump-decide-iran-strike-days",
    "time": "Thu, 31 Dec 2026 18:17:15 GMT",
    "ts": 1798741035.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-skfbdzvg7g",
@@ -117,8 +124,7 @@
    "url": "https://www.ynet.co.il/news/article/skfbdzvg7g",
    "time": "Thu, 31 Dec 2026 20:14:19 +0200",
    "ts": 1798740859.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1bofznfml",
@@ -127,8 +133,7 @@
    "url": "https://www.ynet.co.il/news/article/r1bofznfml",
    "time": "Thu, 31 Dec 2026 20:14:01 +0200",
    "ts": 1798740841.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-skqqjznfqg",
@@ -137,8 +142,7 @@
    "url": "https://www.ynet.co.il/news/article/skqqjznfqg",
    "time": "Thu, 31 Dec 2026 20:13:25 +0200",
    "ts": 1798740805.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sky5ymvmqg",
@@ -148,8 +152,7 @@
    "time": "Thu, 31 Dec 2026 20:12:23 +0200",
    "ts": 1798740743.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "i24-live-news-2026-12-31",
@@ -158,8 +161,7 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-31",
    "time": "Thu, 31 Dec 2026 18:07:02 GMT",
    "ts": 1798740422.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1404465",
@@ -168,8 +170,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404465",
    "time": "Thu, 31 Dec 2026 18:03:21 GMT",
    "ts": 1798740201.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968922",
@@ -178,8 +179,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968922",
    "time": "Thu, 31 Dec 2026 18:00:52 GMT",
    "ts": 1798740052.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-b1l11dzvfme",
@@ -188,8 +188,7 @@
    "url": "https://www.ynet.co.il/news/article/b1l11dzvfme",
    "time": "Thu, 31 Dec 2026 20:00:46 +0200",
    "ts": 1798740046.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404464",
@@ -198,8 +197,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404464",
    "time": "Thu, 31 Dec 2026 17:59:42 GMT",
    "ts": 1798739982.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020673-נתניהו-תוקף-את-ליברמן-התגובה-המתרפסת",
@@ -208,8 +206,7 @@
    "url": "https://www.srugim.co.il/101020673-נתניהו-תוקף-את-ליברמן-התגובה-המתרפסת",
    "time": "Thu, 31 Dec 2026 17:55:36 GMT",
    "ts": 1798739736.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020674-נתוני-אוגדת-איוש-הכי-מעט-פיגועים-מאז",
@@ -218,8 +215,7 @@
    "url": "https://www.srugim.co.il/101020674-נתוני-אוגדת-איוש-הכי-מעט-פיגועים-מאז",
    "time": "Thu, 31 Dec 2026 17:54:40 GMT",
    "ts": 1798739680.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rk1vmgvzqg",
@@ -228,8 +224,7 @@
    "url": "https://www.ynet.co.il/news/article/rk1vmgvzqg",
    "time": "Thu, 31 Dec 2026 19:50:37 +0200",
    "ts": 1798739437.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020672-דרמה-סמוך-לירושלים-נער-שנתקע-על-צוק-חולץ",
@@ -238,8 +233,7 @@
    "url": "https://www.srugim.co.il/101020672-דרמה-סמוך-לירושלים-נער-שנתקע-על-צוק-חולץ",
    "time": "Thu, 31 Dec 2026 17:44:56 GMT",
    "ts": 1798739096.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1404461",
@@ -248,8 +242,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404461",
    "time": "Thu, 31 Dec 2026 17:42:07 GMT",
    "ts": 1798738927.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-right-wing-protests-against-eisenkot-government",
@@ -258,8 +251,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/right-wing-protests-against-eisenkot-government",
    "time": "Thu, 31 Dec 2026 17:41:29 GMT",
    "ts": 1798738889.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383968920",
@@ -268,8 +260,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968920",
    "time": "Thu, 31 Dec 2026 17:38:06 GMT",
    "ts": 1798738686.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968919",
@@ -278,8 +269,7 @@
    "url": "https://www.walla.co.il/news/israel/383968919",
    "time": "Thu, 31 Dec 2026 17:37:57 GMT",
    "ts": 1798738677.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-judea-samaria-division-2026-lowest-attacks-15",
@@ -288,8 +278,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/judea-samaria-division-2026-lowest-attacks-15",
    "time": "Thu, 31 Dec 2026 17:37:26 GMT",
    "ts": 1798738646.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383968918",
@@ -298,8 +287,7 @@
    "url": "https://www.walla.co.il/news/israel/383968918",
    "time": "Thu, 31 Dec 2026 17:36:40 GMT",
    "ts": 1798738600.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-sjqygmemxl",
@@ -308,8 +296,7 @@
    "url": "https://www.ynet.co.il/news/article/sjqygmemxl",
    "time": "Thu, 31 Dec 2026 19:35:23 +0200",
    "ts": 1798738523.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020671-שולי-רנד-מפתיע-זה-מה-שקורה-היום-בין-מיכל",
@@ -318,8 +305,7 @@
    "url": "https://www.srugim.co.il/101020671-שולי-רנד-מפתיע-זה-מה-שקורה-היום-בין-מיכל",
    "time": "Thu, 31 Dec 2026 17:33:20 GMT",
    "ts": 1798738400.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-sj3u311vmql",
@@ -328,8 +314,7 @@
    "url": "https://www.ynet.co.il/news/article/sj3u311vmql",
    "time": "Thu, 31 Dec 2026 19:29:58 +0200",
    "ts": 1798738198.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkqmemezxx",
@@ -338,8 +323,7 @@
    "url": "https://www.ynet.co.il/news/article/rkqmemezxx",
    "time": "Thu, 31 Dec 2026 19:27:04 +0200",
    "ts": 1798738024.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-eisenkot-approves-security-advisory-committee",
@@ -348,8 +332,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/eisenkot-approves-security-advisory-committee",
    "time": "Thu, 31 Dec 2026 17:26:23 GMT",
    "ts": 1798737983.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020670-בעקבות-הסערה-סביב-אייל-גולן-מנהלו-האישי",
@@ -358,8 +341,7 @@
    "url": "https://www.srugim.co.il/101020670-בעקבות-הסערה-סביב-אייל-גולן-מנהלו-האישי",
    "time": "Thu, 31 Dec 2026 17:25:47 GMT",
    "ts": 1798737947.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1404454",
@@ -368,8 +350,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404454",
    "time": "Thu, 31 Dec 2026 17:22:52 GMT",
    "ts": 1798737772.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020668-צבעוני-ומרענן-סלט-בטטה-חמוציות-ופקאן",
@@ -378,8 +359,7 @@
    "url": "https://www.srugim.co.il/101020668-צבעוני-ומרענן-סלט-בטטה-חמוציות-ופקאן",
    "time": "Thu, 31 Dec 2026 17:15:59 GMT",
    "ts": 1798737359.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020667-בליכוד-תוקפים-בחריפות-איזנקוט-מסכן-את",
@@ -388,8 +368,7 @@
    "url": "https://www.srugim.co.il/101020667-בליכוד-תוקפים-בחריפות-איזנקוט-מסכן-את",
    "time": "Thu, 31 Dec 2026 17:12:16 GMT",
    "ts": 1798737136.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hyvi2zvg7g",
@@ -398,8 +377,7 @@
    "url": "https://www.ynet.co.il/news/article/hyvi2zvg7g",
    "time": "Thu, 31 Dec 2026 19:11:49 +0200",
    "ts": 1798737109.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404446",
@@ -408,8 +386,7 @@
    "url": "https://www.maariv.co.il/news/health/article-1404446",
    "time": "Thu, 31 Dec 2026 17:07:25 GMT",
    "ts": 1798736845.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020664-הפוגה-ארוכה-מהגשם-הסערה-הבאה-בדרך-תחזית",
@@ -418,8 +395,7 @@
    "url": "https://www.srugim.co.il/101020664-הפוגה-ארוכה-מהגשם-הסערה-הבאה-בדרך-תחזית",
    "time": "Thu, 31 Dec 2026 17:06:09 GMT",
    "ts": 1798736769.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020666-מיכאל-שמש-על-בגץ-דבר-אחד-לא-השתנה",
@@ -428,8 +404,7 @@
    "url": "https://www.srugim.co.il/101020666-מיכאל-שמש-על-בגץ-דבר-אחד-לא-השתנה",
    "time": "Thu, 31 Dec 2026 17:05:02 GMT",
    "ts": 1798736702.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1404449",
@@ -438,8 +413,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1404449",
    "time": "Thu, 31 Dec 2026 17:04:35 GMT",
    "ts": 1798736675.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020665-כמעט-70-אלף-יהודים-עלו-להר-הבית-ב-2026",
@@ -448,8 +422,7 @@
    "url": "https://www.srugim.co.il/101020665-כמעט-70-אלף-יהודים-עלו-להר-הבית-ב-2026",
    "time": "Thu, 31 Dec 2026 17:00:57 GMT",
    "ts": 1798736457.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rjhibkegxl",
@@ -459,8 +432,7 @@
    "time": "Thu, 31 Dec 2026 19:00:44 +0200",
    "ts": 1798736444.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-b1bktqabql",
@@ -470,8 +442,7 @@
    "time": "Thu, 31 Dec 2026 19:00:00 +0200",
    "ts": 1798736400.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-b1mf1111ngmg",
@@ -480,8 +451,7 @@
    "url": "https://www.ynet.co.il/news/article/b1mf1111ngmg",
    "time": "Thu, 31 Dec 2026 18:59:30 +0200",
    "ts": 1798736370.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sjvnvbezmx",
@@ -491,8 +461,7 @@
    "time": "Thu, 31 Dec 2026 18:58:17 +0200",
    "ts": 1798736297.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "i24-ichilov-infant-dies-severe-infection",
@@ -501,8 +470,7 @@
    "url": "https://www.i24news.tv/he/news/news/health/ichilov-infant-dies-severe-infection",
    "time": "Thu, 31 Dec 2026 16:56:22 GMT",
    "ts": 1798736182.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-bk11vobemxx",
@@ -511,8 +479,7 @@
    "url": "https://www.ynet.co.il/news/article/bk11vobemxx",
    "time": "Thu, 31 Dec 2026 18:54:36 +0200",
    "ts": 1798736076.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968915",
@@ -521,8 +488,7 @@
    "url": "https://www.walla.co.il/news/israel/383968915",
    "time": "Thu, 31 Dec 2026 16:52:32 GMT",
    "ts": 1798735952.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968914",
@@ -531,8 +497,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968914",
    "time": "Thu, 31 Dec 2026 16:49:50 GMT",
    "ts": 1798735790.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-skd0081vmme",
@@ -541,8 +506,7 @@
    "url": "https://www.ynet.co.il/news/article/skd0081vmme",
    "time": "Thu, 31 Dec 2026 18:44:46 +0200",
    "ts": 1798735486.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-outpost-evacuation-samaria-road-blocked-by",
@@ -551,8 +515,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/outpost-evacuation-samaria-road-blocked-by",
    "time": "Thu, 31 Dec 2026 16:43:16 GMT",
    "ts": 1798735396.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1404442",
@@ -561,8 +524,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404442",
    "time": "Thu, 31 Dec 2026 16:43:05 GMT",
    "ts": 1798735385.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-h1e6bwvzml",
@@ -571,8 +533,7 @@
    "url": "https://www.ynet.co.il/news/article/h1e6bwvzml",
    "time": "Thu, 31 Dec 2026 18:42:31 +0200",
    "ts": 1798735351.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968913",
@@ -581,8 +542,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968913",
    "time": "Thu, 31 Dec 2026 16:41:46 GMT",
    "ts": 1798735306.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020663-הסיבה-לתקיפה-האמריקאית-המשטר-האיראני",
@@ -591,8 +551,7 @@
    "url": "https://www.srugim.co.il/101020663-הסיבה-לתקיפה-האמריקאית-המשטר-האיראני",
    "time": "Thu, 31 Dec 2026 16:36:21 GMT",
    "ts": 1798734981.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1404436",
@@ -601,8 +560,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404436",
    "time": "Thu, 31 Dec 2026 16:35:30 GMT",
    "ts": 1798734930.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bytex11vzmx",
@@ -13702,24 +13660,6 @@
    "time": "Tue, 29 Dec 2026 12:54:18 GMT",
    "ts": 1798548858.0,
    "src": "i24"
-  },
-  {
-   "id": "srugim-101020382-19-ימים-בתפקיד-יאיר-גולן-הופך-את-ההחלטה",
-   "title": "19 ימים בתפקיד: יאיר גולן הופך את ההחלטה של בן גביר",
-   "text": "השר יאיר גולן ממשיך למחוק את חותמו של קודמו בתפקיד, איתמר בן גביר, ומציג שני שינויים במשרדו לאחר 19 ימים בלבד",
-   "url": "https://www.srugim.co.il/101020382-19-ימים-בתפקיד-יאיר-גולן-הופך-את-ההחלטה",
-   "time": "Tue, 29 Dec 2026 12:51:45 GMT",
-   "ts": 1798548705.0,
-   "src": "srugim"
-  },
-  {
-   "id": "maariv-article-1403616",
-   "title": "הפצ\"ר על הביקורת נגד צה\"ל: \"יש משהו מעוות לחלוטין\"",
-   "text": "הפרקליט הצבאי הראשי, אלוף איתי אופיר, התייחס הבוקר לשתיים מהסוגיות הנפיצות ביותר בחברה הישראלית, המשליכות גם על פעילות צה\"ל: התגברות אירועי הפשיעה הלאומנית ביהודה ושומרון והדיונים על חוק הגיוס. בדברים שנשא בוועידת המשפט של לשכת עורכי הדין, גינה אופיר בחריפות את האלימות ביהודה ושומרון, הציג את עמדת צה\"ל בנוגע למתווה הגיוס המתגבש והתייחס גם לביקורת הבינלאומית על פעילות הצבא במהלך המלחמה. \"הפשיעה הלאומנית הגואה באיו\"ש היא אתגר מבצעי\" בפתח דבריו התייחס הפצ\"ר להתגברות אירועי האלימות הלאומנית ביהודה ושומרון והבהיר כי מדובר בתופעה חמורה, המנוגדת לערכי צה\"ל ולערכיה של מדינת ישראל.  \"בימים אלה, בנוסף לאתגרים העצומים הכרוכים בפעילות המבצעית של צה\"ל ובמערכה המדינית-משפטית, אנו נדרשים להתמודד גם עם אתגרים מורכבים הנוגעים לאכיפת הדין ולשמירה על הביטחון והסדר הציבורי באיזורים הנתונים לאחריות של צה\"ל. אחד הבולטים שבהם הוא התגברות אירועי הפשיעה הלאומנית באזור יהודה ושומרון. זו תופעה חמורה ובזויה, העומדת בסתירה מוחלטת לערכים דמוקרטיים של חברה מתוקנת, וגם לערכים יהודיים. זו אינה דרכו של צה\"ל, זו אינה דרכה של מדינת ישראל כמדינה יהודית ודמוקרטית. הפשיעה הלאומנית הגואה באיו\"ש היא אתגר מבצעי, אתגר אזרחי וחינוכי, אתגר שיטורי, וגם אתגר משפטי\". \"כל הסדר שייקבע צריך לתת ביטוי לצרכי צה\"ל\" סוגיה מרכזית נוספת שאליה התייחס אופיר, החבר בוועדת שקדי, היא מתווה הגיוס שמקדמת הממשלה. הפצ\"ר הדגיש כי כל הסדר שייקבע חייב להתחשב בצרכיו המבצעיים של הצבא, בעקרון צבא העם ובדרישות החוק. \"השילוב שלנו וההבנה שלנו איך הצרכים המבצעיים באים לידי ביטוי, ביתר שאת גם בימים אלה בכל הנוגע להחלטת הממשלה לקידום מתווה גיוס והסדרת השירות - נושא חשוב ביטחונית, חברתית, כלכלית וציבורית. בנושא הזה, עמדתנו, כפי שהוצגה לאורך כל הדרך, היא ברורה - כל הסדר שייקבע צריך לתת ביטוי לצרכי צה\"ל, להיותו צבא העם ולעמוד בגדרי הדין\". \"מערכה רחבה על הלגיטימציה של צה\"ל\" בהמשך נאומו עסק הפרקליט הצבאי הראשי בסוגיית טוהר הנשק ובחובתו של צה\"ל לצמצם ככל הניתן פגיעה באזרחים במהלך הלחימה. אופיר מתח ביקורת על השימוש שעושים, לדבריו, מבקרי ישראל במונחים משפטיים שנועדו דווקא להבטיח את עמידת הצבא בכללי הדין הבינלאומי.  \"צמצום הנזק האגבי הוא חלק מתורת הלחימה הצבאית, מתוך מחויבות לכללים המשפטיים. יש משהו מעוות לחלוטין באופן שבו מונח כזה, שתכליתו לבטא את המחויבות להימנע מפגיעה באוכלוסייה אזרחית ככל הניתן, הופך למונח שמשתמשים בו המבקרים כדי לפגוע בלגיטימציה של צה\"ל ושל פעולותיו. זוהי רק דוגמה למערכה הרחבה על הלגיטימציה של צה\"ל ושל מדינת ישראל לפעול להגנה על אזרחי ישראל\". \"התכלית של המערכה הזו היא תכלית מדינית\" הסביר אופיר, \"אך הכלים הם לא פעם כלים משפטיים, והשפה היא שפה משפטית. האירועים הבולטים והמוכרים ביותר הם ההליכים בפני בית הדין הפלילי הבין-לאומי, בטענה לקיומם של חשדות לפשעי מלחמה; וההליך בפני בית הדין הבין-לאומי לצדק בהאג, שבו מעלה דרום אפריקה את הטענה חסרת השחר והשקרית בדבר ביצוע 'רצח עם' ברצועת עזה\". אופיר הדגיש כי השמירה על הדין אינה עומדת בסתירה למשימות המבצעיות של צה\"ל, אלא מהווה חלק בלתי נפרד מהן. לדבריו, הייעוץ המשפטי הניתן למפקדים מחייב היכרות מעמיקה לא רק עם החוק, אלא גם עם המציאות בשדה הקרב, האיומים והצורך בקבלת החלטות בתנאי לחץ. \"לצד זאת, צה\"ל הוא צבאה של מדינה יהודית ודמוקרטית, וככזה הוא צבא שומר חוק. בראייתי המחויבות לדין אינה עומדת בניגוד למשימות אלו, אלא היא חלק בלתי נפרד מהדרך שבה צה\"ל מממש אותן. גם תפקידה של הפרקליטות הצבאית נגזר מן התפיסה הזו. כדי למלא את תפקידנו, אין די בהיכרות מעמיקה עם הדין. עלינו להבין את המציאות המבצעית, את האיומים שמולם ניצבים הכוחות, את הדילמות של המפקדים ואת הצורך לקבל החלטות מורכבות, לעיתים בתנאים של אי-ודאות ותחת לחץ זמן. רק מתוך הבנה כזו ניתן להעניק ייעוץ משפטי מקצועי, אפקטיבי, רלוונטי ומעשי. בהתאם לכך, המעורבות שלנו באה לידי ביטוי בכל תהליך במסגרת שלב הייעוץ המשפטי, והכל - כדי לסייע לצה\"ל לממש את משימותיו בהתאם לדין\".",
-   "url": "https://www.maariv.co.il/news/military/article-1403616",
-   "time": "Tue, 29 Dec 2026 12:47:21 GMT",
-   "ts": 1798548441.0,
-   "src": "maariv"
   }
  ]
 }
