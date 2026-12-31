@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "id": "srugim-101020655-דיווח-ראשוני-רעידת-אדמה-הורגשה-בערבה",
+   "title": "דיווח ראשוני: רעידת אדמה הורגשה בערבה",
+   "text": "",
+   "url": "https://www.srugim.co.il/101020655-דיווח-ראשוני-רעידת-אדמה-הורגשה-בערבה",
+   "time": "Thu, 31 Dec 2026 15:20:40 GMT",
+   "ts": 1798730440.0,
+   "src": "srugim"
+  },
+  {
    "id": "maariv-article-1404402",
    "title": "החשוד מהאירוע בנתב\"ג פונה לשמי-אסף הרופא, מצבו בינוני ויציב",
    "text": "מהמרכז הרפואי שמיר אסף הרופא נמסר כי מלר\"ד שמיר קיבל את החשוד מהאירוע בנתב\"ג, גבר בשנות ה-30 לחייו. מצבו בינוני-יציב. לחצו כאן לידיעה המלאה על האירוע &gt;&gt;&gt;",
@@ -17,8 +26,16 @@
    "url": "https://www.ynet.co.il/news/article/SypFGe4MXg",
    "time": "Thu, 31 Dec 2026 17:19:32 +0200",
    "ts": 1798730372.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
+  },
+  {
+   "id": "i24-light-earthquake-felt-arava-region",
+   "title": "לפני זמן קצר: רעידת אדמה קלה הורגשה באזור הערבה",
+   "text": "המכון הגאולוגי עדכן שבשעה 16:59 התרחשה רעידת אדמה באזור הערבה • עוצמתה על פי הערכה ראשונית היא 3.8",
+   "url": "https://www.i24news.tv/he/news/news/local/light-earthquake-felt-arava-region",
+   "time": "Thu, 31 Dec 2026 15:19:30 GMT",
+   "ts": 1798730370.0,
+   "src": "i24"
   },
   {
    "id": "maariv-article-1404385",
@@ -37,8 +54,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968901",
    "time": "Thu, 31 Dec 2026 15:17:34 GMT",
    "ts": 1798730254.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-r1xuwxegqx",
@@ -47,8 +63,7 @@
    "url": "https://www.ynet.co.il/news/article/r1xuwxegqx",
    "time": "Thu, 31 Dec 2026 17:16:17 +0200",
    "ts": 1798730177.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404400",
@@ -67,8 +82,7 @@
    "url": "https://www.ynet.co.il/news/article/hkjary4fxe",
    "time": "Thu, 31 Dec 2026 17:12:05 +0200",
    "ts": 1798729925.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-culture-2026-year-in-review",
@@ -77,8 +91,7 @@
    "url": "https://www.i24news.tv/he/news/weekend-magazine/culture-2026-year-in-review",
    "time": "Thu, 31 Dec 2026 15:11:14 GMT",
    "ts": 1798729874.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1404398",
@@ -97,8 +110,7 @@
    "url": "https://www.ynet.co.il/news/article/byg3ro7gxl",
    "time": "Thu, 31 Dec 2026 17:04:10 +0200",
    "ts": 1798729450.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020653-לא-מרימים-יד-איש-על-אחיו-כך-נעצור-את",
@@ -107,8 +119,7 @@
    "url": "https://www.srugim.co.il/101020653-לא-מרימים-יד-איש-על-אחיו-כך-נעצור-את",
    "time": "Thu, 31 Dec 2026 15:02:29 GMT",
    "ts": 1798729349.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1404397",
@@ -127,8 +138,7 @@
    "url": "https://www.ynet.co.il/news/article/syld6j4fme",
    "time": "Thu, 31 Dec 2026 16:59:32 +0200",
    "ts": 1798729172.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404384",
@@ -147,8 +157,7 @@
    "url": "https://www.ynet.co.il/news/article/bkkpjynmqx",
    "time": "Thu, 31 Dec 2026 16:50:25 +0200",
    "ts": 1798728625.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404395",
@@ -167,8 +176,7 @@
    "url": "https://www.ynet.co.il/news/article/hyovicmzqg",
    "time": "Thu, 31 Dec 2026 16:43:59 +0200",
    "ts": 1798728239.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404391",
@@ -187,8 +195,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968895",
    "time": "Thu, 31 Dec 2026 14:43:01 GMT",
    "ts": 1798728181.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404389",
@@ -207,8 +214,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/kiryat-ata-crash-boy-14-dies-of-wounds",
    "time": "Thu, 31 Dec 2026 14:40:01 GMT",
    "ts": 1798728001.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020652-אברי-גלעד-מתוודה-התמכרתי-זה-סם-חזק",
@@ -217,8 +223,7 @@
    "url": "https://www.srugim.co.il/101020652-אברי-גלעד-מתוודה-התמכרתי-זה-סם-חזק",
    "time": "Thu, 31 Dec 2026 14:39:18 GMT",
    "ts": 1798727958.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bkhe8jvmqe",
@@ -227,8 +232,7 @@
    "url": "https://www.ynet.co.il/news/article/bkhe8jvmqe",
    "time": "Thu, 31 Dec 2026 16:36:31 +0200",
    "ts": 1798727791.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020651-קם-לשירותים-באמצע-הלילה-וגילה-שזכה-ב-65",
@@ -237,8 +241,7 @@
    "url": "https://www.srugim.co.il/101020651-קם-לשירותים-באמצע-הלילה-וגילה-שזכה-ב-65",
    "time": "Thu, 31 Dec 2026 14:34:32 GMT",
    "ts": 1798727672.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968894",
@@ -247,8 +250,7 @@
    "url": "https://www.walla.co.il/news/israel/383968894",
    "time": "Thu, 31 Dec 2026 14:32:55 GMT",
    "ts": 1798727575.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020624-נתניהו-מסמל-את-האריה-שלא-נכנע-העולם-שונא",
@@ -257,8 +259,7 @@
    "url": "https://www.srugim.co.il/101020624-נתניהו-מסמל-את-האריה-שלא-נכנע-העולם-שונא",
    "time": "Thu, 31 Dec 2026 14:31:38 GMT",
    "ts": 1798727498.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-b1saiyvfxg",
@@ -267,8 +268,7 @@
    "url": "https://www.ynet.co.il/news/article/b1saiyvfxg",
    "time": "Thu, 31 Dec 2026 16:30:54 +0200",
    "ts": 1798727454.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404386",
@@ -287,8 +287,7 @@
    "url": "https://www.i24news.tv/he/news/international/new-year-2027-celebrations",
    "time": "Thu, 31 Dec 2026 14:30:46 GMT",
    "ts": 1798727446.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020650-שיחה-מדינית-איזנקוט-הזמין-את-חאבייר",
@@ -297,8 +296,7 @@
    "url": "https://www.srugim.co.il/101020650-שיחה-מדינית-איזנקוט-הזמין-את-חאבייר",
    "time": "Thu, 31 Dec 2026 14:29:32 GMT",
    "ts": 1798727372.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020648-ארגון-השמאל-דורש-מהמפכל-לשים-סוף-לתופעה",
@@ -307,8 +305,7 @@
    "url": "https://www.srugim.co.il/101020648-ארגון-השמאל-דורש-מהמפכל-לשים-סוף-לתופעה",
    "time": "Thu, 31 Dec 2026 14:28:22 GMT",
    "ts": 1798727302.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-by10nyefxl",
@@ -317,8 +314,7 @@
    "url": "https://www.ynet.co.il/news/article/by10nyefxl",
    "time": "Thu, 31 Dec 2026 16:25:48 +0200",
    "ts": 1798727148.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404383",
@@ -337,8 +333,7 @@
    "url": "https://www.srugim.co.il/101020645-קנס-של-רבע-מיליון-שקל-על-עיריית-תל-אביב",
    "time": "Thu, 31 Dec 2026 14:24:57 GMT",
    "ts": 1798727097.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020649-תאונת-הקורקינט-שי-אזערי-בן-ה-14-נפטר",
@@ -347,8 +342,7 @@
    "url": "https://www.srugim.co.il/101020649-תאונת-הקורקינט-שי-אזערי-בן-ה-14-נפטר",
    "time": "Thu, 31 Dec 2026 14:24:26 GMT",
    "ts": 1798727066.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-r1umhkemxl",
@@ -357,8 +351,7 @@
    "url": "https://www.ynet.co.il/news/article/r1umhkemxl",
    "time": "Thu, 31 Dec 2026 16:23:24 +0200",
    "ts": 1798727004.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020647-גיא-הוכמן-במחווה-יוצאת-דופן-שרק-נהיה",
@@ -367,8 +360,7 @@
    "url": "https://www.srugim.co.il/101020647-גיא-הוכמן-במחווה-יוצאת-דופן-שרק-נהיה",
    "time": "Thu, 31 Dec 2026 14:22:06 GMT",
    "ts": 1798726926.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bk4j4jng7x",
@@ -377,8 +369,7 @@
    "url": "https://www.ynet.co.il/news/article/bk4j4jng7x",
    "time": "Thu, 31 Dec 2026 16:22:05 +0200",
    "ts": 1798726925.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404382",
@@ -407,8 +398,7 @@
    "url": "https://www.walla.co.il/news/israel/383968892",
    "time": "Thu, 31 Dec 2026 14:19:38 GMT",
    "ts": 1798726778.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404380",
@@ -427,8 +417,7 @@
    "url": "https://www.ynet.co.il/news/article/rJwS4J4Gmx",
    "time": "Thu, 31 Dec 2026 16:18:38 +0200",
    "ts": 1798726718.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404379",
@@ -447,8 +436,7 @@
    "url": "https://www.ynet.co.il/news/article/bkrtgkvz7g",
    "time": "Thu, 31 Dec 2026 16:15:50 +0200",
    "ts": 1798726550.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968890",
@@ -457,8 +445,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968890",
    "time": "Thu, 31 Dec 2026 14:15:43 GMT",
    "ts": 1798726543.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020644-אירוע-ירי-בחניון-בנתבג-ההמראות-נעצרו",
@@ -467,8 +454,7 @@
    "url": "https://www.srugim.co.il/101020644-אירוע-ירי-בחניון-בנתבג-ההמראות-נעצרו",
    "time": "Thu, 31 Dec 2026 14:15:21 GMT",
    "ts": 1798726521.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bjg0gjemqe",
@@ -477,8 +463,7 @@
    "url": "https://www.ynet.co.il/news/article/bjg0gjemqe",
    "time": "Thu, 31 Dec 2026 16:15:18 +0200",
    "ts": 1798726518.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-ben-gurion-airport-ramming-attempt-guard",
@@ -487,8 +472,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/ben-gurion-airport-ramming-attempt-guard",
    "time": "Thu, 31 Dec 2026 14:14:45 GMT",
    "ts": 1798726485.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1404370",
@@ -517,8 +501,7 @@
    "url": "https://www.ynet.co.il/news/article/syxnzkegql",
    "time": "Thu, 31 Dec 2026 16:13:15 +0200",
    "ts": 1798726395.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404377",
@@ -537,8 +520,7 @@
    "url": "https://www.i24news.tv/he/news/science-and-technology/pro-iranian-hackers-claim-air-force-base-cameras",
    "time": "Thu, 31 Dec 2026 14:08:36 GMT",
    "ts": 1798726116.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-syhhl1nf7g",
@@ -547,8 +529,7 @@
    "url": "https://www.ynet.co.il/news/article/syhhl1nf7g",
    "time": "Thu, 31 Dec 2026 16:05:43 +0200",
    "ts": 1798725943.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404374",
@@ -567,8 +548,7 @@
    "url": "https://www.ynet.co.il/news/article/b1wqe14zxx",
    "time": "Thu, 31 Dec 2026 16:04:58 +0200",
    "ts": 1798725898.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020642-איראן-באיום-חדש-הכוחות-מוכנים-לפעולה",
@@ -577,8 +557,7 @@
    "url": "https://www.srugim.co.il/101020642-איראן-באיום-חדש-הכוחות-מוכנים-לפעולה",
    "time": "Thu, 31 Dec 2026 14:04:41 GMT",
    "ts": 1798725881.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968885",
@@ -587,8 +566,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968885",
    "time": "Thu, 31 Dec 2026 14:04:13 GMT",
    "ts": 1798725853.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404372",
@@ -13707,24 +13685,6 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1403551",
    "time": "Tue, 29 Dec 2026 10:22:33 GMT",
    "ts": 1798539753.0,
-   "src": "maariv"
-  },
-  {
-   "id": "srugim-101020354-עיתון-המודיע-חטף-מכה-משפטית-ישלם-רבע",
-   "title": "עיתון המודיע חטף מכה משפטית: ישלם רבע מיליון שקל",
-   "text": "בית המשפט המחוזי בירושלים דחה את ערעור עיתון 'המודיע' בפרשת תביעת לשון הרע של ארבעה תושבי מעלה עמוס. העיתון יפצה את התובעים בסכום כולל של כ-250 אלף שקלים",
-   "url": "https://www.srugim.co.il/101020354-עיתון-המודיע-חטף-מכה-משפטית-ישלם-רבע",
-   "time": "Tue, 29 Dec 2026 10:19:32 GMT",
-   "ts": 1798539572.0,
-   "src": "srugim"
-  },
-  {
-   "id": "maariv-article-1403550",
-   "title": "רצתה לצלם סרטון ויראלי - ונמלטה בצרחות כשבניין בן 11 קומות קרס",
-   "text": "סרטון שנועד לרשתות החברתיות הפך לתיעוד של רגעי אימה באיסטנבול, לאחר שהריסתו של בניין בן 11 קומות במסגרת פרויקט התחדשות עירונית יצאה משליטה. לפי דיווח בסוכנות הידיעות הטורקית איהא, צעירה הבחינה בעבודות ההריסה והחליטה לנצל את ההזדמנות כדי לצלם סרטון במסגרת טרנד פופולרי ברשתות החברתיות. היא הציבה את מצלמת הטלפון בזווית שממנה ניתן היה לראות את המבנה והחלה להקליט.   🔴 Esenyurt'ta 11 katlı bina yıkım &ccedil;alışması sırasında &ccedil;&ouml;kt&uuml;. Yıkım &ouml;ncesinde sosyal medyada akım olan videoyu &ccedil;ekmek i&ccedil;in kamera karşısına ge&ccedil;en gen&ccedil; kadın, binanın &ccedil;&ouml;kmesiyle meydana gelen sarsıntıyı hissedince b&uuml;y&uuml;k panik yaşadı. https://t.co/W9Xx73iTR2 &mdash; Mynet (@mynet) December 28, 2026    לפי העיתון הטורקי \"טקווים\", הצעירה ניסתה לומר למצלמה: \"עכשיו, כשהבניין נהרס, אפשר להמשיך לעבוד\", אלא שאז הורגשה רעידה עזה בבית העסק שבו שהתה. היא נבהלה, החלה לצרוח ונמלטה, בעוד המצלמה המשיכה לתעד. קריסת המבנה לעבר הכביש גרמה להתפזרות הריסות ולנזק למספר כלי רכב. כוחות משטרה, כיבוי והצלה הוזעקו למקום, וקטע מהכביש נסגר לתנועה.  נציג החברה שביצעה את עבודות ההריסה טען כי אין מקום להפריז בחומרת האירוע, אך הודה כי המבנה נפל רחוק יותר מכפי שתוכנן. מעיריית איסטנבול נמסר כי באירוע לא היו נפגעים וכי נפתחה חקירה לבדיקת נסיבות הקריסה.",
-   "url": "https://www.maariv.co.il/news/viral/article-1403550",
-   "time": "Tue, 29 Dec 2026 10:18:45 GMT",
-   "ts": 1798539525.0,
    "src": "maariv"
   }
  ]
