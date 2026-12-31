@@ -1,14 +1,40 @@
 {
  "items": [
   {
+   "id": "ynet-rjy568xmmg",
+   "title": "רוכב קורקינט חשמלי נפגע מרכב בכביש 40 סמוך לרחובות, מצבו קשה",
+   "text": "צעיר כבן 25 שרכב על קורקינט חשמלי נפגע באורח קשה מרכב בכביש 40 סמוך לצומת רחובות מזרח. צוות מד\"א פינה אותו לבית החולים קפלן בעיר.",
+   "url": "https://www.ynet.co.il/news/article/rjy568xmmg",
+   "time": "Thu, 31 Dec 2026 06:46:27 +0200",
+   "ts": 1798692387.0,
+   "src": "ynet"
+  },
+  {
+   "id": "walla-383968747",
+   "title": "צה\"ל חידש את הסריקות בדרום סוריה בעקבות הירי לעבר הכוחות",
+   "text": "כוחות פיקוד הצפון וחיל האוויר חידשו הבוקר (חמישי) עם אור ראשון את הסריקות במרחב הסורי, לאחר שאמש בוצע ירי לעבר חיילי צה\"ל במהלך פעילות במרחב האבטחה. לא היו נפגעים בקרב הכוחות. גורם צבאי מסר כי \"הכוחות בשטח פועלים באופן מוגבל\".",
+   "url": "https://www.walla.co.il/news/breaking-news/383968747",
+   "time": "Thu, 31 Dec 2026 04:45:51 GMT",
+   "ts": 1798692351.0,
+   "src": "walla"
+  },
+  {
+   "id": "maariv-article-1404152",
+   "title": "רוכב קורקינט חשמלי בן 25 נפגע מרכב בכביש 40, מצבו קשה",
+   "text": "רוכב גלגינוע (קורקינט חשמלי) כבן 25 נפגע מרכב בכביש 40 בסמוך לצומת רחובות מזרח. חובשים ופרמדיקים של מד\"א העניקו לו טיפול רפואי ופינו אותו לבית החולים קפלן, במצב קשה, מחוסר הכרה עם חבלה רב מערכתית. חובשי מד\"א טל סיני, דסלין סנבטו וחובש ביחידת האופנועים של מד\"א דביר ברניג, סיפרוז: \"ראינו את רוכב הקורקינט החשמלי שוכב לצד הדרך כשהוא מחוסר הכרה וסובל מחבלות קשות בגופו, לאחר שנפגע מרכב. הענקנו לו טיפול רפואי מציל חיים ופינינו אותו בניידת טיפול נמרץ של מד\"א לבית החולים כשמצבו קשה\".",
+   "url": "https://www.maariv.co.il/breaking-news/article-1404152",
+   "time": "Thu, 31 Dec 2026 04:45:08 GMT",
+   "ts": 1798692308.0,
+   "src": "maariv"
+  },
+  {
    "id": "walla-383968746",
    "title": "רוכב קורקינט חשמלי נפצע קשה מפגיעת רכב סמוך לרחובות",
    "text": "רוכב קורקינט חשמלי כבן 25 נפצע קשה הבוקר (חמישי) מפגיעת רכב בכביש 40, סמוך לצומת רחובות מזרח שבמרכז הארץ. צוות מד\"א העניק לו טיפול רפואי ופינה אותו לבית החולים קפלן כשהוא מחוסר הכרה וסובל מחבלה רב-מערכתית.",
    "url": "https://www.walla.co.il/news/breaking-news/383968746",
    "time": "Thu, 31 Dec 2026 04:43:45 GMT",
    "ts": 1798692225.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjn11ciqfqg",
@@ -17,8 +43,7 @@
    "url": "https://www.ynet.co.il/news/article/rjn11ciqfqg",
    "time": "Thu, 31 Dec 2026 06:35:17 +0200",
    "ts": 1798691717.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020558-צהל-וארהב-הכינו-תוכנית-לתקיפה-משותפת",
@@ -27,8 +52,7 @@
    "url": "https://www.srugim.co.il/101020558-צהל-וארהב-הכינו-תוכנית-לתקיפה-משותפת",
    "time": "Thu, 31 Dec 2026 04:31:08 GMT",
    "ts": 1798691468.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rj2nd7qfxl",
@@ -38,8 +62,7 @@
    "time": "Thu, 31 Dec 2026 06:30:00 +0200",
    "ts": 1798691400.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-h11d11xmzqx",
@@ -49,19 +72,17 @@
    "time": "Thu, 31 Dec 2026 06:30:00 +0200",
    "ts": 1798691400.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-h16hqx7z7g",
-   "title": "פער 9 נקודות בפסגה, ללא הפסד: היעילות המדהימה של מכבי ת\"א",
+   "title": "עם פער 9 נקודות בפסגה, וללא הפסד: היעילות המדהימה של מכבי ת\"א",
    "text": "אחרי שני משחקים בהם בכלל לא פתח בהרכב, ולאחר שבמרבית העונה סבל מחוסר מזל ופציעות שהשביתו אותו לתקופות ארוכות, שגיב יחזקאל הגיע בענק אתמול (רביעי) לאחד המשחקים החשובים של מכבי ת\"א העונה, רגע אחרי ההדחה הכואבת מגביע המדינה מול הפועל ת\"א וסידר לקבוצתו ניצחון חשוב מאין כמוהו. שחקן הכנף כבש שלושער ענק, שהציב את הצהובים על דרך המלך לאליפות כבר במחזור ה-16. עוד על משחק העונה: למכבי ת\"א יש זיכרון של דג זהב, ואלה חדשות רעות לליגה | ניר צדוק קוז'וך בביקורת חריפה על שחקני הרכש: \"האחריות היא עליהם, בינתיים זה לא קורה\" מעל הליגה: מכבי ת\"א ניצחה 1:3 את באר-שבע, הפער בפסגה – 9 נקודות הצגת היחיד של יחזקאל הובילה את הצהובים לניצחון שלישי העונה על באר-שבע, שניים בליגה ואחד באלוף האלופים, ועוד לפני שהשעונים יתהפכו הלילה בחצות ויכריזו על המעבר לשנת 2027, קני מילר מוביל את הליגה בתשע נקודות הפרש ונראה שקבוצתו נמצאת לפחות ברמה אחת מעל יריבותיה.    מכבי ת\"א מציגה העונה יעילות מדהימה. היא לא אטרקטיבית בחומר הגלם או מפגינה יצירתיות מיוחדת, אבל במאזנה יש כבר 40 נקודות, 16 משחקים ללא הפסד, 43 כיבושים, והעונה הנוכחית מזכירה יותר ויותר את זו של ולאדן איביץ', שהסתיימה עם פער של עשרות נקודות בסיומה. בעוד חמישה ימים הקבוצה של מילר תפגוש את הפועל ת\"א לדרבי במסגרת הליגה, שניצחון בו יציב אותה בפער של 12 נקודות בפסגה. \"זה היה משחק חיי, חזרנו מפיגור נגד באר-שבע ועוד אחרי ההפסד בדרבי\", אמר גיבור המשחק, יחזקאל, שצבר כרטיס צהוב חמישי ולא ישחק בדרבי ביום שני, כמו עלי קמארה. \"לא היה לי ספק שאחגוג את השערים למרות ששיחקנו נגד באר-שבע. אני משתדל תמיד להוציא מעצמי את המיטב. אני עובד קשה באימונים ומאחל לעצמי להמשיך במועדון הזה עוד שנים. אני לא חושב על העתיד כרגע, אני שחקן של מכבי\".    עוד אמר יחזקאל: \"מבאס אותי מאוד שלא אשחק בדרבי, אבל אהיה אוהד במשחק אחד של הקבוצה שלי. עברנו ימים לא פשוטים, האכזבה מהדרבי עדיין איתנו, אבל בכדורגל צריך להרים את עצמך ועשינו את זה. אני תמיד רוצה לפתוח, אבל בסוף המאמן מקבל החלטה ואני מכבד אותו. מאמין שנחזיר את הכבוד בדרבי ביום שני בעזרת השם\".  בקבוצה החמיאו למילר שהכין את הקבוצה אחרי ההדחה מגביע המדינה. מי שיפתח כבלם בדרבי הוא איתי בן חמו על חשבון קמארה, שספג שריקות בוז צורמות אחרי שאיבד כדור שהוביל לשער של באר-שבע. הליו וארלה עשוי לשוב לסגל.",
    "url": "https://www.ynet.co.il/sport/israelisoccer/article/h16hqx7z7g",
    "time": "Thu, 31 Dec 2026 06:30:00 +0200",
    "ts": 1798691400.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-ry5oeq7mmx",
@@ -71,8 +92,7 @@
    "time": "Thu, 31 Dec 2026 06:30:00 +0200",
    "ts": 1798691400.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-skpmpx7gxx",
@@ -82,8 +102,7 @@
    "time": "Thu, 31 Dec 2026 06:30:00 +0200",
    "ts": 1798691400.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-rjppuuqfqe",
@@ -92,8 +111,7 @@
    "url": "https://www.ynet.co.il/news/article/rjppuuqfqe",
    "time": "Thu, 31 Dec 2026 06:25:22 +0200",
    "ts": 1798691122.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404146",
@@ -102,8 +120,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404146",
    "time": "Thu, 31 Dec 2026 04:23:14 GMT",
    "ts": 1798690994.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020557-צהל-מסכם-שנה-היסטוריה-בעזה-ומכת-אש",
@@ -112,8 +129,7 @@
    "url": "https://www.srugim.co.il/101020557-צהל-מסכם-שנה-היסטוריה-בעזה-ומכת-אש",
    "time": "Thu, 31 Dec 2026 04:17:52 GMT",
    "ts": 1798690672.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-sy9zvu7fqe",
@@ -122,8 +138,7 @@
    "url": "https://www.ynet.co.il/news/article/sy9zvu7fqe",
    "time": "Thu, 31 Dec 2026 06:12:08 +0200",
    "ts": 1798690328.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020556-מבעלי-ערוץ-12-זו-הטייקונית-שמממנת-את",
@@ -132,8 +147,7 @@
    "url": "https://www.srugim.co.il/101020556-מבעלי-ערוץ-12-זו-הטייקונית-שמממנת-את",
    "time": "Thu, 31 Dec 2026 04:10:07 GMT",
    "ts": 1798690207.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968739",
@@ -142,8 +156,7 @@
    "url": "https://www.walla.co.il/news/israel/383968739",
    "time": "Thu, 31 Dec 2026 04:06:24 GMT",
    "ts": 1798689984.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404131",
@@ -152,8 +165,7 @@
    "url": "https://www.maariv.co.il/news/health/article-1404131",
    "time": "Thu, 31 Dec 2026 04:00:37 GMT",
    "ts": 1798689637.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404118",
@@ -162,8 +174,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1404118",
    "time": "Thu, 31 Dec 2026 04:00:37 GMT",
    "ts": 1798689637.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404115",
@@ -172,8 +183,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1404115",
    "time": "Thu, 31 Dec 2026 04:00:37 GMT",
    "ts": 1798689637.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404113",
@@ -182,8 +192,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1404113",
    "time": "Thu, 31 Dec 2026 04:00:37 GMT",
    "ts": 1798689637.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404109",
@@ -192,8 +201,7 @@
    "url": "https://www.maariv.co.il/news/health/article-1404109",
    "time": "Thu, 31 Dec 2026 04:00:37 GMT",
    "ts": 1798689637.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404105",
@@ -202,8 +210,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1404105",
    "time": "Thu, 31 Dec 2026 04:00:37 GMT",
    "ts": 1798689637.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404100",
@@ -212,8 +219,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1404100",
    "time": "Thu, 31 Dec 2026 04:00:37 GMT",
    "ts": 1798689637.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404097",
@@ -222,8 +228,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1404097",
    "time": "Thu, 31 Dec 2026 04:00:37 GMT",
    "ts": 1798689637.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404092",
@@ -232,8 +237,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1404092",
    "time": "Thu, 31 Dec 2026 04:00:37 GMT",
    "ts": 1798689637.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404086",
@@ -242,8 +246,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1404086",
    "time": "Thu, 31 Dec 2026 04:00:37 GMT",
    "ts": 1798689637.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404083",
@@ -252,8 +255,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1404083",
    "time": "Thu, 31 Dec 2026 04:00:37 GMT",
    "ts": 1798689637.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-weather-forecast-12-31-2026",
@@ -262,8 +264,7 @@
    "url": "https://www.i24news.tv/he/news/weather/weather-forecast-12-31-2026",
    "time": "Thu, 31 Dec 2026 04:00:00 GMT",
    "ts": 1798689600.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-idf-2026-summary-zero-launches-gaza",
@@ -272,8 +273,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/idf-2026-summary-zero-launches-gaza",
    "time": "Thu, 31 Dec 2026 03:58:00 GMT",
    "ts": 1798689480.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383968737",
@@ -282,8 +282,7 @@
    "url": "https://www.walla.co.il/news/israel/383968737",
    "time": "Thu, 31 Dec 2026 03:57:29 GMT",
    "ts": 1798689449.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968735",
@@ -292,8 +291,7 @@
    "url": "https://www.walla.co.il/news/israel/383968735",
    "time": "Thu, 31 Dec 2026 03:56:34 GMT",
    "ts": 1798689394.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020555-הסתיימה-ישיבת-החירום-של-טראמפ-על-איראן",
@@ -302,8 +300,7 @@
    "url": "https://www.srugim.co.il/101020555-הסתיימה-ישיבת-החירום-של-טראמפ-על-איראן",
    "time": "Thu, 31 Dec 2026 03:54:22 GMT",
    "ts": 1798689262.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968744",
@@ -312,8 +309,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968744",
    "time": "Thu, 31 Dec 2026 03:53:15 GMT",
    "ts": 1798689195.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hjcflixfmx",
@@ -322,8 +318,7 @@
    "url": "https://www.ynet.co.il/news/article/hjcflixfmx",
    "time": "Thu, 31 Dec 2026 05:47:38 +0200",
    "ts": 1798688858.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-zacdti6rt",
@@ -332,8 +327,7 @@
    "url": "https://www.ynet.co.il/news/article/zacdti6rt",
    "time": "Thu, 31 Dec 2026 05:44:55 +0200",
    "ts": 1798688695.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968742",
@@ -342,8 +336,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968742",
    "time": "Thu, 31 Dec 2026 03:41:18 GMT",
    "ts": 1798688478.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bjjrfqzfxl",
@@ -352,8 +345,7 @@
    "url": "https://www.ynet.co.il/news/article/bjjrfqzfxl",
    "time": "Thu, 31 Dec 2026 05:32:00 +0200",
    "ts": 1798687920.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hy11mysxm7x",
@@ -362,8 +354,7 @@
    "url": "https://www.ynet.co.il/news/article/hy11mysxm7x",
    "time": "Thu, 31 Dec 2026 05:20:04 +0200",
    "ts": 1798687204.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1zqw5fgxe",
@@ -372,8 +363,7 @@
    "url": "https://www.ynet.co.il/news/article/r1zqw5fgxe",
    "time": "Thu, 31 Dec 2026 05:17:00 +0200",
    "ts": 1798687020.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-b1rdlb7zmg",
@@ -382,8 +372,7 @@
    "url": "https://www.ynet.co.il/news/article/b1rdlb7zmg",
    "time": "Thu, 31 Dec 2026 05:06:31 +0200",
    "ts": 1798686391.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-symhks7mxl",
@@ -392,8 +381,7 @@
    "url": "https://www.ynet.co.il/news/article/symhks7mxl",
    "time": "Thu, 31 Dec 2026 04:54:43 +0200",
    "ts": 1798685683.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hjzi3mmzxg",
@@ -402,8 +390,7 @@
    "url": "https://www.ynet.co.il/news/article/hjzi3mmzxg",
    "time": "Thu, 31 Dec 2026 03:59:07 +0200",
    "ts": 1798682347.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hjr008mqfxx",
@@ -412,8 +399,7 @@
    "url": "https://www.ynet.co.il/news/article/hjr008mqfxx",
    "time": "Thu, 31 Dec 2026 03:41:24 +0200",
    "ts": 1798681284.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968738",
@@ -422,8 +408,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968738",
    "time": "Thu, 31 Dec 2026 01:33:13 GMT",
    "ts": 1798680793.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968736",
@@ -432,8 +417,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968736",
    "time": "Thu, 31 Dec 2026 01:02:36 GMT",
    "ts": 1798678956.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-ryr7hxmzxx",
@@ -442,8 +426,7 @@
    "url": "https://www.ynet.co.il/news/article/ryr7hxmzxx",
    "time": "Thu, 31 Dec 2026 02:43:53 +0200",
    "ts": 1798677833.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bkjolxxg7x",
@@ -452,8 +435,7 @@
    "url": "https://www.ynet.co.il/news/article/bkjolxxg7x",
    "time": "Thu, 31 Dec 2026 02:40:04 +0200",
    "ts": 1798677604.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968733",
@@ -462,8 +444,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968733",
    "time": "Thu, 31 Dec 2026 00:22:20 GMT",
    "ts": 1798676540.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bkbmyxxz7x",
@@ -472,8 +453,7 @@
    "url": "https://www.ynet.co.il/news/article/bkbmyxxz7x",
    "time": "Thu, 31 Dec 2026 02:19:49 +0200",
    "ts": 1798676389.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404145",
@@ -482,8 +462,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404145",
    "time": "Wed, 30 Dec 2026 23:41:09 GMT",
    "ts": 1798674069.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bknvugmfql",
@@ -493,8 +472,7 @@
    "time": "Thu, 31 Dec 2026 01:30:00 +0200",
    "ts": 1798673400.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-rjyiggqgxe",
@@ -503,8 +481,7 @@
    "url": "https://www.ynet.co.il/news/article/rjyiggqgxe",
    "time": "Thu, 31 Dec 2026 01:17:07 +0200",
    "ts": 1798672627.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-live-news-2026-12-31",
@@ -513,8 +490,7 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-31",
    "time": "Wed, 30 Dec 2026 23:14:01 GMT",
    "ts": 1798672441.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383968731",
@@ -523,8 +499,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968731",
    "time": "Wed, 30 Dec 2026 22:56:29 GMT",
    "ts": 1798671389.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-byjllymzql",
@@ -533,8 +508,7 @@
    "url": "https://www.ynet.co.il/news/article/byjllymzql",
    "time": "Thu, 31 Dec 2026 00:49:27 +0200",
    "ts": 1798670967.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjcf4emgql",
@@ -543,8 +517,7 @@
    "url": "https://www.ynet.co.il/news/article/bjcf4emgql",
    "time": "Thu, 31 Dec 2026 00:43:49 +0200",
    "ts": 1798670629.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hkpb1117z7x",
@@ -553,8 +526,7 @@
    "url": "https://www.ynet.co.il/news/article/hkpb1117z7x",
    "time": "Thu, 31 Dec 2026 00:31:40 +0200",
    "ts": 1798669900.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hkze36zgql",
@@ -563,8 +535,7 @@
    "url": "https://www.ynet.co.il/news/article/hkze36zgql",
    "time": "Thu, 31 Dec 2026 00:28:49 +0200",
    "ts": 1798669729.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-one543169",
@@ -574,8 +545,7 @@
    "time": "Thu, 31 Dec 2026 00:18:48 +0200",
    "ts": 1798669128.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-h1zx9afmme",
@@ -584,8 +554,7 @@
    "url": "https://www.ynet.co.il/news/article/h1zx9afmme",
    "time": "Thu, 31 Dec 2026 00:18:09 +0200",
    "ts": 1798669089.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sjkay11qf7e",
@@ -594,8 +563,7 @@
    "url": "https://www.ynet.co.il/news/article/sjkay11qf7e",
    "time": "Thu, 31 Dec 2026 00:08:27 +0200",
    "ts": 1798668507.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hkrbe117fqg",
@@ -605,8 +573,7 @@
    "time": "Thu, 31 Dec 2026 00:07:25 +0200",
    "ts": 1798668445.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-rkagk11qmqg",
@@ -13706,33 +13673,6 @@
    "time": "Mon, 28 Dec 2026 15:44:29 GMT",
    "ts": 1798472669.0,
    "src": "walla"
-  },
-  {
-   "id": "maariv-article-1403336",
-   "title": "הולכת רגל בת 70 נפגעה מאוטובוס בבת ים - מצבה קשה",
-   "text": "הולכת רגל כבת 70 נפגעה באורח קשה מאוטובוס ברחוב בלפור בבת ים. חובשים ופרמדיקים של מד\"א העניקו לה טיפול רפואי ופינו אותה לבית החולים וולפסון, כשהיא סובלת מחבלה רב מערכתית.  חובש מיחידת האופנועים של מד\"א יוסף ששון וחובש רפואת חירום במד\"א מיכאל וינברג סיפרו: \"שהגענו לזירה הבחנו בהולכת הרגל כשהיא שכובה במרכז הכביש, מחוסרת הכרה וסובלת מחבלת ראש קשה לאחר שנפגעה מאוטובוס, הענקנו לה טיפול רפואי מציל חיים שכלל חבישות,קיבועים, הרדמה והנשמה ופינינו אותה בניידת טיפול נמרץ של מד\"א תוך המשך טיפול לבית החולים כשמצבה קשה ולא יציב\".",
-   "url": "https://www.maariv.co.il/breaking-news/article-1403336",
-   "time": "Mon, 28 Dec 2026 15:42:33 GMT",
-   "ts": 1798472553.0,
-   "src": "maariv"
-  },
-  {
-   "id": "srugim-101020261-ארוחת-ערב-מושלמת-מאפה-פילו-במילוי-בטטה",
-   "title": "ארוחת ערב מושלמת: מאפה פילו במילוי בטטה ובצל מקורמל",
-   "text": "בטטה מתוקה, גבינות נמסות ובצל מקורמל עטופים בשכבות דקות ופריכות של בצק פילו. מאפה שנראה כאילו יצא מבית קפה, אבל הרבה יותר פשוט להכין בבית ממה שאתם חושבים",
-   "url": "https://www.srugim.co.il/101020261-ארוחת-ערב-מושלמת-מאפה-פילו-במילוי-בטטה",
-   "time": "Mon, 28 Dec 2026 15:42:04 GMT",
-   "ts": 1798472524.0,
-   "src": "srugim"
-  },
-  {
-   "id": "ynet-s16pz11gz7e",
-   "title": "אישה נפגעה מאוטובוס בבת ים, מצבה קשה",
-   "text": "הולכת רגל כבת 70 נפגעה מאוטובוס ברחוב בלפור בבת ים ונפצעה באורח קשה. צוות מד\"א פינה אותה לבית החולים וולפסון בחולון.",
-   "url": "https://www.ynet.co.il/news/article/s16pz11gz7e",
-   "time": "Mon, 28 Dec 2026 17:41:12 +0200",
-   "ts": 1798472472.0,
-   "src": "ynet"
   }
  ]
 }
