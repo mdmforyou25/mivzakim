@@ -1,14 +1,22 @@
 {
  "items": [
   {
+   "id": "ynet-rk1vmgvzqg",
+   "title": "סיכום צה\"ל ביהודה ושומרון ב-2026: מספר הפיגועים הנמוך ביותר ב-15 שנה",
+   "text": "צה\"ל סיכם את נתוני שנת 2026 באוגדת יהודה ושומרון, שלפיהם בשנה החולפת נמדד מספר פיגועי הטרור הנמוך ביותר ב-15 השנים האחרונות, מאז 2011. במהלך 2026 חלה עלייה של כ-50% בהיקף הפעילות לסיכול טרור ביחס לשנת 2025, כאשר במסגרת הפעילויות נעצרו כ-3,500 חשודים ומבוקשים. הכוחות הרסו 16 בתי מחבלים ביהודה ושומרון, החרימו כ-6 מיליון שקלים והרסו יותר מ-50 אנדרטאות המנציחות מחבלים.",
+   "url": "https://www.ynet.co.il/news/article/rk1vmgvzqg",
+   "time": "Thu, 31 Dec 2026 19:50:37 +0200",
+   "ts": 1798739437.0,
+   "src": "ynet"
+  },
+  {
    "id": "srugim-101020672-דרמה-סמוך-לירושלים-נער-שנתקע-על-צוק-חולץ",
    "title": "דרמה סמוך לירושלים: נער שנתקע על צוק חולץ לאחר שעתיים",
    "text": "נער שטייל ליד אתר בנייה בשכונת רמת גבעת זאב נתקע על צוק, כשהוא ללא טלפון חכם. אחרי כמעט שעתיים של מבצע מורכב, הנער חולץ בשלום",
    "url": "https://www.srugim.co.il/101020672-דרמה-סמוך-לירושלים-נער-שנתקע-על-צוק-חולץ",
    "time": "Thu, 31 Dec 2026 17:44:56 GMT",
    "ts": 1798739096.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1404461",
@@ -17,8 +25,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404461",
    "time": "Thu, 31 Dec 2026 17:42:07 GMT",
    "ts": 1798738927.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-right-wing-protests-against-eisenkot-government",
@@ -27,8 +34,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/right-wing-protests-against-eisenkot-government",
    "time": "Thu, 31 Dec 2026 17:41:29 GMT",
    "ts": 1798738889.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383968920",
@@ -37,8 +43,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968920",
    "time": "Thu, 31 Dec 2026 17:38:06 GMT",
    "ts": 1798738686.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968919",
@@ -47,8 +52,7 @@
    "url": "https://www.walla.co.il/news/israel/383968919",
    "time": "Thu, 31 Dec 2026 17:37:57 GMT",
    "ts": 1798738677.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-judea-samaria-division-2026-lowest-attacks-15",
@@ -57,8 +61,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/judea-samaria-division-2026-lowest-attacks-15",
    "time": "Thu, 31 Dec 2026 17:37:26 GMT",
    "ts": 1798738646.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383968918",
@@ -67,8 +70,7 @@
    "url": "https://www.walla.co.il/news/israel/383968918",
    "time": "Thu, 31 Dec 2026 17:36:40 GMT",
    "ts": 1798738600.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-sjqygmemxl",
@@ -77,8 +79,7 @@
    "url": "https://www.ynet.co.il/news/article/sjqygmemxl",
    "time": "Thu, 31 Dec 2026 19:35:23 +0200",
    "ts": 1798738523.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020671-שולי-רנד-מפתיע-זה-מה-שקורה-היום-בין-מיכל",
@@ -87,8 +88,7 @@
    "url": "https://www.srugim.co.il/101020671-שולי-רנד-מפתיע-זה-מה-שקורה-היום-בין-מיכל",
    "time": "Thu, 31 Dec 2026 17:33:20 GMT",
    "ts": 1798738400.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-sj3u311vmql",
@@ -97,8 +97,7 @@
    "url": "https://www.ynet.co.il/news/article/sj3u311vmql",
    "time": "Thu, 31 Dec 2026 19:29:58 +0200",
    "ts": 1798738198.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkqmemezxx",
@@ -107,8 +106,7 @@
    "url": "https://www.ynet.co.il/news/article/rkqmemezxx",
    "time": "Thu, 31 Dec 2026 19:27:04 +0200",
    "ts": 1798738024.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-eisenkot-approves-security-advisory-committee",
@@ -117,8 +115,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/eisenkot-approves-security-advisory-committee",
    "time": "Thu, 31 Dec 2026 17:26:23 GMT",
    "ts": 1798737983.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020670-בעקבות-הסערה-סביב-אייל-גולן-מנהלו-האישי",
@@ -127,8 +124,7 @@
    "url": "https://www.srugim.co.il/101020670-בעקבות-הסערה-סביב-אייל-גולן-מנהלו-האישי",
    "time": "Thu, 31 Dec 2026 17:25:47 GMT",
    "ts": 1798737947.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1404454",
@@ -137,8 +133,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404454",
    "time": "Thu, 31 Dec 2026 17:22:52 GMT",
    "ts": 1798737772.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020668-צבעוני-ומרענן-סלט-בטטה-חמוציות-ופקאן",
@@ -147,8 +142,7 @@
    "url": "https://www.srugim.co.il/101020668-צבעוני-ומרענן-סלט-בטטה-חמוציות-ופקאן",
    "time": "Thu, 31 Dec 2026 17:15:59 GMT",
    "ts": 1798737359.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020667-בליכוד-תוקפים-בחריפות-איזנקוט-מסכן-את",
@@ -157,8 +151,7 @@
    "url": "https://www.srugim.co.il/101020667-בליכוד-תוקפים-בחריפות-איזנקוט-מסכן-את",
    "time": "Thu, 31 Dec 2026 17:12:16 GMT",
    "ts": 1798737136.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hyvi2zvg7g",
@@ -167,8 +160,7 @@
    "url": "https://www.ynet.co.il/news/article/hyvi2zvg7g",
    "time": "Thu, 31 Dec 2026 19:11:49 +0200",
    "ts": 1798737109.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404446",
@@ -177,8 +169,7 @@
    "url": "https://www.maariv.co.il/news/health/article-1404446",
    "time": "Thu, 31 Dec 2026 17:07:25 GMT",
    "ts": 1798736845.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020664-הפוגה-ארוכה-מהגשם-הסערה-הבאה-בדרך-תחזית",
@@ -187,8 +178,7 @@
    "url": "https://www.srugim.co.il/101020664-הפוגה-ארוכה-מהגשם-הסערה-הבאה-בדרך-תחזית",
    "time": "Thu, 31 Dec 2026 17:06:09 GMT",
    "ts": 1798736769.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020666-מיכאל-שמש-על-בגץ-דבר-אחד-לא-השתנה",
@@ -197,8 +187,7 @@
    "url": "https://www.srugim.co.il/101020666-מיכאל-שמש-על-בגץ-דבר-אחד-לא-השתנה",
    "time": "Thu, 31 Dec 2026 17:05:02 GMT",
    "ts": 1798736702.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1404449",
@@ -207,8 +196,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1404449",
    "time": "Thu, 31 Dec 2026 17:04:35 GMT",
    "ts": 1798736675.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020665-כמעט-70-אלף-יהודים-עלו-להר-הבית-ב-2026",
@@ -217,8 +205,7 @@
    "url": "https://www.srugim.co.il/101020665-כמעט-70-אלף-יהודים-עלו-להר-הבית-ב-2026",
    "time": "Thu, 31 Dec 2026 17:00:57 GMT",
    "ts": 1798736457.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rjhibkegxl",
@@ -228,8 +215,7 @@
    "time": "Thu, 31 Dec 2026 19:00:44 +0200",
    "ts": 1798736444.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-b1bktqabql",
@@ -239,8 +225,7 @@
    "time": "Thu, 31 Dec 2026 19:00:00 +0200",
    "ts": 1798736400.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-b1mf1111ngmg",
@@ -249,8 +234,7 @@
    "url": "https://www.ynet.co.il/news/article/b1mf1111ngmg",
    "time": "Thu, 31 Dec 2026 18:59:30 +0200",
    "ts": 1798736370.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sjvnvbezmx",
@@ -260,8 +244,7 @@
    "time": "Thu, 31 Dec 2026 18:58:17 +0200",
    "ts": 1798736297.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "i24-ichilov-infant-dies-severe-infection",
@@ -270,8 +253,7 @@
    "url": "https://www.i24news.tv/he/news/news/health/ichilov-infant-dies-severe-infection",
    "time": "Thu, 31 Dec 2026 16:56:22 GMT",
    "ts": 1798736182.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-bk11vobemxx",
@@ -280,8 +262,7 @@
    "url": "https://www.ynet.co.il/news/article/bk11vobemxx",
    "time": "Thu, 31 Dec 2026 18:54:36 +0200",
    "ts": 1798736076.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968915",
@@ -290,8 +271,7 @@
    "url": "https://www.walla.co.il/news/israel/383968915",
    "time": "Thu, 31 Dec 2026 16:52:32 GMT",
    "ts": 1798735952.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968914",
@@ -300,8 +280,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968914",
    "time": "Thu, 31 Dec 2026 16:49:50 GMT",
    "ts": 1798735790.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-skd0081vmme",
@@ -310,8 +289,7 @@
    "url": "https://www.ynet.co.il/news/article/skd0081vmme",
    "time": "Thu, 31 Dec 2026 18:44:46 +0200",
    "ts": 1798735486.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-outpost-evacuation-samaria-road-blocked-by",
@@ -320,8 +298,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/outpost-evacuation-samaria-road-blocked-by",
    "time": "Thu, 31 Dec 2026 16:43:16 GMT",
    "ts": 1798735396.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1404442",
@@ -330,8 +307,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404442",
    "time": "Thu, 31 Dec 2026 16:43:05 GMT",
    "ts": 1798735385.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-h1e6bwvzml",
@@ -340,8 +316,7 @@
    "url": "https://www.ynet.co.il/news/article/h1e6bwvzml",
    "time": "Thu, 31 Dec 2026 18:42:31 +0200",
    "ts": 1798735351.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968913",
@@ -350,8 +325,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968913",
    "time": "Thu, 31 Dec 2026 16:41:46 GMT",
    "ts": 1798735306.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020663-הסיבה-לתקיפה-האמריקאית-המשטר-האיראני",
@@ -360,8 +334,7 @@
    "url": "https://www.srugim.co.il/101020663-הסיבה-לתקיפה-האמריקאית-המשטר-האיראני",
    "time": "Thu, 31 Dec 2026 16:36:21 GMT",
    "ts": 1798734981.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1404436",
@@ -370,8 +343,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404436",
    "time": "Thu, 31 Dec 2026 16:35:30 GMT",
    "ts": 1798734930.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bytex11vzmx",
@@ -380,8 +352,7 @@
    "url": "https://www.ynet.co.il/news/article/bytex11vzmx",
    "time": "Thu, 31 Dec 2026 18:33:20 +0200",
    "ts": 1798734800.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404434",
@@ -390,8 +361,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404434",
    "time": "Thu, 31 Dec 2026 16:32:16 GMT",
    "ts": 1798734736.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sjlj7bng7l",
@@ -400,8 +370,7 @@
    "url": "https://www.ynet.co.il/news/article/sjlj7bng7l",
    "time": "Thu, 31 Dec 2026 18:31:47 +0200",
    "ts": 1798734707.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-new-year-2027-celebrations",
@@ -410,8 +379,7 @@
    "url": "https://www.i24news.tv/he/news/international/new-year-2027-celebrations",
    "time": "Thu, 31 Dec 2026 16:31:29 GMT",
    "ts": 1798734689.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020662-צהל-על-עצומת-המפקדים-עומדים-מאחורי",
@@ -420,8 +388,7 @@
    "url": "https://www.srugim.co.il/101020662-צהל-על-עצומת-המפקדים-עומדים-מאחורי",
    "time": "Thu, 31 Dec 2026 16:31:19 GMT",
    "ts": 1798734679.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968910",
@@ -430,8 +397,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968910",
    "time": "Thu, 31 Dec 2026 16:30:11 GMT",
    "ts": 1798734611.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-b1lmz114gml",
@@ -441,8 +407,7 @@
    "time": "Thu, 31 Dec 2026 18:26:59 +0200",
    "ts": 1798734419.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-h16apx4f7e",
@@ -452,8 +417,7 @@
    "time": "Thu, 31 Dec 2026 18:25:51 +0200",
    "ts": 1798734351.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "maariv-article-1404433",
@@ -462,8 +426,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1404433",
    "time": "Thu, 31 Dec 2026 16:24:41 GMT",
    "ts": 1798734281.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-prince-william-duchy-cornwall-income",
@@ -472,8 +435,7 @@
    "url": "https://www.i24news.tv/he/news/international/europe/prince-william-duchy-cornwall-income",
    "time": "Thu, 31 Dec 2026 16:20:21 GMT",
    "ts": 1798734021.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-bjy6kzeg7l",
@@ -482,8 +444,7 @@
    "url": "https://www.ynet.co.il/news/article/bjy6kzeg7l",
    "time": "Thu, 31 Dec 2026 18:18:58 +0200",
    "ts": 1798733938.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968909",
@@ -492,8 +453,7 @@
    "url": "https://www.walla.co.il/news/israel/383968909",
    "time": "Thu, 31 Dec 2026 16:18:20 GMT",
    "ts": 1798733900.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404430",
@@ -502,8 +462,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1404430",
    "time": "Thu, 31 Dec 2026 16:17:01 GMT",
    "ts": 1798733821.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404429",
@@ -512,8 +471,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404429",
    "time": "Thu, 31 Dec 2026 16:16:17 GMT",
    "ts": 1798733777.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hjd1kwvgmg",
@@ -523,8 +481,7 @@
    "time": "Thu, 31 Dec 2026 18:15:46 +0200",
    "ts": 1798733746.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "srugim-101020661-צבא-איראן-מזהיר-אנחנו-לא-נסבול-את-זה",
@@ -533,8 +490,7 @@
    "url": "https://www.srugim.co.il/101020661-צבא-איראן-מזהיר-אנחנו-לא-נסבול-את-זה",
    "time": "Thu, 31 Dec 2026 16:15:30 GMT",
    "ts": 1798733730.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1404428",
@@ -543,8 +499,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404428",
    "time": "Thu, 31 Dec 2026 16:15:17 GMT",
    "ts": 1798733717.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404426",
@@ -553,8 +508,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404426",
    "time": "Thu, 31 Dec 2026 16:14:12 GMT",
    "ts": 1798733652.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968907",
@@ -563,8 +517,7 @@
    "url": "https://www.walla.co.il/news/israel/383968907",
    "time": "Thu, 31 Dec 2026 16:13:14 GMT",
    "ts": 1798733594.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968908",
@@ -573,8 +526,7 @@
    "url": "https://www.walla.co.il/news/israel/383968908",
    "time": "Thu, 31 Dec 2026 16:12:38 GMT",
    "ts": 1798733558.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bkvdalvgxg",
@@ -583,8 +535,7 @@
    "url": "https://www.ynet.co.il/news/article/bkvdalvgxg",
    "time": "Thu, 31 Dec 2026 18:10:04 +0200",
    "ts": 1798733404.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968906",
@@ -593,8 +544,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968906",
    "time": "Thu, 31 Dec 2026 16:09:31 GMT",
    "ts": 1798733371.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404422",
@@ -603,8 +553,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404422",
    "time": "Thu, 31 Dec 2026 16:09:08 GMT",
    "ts": 1798733348.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404421",
@@ -13714,15 +13663,6 @@
    "time": "Tue, 29 Dec 2026 14:26:22 +0200",
    "ts": 1798547182.0,
    "src": "ynet"
-  },
-  {
-   "id": "walla-383968433",
-   "title": "המשטרה מבהירה: נמשיך לאכוף עבירות הסתה, בהן קריאות \"מוות לערבים\"",
-   "text": "המשטרה הבהירה היום (שלישי) כי תמשיך לפעול נגד אמירות מסיתות, ובהן קריאות \"מוות לערבים\". בהמשך לדברי היועמ\"שית בכנס באילת, ראש אגף החקירות והמודיעין חידד כי המשטרה תמשיך לנטר פרסומים ברשתות החברתיות המעלים חשד לעבירות פליליות, ובהן עבירות הסתה, ותפעל בהתאם לנסיבותיו של כל מקרה. במשטרה הדגישו כי לא מדובר בנוהל חדש.",
-   "url": "https://www.walla.co.il/news/breaking-news/383968433",
-   "time": "Tue, 29 Dec 2026 12:24:23 GMT",
-   "ts": 1798547063.0,
-   "src": "walla"
   }
  ]
 }
