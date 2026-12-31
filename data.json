@@ -1,14 +1,31 @@
 {
  "items": [
   {
+   "id": "walla-383968790",
+   "title": "שר החוץ האיראני: \"איראן מוכנה למלחמה יותר מאי פעם\"",
+   "text": "שר החוץ האיראני עבאס עראקצ'י אמר היום (חמישי) כי טהרן אינה מזהה רצינות מצד ארצות הברית בכל הנוגע לשיחות לסיום המלחמה, כך דיווחה סוכנות הידיעות רויטרס. לדבריו, כל מתקפה אמריקנית נוספת נגד איראן תהווה איום על האזור כולו, וכוחותיה המזוינים של איראן ערוכים להתמודד עם כל תוקפנות חדשה.",
+   "url": "https://www.walla.co.il/news/breaking-news/383968790",
+   "time": "Thu, 31 Dec 2026 08:44:03 GMT",
+   "ts": 1798706643.0,
+   "src": "walla"
+  },
+  {
+   "id": "srugim-101020589-גם-בלי-גשם-מפלס-הכינרת-בעוד-זינוק-נאה",
+   "title": "גם בלי גשם: מפלס הכינרת בעוד זינוק נאה",
+   "text": "נתוני רשות המים חושפים עלייה נוספת במפלס הכינרת הבוקר – וכמה מים עדיין חסרים כדי להגיע לקווים האדומים?",
+   "url": "https://www.srugim.co.il/101020589-גם-בלי-גשם-מפלס-הכינרת-בעוד-זינוק-נאה",
+   "time": "Thu, 31 Dec 2026 08:39:47 GMT",
+   "ts": 1798706387.0,
+   "src": "srugim"
+  },
+  {
    "id": "walla-383968789",
    "title": "חשש שלפחות 60 בני אדם נהרגו במפולת שלגים בקשמיר",
    "text": "סוכנות הידיעות רויטרס דיווחה היום (חמישי) כי קיים חשש שלפחות 60 בני אדם נהרגו ככל הנראה במפולת שלגים בחבל קשמיר שבהודו, על פי דיווח של ראש ממשלת החבל ברשת X.",
    "url": "https://www.walla.co.il/news/breaking-news/383968789",
    "time": "Thu, 31 Dec 2026 08:38:01 GMT",
    "ts": 1798706281.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404226",
@@ -37,8 +54,7 @@
    "url": "https://www.ynet.co.il/news/article/r1isq57g7g",
    "time": "Thu, 31 Dec 2026 10:35:12 +0200",
    "ts": 1798706112.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020588-האקדמיה-ללשון-הכריזה-זו-המילה-שעשתה",
@@ -47,8 +63,7 @@
    "url": "https://www.srugim.co.il/101020588-האקדמיה-ללשון-הכריזה-זו-המילה-שעשתה",
    "time": "Thu, 31 Dec 2026 08:30:29 GMT",
    "ts": 1798705829.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968785",
@@ -57,8 +72,7 @@
    "url": "https://www.walla.co.il/news/israel/383968785",
    "time": "Thu, 31 Dec 2026 08:30:12 GMT",
    "ts": 1798705812.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404221",
@@ -78,8 +92,7 @@
    "time": "Thu, 31 Dec 2026 08:27:01 GMT",
    "ts": 1798705621.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "ynet-sykoatqf7g",
@@ -88,8 +101,7 @@
    "url": "https://www.ynet.co.il/news/article/sykoatqf7g",
    "time": "Thu, 31 Dec 2026 10:25:56 +0200",
    "ts": 1798705556.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968668",
@@ -98,8 +110,7 @@
    "url": "https://www.walla.co.il/sheva/israel/383968668",
    "time": "Thu, 31 Dec 2026 08:19:54 GMT",
    "ts": 1798705194.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020587-בוקר-של-הלם-באיראן",
@@ -108,8 +119,7 @@
    "url": "https://www.srugim.co.il/101020587-בוקר-של-הלם-באיראן",
    "time": "Thu, 31 Dec 2026 08:19:16 GMT",
    "ts": 1798705156.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1404217",
@@ -128,8 +138,7 @@
    "url": "https://www.ynet.co.il/news/article/hyh66kmgxx",
    "time": "Thu, 31 Dec 2026 10:16:19 +0200",
    "ts": 1798704979.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020585-בית-הדין-של-הליכוד-באולטימטום-דרמטי-יש",
@@ -138,8 +147,7 @@
    "url": "https://www.srugim.co.il/101020585-בית-הדין-של-הליכוד-באולטימטום-דרמטי-יש",
    "time": "Thu, 31 Dec 2026 08:14:53 GMT",
    "ts": 1798704893.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-muse-alert-saves-5-month-old-baby",
@@ -148,8 +156,7 @@
    "url": "https://www.i24news.tv/he/news/news/health/muse-alert-saves-5-month-old-baby",
    "time": "Thu, 31 Dec 2026 08:14:52 GMT",
    "ts": 1798704892.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-r1fettmmmx",
@@ -159,8 +166,7 @@
    "time": "Thu, 31 Dec 2026 10:14:19 +0200",
    "ts": 1798704859.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1404216",
@@ -179,8 +185,7 @@
    "url": "https://www.srugim.co.il/101020584-איום-נוסף-על-ישראל-אנחנו-מוכנים-למלחמה",
    "time": "Thu, 31 Dec 2026 08:11:05 GMT",
    "ts": 1798704665.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968778",
@@ -189,8 +194,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968778",
    "time": "Thu, 31 Dec 2026 08:10:14 GMT",
    "ts": 1798704614.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404214",
@@ -209,8 +213,7 @@
    "url": "https://www.ynet.co.il/news/article/bkt5ot7fqg",
    "time": "Thu, 31 Dec 2026 10:08:13 +0200",
    "ts": 1798704493.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-trump-iran-hormuz-mar-a-lago-meeting",
@@ -219,8 +222,7 @@
    "url": "https://www.i24news.tv/he/news/international/trump-iran-hormuz-mar-a-lago-meeting",
    "time": "Thu, 31 Dec 2026 08:06:41 GMT",
    "ts": 1798704401.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-protest-near-kiryat-ono-recruitment-base-haredi",
@@ -229,8 +231,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/protest-near-kiryat-ono-recruitment-base-haredi",
    "time": "Thu, 31 Dec 2026 08:03:48 GMT",
    "ts": 1798704228.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hkmfzk7gxl",
@@ -239,8 +240,7 @@
    "url": "https://www.ynet.co.il/news/article/hkmfzk7gxl",
    "time": "Thu, 31 Dec 2026 10:02:25 +0200",
    "ts": 1798704145.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968776",
@@ -249,8 +249,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968776",
    "time": "Thu, 31 Dec 2026 08:01:28 GMT",
    "ts": 1798704088.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bknvugmfql",
@@ -260,8 +259,7 @@
    "time": "Thu, 31 Dec 2026 10:00:10 +0200",
    "ts": 1798704010.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383968672",
@@ -271,8 +269,7 @@
    "time": "Thu, 31 Dec 2026 08:00:00 GMT",
    "ts": 1798704000.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "ynet-ryz4wumg7g",
@@ -282,8 +279,7 @@
    "time": "Thu, 31 Dec 2026 10:00:00 +0200",
    "ts": 1798704000.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383968767",
@@ -292,8 +288,7 @@
    "url": "https://www.walla.co.il/news/israel/383968767",
    "time": "Thu, 31 Dec 2026 07:59:00 GMT",
    "ts": 1798703940.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404211",
@@ -322,8 +317,7 @@
    "url": "https://www.srugim.co.il/101020583-החכ-מציב-אולטימטום-לאיזנקוט-אם-אתה-רוצה",
    "time": "Thu, 31 Dec 2026 07:52:33 GMT",
    "ts": 1798703553.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1404209",
@@ -342,8 +336,7 @@
    "url": "https://www.ynet.co.il/news/article/bjovrt7zml",
    "time": "Thu, 31 Dec 2026 09:49:42 +0200",
    "ts": 1798703382.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968771",
@@ -352,8 +345,7 @@
    "url": "https://www.walla.co.il/news/israel/383968771",
    "time": "Thu, 31 Dec 2026 07:49:03 GMT",
    "ts": 1798703343.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020581-אמיר-אוחנה-מטיל-פצצה-אם-זה-יקרה-הם-יפרשו",
@@ -362,8 +354,7 @@
    "url": "https://www.srugim.co.il/101020581-אמיר-אוחנה-מטיל-פצצה-אם-זה-יקרה-הם-יפרשו",
    "time": "Thu, 31 Dec 2026 07:48:41 GMT",
    "ts": 1798703321.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1404204",
@@ -382,8 +373,7 @@
    "url": "https://www.ynet.co.il/news/article/rjozrk7g7e",
    "time": "Thu, 31 Dec 2026 09:47:04 +0200",
    "ts": 1798703224.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-e76mmsatq",
@@ -393,8 +383,7 @@
    "time": "Thu, 31 Dec 2026 09:46:01 +0200",
    "ts": 1798703161.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-r1911uymgxl",
@@ -403,8 +392,7 @@
    "url": "https://www.ynet.co.il/news/article/r1911uymgxl",
    "time": "Thu, 31 Dec 2026 09:45:51 +0200",
    "ts": 1798703151.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020582-המחמאה-המפתיעה-מיש-עתיד-לנתניהו-עשית",
@@ -413,8 +401,7 @@
    "url": "https://www.srugim.co.il/101020582-המחמאה-המפתיעה-מיש-עתיד-לנתניהו-עשית",
    "time": "Thu, 31 Dec 2026 07:44:44 GMT",
    "ts": 1798703084.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020579-חשש-כבד-בקואליציה-הפירצה-בחוק-שעלולה",
@@ -423,8 +410,7 @@
    "url": "https://www.srugim.co.il/101020579-חשש-כבד-בקואליציה-הפירצה-בחוק-שעלולה",
    "time": "Thu, 31 Dec 2026 07:42:59 GMT",
    "ts": 1798702979.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-h15ls00xg7x",
@@ -433,8 +419,7 @@
    "url": "https://www.ynet.co.il/news/article/h15ls00xg7x",
    "time": "Thu, 31 Dec 2026 09:39:22 +0200",
    "ts": 1798702762.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-ryorwymmxg",
@@ -443,8 +428,7 @@
    "url": "https://www.ynet.co.il/news/article/ryorwymmxg",
    "time": "Thu, 31 Dec 2026 09:38:21 +0200",
    "ts": 1798702701.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404201",
@@ -463,8 +447,7 @@
    "url": "https://www.i24news.tv/he/news/international/middle-east/secret-probe-iranian-official-khamenei-killing",
    "time": "Thu, 31 Dec 2026 07:32:22 GMT",
    "ts": 1798702342.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hkma7kxzmx",
@@ -473,8 +456,7 @@
    "url": "https://www.ynet.co.il/news/article/hkma7kxzmx",
    "time": "Thu, 31 Dec 2026 09:32:16 +0200",
    "ts": 1798702336.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404200",
@@ -503,8 +485,7 @@
    "url": "https://www.srugim.co.il/101020578-אנחנו-במשא-ומתן-על-כניסה-לממשלה",
    "time": "Thu, 31 Dec 2026 07:27:26 GMT",
    "ts": 1798702046.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rjrkgkqmxx",
@@ -513,8 +494,7 @@
    "url": "https://www.ynet.co.il/news/article/rjrkgkqmxx",
    "time": "Thu, 31 Dec 2026 09:25:59 +0200",
    "ts": 1798701959.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020577-הדרמה-בליכוד-זה-יוביל-להדחה-שלו",
@@ -523,8 +503,7 @@
    "url": "https://www.srugim.co.il/101020577-הדרמה-בליכוד-זה-יוביל-להדחה-שלו",
    "time": "Thu, 31 Dec 2026 07:24:39 GMT",
    "ts": 1798701879.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020576-בלי-חמאה-וחלב-עוגת-שוקולד-פרווה-לשבת",
@@ -533,8 +512,7 @@
    "url": "https://www.srugim.co.il/101020576-בלי-חמאה-וחלב-עוגת-שוקולד-פרווה-לשבת",
    "time": "Thu, 31 Dec 2026 07:23:25 GMT",
    "ts": 1798701805.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1404193",
@@ -553,8 +531,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968765",
    "time": "Thu, 31 Dec 2026 07:21:55 GMT",
    "ts": 1798701715.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404196",
@@ -593,8 +570,7 @@
    "url": "https://www.ynet.co.il/news/article/bk92ltxmqe",
    "time": "Thu, 31 Dec 2026 09:17:56 +0200",
    "ts": 1798701476.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020575-השר-הבכיר-לשעבר-זה-מה-שאיזנקוט-חייב",
@@ -603,8 +579,7 @@
    "url": "https://www.srugim.co.il/101020575-השר-הבכיר-לשעבר-זה-מה-שאיזנקוט-חייב",
    "time": "Thu, 31 Dec 2026 07:17:27 GMT",
    "ts": 1798701447.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968763",
@@ -13714,25 +13689,6 @@
    "url": "https://www.i24news.tv/he/news/news/criminal/wolt-courier-attacked-stabbed-robbed-south",
    "time": "Mon, 28 Dec 2026 19:41:28 GMT",
    "ts": 1798486888.0,
-   "src": "i24"
-  },
-  {
-   "id": "ynet-r1fk94xfme",
-   "title": "הפך לשחקן חופשי: דמאר דרוזן עזב את דנבר",
-   "text": "דמאר דרוזן ודנבר נאגטס החליטו להיפרד אחרי חצי עונה בלבד. על פי דיווחים בארה\"ב, הצדדים הגיעו להסכמה על סיום ההתקשרות, והגארד הוותיק יוכל לחתום בקבוצה אחרת. דרוזן (37), המדורג במקום ה-16 בטבלת קלעי כל הזמנים ב-NBA, הגיע לדנבר בקיץ האחרון בחוזה מינימום. בנאגטס תכננו שיהיה האיש שיוביל את הקבוצה מהספסל, אלא שהחיבור בין הצדדים לא ממש עבד. דרוזן התקשה למצוא את מקומו בשיטה של המאמן דייוויד אדלמן, הציג מספרים נמוכים במיוחד ביחס לקריירה שלו והלך והביע תסכול מהתפקיד שקיבל. לראשונה בקריירה בת 18 השנים שלו, הוא לא פתח בחמישייה באופן קבוע.   השיא הגיע בשבוע שעבר, במהלך המשחק מול לוס אנג'לס לייקרס. דרוזן עזב את הספסל באמצע הרבע השני, אחרי ששיחק שש דקות בלבד מתוך 16 הדקות הראשונות. הוא חזר לחדר ההלבשה, אך נשאר באולם. לפי הדיווח, בהמשך התנצל בפני חבריו לקבוצה והצוות המקצועי על האופן שבו התנהל. למחרת הוא כבר לא הצטרף לטיסה של דנבר לסן פרנסיסקו לקראת משחק חג המולד מול גולדן סטייט. גם השינויים בסגל הנאגטס לא סייעו להשאיר את דרוזן בקבוצה. הטרייד שבו נשלח ארון גורדון ללוס אנג'לס קליפרס תמורת רוי האצ'ימורה, דריק ג'ונס ג'וניור וקריס דאן, הפך את המשך דרכו של הגארד בדנבר למורכב עוד יותר, ובסופו של דבר הוביל לפרידה.   \"יש לי הרבה כבוד אליו\", אמר המאמן אדלמן ביום שישי, כשנשאל על המצב. \"אני לא מתכוון להיכנס לפרטים. אני רק יכול לומר שהניסיון שלי איתו היה חיובי\". למרות הפרידה הלא פשוטה, דרוזן עדיין עשוי להיות תוספת מעניינת לקבוצה שתזדקק לניסיון וליכולת ההתקפית שלו. בעונה שעברה, במדי סקרמנטו, הוא קלע 18.4 נקודות בממוצע למשחק והוסיף 4.1 אסיסטים. גם העונה הראה שהוא עדיין מסוגל להתפוצץ התקפית: במשחק מול פורטלנד ב-15 בדצמבר קלע 17 נקודות במחצית הראשונה, אך קיבל שבע דקות בלבד במחצית השנייה.",
-   "url": "https://www.ynet.co.il/sport/worldbasketball/article/r1fk94xfme",
-   "time": "Mon, 28 Dec 2026 21:40:59 +0200",
-   "ts": 1798486859.0,
-   "src": "ynet",
-   "cat": "ספורט"
-  },
-  {
-   "id": "i24-man-near-minister-golan-arrested-murder-plot",
-   "title": "\"יכול לארגן לכם חיסול\": אדם שגר בקרבת השר גולן נעצר בחשד שתכנן לרצוח אותו",
-   "text": "באופן חריג, צעיר יוחס גם עבירת קשר למעשה טרור • בהתכתבות בקבוצת ווטסאפ \"קפלן מוצ\"ש קבוע\" נכתב כי צריך לפגוע בשר, החשוד השיב כי יוכל לארגן זאת • בחקירה עלה כי מדובר בסדרת התבטאויות שעסקו ברצח אנשי ציבור",
-   "url": "https://www.i24news.tv/he/news/news/criminal/man-near-minister-golan-arrested-murder-plot",
-   "time": "Mon, 28 Dec 2026 19:33:30 GMT",
-   "ts": 1798486410.0,
    "src": "i24"
   }
  ]
