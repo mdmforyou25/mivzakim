@@ -1,6 +1,15 @@
 {
  "items": [
   {
+   "id": "ynet-bkkpjynmqx",
+   "title": "איזנקוט שוחח לראשונה עם ראש ממשלת הולנד",
+   "text": "ראש ממשלת הולנד רוב יטן בירך את ראש הממשלה גדי איזנקוט על כניסתו לתפקיד, לאחר שיחה ראשונה בין השניים. כך לפי הודעה שפרסם יטן ברשתות החברתיות. עוד נכתב כי הוא הדגיש את הקשר ההיסטורי הארוך בין המדינות ואת מחויבותה של הולנד לביטחון ישראל ולשיתוף פעולה קונסטרוקטיבי עם הממשלה החדשה. לצד זאת, הציב ראש הממשלה של הולנד תנאי ברור להמשך שיתוף הפעולה ודרש שינוי מוחשי בחיי היומיום של הפלסטינים – תוך קריאה לשיפור מהיר של הסיוע ההומניטרי ברצועת עזה ושל המצב ביהודה ושומרון.",
+   "url": "https://www.ynet.co.il/news/article/bkkpjynmqx",
+   "time": "Thu, 31 Dec 2026 16:50:25 +0200",
+   "ts": 1798728625.0,
+   "src": "ynet"
+  },
+  {
    "id": "maariv-article-1404395",
    "title": "ברקע החשש מפעולת נקם של חיזבאללה: ליברמן יערוך סיור נרחב בגבול הצפון",
    "text": "שר הביטחון אביגדור ליברמן צפוי לערוך בימים ראשון ושני סיור נרחב בצפון הארץ, מראש הנקרה ועד רמת הגולן. ליברמן יבקר בין היתר באוגדות 91 ו-210 ויבחן את היערכות צה\"ל לנוכח החשש מפעולת נקם של חיזבאללה וניסיונות חדירה של מחבלי הג'יהאד העולמי משטח סוריה לרמת הגולן.",
@@ -17,8 +26,7 @@
    "url": "https://www.ynet.co.il/news/article/hyovicmzqg",
    "time": "Thu, 31 Dec 2026 16:43:59 +0200",
    "ts": 1798728239.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404391",
@@ -27,8 +35,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404391",
    "time": "Thu, 31 Dec 2026 14:43:03 GMT",
    "ts": 1798728183.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968895",
@@ -37,8 +44,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968895",
    "time": "Thu, 31 Dec 2026 14:43:01 GMT",
    "ts": 1798728181.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404389",
@@ -47,8 +53,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404389",
    "time": "Thu, 31 Dec 2026 14:40:26 GMT",
    "ts": 1798728026.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-kiryat-ata-crash-boy-14-dies-of-wounds",
@@ -57,8 +62,16 @@
    "url": "https://www.i24news.tv/he/news/news/local/kiryat-ata-crash-boy-14-dies-of-wounds",
    "time": "Thu, 31 Dec 2026 14:40:01 GMT",
    "ts": 1798728001.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
+  },
+  {
+   "id": "srugim-101020652-אברי-גלעד-מתוודה-התמכרתי-זה-סם-חזק",
+   "title": "אברי גלעד מתוודה: ״התמכרתי... זה סם חזק״",
+   "text": "אברי גלעד הפתיע את עוקביו כשסיפר על ההתמכרות שפיתח בתקופה האחרונה, והודה שמה שהתחיל דווקא כמשהו כיפי הפך מהר מאוד להרגל שקשה להשתחרר ממנו",
+   "url": "https://www.srugim.co.il/101020652-אברי-גלעד-מתוודה-התמכרתי-זה-סם-חזק",
+   "time": "Thu, 31 Dec 2026 14:39:18 GMT",
+   "ts": 1798727958.0,
+   "src": "srugim"
   },
   {
    "id": "ynet-bkhe8jvmqe",
@@ -67,8 +80,7 @@
    "url": "https://www.ynet.co.il/news/article/bkhe8jvmqe",
    "time": "Thu, 31 Dec 2026 16:36:31 +0200",
    "ts": 1798727791.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020651-קם-לשירותים-באמצע-הלילה-וגילה-שזכה-ב-65",
@@ -77,8 +89,7 @@
    "url": "https://www.srugim.co.il/101020651-קם-לשירותים-באמצע-הלילה-וגילה-שזכה-ב-65",
    "time": "Thu, 31 Dec 2026 14:34:32 GMT",
    "ts": 1798727672.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968894",
@@ -87,8 +98,7 @@
    "url": "https://www.walla.co.il/news/israel/383968894",
    "time": "Thu, 31 Dec 2026 14:32:55 GMT",
    "ts": 1798727575.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-b1saiyvfxg",
@@ -97,8 +107,7 @@
    "url": "https://www.ynet.co.il/news/article/b1saiyvfxg",
    "time": "Thu, 31 Dec 2026 16:30:54 +0200",
    "ts": 1798727454.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404386",
@@ -107,8 +116,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1404386",
    "time": "Thu, 31 Dec 2026 14:30:50 GMT",
    "ts": 1798727450.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-new-year-2027-celebrations",
@@ -117,8 +125,7 @@
    "url": "https://www.i24news.tv/he/news/international/new-year-2027-celebrations",
    "time": "Thu, 31 Dec 2026 14:30:46 GMT",
    "ts": 1798727446.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020650-שיחה-מדינית-איזנקוט-הזמין-את-חאבייר",
@@ -127,8 +134,7 @@
    "url": "https://www.srugim.co.il/101020650-שיחה-מדינית-איזנקוט-הזמין-את-חאבייר",
    "time": "Thu, 31 Dec 2026 14:29:32 GMT",
    "ts": 1798727372.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020648-ארגון-השמאל-דורש-מהמפכל-לשים-סוף-לתופעה",
@@ -137,8 +143,7 @@
    "url": "https://www.srugim.co.il/101020648-ארגון-השמאל-דורש-מהמפכל-לשים-סוף-לתופעה",
    "time": "Thu, 31 Dec 2026 14:28:22 GMT",
    "ts": 1798727302.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-by10nyefxl",
@@ -147,8 +152,7 @@
    "url": "https://www.ynet.co.il/news/article/by10nyefxl",
    "time": "Thu, 31 Dec 2026 16:25:48 +0200",
    "ts": 1798727148.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404383",
@@ -157,8 +161,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1404383",
    "time": "Thu, 31 Dec 2026 14:25:09 GMT",
    "ts": 1798727109.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020645-קנס-של-רבע-מיליון-שקל-על-עיריית-תל-אביב",
@@ -167,8 +170,7 @@
    "url": "https://www.srugim.co.il/101020645-קנס-של-רבע-מיליון-שקל-על-עיריית-תל-אביב",
    "time": "Thu, 31 Dec 2026 14:24:57 GMT",
    "ts": 1798727097.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020649-תאונת-הקורקינט-שי-אזערי-בן-ה-14-נפטר",
@@ -177,8 +179,7 @@
    "url": "https://www.srugim.co.il/101020649-תאונת-הקורקינט-שי-אזערי-בן-ה-14-נפטר",
    "time": "Thu, 31 Dec 2026 14:24:26 GMT",
    "ts": 1798727066.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-r1umhkemxl",
@@ -187,8 +188,7 @@
    "url": "https://www.ynet.co.il/news/article/r1umhkemxl",
    "time": "Thu, 31 Dec 2026 16:23:24 +0200",
    "ts": 1798727004.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020647-גיא-הוכמן-במחווה-יוצאת-דופן-שרק-נהיה",
@@ -197,8 +197,7 @@
    "url": "https://www.srugim.co.il/101020647-גיא-הוכמן-במחווה-יוצאת-דופן-שרק-נהיה",
    "time": "Thu, 31 Dec 2026 14:22:06 GMT",
    "ts": 1798726926.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bk4j4jng7x",
@@ -207,8 +206,7 @@
    "url": "https://www.ynet.co.il/news/article/bk4j4jng7x",
    "time": "Thu, 31 Dec 2026 16:22:05 +0200",
    "ts": 1798726925.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404382",
@@ -217,8 +215,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404382",
    "time": "Thu, 31 Dec 2026 14:21:54 GMT",
    "ts": 1798726914.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404381",
@@ -227,8 +224,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1404381",
    "time": "Thu, 31 Dec 2026 14:21:04 GMT",
    "ts": 1798726864.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968892",
@@ -237,8 +233,7 @@
    "url": "https://www.walla.co.il/news/israel/383968892",
    "time": "Thu, 31 Dec 2026 14:19:38 GMT",
    "ts": 1798726778.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404380",
@@ -247,8 +242,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1404380",
    "time": "Thu, 31 Dec 2026 14:18:51 GMT",
    "ts": 1798726731.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rJwS4J4Gmx",
@@ -257,8 +251,7 @@
    "url": "https://www.ynet.co.il/news/article/rJwS4J4Gmx",
    "time": "Thu, 31 Dec 2026 16:18:38 +0200",
    "ts": 1798726718.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404379",
@@ -267,8 +260,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404379",
    "time": "Thu, 31 Dec 2026 14:17:19 GMT",
    "ts": 1798726639.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bkrtgkvz7g",
@@ -277,8 +269,7 @@
    "url": "https://www.ynet.co.il/news/article/bkrtgkvz7g",
    "time": "Thu, 31 Dec 2026 16:15:50 +0200",
    "ts": 1798726550.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968890",
@@ -287,8 +278,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968890",
    "time": "Thu, 31 Dec 2026 14:15:43 GMT",
    "ts": 1798726543.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020644-אירוע-ירי-בחניון-בנתבג-ההמראות-נעצרו",
@@ -297,8 +287,7 @@
    "url": "https://www.srugim.co.il/101020644-אירוע-ירי-בחניון-בנתבג-ההמראות-נעצרו",
    "time": "Thu, 31 Dec 2026 14:15:21 GMT",
    "ts": 1798726521.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bjg0gjemqe",
@@ -307,8 +296,7 @@
    "url": "https://www.ynet.co.il/news/article/bjg0gjemqe",
    "time": "Thu, 31 Dec 2026 16:15:18 +0200",
    "ts": 1798726518.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-ben-gurion-airport-ramming-attempt-guard",
@@ -317,8 +305,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/ben-gurion-airport-ramming-attempt-guard",
    "time": "Thu, 31 Dec 2026 14:14:45 GMT",
    "ts": 1798726485.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1404370",
@@ -327,18 +314,16 @@
    "url": "https://www.maariv.co.il/news/law/article-1404370",
    "time": "Thu, 31 Dec 2026 14:14:42 GMT",
    "ts": 1798726482.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404375",
-   "title": "בג\"ץ ידון בעתירה לשחרור גופות מחבלים: \"מתן פרס לטרור\" | פרסום ראשון",
+   "title": "גופות המחבלים חוזרות למוקד המחלוקת: בימין נערכים למאבק | פרסום ראשון",
    "text": "בית המשפט העליון בשבתו כבג\"ץ צפוי בשבוע הבא לקיים דיון במסגרת עתירה העוסקת בסוגיית שחרור גופות מחבלים. הדיון שהיה אמור להתקיים היום (חמישי) נדחה על פי המסתמן, הדיון צפוי להתקיים במהלך השבוע הבא, בכפוף לקביעת מועד חדש על ידי בית המשפט. בארגוני המחנה הלאומי עוקבים אחר ההתפתחויות בסוגיה ונערכים להשמיע את עמדתם לקראת הדיון הצפוי. בארגונים מבקשים להדגיש את ההשלכות הציבוריות, הערכיות והביטחוניות של שחרור גופות מחבלים ולדרוש כי האינטרס הלאומי וביטחון אזרחי ישראל יעמדו בראש סדר העדיפויות. מטעם ארגון \"רוב העם\" נמסר: \"בזמן שמדינת ישראל עדיין מדממת מ־7 באוקטובר, בג\"ץ דן בשחרור גופות מחבלים. נדמה שמישהו כאן איבד לחלוטין את המצפן. צעד הזוי זה ממשיך בצורה ישירה את מדיניות הממשלה שממשיכה לעמוד מנגד. מספיק עם האוזלת יד ומספיק עם מריחת האחריות. הגיע הזמן שמישהו יתחיל למשול ויזכור עבור מי הוא עובד. מדינה במלחמה צריכה הנהגה, לא כאוס מתמשך. בג\"ץ וממשלת ישראל ממשיכים בהתנהלות שהיא בגדר מתן פרס לטרור\". הצעת החוק נפלה והונחה מחדש על שולחן הכנסת במקביל להליך המשפטי, ביום שני האחרון הונחה על שולחן הכנסת הצעת חוק של חברי הכנסת צבי מור, שמחה רוטמן ואיתמר איתם, המבקשת לקבוע כי גופות מחבלים ייקברו בבית עלמין לחללי אויב ולא יוחזרו למשפחותיהם, אלא במקרים חריגים שבהם יורה ראש הממשלה על השבתן. זאת לאחר שהצעת חוק זהה הוסרה מסדר יומה של הכנסת ב-25 בנובמבר.  בדברי ההסבר להצעת החוק טענו יוזמיה כי קיים חשש שטקסי הלוויות של מחבלים, שבהם נשמעים גילויי תמיכה והזדהות עם מעשי טרור, יעודדו אחרים לבצע פיגועים נוספים. סוגיית החזקת גופות המחבלים העסיקה את בית המשפט העליון לאורך השנים. בספטמבר 2019 קבע בג\"ץ בהרכב מורחב כי המפקד הצבאי מוסמך להורות על קבורה זמנית של גופות מחבלים לצורך משא ומתן להשבת חיילים, חללי צה\"ל ואזרחים ישראלים המוחזקים בידי ארגוני טרור. פסיקה זו הפכה החלטה קודמת של בג\"ץ משנת 2017, תוך הדגשה כי הפעלת הסמכות כפופה למגבלות ולאיזונים.",
    "url": "https://www.maariv.co.il/news/politics/article-1404375",
    "time": "Thu, 31 Dec 2026 14:14:39 GMT",
    "ts": 1798726479.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-syxnzkegql",
@@ -347,8 +332,7 @@
    "url": "https://www.ynet.co.il/news/article/syxnzkegql",
    "time": "Thu, 31 Dec 2026 16:13:15 +0200",
    "ts": 1798726395.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404377",
@@ -357,8 +341,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404377",
    "time": "Thu, 31 Dec 2026 14:13:04 GMT",
    "ts": 1798726384.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-pro-iranian-hackers-claim-air-force-base-cameras",
@@ -367,8 +350,7 @@
    "url": "https://www.i24news.tv/he/news/science-and-technology/pro-iranian-hackers-claim-air-force-base-cameras",
    "time": "Thu, 31 Dec 2026 14:08:36 GMT",
    "ts": 1798726116.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-syhhl1nf7g",
@@ -377,8 +359,7 @@
    "url": "https://www.ynet.co.il/news/article/syhhl1nf7g",
    "time": "Thu, 31 Dec 2026 16:05:43 +0200",
    "ts": 1798725943.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404374",
@@ -387,8 +368,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404374",
    "time": "Thu, 31 Dec 2026 14:05:26 GMT",
    "ts": 1798725926.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1wqe14zxx",
@@ -397,8 +377,7 @@
    "url": "https://www.ynet.co.il/news/article/b1wqe14zxx",
    "time": "Thu, 31 Dec 2026 16:04:58 +0200",
    "ts": 1798725898.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020642-איראן-באיום-חדש-הכוחות-מוכנים-לפעולה",
@@ -407,8 +386,7 @@
    "url": "https://www.srugim.co.il/101020642-איראן-באיום-חדש-הכוחות-מוכנים-לפעולה",
    "time": "Thu, 31 Dec 2026 14:04:41 GMT",
    "ts": 1798725881.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968885",
@@ -417,8 +395,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968885",
    "time": "Thu, 31 Dec 2026 14:04:13 GMT",
    "ts": 1798725853.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404372",
@@ -427,8 +404,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404372",
    "time": "Thu, 31 Dec 2026 14:03:44 GMT",
    "ts": 1798725824.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020643-מטבוחה-ביתית-מושלמת-לשבת-המתכון-המלא",
@@ -437,8 +413,7 @@
    "url": "https://www.srugim.co.il/101020643-מטבוחה-ביתית-מושלמת-לשבת-המתכון-המלא",
    "time": "Thu, 31 Dec 2026 14:01:37 GMT",
    "ts": 1798725697.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hjtzk0xzme",
@@ -447,8 +422,7 @@
    "url": "https://www.ynet.co.il/news/article/hjtzk0xzme",
    "time": "Thu, 31 Dec 2026 16:00:44 +0200",
    "ts": 1798725644.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-idf-commanders-petition-against-mosquito-procedure",
@@ -457,8 +431,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/idf-commanders-petition-against-mosquito-procedure",
    "time": "Thu, 31 Dec 2026 13:59:59 GMT",
    "ts": 1798725599.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-bk4yqcxg7x",
@@ -467,8 +440,7 @@
    "url": "https://www.ynet.co.il/news/article/bk4yqcxg7x",
    "time": "Thu, 31 Dec 2026 15:58:50 +0200",
    "ts": 1798725530.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404368",
@@ -477,8 +449,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404368",
    "time": "Thu, 31 Dec 2026 13:57:43 GMT",
    "ts": 1798725463.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404367",
@@ -487,8 +458,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404367",
    "time": "Thu, 31 Dec 2026 13:57:20 GMT",
    "ts": 1798725440.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404364",
@@ -497,8 +467,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1404364",
    "time": "Thu, 31 Dec 2026 13:53:39 GMT",
    "ts": 1798725219.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968881",
@@ -507,8 +476,7 @@
    "url": "https://www.walla.co.il/news/israel/383968881",
    "time": "Thu, 31 Dec 2026 13:52:31 GMT",
    "ts": 1798725151.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404363",
@@ -517,8 +485,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1404363",
    "time": "Thu, 31 Dec 2026 13:51:12 GMT",
    "ts": 1798725072.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020640-בראיון-לחול-מנסור-עבאס-בהצהרה-דרמטית",
@@ -527,8 +494,7 @@
    "url": "https://www.srugim.co.il/101020640-בראיון-לחול-מנסור-עבאס-בהצהרה-דרמטית",
    "time": "Thu, 31 Dec 2026 13:48:12 GMT",
    "ts": 1798724892.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-mansour-abbas-hamas-terror-organization",
@@ -537,8 +503,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/mansour-abbas-hamas-terror-organization",
    "time": "Thu, 31 Dec 2026 13:47:33 GMT",
    "ts": 1798724853.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1404361",
@@ -547,8 +512,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1404361",
    "time": "Thu, 31 Dec 2026 13:46:53 GMT",
    "ts": 1798724813.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968880",
@@ -557,8 +521,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968880",
    "time": "Thu, 31 Dec 2026 13:45:30 GMT",
    "ts": 1798724730.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968871",
@@ -567,8 +530,7 @@
    "url": "https://www.walla.co.il/sheva/israel/383968871",
    "time": "Thu, 31 Dec 2026 13:44:49 GMT",
    "ts": 1798724689.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rkwujrqfxg",
@@ -577,8 +539,7 @@
    "url": "https://www.ynet.co.il/news/article/rkwujrqfxg",
    "time": "Thu, 31 Dec 2026 15:43:46 +0200",
    "ts": 1798724626.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020638-הקואליציה-במהלך-חריג-לטובת-טלי-גוטליב",
@@ -587,8 +548,7 @@
    "url": "https://www.srugim.co.il/101020638-הקואליציה-במהלך-חריג-לטובת-טלי-גוטליב",
    "time": "Thu, 31 Dec 2026 13:42:44 GMT",
    "ts": 1798724564.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020639-לשולחן-השבת-צלי-בקר-עם-פטריות-ובצל-ברוטב",
@@ -597,8 +557,7 @@
    "url": "https://www.srugim.co.il/101020639-לשולחן-השבת-צלי-בקר-עם-פטריות-ובצל-ברוטב",
    "time": "Thu, 31 Dec 2026 13:42:12 GMT",
    "ts": 1798724532.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-sylscp7f7x",
@@ -13708,24 +13667,6 @@
    "url": "https://www.srugim.co.il/101020350-סערה-באיכילוב-הרופאה-הותקפה-בגלל-מוצאה",
    "time": "Tue, 29 Dec 2026 09:57:03 GMT",
    "ts": 1798538223.0,
-   "src": "srugim"
-  },
-  {
-   "id": "srugim-101020348-משרד-הביטחון-היערכות-חירום-לתרחיש-טרור",
-   "title": "משרד הביטחון: היערכות חירום לתרחיש טרור",
-   "text": "כחלק מתוכנית המוכנות הרב-שנתית: משרד הביטחון קיים כנס דוברים לאומי להיערכות לחירום בתרחישי טרור בלתי קונבנציונלי",
-   "url": "https://www.srugim.co.il/101020348-משרד-הביטחון-היערכות-חירום-לתרחיש-טרור",
-   "time": "Tue, 29 Dec 2026 09:55:54 GMT",
-   "ts": 1798538154.0,
-   "src": "srugim"
-  },
-  {
-   "id": "srugim-101020349-בנות-שירות-בבית-חולים-קיבלו-הרצאה-נגד",
-   "title": "בנות שירות בבית חולים קיבלו הרצאה נגד התבוללות",
-   "text": "בעקבות מקרה של רופא מוסלמי שיצר קשר עם בת שירות במרכז רפואי במרכז הארץ, התקיימה במקום שיחה לבנות עם עוס\"ית מטעם ארגון 'יד לאחים'. \"האחריות של האגודות היא להקדים תרופה למכה ולהעניק לבנות את הכלים והידע\"",
-   "url": "https://www.srugim.co.il/101020349-בנות-שירות-בבית-חולים-קיבלו-הרצאה-נגד",
-   "time": "Tue, 29 Dec 2026 09:55:41 GMT",
-   "ts": 1798538141.0,
    "src": "srugim"
   }
  ]
