@@ -1,14 +1,49 @@
 {
  "items": [
   {
+   "id": "walla-383968903",
+   "title": "ארה\"ב החרימה נכסי קריפטו איראניים בשווי 475 מיליון דולר",
+   "text": "פיקוד המרכז של צבא ארצות הברית (סנטקום) הודיע היום (חמישי) כי במהלך 2026 הוחרמו נכסי קריפטו הקשורים לבנק המרכזי של איראן בשווי כ-475 מיליון דולר, מהם 125 מיליון דולר בחודשיים האחרונים. הכספים מועברים ליותר מ-1,300 אנשי צבא אמריקנים, עובדי קבלן ובני משפחות שכולות שנפגעו ממתקפות טרור בחסות איראן בעיראק ובאפגניסטן בין השנים 2003 ל-2019. מפקד סנטקום, האדמירל בראד קופר, אמר כי המהלך נועד לשלול ממשמרות המהפכה את מקורות המימון לפעילות הטרור.",
+   "url": "https://www.walla.co.il/news/breaking-news/383968903",
+   "time": "Thu, 31 Dec 2026 15:30:19 GMT",
+   "ts": 1798731019.0,
+   "src": "walla"
+  },
+  {
+   "id": "maariv-article-1404407",
+   "title": "עד שיימצא ג'וב לחברו של המפכ\"ל: המינוי הבכיר במשטרה הוסר מדיון השיבוצים",
+   "text": "למעריב נודע כי אף שכמה מועמדים כבר ניגשו למכרז לתפקיד בכיר במשטרה, הנושא הוסר מדיון השיבוצים הקרוב. מאחורי הקלעים מתנהל מאבק בין המפכ\"ל דני לוי לשר יאיר גולן סביב קידומו של קצין המקורב למפכ\"ל. למהלך שמתכנן המפכ\"ל מאחורי הקלעים לחצו כאן",
+   "url": "https://www.maariv.co.il/breaking-news/article-1404407",
+   "time": "Thu, 31 Dec 2026 15:30:00 GMT",
+   "ts": 1798731000.0,
+   "src": "maariv"
+  },
+  {
+   "id": "srugim-101020656-קצינים-בכירים-בעצומה-אתם-מפרקים-את-הצבא",
+   "title": "קצינים בכירים בעצומה: \"אתם מפרקים את הצבא\"",
+   "text": "בעקבות הפרסום על חקירה פלילית נגד 3 מג\"דים שהשתמשו ב'נוהל יתוש, קבוצה של 60 קצינים קרביים בהם אל\"מים וסא\"לים דורשים גיבוי מהרמטכ\"ל למפקדים בשטח. במקום חקירה פלילית - בדיקה פנימית",
+   "url": "https://www.srugim.co.il/101020656-קצינים-בכירים-בעצומה-אתם-מפרקים-את-הצבא",
+   "time": "Thu, 31 Dec 2026 15:25:39 GMT",
+   "ts": 1798730739.0,
+   "src": "srugim"
+  },
+  {
+   "id": "maariv-article-1404403",
+   "title": "דירת שלושה חדרים ב־1.13 מיליון שקל: העיר שבה המחיר נמוך פי שלושה מתל אביב",
+   "text": "דירת שלושה חדרים בשטח של 75 מ\"ר נמכרה השבוע בעיר חוף בישראל, בפחות משליש מהמחיר המבוקש על דירה בגודל זהה בתל אביב. ואיפה נמכרה דירה ב־825 אלף שקל בלבד? לכל העסקאות ולמחירים המלאים לחצו כאן.",
+   "url": "https://www.maariv.co.il/breaking-news/article-1404403",
+   "time": "Thu, 31 Dec 2026 15:23:42 GMT",
+   "ts": 1798730622.0,
+   "src": "maariv"
+  },
+  {
    "id": "srugim-101020655-דיווח-ראשוני-רעידת-אדמה-הורגשה-בערבה",
-   "title": "דיווח ראשוני: רעידת אדמה הורגשה בערבה",
-   "text": "",
+   "title": "רעידת אדמה הורגשה בערבה",
+   "text": "המכון הגיאולוגי עדכן כי רעידת אדמה בעוצמה של 3.8 בסולם ריכטר התרחשה בישראל והורגשה באזור הערבה. בשלב זה לא דווח על נפגעים או נזק",
    "url": "https://www.srugim.co.il/101020655-דיווח-ראשוני-רעידת-אדמה-הורגשה-בערבה",
    "time": "Thu, 31 Dec 2026 15:20:40 GMT",
    "ts": 1798730440.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1404402",
@@ -17,8 +52,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404402",
    "time": "Thu, 31 Dec 2026 15:19:40 GMT",
    "ts": 1798730380.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-SypFGe4MXg",
@@ -27,8 +61,7 @@
    "url": "https://www.ynet.co.il/news/article/SypFGe4MXg",
    "time": "Thu, 31 Dec 2026 17:19:32 +0200",
    "ts": 1798730372.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-light-earthquake-felt-arava-region",
@@ -37,8 +70,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/light-earthquake-felt-arava-region",
    "time": "Thu, 31 Dec 2026 15:19:30 GMT",
    "ts": 1798730370.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1404385",
@@ -47,8 +79,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1404385",
    "time": "Thu, 31 Dec 2026 15:19:23 GMT",
    "ts": 1798730363.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968901",
@@ -57,8 +88,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968901",
    "time": "Thu, 31 Dec 2026 15:17:34 GMT",
    "ts": 1798730254.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-r1xuwxegqx",
@@ -67,18 +97,16 @@
    "url": "https://www.ynet.co.il/news/article/r1xuwxegqx",
    "time": "Thu, 31 Dec 2026 17:16:17 +0200",
    "ts": 1798730177.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404400",
-   "title": "רעידת אדמה הורגשה באזור הערבה",
+   "title": "רעידת אדמה הורגשה באזור הערבה, לא נמסר על נזק או נפגעים",
    "text": "מדוברות משרד האנרגיה והתשתיות נמסר כי המכון הגאולוגי מעדכן שבתאריך 31.12.2026 בשעה 16:59:08 התרחשה רעידת אדמה. עוצמתה על פי הערכה ראשונית היא 3.8. ‬הרעידה התרחשה ‫באזור הערבה‬‫. ‬עוד ציינו כי במידה וגם הרגשת את רעידת האדמה נודה על דיווח הפרטים בגלויית: \"האם הרגשת?\" בקישור https://eq.gsi.gov.il/",
    "url": "https://www.maariv.co.il/breaking-news/article-1404400",
    "time": "Thu, 31 Dec 2026 15:16:13 GMT",
    "ts": 1798730173.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hkjary4fxe",
@@ -87,8 +115,7 @@
    "url": "https://www.ynet.co.il/news/article/hkjary4fxe",
    "time": "Thu, 31 Dec 2026 17:12:05 +0200",
    "ts": 1798729925.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-culture-2026-year-in-review",
@@ -97,8 +124,7 @@
    "url": "https://www.i24news.tv/he/news/weekend-magazine/culture-2026-year-in-review",
    "time": "Thu, 31 Dec 2026 15:11:14 GMT",
    "ts": 1798729874.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1404398",
@@ -107,8 +133,7 @@
    "url": "https://www.maariv.co.il/news/israel/article-1404398",
    "time": "Thu, 31 Dec 2026 15:09:24 GMT",
    "ts": 1798729764.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-byg3ro7gxl",
@@ -117,8 +142,7 @@
    "url": "https://www.ynet.co.il/news/article/byg3ro7gxl",
    "time": "Thu, 31 Dec 2026 17:04:10 +0200",
    "ts": 1798729450.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020653-לא-מרימים-יד-איש-על-אחיו-כך-נעצור-את",
@@ -127,8 +151,7 @@
    "url": "https://www.srugim.co.il/101020653-לא-מרימים-יד-איש-על-אחיו-כך-נעצור-את",
    "time": "Thu, 31 Dec 2026 15:02:29 GMT",
    "ts": 1798729349.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1404397",
@@ -137,8 +160,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1404397",
    "time": "Thu, 31 Dec 2026 15:02:23 GMT",
    "ts": 1798729343.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-syld6j4fme",
@@ -147,8 +169,7 @@
    "url": "https://www.ynet.co.il/news/article/syld6j4fme",
    "time": "Thu, 31 Dec 2026 16:59:32 +0200",
    "ts": 1798729172.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404384",
@@ -157,8 +178,7 @@
    "url": "https://www.maariv.co.il/news/health/article-1404384",
    "time": "Thu, 31 Dec 2026 14:58:29 GMT",
    "ts": 1798729109.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bkkpjynmqx",
@@ -167,8 +187,7 @@
    "url": "https://www.ynet.co.il/news/article/bkkpjynmqx",
    "time": "Thu, 31 Dec 2026 16:50:25 +0200",
    "ts": 1798728625.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404395",
@@ -187,8 +206,7 @@
    "url": "https://www.ynet.co.il/news/article/hyovicmzqg",
    "time": "Thu, 31 Dec 2026 16:43:59 +0200",
    "ts": 1798728239.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404391",
@@ -197,8 +215,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404391",
    "time": "Thu, 31 Dec 2026 14:43:03 GMT",
    "ts": 1798728183.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968895",
@@ -207,8 +224,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968895",
    "time": "Thu, 31 Dec 2026 14:43:01 GMT",
    "ts": 1798728181.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404389",
@@ -217,8 +233,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404389",
    "time": "Thu, 31 Dec 2026 14:40:26 GMT",
    "ts": 1798728026.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-kiryat-ata-crash-boy-14-dies-of-wounds",
@@ -227,8 +242,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/kiryat-ata-crash-boy-14-dies-of-wounds",
    "time": "Thu, 31 Dec 2026 14:40:01 GMT",
    "ts": 1798728001.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020652-אברי-גלעד-מתוודה-התמכרתי-זה-סם-חזק",
@@ -237,8 +251,7 @@
    "url": "https://www.srugim.co.il/101020652-אברי-גלעד-מתוודה-התמכרתי-זה-סם-חזק",
    "time": "Thu, 31 Dec 2026 14:39:18 GMT",
    "ts": 1798727958.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bkhe8jvmqe",
@@ -247,8 +260,7 @@
    "url": "https://www.ynet.co.il/news/article/bkhe8jvmqe",
    "time": "Thu, 31 Dec 2026 16:36:31 +0200",
    "ts": 1798727791.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020651-קם-לשירותים-באמצע-הלילה-וגילה-שזכה-ב-65",
@@ -257,8 +269,7 @@
    "url": "https://www.srugim.co.il/101020651-קם-לשירותים-באמצע-הלילה-וגילה-שזכה-ב-65",
    "time": "Thu, 31 Dec 2026 14:34:32 GMT",
    "ts": 1798727672.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968894",
@@ -267,8 +278,7 @@
    "url": "https://www.walla.co.il/news/israel/383968894",
    "time": "Thu, 31 Dec 2026 14:32:55 GMT",
    "ts": 1798727575.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020624-נתניהו-מסמל-את-האריה-שלא-נכנע-העולם-שונא",
@@ -277,8 +287,7 @@
    "url": "https://www.srugim.co.il/101020624-נתניהו-מסמל-את-האריה-שלא-נכנע-העולם-שונא",
    "time": "Thu, 31 Dec 2026 14:31:38 GMT",
    "ts": 1798727498.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-b1saiyvfxg",
@@ -287,8 +296,7 @@
    "url": "https://www.ynet.co.il/news/article/b1saiyvfxg",
    "time": "Thu, 31 Dec 2026 16:30:54 +0200",
    "ts": 1798727454.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404386",
@@ -297,8 +305,7 @@
    "url": "https://www.maariv.co.il/news/viral/article-1404386",
    "time": "Thu, 31 Dec 2026 14:30:50 GMT",
    "ts": 1798727450.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-new-year-2027-celebrations",
@@ -307,8 +314,7 @@
    "url": "https://www.i24news.tv/he/news/international/new-year-2027-celebrations",
    "time": "Thu, 31 Dec 2026 14:30:46 GMT",
    "ts": 1798727446.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020650-שיחה-מדינית-איזנקוט-הזמין-את-חאבייר",
@@ -317,8 +323,7 @@
    "url": "https://www.srugim.co.il/101020650-שיחה-מדינית-איזנקוט-הזמין-את-חאבייר",
    "time": "Thu, 31 Dec 2026 14:29:32 GMT",
    "ts": 1798727372.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020648-ארגון-השמאל-דורש-מהמפכל-לשים-סוף-לתופעה",
@@ -327,8 +332,7 @@
    "url": "https://www.srugim.co.il/101020648-ארגון-השמאל-דורש-מהמפכל-לשים-סוף-לתופעה",
    "time": "Thu, 31 Dec 2026 14:28:22 GMT",
    "ts": 1798727302.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-by10nyefxl",
@@ -337,8 +341,7 @@
    "url": "https://www.ynet.co.il/news/article/by10nyefxl",
    "time": "Thu, 31 Dec 2026 16:25:48 +0200",
    "ts": 1798727148.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404383",
@@ -347,8 +350,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1404383",
    "time": "Thu, 31 Dec 2026 14:25:09 GMT",
    "ts": 1798727109.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020645-קנס-של-רבע-מיליון-שקל-על-עיריית-תל-אביב",
@@ -357,8 +359,7 @@
    "url": "https://www.srugim.co.il/101020645-קנס-של-רבע-מיליון-שקל-על-עיריית-תל-אביב",
    "time": "Thu, 31 Dec 2026 14:24:57 GMT",
    "ts": 1798727097.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020649-תאונת-הקורקינט-שי-אזערי-בן-ה-14-נפטר",
@@ -367,8 +368,7 @@
    "url": "https://www.srugim.co.il/101020649-תאונת-הקורקינט-שי-אזערי-בן-ה-14-נפטר",
    "time": "Thu, 31 Dec 2026 14:24:26 GMT",
    "ts": 1798727066.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-r1umhkemxl",
@@ -377,8 +377,7 @@
    "url": "https://www.ynet.co.il/news/article/r1umhkemxl",
    "time": "Thu, 31 Dec 2026 16:23:24 +0200",
    "ts": 1798727004.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020647-גיא-הוכמן-במחווה-יוצאת-דופן-שרק-נהיה",
@@ -387,8 +386,7 @@
    "url": "https://www.srugim.co.il/101020647-גיא-הוכמן-במחווה-יוצאת-דופן-שרק-נהיה",
    "time": "Thu, 31 Dec 2026 14:22:06 GMT",
    "ts": 1798726926.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bk4j4jng7x",
@@ -397,8 +395,7 @@
    "url": "https://www.ynet.co.il/news/article/bk4j4jng7x",
    "time": "Thu, 31 Dec 2026 16:22:05 +0200",
    "ts": 1798726925.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404382",
@@ -407,8 +404,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404382",
    "time": "Thu, 31 Dec 2026 14:21:54 GMT",
    "ts": 1798726914.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404381",
@@ -417,8 +413,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1404381",
    "time": "Thu, 31 Dec 2026 14:21:04 GMT",
    "ts": 1798726864.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968892",
@@ -427,8 +422,7 @@
    "url": "https://www.walla.co.il/news/israel/383968892",
    "time": "Thu, 31 Dec 2026 14:19:38 GMT",
    "ts": 1798726778.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404380",
@@ -437,8 +431,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1404380",
    "time": "Thu, 31 Dec 2026 14:18:51 GMT",
    "ts": 1798726731.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rJwS4J4Gmx",
@@ -447,8 +440,7 @@
    "url": "https://www.ynet.co.il/news/article/rJwS4J4Gmx",
    "time": "Thu, 31 Dec 2026 16:18:38 +0200",
    "ts": 1798726718.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404379",
@@ -457,8 +449,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404379",
    "time": "Thu, 31 Dec 2026 14:17:19 GMT",
    "ts": 1798726639.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bkrtgkvz7g",
@@ -467,8 +458,7 @@
    "url": "https://www.ynet.co.il/news/article/bkrtgkvz7g",
    "time": "Thu, 31 Dec 2026 16:15:50 +0200",
    "ts": 1798726550.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968890",
@@ -477,8 +467,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968890",
    "time": "Thu, 31 Dec 2026 14:15:43 GMT",
    "ts": 1798726543.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020644-אירוע-ירי-בחניון-בנתבג-ההמראות-נעצרו",
@@ -487,8 +476,7 @@
    "url": "https://www.srugim.co.il/101020644-אירוע-ירי-בחניון-בנתבג-ההמראות-נעצרו",
    "time": "Thu, 31 Dec 2026 14:15:21 GMT",
    "ts": 1798726521.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bjg0gjemqe",
@@ -497,8 +485,7 @@
    "url": "https://www.ynet.co.il/news/article/bjg0gjemqe",
    "time": "Thu, 31 Dec 2026 16:15:18 +0200",
    "ts": 1798726518.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-ben-gurion-airport-ramming-attempt-guard",
@@ -507,8 +494,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/ben-gurion-airport-ramming-attempt-guard",
    "time": "Thu, 31 Dec 2026 14:14:45 GMT",
    "ts": 1798726485.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1404370",
@@ -517,8 +503,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1404370",
    "time": "Thu, 31 Dec 2026 14:14:42 GMT",
    "ts": 1798726482.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404375",
@@ -527,8 +512,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1404375",
    "time": "Thu, 31 Dec 2026 14:14:39 GMT",
    "ts": 1798726479.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-syxnzkegql",
@@ -537,8 +521,7 @@
    "url": "https://www.ynet.co.il/news/article/syxnzkegql",
    "time": "Thu, 31 Dec 2026 16:13:15 +0200",
    "ts": 1798726395.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404377",
@@ -547,8 +530,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404377",
    "time": "Thu, 31 Dec 2026 14:13:04 GMT",
    "ts": 1798726384.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-pro-iranian-hackers-claim-air-force-base-cameras",
@@ -557,8 +539,7 @@
    "url": "https://www.i24news.tv/he/news/science-and-technology/pro-iranian-hackers-claim-air-force-base-cameras",
    "time": "Thu, 31 Dec 2026 14:08:36 GMT",
    "ts": 1798726116.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-syhhl1nf7g",
@@ -567,8 +548,7 @@
    "url": "https://www.ynet.co.il/news/article/syhhl1nf7g",
    "time": "Thu, 31 Dec 2026 16:05:43 +0200",
    "ts": 1798725943.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404374",
@@ -577,8 +557,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404374",
    "time": "Thu, 31 Dec 2026 14:05:26 GMT",
    "ts": 1798725926.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1wqe14zxx",
@@ -587,8 +566,7 @@
    "url": "https://www.ynet.co.il/news/article/b1wqe14zxx",
    "time": "Thu, 31 Dec 2026 16:04:58 +0200",
    "ts": 1798725898.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020642-איראן-באיום-חדש-הכוחות-מוכנים-לפעולה",
@@ -597,8 +575,7 @@
    "url": "https://www.srugim.co.il/101020642-איראן-באיום-חדש-הכוחות-מוכנים-לפעולה",
    "time": "Thu, 31 Dec 2026 14:04:41 GMT",
    "ts": 1798725881.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968885",
@@ -13690,42 +13667,6 @@
    "time": "Tue, 29 Dec 2026 10:26:31 GMT",
    "ts": 1798539991.0,
    "src": "srugim"
-  },
-  {
-   "id": "i24-israeli-sentenced-5-5-years-contact-foreign-agent",
-   "title": "\"פוטנציאל פגיעה בביטחון המדינה\": 5.5 שנות מאסר לישראלי שהורשע בעבירות שמגע עם סוכן חוץ",
-   "text": "בית המשפט המחוזי גם קנס את דניאל כי-טוב ב-20 אלף שקלים על פעולות שביצע עבור המשטר האיראני • השופטת מיכל ברק נבו קבעה כי גם פעולות שנעשו ממניע כספי פוגעות עמוקות בביטחון המדינה, והתריעה מפני תופעת גיוס ישראלים בקשיים כלכליים",
-   "url": "https://www.i24news.tv/he/news/news/law/israeli-sentenced-5-5-years-contact-foreign-agent",
-   "time": "Tue, 29 Dec 2026 10:25:32 GMT",
-   "ts": 1798539932.0,
-   "src": "i24"
-  },
-  {
-   "id": "walla-383968398",
-   "title": "רופאה ערבייה הותקפה באיכילוב, תלונה הוגשה במשטרה",
-   "text": "קרובת משפחה של מטופלת תקפה הלילה (שלישי) מילולית רופאה מתמחה ממוצא ערבי בחדר המיון בבית החולים איכילוב בתל אביב. לפי בית החולים, האישה צעקה לעבר הרופאה והטיחה בה ביטויים גזעניים, עד שנדרשה התערבות צוות האבטחה. עמיתיה של הרופאה הוזעקו מבתיהם כדי להחליפה במשמרת. הנהלת בית החולים הגישה תלונה במשטרה והוציאה צו הרחקה נגד האישה.",
-   "url": "https://www.walla.co.il/news/breaking-news/383968398",
-   "time": "Tue, 29 Dec 2026 10:24:21 GMT",
-   "ts": 1798539861.0,
-   "src": "walla"
-  },
-  {
-   "id": "walla-383968397",
-   "title": "חמש וחצי שנות מאסר לישראלי שביצע משימות עבור סוכן איראני",
-   "text": "בית המשפט המחוזי מרכז-לוד גזר אתמול (שני) חמש וחצי שנות מאסר וקנס של 20 אלף שקל על דניאל כי-טוב, שהורשע בשתי עבירות של מגע עם סוכן חוץ. כי-טוב ריסס עשרות כתובות גרפיטי ותלה כרזות עם מסרים פרו-איראניים בתמורה לכ-6,400 דולר במטבעות קריפטוגרפיים. בית המשפט קבע כי במעשיו פגע במידה רבה בביטחון המדינה.",
-   "url": "https://www.walla.co.il/news/breaking-news/383968397",
-   "time": "Tue, 29 Dec 2026 10:23:57 GMT",
-   "ts": 1798539837.0,
-   "src": "walla"
-  },
-  {
-   "id": "maariv-article-1403551",
-   "title": "אושר עד מרעידה את השוק: 19.90 שקל בלבד",
-   "text": "עשרות קונים הסתערו על הארגזים דקות ספורות אחרי פתיחת הסניף. בסיבוב הקודם המלאי אזל כבר ביום הראשון, והיום חזרה הערכה במארז חדש, ב-19.90 שקל ובהגבלה של שני מארזים ללקוח. לחצו כאן לאייטם",
-   "url": "https://www.maariv.co.il/breaking-news/article-1403551",
-   "time": "Tue, 29 Dec 2026 10:22:33 GMT",
-   "ts": 1798539753.0,
-   "src": "maariv"
   }
  ]
 }
