@@ -1,14 +1,22 @@
 {
  "items": [
   {
+   "id": "walla-383968858",
+   "title": "ישראלי עוכב לחקירה לאחר שהתנהג באופן חשוד סמוך לשגרירות ישראל באתונה",
+   "text": "אזרח ישראלי שהתנהג באופן חשוד סמוך לשגרירות ישראל באתונה עוכב לתשאול בידי המשטרה המקומית. לאחר כמה שעות של חקירה הוא שוחרר.",
+   "url": "https://www.walla.co.il/news/breaking-news/383968858",
+   "time": "Thu, 31 Dec 2026 12:24:12 GMT",
+   "ts": 1798719852.0,
+   "src": "walla"
+  },
+  {
    "id": "ynet-ryol86qzxe",
    "title": "הציג את עצמו כאב שכול: נעצר תושב נתניה בחשד שהונה קשישים",
    "text": "המשטרה עצרה תושב נתניה בשנות ה-60 לחייו בחשד שהונה קשישים בשנות ה-80 וה-90 לחייהם, בהם שורד שואה. החקירה נפתחה לפני כחודש וחצי, ובמסגרתה זיהו החוקרים דפוס פעולה דומה, לפיו נהג החשוד לאתר קשישים ולרכוש את אמונם תוך הצגת מצג שווא שבנו נפל בלחימה בעזה. בהמשך, על פי החשד, הוא ליווה אותם לכספומטים סמוכים, שם משכו כספים והעבירו אותם לידיו, ולאחר מכן נעלם. מעצרו הוארך עד יום שני.",
    "url": "https://www.ynet.co.il/news/article/ryol86qzxe",
    "time": "Thu, 31 Dec 2026 14:18:03 +0200",
    "ts": 1798719483.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020623-עתירה-דחופה-לבגץ-ברקע-הפגנות-הימין",
@@ -17,8 +25,7 @@
    "url": "https://www.srugim.co.il/101020623-עתירה-דחופה-לבגץ-ברקע-הפגנות-הימין",
    "time": "Thu, 31 Dec 2026 12:16:52 GMT",
    "ts": 1798719412.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1404327",
@@ -37,8 +44,7 @@
    "url": "https://www.srugim.co.il/101020574-הקוגל-הירושלמי-המסורתי-קרמל-כהה-והרבה",
    "time": "Thu, 31 Dec 2026 12:13:00 GMT",
    "ts": 1798719180.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1404328",
@@ -77,8 +83,7 @@
    "url": "https://www.i24news.tv/he/news/science-and-technology/tqwrwx",
    "time": "Thu, 31 Dec 2026 12:10:20 GMT",
    "ts": 1798719020.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-bkctn67g7x",
@@ -88,8 +93,7 @@
    "time": "Thu, 31 Dec 2026 14:10:10 +0200",
    "ts": 1798719010.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "i24-new-year-2027-celebrations",
@@ -98,8 +102,7 @@
    "url": "https://www.i24news.tv/he/news/international/new-year-2027-celebrations",
    "time": "Thu, 31 Dec 2026 12:07:19 GMT",
    "ts": 1798718839.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-b1xa76qfqx",
@@ -108,8 +111,7 @@
    "url": "https://www.ynet.co.il/news/article/b1xa76qfqx",
    "time": "Thu, 31 Dec 2026 14:06:50 +0200",
    "ts": 1798718810.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968853",
@@ -132,14 +134,22 @@
    "audio": 1
   },
   {
+   "id": "i24-moran-zer-katzenstein-i24news-interview",
+   "title": "ח\"כ מורן זר קצנשטיין ב-i24NEWS: \"אף אחד לא רוצה לשרוף את הרחובות\"",
+   "text": "זר קצנשטיין פנתה לצופי הימין והמרכז בריאיון לתוכנית הישראלים: \"אף אחד לא רוצה לשים לכם אצבע בעין ולשנות את הציביון במדינה\" • הריאיון המלא",
+   "url": "https://www.i24news.tv/he/news/news/politics/moran-zer-katzenstein-i24news-interview",
+   "time": "Thu, 31 Dec 2026 12:01:16 GMT",
+   "ts": 1798718476.0,
+   "src": "i24"
+  },
+  {
    "id": "srugim-101020622-במקום-להתפלל-אוכלים-ענבים-הטרנד-ההזוי",
    "title": "במקום להתפלל, אוכלים ענבים: הטרנד ההזוי שמציף את הרשת",
    "text": "לקראת כניסתה של שנת 2027, טרנד מוזר במיוחד מציף את הרשתות החברתיות: אכילת 12 ענבים מתחת לשולחן בחצות, בתקווה למצוא זוגיות ולזכות בשפע. ואותי, האמת, זה בעיקר ביאס",
    "url": "https://www.srugim.co.il/101020622-במקום-להתפלל-אוכלים-ענבים-הטרנד-ההזוי",
    "time": "Thu, 31 Dec 2026 12:00:18 GMT",
    "ts": 1798718418.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bjmwf007zql",
@@ -148,8 +158,7 @@
    "url": "https://www.ynet.co.il/news/article/bjmwf007zql",
    "time": "Thu, 31 Dec 2026 13:59:01 +0200",
    "ts": 1798718341.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968850",
@@ -158,8 +167,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968850",
    "time": "Thu, 31 Dec 2026 11:58:56 GMT",
    "ts": 1798718336.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020621-סמוטריץ-בתגובה-ראשונה-לסערה-הפוליטית",
@@ -168,8 +176,7 @@
    "url": "https://www.srugim.co.il/101020621-סמוטריץ-בתגובה-ראשונה-לסערה-הפוליטית",
    "time": "Thu, 31 Dec 2026 11:57:44 GMT",
    "ts": 1798718264.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-bkkbgp7zmg",
@@ -178,8 +185,7 @@
    "url": "https://www.ynet.co.il/news/article/bkkbgp7zmg",
    "time": "Thu, 31 Dec 2026 13:57:44 +0200",
    "ts": 1798718264.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968848",
@@ -188,8 +194,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968848",
    "time": "Thu, 31 Dec 2026 11:56:23 GMT",
    "ts": 1798718183.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968846",
@@ -199,8 +204,7 @@
    "time": "Thu, 31 Dec 2026 11:55:03 GMT",
    "ts": 1798718103.0,
    "src": "walla",
-   "cat": "תרבות",
-   "audio": 1
+   "cat": "תרבות"
   },
   {
    "id": "maariv-article-1404311",
@@ -219,8 +223,7 @@
    "url": "https://www.srugim.co.il/101020620-הרב-חגי-לונדין-חולק-על-הרב-יצחק-יוסף",
    "time": "Thu, 31 Dec 2026 11:52:02 GMT",
    "ts": 1798717922.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hk1at2qm7g",
@@ -230,8 +233,7 @@
    "time": "Thu, 31 Dec 2026 13:50:42 +0200",
    "ts": 1798717842.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-sylvjpxmml",
@@ -240,8 +242,7 @@
    "url": "https://www.ynet.co.il/news/article/sylvjpxmml",
    "time": "Thu, 31 Dec 2026 13:49:14 +0200",
    "ts": 1798717754.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404313",
@@ -260,8 +261,7 @@
    "url": "https://www.srugim.co.il/101020618-ליברמן-שובר-ימינה-אין-להם-מקום-בחברה",
    "time": "Thu, 31 Dec 2026 11:47:51 GMT",
    "ts": 1798717671.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-live-news-2026-12-31",
@@ -270,8 +270,7 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-31",
    "time": "Thu, 31 Dec 2026 11:46:51 GMT",
    "ts": 1798717611.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020619-הסוד-הוא-ברוטב-פרגיות-ותפוחי-אדמה-ברוטב",
@@ -280,8 +279,7 @@
    "url": "https://www.srugim.co.il/101020619-הסוד-הוא-ברוטב-פרגיות-ותפוחי-אדמה-ברוטב",
    "time": "Thu, 31 Dec 2026 11:46:26 GMT",
    "ts": 1798717586.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020617-המדינה-מחלקת-מענק-של-72000-שקל-מי-זכאי",
@@ -290,8 +288,7 @@
    "url": "https://www.srugim.co.il/101020617-המדינה-מחלקת-מענק-של-72000-שקל-מי-זכאי",
    "time": "Thu, 31 Dec 2026 11:42:38 GMT",
    "ts": 1798717358.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rj7eah7gme",
@@ -300,8 +297,7 @@
    "url": "https://www.ynet.co.il/news/article/rj7eah7gme",
    "time": "Thu, 31 Dec 2026 13:40:00 +0200",
    "ts": 1798717200.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968845",
@@ -310,8 +306,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968845",
    "time": "Thu, 31 Dec 2026 11:39:27 GMT",
    "ts": 1798717167.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bkypvhxzxg",
@@ -320,8 +315,7 @@
    "url": "https://www.ynet.co.il/news/article/bkypvhxzxg",
    "time": "Thu, 31 Dec 2026 13:36:09 +0200",
    "ts": 1798716969.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-government-offices-phase-out-disposable-cups",
@@ -330,8 +324,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/government-offices-phase-out-disposable-cups",
    "time": "Thu, 31 Dec 2026 11:34:26 GMT",
    "ts": 1798716866.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-r1xbm9xgqx",
@@ -340,8 +333,7 @@
    "url": "https://www.ynet.co.il/news/article/r1xbm9xgqx",
    "time": "Thu, 31 Dec 2026 13:33:39 +0200",
    "ts": 1798716819.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rjtjbomz7e",
@@ -350,8 +342,7 @@
    "url": "https://www.ynet.co.il/news/article/rjtjbomz7e",
    "time": "Thu, 31 Dec 2026 13:30:14 +0200",
    "ts": 1798716614.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-skqvoc7zxe",
@@ -360,8 +351,7 @@
    "url": "https://www.ynet.co.il/news/article/skqvoc7zxe",
    "time": "Thu, 31 Dec 2026 13:28:54 +0200",
    "ts": 1798716534.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020616-יוסף-חדאד-בווידוי-אישי-כואב-אני-עובר",
@@ -370,8 +360,7 @@
    "url": "https://www.srugim.co.il/101020616-יוסף-חדאד-בווידוי-אישי-כואב-אני-עובר",
    "time": "Thu, 31 Dec 2026 11:27:40 GMT",
    "ts": 1798716460.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-hj00bohxz7e",
@@ -381,8 +370,7 @@
    "time": "Thu, 31 Dec 2026 13:26:07 +0200",
    "ts": 1798716367.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "i24-israel-2026-major-moments-guilis-return-elections",
@@ -391,8 +379,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/israel-2026-major-moments-guilis-return-elections",
    "time": "Thu, 31 Dec 2026 11:25:58 GMT",
    "ts": 1798716358.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383968842",
@@ -411,8 +398,7 @@
    "url": "https://www.i24news.tv/he/news/opinion-and-analysis/police-october-7-medals-alkabetz",
    "time": "Thu, 31 Dec 2026 11:23:20 GMT",
    "ts": 1798716200.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1404306",
@@ -431,8 +417,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968839",
    "time": "Thu, 31 Dec 2026 11:18:55 GMT",
    "ts": 1798715935.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020615-באמצע-מסיבת-הסלבס-כל-הגברים-התבקשו-לצאת",
@@ -441,8 +426,7 @@
    "url": "https://www.srugim.co.il/101020615-באמצע-מסיבת-הסלבס-כל-הגברים-התבקשו-לצאת",
    "time": "Thu, 31 Dec 2026 11:13:18 GMT",
    "ts": 1798715598.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-bat-yam-woman-falls-to-death-rescuing-cat",
@@ -461,8 +445,7 @@
    "url": "https://www.srugim.co.il/101020614-אילה-חסון-בתגובה-ראשונה-לדיווח-הדרמטי",
    "time": "Thu, 31 Dec 2026 11:09:24 GMT",
    "ts": 1798715364.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1404300",
@@ -492,8 +475,7 @@
    "time": "Thu, 31 Dec 2026 13:02:40 +0200",
    "ts": 1798714960.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-hkk0mhqfxe",
@@ -502,8 +484,7 @@
    "url": "https://www.ynet.co.il/news/article/hkk0mhqfxe",
    "time": "Thu, 31 Dec 2026 13:01:06 +0200",
    "ts": 1798714866.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404298",
@@ -522,8 +503,7 @@
    "url": "https://www.ynet.co.il/news/article/h1zrlnxmqx",
    "time": "Thu, 31 Dec 2026 13:00:00 +0200",
    "ts": 1798714800.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-israel-population-10-3-million-2026",
@@ -532,8 +512,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/israel-population-10-3-million-2026",
    "time": "Thu, 31 Dec 2026 11:00:00 GMT",
    "ts": 1798714800.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383968834",
@@ -573,8 +552,7 @@
    "time": "Thu, 31 Dec 2026 12:58:27 +0200",
    "ts": 1798714707.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-bju5is7gxx",
@@ -583,8 +561,7 @@
    "url": "https://www.ynet.co.il/news/article/bju5is7gxx",
    "time": "Thu, 31 Dec 2026 12:58:07 +0200",
    "ts": 1798714687.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020613-דרמה-בפולימרקט-זה-היום-בו-תפרוץ-מלחמה-עם",
@@ -593,8 +570,7 @@
    "url": "https://www.srugim.co.il/101020613-דרמה-בפולימרקט-זה-היום-בו-תפרוץ-מלחמה-עם",
    "time": "Thu, 31 Dec 2026 10:56:14 GMT",
    "ts": 1798714574.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020609-ביחד-אנחנו-כוח-גדול-למה-קבוצות-רכישה-הן",
@@ -603,8 +579,7 @@
    "url": "https://www.srugim.co.il/101020609-ביחד-אנחנו-כוח-גדול-למה-קבוצות-רכישה-הן",
    "time": "Thu, 31 Dec 2026 10:55:51 GMT",
    "ts": 1798714551.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-r1qal3qmxx",
@@ -13707,24 +13682,6 @@
    "time": "Tue, 29 Dec 2026 07:11:36 GMT",
    "ts": 1798528296.0,
    "src": "srugim"
-  },
-  {
-   "id": "walla-383968346",
-   "title": "פרסום ראשון: צפי לשיא בגיוס לוחמים חרדים לחטיבת חשמונאים",
-   "text": "גיוס לוחמים חרדים לצה\"ל יתקיים היום (שלישי), ומחר יתקיים גיוס חרדים לתפקידי תמיכה בלחימה. לדברי גורם ביטחוני, מספר המתגייסים לחטיבת חשמונאים צפוי לחצות את רף 100 הלוחמים - שיא למחזור גיוס בחטיבה. גורמים בלשכת שר הביטחון שיבחו את ראש אכ\"א היוצא, האלוף דדו בר כליפא, על פעילותו לקידום גיוס החרדים.",
-   "url": "https://www.walla.co.il/news/breaking-news/383968346",
-   "time": "Tue, 29 Dec 2026 07:11:13 GMT",
-   "ts": 1798528273.0,
-   "src": "walla"
-  },
-  {
-   "id": "walla-383968343",
-   "title": "בין הזיכרון לחיים החדשים: ההכרעה הכואבת בנחל עוז",
-   "text": "חברי קיבוץ נחל עוז החליטו אתמול (שני) כי הבית שבו התגוררו לישי ועמרי מירן, וממנו נחטף עמרי לרצועת עזה במתקפת 7 באוקטובר, לא ישמש מרכז מורשת וזיכרון. בעקבות ההחלטה, הבית צפוי להיהרס.\n\n לדברי גורמים בקיבוץ, לישי מירן הובילה את ההתנגדות להריסת הבית ופעלה לשימורו כבית מורשת, אלא שבהצבעה שנערכה בקרב חברי הקיבוץ הוחלט שלא לקבל את עמדתה ולהחזיר את המקום לייעוד של מגורים.",
-   "url": "https://www.walla.co.il/news/israel/383968343",
-   "time": "Tue, 29 Dec 2026 07:08:28 GMT",
-   "ts": 1798528108.0,
-   "src": "walla"
   }
  ]
 }
