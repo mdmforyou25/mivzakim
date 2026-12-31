@@ -1,14 +1,31 @@
 {
  "items": [
   {
+   "id": "maariv-article-1404490",
+   "title": "טראמפ: מודיעין ישראלי הצביע על איום קובני נגד אחוזתי במאר־א־לאגו",
+   "text": "נשיא ארצות הברית דונלד טראמפ אמר לתקשורת האמריקאית כי קיבל תדרוך על מידע מודיעיני ישראלי, שלפיו כטב\"מים קובניים עלולים לתקוף את אחוזתו במאר־א־לאגו שבפלורידה",
+   "url": "https://www.maariv.co.il/breaking-news/article-1404490",
+   "time": "Thu, 31 Dec 2026 19:44:39 GMT",
+   "ts": 1798746279.0,
+   "src": "maariv"
+  },
+  {
+   "id": "i24-trump-israel-warned-cuban-drone-threat-mar-a-lago",
+   "title": "טראמפ מאשר: ישראל העבירה מידע שלפיו כטב\"מים קובניים עלולים לתקוף את אחוזתו במאר-א-לאגו",
+   "text": "",
+   "url": "https://www.i24news.tv/he/news/international/usa-canada/trump-israel-warned-cuban-drone-threat-mar-a-lago",
+   "time": "Thu, 31 Dec 2026 19:42:52 GMT",
+   "ts": 1798746172.0,
+   "src": "i24"
+  },
+  {
    "id": "walla-383968935",
    "title": "טראמפ: קיבלתי תדרוך על מודיעין ישראלי בנוגע לאיום מקובה",
    "text": "נשיא ארצות הברית דונלד טראמפ אישר היום (חמישי) בריאיון ל-NBC כי קיבל תדרוך על מידע מודיעיני ישראלי בנוגע לאיום אפשרי מצד כטב\"מים בקובה. טראמפ המעיט בחומרת הסכנה ואמר: \"זה לא מסוכן כל עוד אנחנו יודעים על כך\". הנשיא סירב לפרט על דיון הביטחון הלאומי שערך אתמול ולומר אם קיבל החלטה בנוגע לחידוש המערכה באיראן.",
    "url": "https://www.walla.co.il/news/breaking-news/383968935",
    "time": "Thu, 31 Dec 2026 19:41:35 GMT",
    "ts": 1798746095.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hkb00kv4mqg",
@@ -17,8 +34,7 @@
    "url": "https://www.ynet.co.il/news/article/hkb00kv4mqg",
    "time": "Thu, 31 Dec 2026 21:40:55 +0200",
    "ts": 1798746055.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-alert-resembles-days-before-previous-strikes",
@@ -27,8 +43,7 @@
    "url": "https://www.i24news.tv/he/news/opinion-and-analysis/alert-resembles-days-before-previous-strikes",
    "time": "Thu, 31 Dec 2026 19:39:28 GMT",
    "ts": 1798745968.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1404487",
@@ -37,8 +52,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404487",
    "time": "Thu, 31 Dec 2026 19:34:29 GMT",
    "ts": 1798745669.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020679-בגץ-בהחלטה-שעשויה-לערער-את-ממשלת-איזנקוט",
@@ -47,8 +61,16 @@
    "url": "https://www.srugim.co.il/101020679-בגץ-בהחלטה-שעשויה-לערער-את-ממשלת-איזנקוט",
    "time": "Thu, 31 Dec 2026 19:32:01 GMT",
    "ts": 1798745521.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
+  },
+  {
+   "id": "i24-trump-peace-plan-talks-abu-dhabi",
+   "title": "דנו בשלבים הבאים של תוכנית השלום של טראמפ: נציגי המל\"ל נפגשו עם אנשי המועצת השלום באבו דאבי",
+   "text": "המפגש באיחוד האמירויות נערך לקרת ביקורו של שלחיו של טראמפ, וחתנו, ג'ארד קושנר • הוא יגיע במטרה לראות תכניות קונקרטיות ולוחות זמנים להכנסת הכח הרב לאומי, הכנסת המועצה הטכנוקרטית וכח השיטור הפלסטיני לרצועה",
+   "url": "https://www.i24news.tv/he/news/news/diplomacy/trump-peace-plan-talks-abu-dhabi",
+   "time": "Thu, 31 Dec 2026 19:31:19 GMT",
+   "ts": 1798745479.0,
+   "src": "i24"
   },
   {
    "id": "ynet-bj030mnmml",
@@ -57,8 +79,7 @@
    "url": "https://www.ynet.co.il/news/article/bj030mnmml",
    "time": "Thu, 31 Dec 2026 21:27:36 +0200",
    "ts": 1798745256.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968933",
@@ -67,8 +88,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968933",
    "time": "Thu, 31 Dec 2026 19:26:29 GMT",
    "ts": 1798745189.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404483",
@@ -77,8 +97,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404483",
    "time": "Thu, 31 Dec 2026 19:23:08 GMT",
    "ts": 1798744988.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rkpm57nzxe",
@@ -87,8 +106,7 @@
    "url": "https://www.ynet.co.il/news/article/rkpm57nzxe",
    "time": "Thu, 31 Dec 2026 21:18:11 +0200",
    "ts": 1798744691.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968932",
@@ -97,8 +115,7 @@
    "url": "https://www.walla.co.il/news/israel/383968932",
    "time": "Thu, 31 Dec 2026 19:14:33 GMT",
    "ts": 1798744473.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hkj500qnf7x",
@@ -107,8 +124,7 @@
    "url": "https://www.ynet.co.il/news/article/hkj500qnf7x",
    "time": "Thu, 31 Dec 2026 21:11:48 +0200",
    "ts": 1798744308.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404481",
@@ -117,8 +133,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404481",
    "time": "Thu, 31 Dec 2026 19:07:54 GMT",
    "ts": 1798744074.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rk14rmvz7x",
@@ -127,8 +142,7 @@
    "url": "https://www.ynet.co.il/news/article/rk14rmvz7x",
    "time": "Thu, 31 Dec 2026 20:58:56 +0200",
    "ts": 1798743536.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968930",
@@ -137,8 +151,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968930",
    "time": "Thu, 31 Dec 2026 18:58:21 GMT",
    "ts": 1798743501.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hjqohxngqe",
@@ -147,8 +160,7 @@
    "url": "https://www.ynet.co.il/news/article/hjqohxngqe",
    "time": "Thu, 31 Dec 2026 20:58:08 +0200",
    "ts": 1798743488.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020677-מכה-קשה-לטראמפ-סעודיה-במסר-חריג-לארהב",
@@ -157,8 +169,7 @@
    "url": "https://www.srugim.co.il/101020677-מכה-קשה-לטראמפ-סעודיה-במסר-חריג-לארהב",
    "time": "Thu, 31 Dec 2026 18:57:44 GMT",
    "ts": 1798743464.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-unconventional-mediator-relays-syria-message-to",
@@ -167,8 +178,7 @@
    "url": "https://www.i24news.tv/he/news/news/diplomacy/unconventional-mediator-relays-syria-message-to",
    "time": "Thu, 31 Dec 2026 18:56:40 GMT",
    "ts": 1798743400.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-treasury-advances-early-childhood-education",
@@ -177,8 +187,7 @@
    "url": "https://www.i24news.tv/he/news/news/education/treasury-advances-early-childhood-education",
    "time": "Thu, 31 Dec 2026 18:54:41 GMT",
    "ts": 1798743281.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hjwvxxezqg",
@@ -187,8 +196,7 @@
    "url": "https://www.ynet.co.il/news/article/hjwvxxezqg",
    "time": "Thu, 31 Dec 2026 20:49:28 +0200",
    "ts": 1798742968.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-ryeim74mxx",
@@ -197,8 +205,7 @@
    "url": "https://www.ynet.co.il/news/article/ryeim74mxx",
    "time": "Thu, 31 Dec 2026 20:48:31 +0200",
    "ts": 1798742911.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404475",
@@ -207,8 +214,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1404475",
    "time": "Thu, 31 Dec 2026 18:47:54 GMT",
    "ts": 1798742874.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-farmers-reject-treasury-reform-talks",
@@ -217,8 +223,7 @@
    "url": "https://www.i24news.tv/he/news/economic/farmers-reject-treasury-reform-talks",
    "time": "Thu, 31 Dec 2026 18:47:29 GMT",
    "ts": 1798742849.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383968928",
@@ -227,8 +232,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968928",
    "time": "Thu, 31 Dec 2026 18:47:24 GMT",
    "ts": 1798742844.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020678-שבועיים-אחרי-שנאסר-עליו-הגיע-להפגנה",
@@ -237,8 +241,7 @@
    "url": "https://www.srugim.co.il/101020678-שבועיים-אחרי-שנאסר-עליו-הגיע-להפגנה",
    "time": "Thu, 31 Dec 2026 18:46:36 GMT",
    "ts": 1798742796.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1404473",
@@ -247,8 +250,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404473",
    "time": "Thu, 31 Dec 2026 18:46:21 GMT",
    "ts": 1798742781.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404472",
@@ -257,8 +259,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404472",
    "time": "Thu, 31 Dec 2026 18:46:16 GMT",
    "ts": 1798742776.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-police-prepare-escalation-border-police-reserves",
@@ -267,8 +268,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/police-prepare-escalation-border-police-reserves",
    "time": "Thu, 31 Dec 2026 18:40:51 GMT",
    "ts": 1798742451.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1404470",
@@ -277,8 +277,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404470",
    "time": "Thu, 31 Dec 2026 18:39:00 GMT",
    "ts": 1798742340.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020676-אלפי-מפגינים-בצמתים-אנחנו-הרוב-ואנחנו",
@@ -287,8 +286,7 @@
    "url": "https://www.srugim.co.il/101020676-אלפי-מפגינים-בצמתים-אנחנו-הרוב-ואנחנו",
    "time": "Thu, 31 Dec 2026 18:36:06 GMT",
    "ts": 1798742166.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-prosecution-seeks-tougher-charge-death-to-arabs",
@@ -297,8 +295,7 @@
    "url": "https://www.i24news.tv/he/news/news/law/prosecution-seeks-tougher-charge-death-to-arabs",
    "time": "Thu, 31 Dec 2026 18:35:27 GMT",
    "ts": 1798742127.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hknwxmnz7l",
@@ -307,8 +304,7 @@
    "url": "https://www.ynet.co.il/news/article/hknwxmnz7l",
    "time": "Thu, 31 Dec 2026 20:34:27 +0200",
    "ts": 1798742067.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968925",
@@ -317,8 +313,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968925",
    "time": "Thu, 31 Dec 2026 18:34:05 GMT",
    "ts": 1798742045.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404469",
@@ -327,8 +322,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404469",
    "time": "Thu, 31 Dec 2026 18:29:57 GMT",
    "ts": 1798741797.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rk0000znzmg",
@@ -337,8 +331,7 @@
    "url": "https://www.ynet.co.il/news/article/rk0000znzmg",
    "time": "Thu, 31 Dec 2026 20:29:10 +0200",
    "ts": 1798741750.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968924",
@@ -347,8 +340,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968924",
    "time": "Thu, 31 Dec 2026 18:28:56 GMT",
    "ts": 1798741736.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968923",
@@ -357,8 +349,7 @@
    "url": "https://www.walla.co.il/news/israel/383968923",
    "time": "Thu, 31 Dec 2026 18:28:41 GMT",
    "ts": 1798741721.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bjmzna7mxg",
@@ -367,8 +358,7 @@
    "url": "https://www.ynet.co.il/news/article/bjmzna7mxg",
    "time": "Thu, 31 Dec 2026 20:27:41 +0200",
    "ts": 1798741661.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020629-אפרת-קרסנר-יונה-קראוס",
@@ -377,8 +367,7 @@
    "url": "https://www.srugim.co.il/101020629-אפרת-קרסנר-יונה-קראוס",
    "time": "Thu, 31 Dec 2026 18:26:12 GMT",
    "ts": 1798741572.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020675-טראמפ-יחליט-בתוך-ימים-ספורים-אם-לתקוף",
@@ -387,8 +376,7 @@
    "url": "https://www.srugim.co.il/101020675-טראמפ-יחליט-בתוך-ימים-ספורים-אם-לתקוף",
    "time": "Thu, 31 Dec 2026 18:25:18 GMT",
    "ts": 1798741518.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-r1xbm9xgqx",
@@ -397,8 +385,7 @@
    "url": "https://www.ynet.co.il/news/article/r1xbm9xgqx",
    "time": "Thu, 31 Dec 2026 20:22:20 +0200",
    "ts": 1798741340.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hy0atznz7e",
@@ -407,8 +394,7 @@
    "url": "https://www.ynet.co.il/news/article/hy0atznz7e",
    "time": "Thu, 31 Dec 2026 20:18:44 +0200",
    "ts": 1798741124.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-us-officials-trump-decide-iran-strike-days",
@@ -417,8 +403,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/us-officials-trump-decide-iran-strike-days",
    "time": "Thu, 31 Dec 2026 18:17:15 GMT",
    "ts": 1798741035.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-skfbdzvg7g",
@@ -427,8 +412,7 @@
    "url": "https://www.ynet.co.il/news/article/skfbdzvg7g",
    "time": "Thu, 31 Dec 2026 20:14:19 +0200",
    "ts": 1798740859.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1bofznfml",
@@ -437,8 +421,7 @@
    "url": "https://www.ynet.co.il/news/article/r1bofznfml",
    "time": "Thu, 31 Dec 2026 20:14:01 +0200",
    "ts": 1798740841.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-skqqjznfqg",
@@ -447,8 +430,7 @@
    "url": "https://www.ynet.co.il/news/article/skqqjznfqg",
    "time": "Thu, 31 Dec 2026 20:13:25 +0200",
    "ts": 1798740805.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sky5ymvmqg",
@@ -458,8 +440,7 @@
    "time": "Thu, 31 Dec 2026 20:12:23 +0200",
    "ts": 1798740743.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "i24-live-news-2026-12-31",
@@ -468,8 +449,7 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-31",
    "time": "Thu, 31 Dec 2026 18:07:02 GMT",
    "ts": 1798740422.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1404465",
@@ -478,8 +458,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404465",
    "time": "Thu, 31 Dec 2026 18:03:21 GMT",
    "ts": 1798740201.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968922",
@@ -488,8 +467,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968922",
    "time": "Thu, 31 Dec 2026 18:00:52 GMT",
    "ts": 1798740052.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-b1l11dzvfme",
@@ -498,8 +476,7 @@
    "url": "https://www.ynet.co.il/news/article/b1l11dzvfme",
    "time": "Thu, 31 Dec 2026 20:00:46 +0200",
    "ts": 1798740046.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404464",
@@ -508,8 +485,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404464",
    "time": "Thu, 31 Dec 2026 17:59:42 GMT",
    "ts": 1798739982.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020673-נתניהו-תוקף-את-ליברמן-התגובה-המתרפסת",
@@ -518,8 +494,7 @@
    "url": "https://www.srugim.co.il/101020673-נתניהו-תוקף-את-ליברמן-התגובה-המתרפסת",
    "time": "Thu, 31 Dec 2026 17:55:36 GMT",
    "ts": 1798739736.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020674-נתוני-אוגדת-איוש-הכי-מעט-פיגועים-מאז",
@@ -528,8 +503,7 @@
    "url": "https://www.srugim.co.il/101020674-נתוני-אוגדת-איוש-הכי-מעט-פיגועים-מאז",
    "time": "Thu, 31 Dec 2026 17:54:40 GMT",
    "ts": 1798739680.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-rk1vmgvzqg",
@@ -538,8 +512,7 @@
    "url": "https://www.ynet.co.il/news/article/rk1vmgvzqg",
    "time": "Thu, 31 Dec 2026 19:50:37 +0200",
    "ts": 1798739437.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020672-דרמה-סמוך-לירושלים-נער-שנתקע-על-צוק-חולץ",
@@ -548,8 +521,7 @@
    "url": "https://www.srugim.co.il/101020672-דרמה-סמוך-לירושלים-נער-שנתקע-על-צוק-חולץ",
    "time": "Thu, 31 Dec 2026 17:44:56 GMT",
    "ts": 1798739096.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1404461",
@@ -558,8 +530,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404461",
    "time": "Thu, 31 Dec 2026 17:42:07 GMT",
    "ts": 1798738927.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-right-wing-protests-against-eisenkot-government",
@@ -568,8 +539,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/right-wing-protests-against-eisenkot-government",
    "time": "Thu, 31 Dec 2026 17:41:29 GMT",
    "ts": 1798738889.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383968920",
@@ -578,8 +548,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968920",
    "time": "Thu, 31 Dec 2026 17:38:06 GMT",
    "ts": 1798738686.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968919",
@@ -588,8 +557,7 @@
    "url": "https://www.walla.co.il/news/israel/383968919",
    "time": "Thu, 31 Dec 2026 17:37:57 GMT",
    "ts": 1798738677.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-judea-samaria-division-2026-lowest-attacks-15",
@@ -598,8 +566,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/judea-samaria-division-2026-lowest-attacks-15",
    "time": "Thu, 31 Dec 2026 17:37:26 GMT",
    "ts": 1798738646.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383968918",
@@ -13691,34 +13658,6 @@
    "time": "Tue, 29 Dec 2026 13:44:54 GMT",
    "ts": 1798551894.0,
    "src": "maariv"
-  },
-  {
-   "id": "ynet-s1s0pqwmql",
-   "title": "כדי להשאיר אותם מחוץ לממשלה: ההצעה של גוש נתניהו לח\"כים מיהדות התורה",
-   "text": "באופוזיציה הציעו לח\"כים אליקים שטארק ומאיר פרוש מיהדות התורה להיות ראשי ועדה בכנסת, על חשבון המכסה של מפלגות גוש נתניהו. כך עולה מהמסר שהעבירו גורמים בגוש לשני חברי הכנסת שהצביעו נגד ממשלתו של גדי איזנקוט. המטרה, כך נראה, היא לשמר את התנגדותם לממשלה החדשה ולמשוך אותם אל האופוזיציה.   מאז ההשבעה, אז השניים הצביעו כאמור נגד על אף שיהדות התורה חתמה על הסכם קואליציוני והצביעה בעד הממשלה, השניים מתנהלים במעין ציר עצמאי ולפי מקורות מעדיפים להמשיך לשבת על הגדר. הם לא בקואליציה באופן מוחלט, אך גם לא חברו לאופוזיציה. שטארק פעל אז בהוראת האדמו\"ר מבעלז, ופרוש הבהיר כי לא יכהן באף ממשלה \"ללא הסדרת מעמד בני הישיבות\". שטארק ופרוש מתכוונים לתמוך בקואליציה על מנת להעביר את מתווה הפטור מגיוס, אבל לא תומכים אוטומטית בכל חקיקה שהיא מעלה. בתוך כך, גם בקואליציה ממשיכים במאמצים לרתום את חברי הכנסת \"העצמאיים\". ראש הממשלה איזנקוט הציע לשטארק לכהן כשר במשרד התחבורה ולהיות אמון על התחבורה החרדית, אך נתקל בסירוב. יו\"ר יהדות התורה יעקב אשר אף הזהיר אותם לחזור להצביע עם הקואליציה מחשש שההסכם הקואליציוני שעליו חתם ייפגע. הוועדות הפנויות: ביקורת המדינה או פניות הציבור יו\"ר האופוזיציה בנימין נתניהו מנצל את הפרצה שנוצרה, ומנסה לשמר את שטארק ופרוש מחוץ לממשלה. הוא מרבה לשוחח עמם בנושא, וכעת כאמור הוצעו להם ראשות ועדה ותפקידים באחת מחמש הוועדות שבראשות האופוזיציה. הוועדות הפנויות לפי שעה הן הוועדה לביקורת המדינה והוועדה לפניות הציבור, שטרם הוכרע מי יעמוד בראשן. לאופוזיציה שלוש ועדות נוספות שכבר נבחרו חבריהן: הוועדה לזכויות הילד בראשות ח\"כ איתמר בן גביר, ועדת העלייה, הקליטה והתפוצות בראשות נציג ש\"ס (ככל הנראה ח\"כ יוסי טייב) וועדת המדע והטכנולוגיה בראשות נציג מהליכוד (יואב קיש או גילה גמליאל). חלוקת הוועדות אושרה במליאת הכנסת בתמיכת 61 ח\"כים שהצביעו בעד מול 44 מתנגדים. באופוזיציה התנגדו לקבל חמש ועדות בלבד, למרות שמדובר במספר גבוה יותר מזה שנתנה קואליציית נתניהו לאופוזיציה אחרי בחירות 2022, שעמד אז על שלוש ועדות בלבד. כעת, המהלך החדש קובע למעשה שבאופוזיציה עשויים לוותר על אחת הוועדות לטובת ח\"כים ממפלגה המשתייכת לקואליציה.",
-   "url": "https://www.ynet.co.il/news/article/s1s0pqwmql",
-   "time": "Tue, 29 Dec 2026 15:44:25 +0200",
-   "ts": 1798551865.0,
-   "src": "ynet"
-  },
-  {
-   "id": "ynet-h1i9rebgxg",
-   "title": "אישום: נהג משאית התנגש בעוצמה במכונית וגרם לתאונת שרשרת, 3 נשים נהרגו",
-   "text": "הפרקליטות הגישה כתב אישום נגד מוחמד חוג'יראת, נהג משאית בן 32 מביר אל-מכסור, בגין גרימת מותן ברשלנות של עולה זועבי, סנא טאהא ורנין טאהא ופציעתם של 12 בני אדם אחרים בתאונת שרשרת של שישה רכבים ב-3 במאי. לפי האישום, חוג'יראת - שנהג במשאית עם נגרר בכביש 77 - לא שמר מרחק ולא התאים את מהירות נסיעתו לעומס התנועה, והתנגש בעוצמה במכונית שבה נסעו חמש נשים. מעוצמת ההתנגשות מחצה המשאית את הרכב והטיחה אותו במיניבוס, מה שגרם לתאונת שרשרת עם עוד שלושה רכבים.",
-   "url": "https://www.ynet.co.il/news/article/h1i9rebgxg",
-   "time": "Tue, 29 Dec 2026 15:43:32 +0200",
-   "ts": 1798551812.0,
-   "src": "ynet"
-  },
-  {
-   "id": "ynet-b1sbq4zfql",
-   "title": "התחדשות עירונית: \"או שאתה חבר לשכה או שאתה מאעכר, אין באמצע\"",
-   "text": "\"אין היום התחדשות עירונית ללא מארגנים, ואין מארגן אמיתי שהוא לא חבר לשכה. המשוואה פשוטה וברורה: או שאתה חבר לשכה שמגן על בעלי הדירות ופועל בשקיפות ובמקצועיות, או שאתה מאעכר, אין באמצע\", כך אמר יו\"ר לשכת המארגנים בהתחדשות עירונית, אבי ברוקס, בכנס השנתי של לשכת המארגנים בהתחדשות עירונית.  נזכיר כי לשכת המארגנים היא גוף שמאגד את מה שקיבל את הכינוי \"מנהלות פרטיות\" בעולם ההתחדשות העירונית. מדובר בחברות שמנהלות את התהליך בעבור בעלי הדירות מול בעלי המקצוע. חברות אלו אינן קשורות למינהלות שפועלות ברשויות המקומיות מטעם הרשות הממשלתית להתחדשות עירונית.    עוד אמר ברוקס, \"נכנסתי לתפקיד מתוך מחויבות עמוקה לשנות את כללי המשחק בענף. בשנת 2027 נפעל בכל הכוח להסדרת התחום וליצירת חקיקה מקצועית שתעשה סדר בשוק, תחזק את מעמדם של המארגנים הרציניים ותעניק לבעלי הדירות את הביטחון המלא שהם נמצאים בידיים הטובות ביותר\". בכנס נכחו כ-70 מארגנים הפועלים בענף ובמסגרתו הוצגו היעדים האסטרטגיים לשנת 2027, ובראשם הסדרת התחום, קידום חקיקה מקצועית ומהלך שלפיו לא ניתן יהיה להוביל תהליכי ארגון ללא חברות בלשכה. הכנס גם ציין את חילופי יו\"ר הלשכה לאחר שהיו\"ר היוצא, אלון וייסברג, סיים את תפקידו. \"מקצוע שמחייב סטנדרטים מקצועיים ואתיים\" גוף נוסף שהחל לפעול לאחרונה ורלוונטי לתחום ההתחדשות העירונית היא לשכת המפקחים. חצי שנה לאחר הקמתה קיימה הלשכה, המאגדת נכון להיום 32 חברות פיקוח, אסיפה כללית ראשונה. באסיפה הכללית הוצגה תוכנית העבודה לשנת 2027 והוצב היעד המרכזי לפעילותה  - קידום אסדרת מקצוע הפיקוח בישראל. מנכ\"לית לשכת המפקחים בהתחדשות עירונית, חגית קודמן, מסרה: \"ענף ההתחדשות העירונית בישראל נמצא בתנופת התפתחות משמעותית, ולמפקחי בעלי הדירות תפקיד מרכזי. הקמת הלשכה נולדה מתוך ההבנה כי מקצוע בעל אחריות כה משמעותית מחייב סטנדרטים מקצועיים ואתיים ברורים ואסדרה ראויה. החזון שלנו הוא להעלות את רף המקצועיות בענף כולו, לייצר בית מקצועי למפקחי בעלי הדירות ולחזק את ביטחונם של בעלי הדירות בתהליכי ההתחדשות העירונית\".  יו\"ר משותף של הלשכה ליאור זייטלר: \"לראשונה יש למפקחים מטעם בעלי הדירות בית מקצועי אחד, עם מוסדות נבחרים וקול משותף. לבעלי הדירות בהתחדשות עירונית מגיע ליווי מקצועי ומנוסה, של מפקח שעומד לצידם לאורך כל הדרך. עוד רבה הדרך ויש לנו הרבה מה לעשות, מקביעת סטנדרט מקצועי גבוה ועד הכרה רשמית בתפקיד המפקח מול הרשויות השונות, אבל כל צעד גדול מתחיל בצעד קטן, והיום היה הרגע הזה\". יו\"ר משותף של הלשכה אליהו לאב הוסיף: \"בעלי הדירות כבר דורשים היום מפקח שחבר בלשכת המפקחים בהתחדשות עירונית. זה בדיוק התפקיד שלנו: לקבוע סטנדרט מקצועי אחד, שקוף ומחייב, לכל מי שמפקח בשם הדיירים. עורכי דין, שמאים, אדריכלים ויזמים, כולנו מרוויחים ממפקח שעובד לפי כללים ברורים. ובשנה הקרובה נמשיך לחזק את מעמד המפקח ואת שיתוף הפעולה עם כל אנשי המקצוע בתחום\".",
-   "url": "https://www.ynet.co.il/economy/article/b1sbq4zfql",
-   "time": "Tue, 29 Dec 2026 15:42:16 +0200",
-   "ts": 1798551736.0,
-   "src": "ynet",
-   "cat": "כלכלה"
   }
  ]
 }
