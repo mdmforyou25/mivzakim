@@ -1,14 +1,40 @@
 {
  "items": [
   {
+   "id": "maariv-article-1404741",
+   "title": "דיווחים בסוריה: כלי טיס בלתי מזוהה התרסק בדרום המדינה",
+   "text": "רשת אל-ג'זירה דיווחה כי כלי טיס בלתי מזוהה התרסק סמוך לעיר נווא שבמחוז דרעא בדרום סוריה, וכי באזור נמצאו שרידי טיל. לפי חלק מהדיווחים, מדובר בכטב\"ם איראני שיורט על ידי חיל האוויר הישראלי, בעוד שלפי דיווחים אחרים מדובר בכטב\"ם ישראלי. בשלב זה אין אישור רשמי לזהות כלי הטיס או לנסיבות התרסקותו.",
+   "url": "https://www.maariv.co.il/breaking-news/article-1404741",
+   "time": "Fri, 01 Jan 2027 21:55:16 GMT",
+   "ts": 1798840516.0,
+   "src": "maariv"
+  },
+  {
+   "id": "ynet-hylvgorzml",
+   "title": "דיווחים על פיצוצים בסוריה ונפילת כטב\"ם, \"ייתכן איראני\"",
+   "text": "רשת \"אל-ג'זירה\" הקטארית דיווחה בעקבות פיצוצים בעיר נווא שבאזור דרעא בסוריה, כי מדובר ב\"כטב\"ם לא מזוהה שהתרסק מצפון לעיר\". אולם לפי דיווח אחר בערוץ, ייתכן והכטב\"ם הוא מתוצרת איראנית.",
+   "url": "https://www.ynet.co.il/news/article/hylvgorzml",
+   "time": "Fri, 01 Jan 2027 23:54:46 +0200",
+   "ts": 1798840486.0,
+   "src": "ynet"
+  },
+  {
    "id": "maariv-article-1404740",
    "title": "ארבעה פצועים בתאונה בין כמה כלי רכב סמוך לחורה, בהם אחד במצב קשה",
    "text": "גבר כבן 40 נפצע באורח קשה, שני צעירים כבני 25 נפצעו באורח בינוני ואדם נוסף נפצע קל בתאונת דרכים בין כמה כלי רכב בכביש 31 סמוך לחורה. חובשים ופרמדיקים של מד\"א העניקו לפצועים טיפול רפואי ופינו אותם לבית החולים סורוקה בבאר שבע.",
    "url": "https://www.maariv.co.il/breaking-news/article-1404740",
    "time": "Fri, 01 Jan 2027 21:53:49 GMT",
    "ts": 1798840429.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
+  },
+  {
+   "id": "ynet-b115c9smql",
+   "title": "בלומברג: אחרי פינוי שגרירות בריטניה בטהרן, ברנהאם כינס בכירים בממשלתו",
+   "text": "לפי דיווח בסוכנות הידיעות בלומברג, ראש ממשלת בריטניה אנדי ברנהאם כינס שרים בכירים בממשלתו וגורמים נוספים לדיון לא מתוכנן, לאחר שהתקבלה ההחלטה לפנות את הסגל הדיפלומטי מאיראן. נושא הדיון היה ההתפתחויות מול איראן.",
+   "url": "https://www.ynet.co.il/news/article/b115c9smql",
+   "time": "Fri, 01 Jan 2027 23:52:07 +0200",
+   "ts": 1798840327.0,
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404739",
@@ -17,8 +43,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404739",
    "time": "Fri, 01 Jan 2027 21:47:23 GMT",
    "ts": 1798840043.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sys1a5rf7e",
@@ -27,8 +52,7 @@
    "url": "https://www.ynet.co.il/news/article/sys1a5rf7e",
    "time": "Fri, 01 Jan 2027 23:45:11 +0200",
    "ts": 1798839911.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404738",
@@ -37,8 +61,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404738",
    "time": "Fri, 01 Jan 2027 21:44:13 GMT",
    "ts": 1798839853.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383969035",
@@ -47,8 +70,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969035",
    "time": "Fri, 01 Jan 2027 21:43:31 GMT",
    "ts": 1798839811.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404737",
@@ -57,8 +79,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404737",
    "time": "Fri, 01 Jan 2027 21:43:01 GMT",
    "ts": 1798839781.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bjv92qrgqg",
@@ -67,8 +88,7 @@
    "url": "https://www.ynet.co.il/news/article/bjv92qrgqg",
    "time": "Fri, 01 Jan 2027 23:39:20 +0200",
    "ts": 1798839560.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404736",
@@ -77,8 +97,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1404736",
    "time": "Fri, 01 Jan 2027 21:37:27 GMT",
    "ts": 1798839447.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404735",
@@ -87,8 +106,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404735",
    "time": "Fri, 01 Jan 2027 21:37:22 GMT",
    "ts": 1798839442.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-us-prepares-second-round-strikes-cuba",
@@ -97,8 +115,7 @@
    "url": "https://www.i24news.tv/he/news/international/usa-canada/us-prepares-second-round-strikes-cuba",
    "time": "Fri, 01 Jan 2027 21:34:40 GMT",
    "ts": 1798839280.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1404733",
@@ -107,8 +124,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404733",
    "time": "Fri, 01 Jan 2027 21:33:18 GMT",
    "ts": 1798839198.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404732",
@@ -117,8 +133,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404732",
    "time": "Fri, 01 Jan 2027 21:27:57 GMT",
    "ts": 1798838877.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404730",
@@ -127,8 +142,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404730",
    "time": "Fri, 01 Jan 2027 21:21:43 GMT",
    "ts": 1798838503.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404729",
@@ -137,8 +151,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404729",
    "time": "Fri, 01 Jan 2027 21:12:07 GMT",
    "ts": 1798837927.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rkboeqsfxx",
@@ -147,8 +160,7 @@
    "url": "https://www.ynet.co.il/news/article/rkboeqsfxx",
    "time": "Fri, 01 Jan 2027 23:11:44 +0200",
    "ts": 1798837904.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404726",
@@ -157,8 +169,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404726",
    "time": "Fri, 01 Jan 2027 20:59:12 GMT",
    "ts": 1798837152.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hknnrkhgxl",
@@ -167,8 +178,7 @@
    "url": "https://www.ynet.co.il/news/article/hknnrkhgxl",
    "time": "Fri, 01 Jan 2027 22:55:21 +0200",
    "ts": 1798836921.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bkpj2fbmme",
@@ -177,8 +187,7 @@
    "url": "https://www.ynet.co.il/news/article/bkpj2fbmme",
    "time": "Fri, 01 Jan 2027 22:54:31 +0200",
    "ts": 1798836871.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkvhe9rm7g",
@@ -187,8 +196,7 @@
    "url": "https://www.ynet.co.il/news/article/rkvhe9rm7g",
    "time": "Fri, 01 Jan 2027 22:48:21 +0200",
    "ts": 1798836501.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969033",
@@ -197,8 +205,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969033",
    "time": "Fri, 01 Jan 2027 20:42:37 GMT",
    "ts": 1798836157.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-sjc0rybz7x",
@@ -207,8 +214,7 @@
    "url": "https://www.ynet.co.il/news/article/sjc0rybz7x",
    "time": "Fri, 01 Jan 2027 22:40:35 +0200",
    "ts": 1798836035.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkgcjthzml",
@@ -217,8 +223,7 @@
    "url": "https://www.ynet.co.il/news/article/rkgcjthzml",
    "time": "Fri, 01 Jan 2027 22:38:14 +0200",
    "ts": 1798835894.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969032",
@@ -227,8 +232,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969032",
    "time": "Fri, 01 Jan 2027 20:37:19 GMT",
    "ts": 1798835839.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404723",
@@ -247,8 +251,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404721",
    "time": "Fri, 01 Jan 2027 20:31:00 GMT",
    "ts": 1798835460.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404719",
@@ -267,8 +270,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404718",
    "time": "Fri, 01 Jan 2027 20:27:00 GMT",
    "ts": 1798835220.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-h1wbttsfqx",
@@ -277,8 +279,7 @@
    "url": "https://www.ynet.co.il/news/article/h1wbttsfqx",
    "time": "Fri, 01 Jan 2027 22:25:42 +0200",
    "ts": 1798835142.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404717",
@@ -287,8 +288,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404717",
    "time": "Fri, 01 Jan 2027 20:25:34 GMT",
    "ts": 1798835134.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404716",
@@ -297,8 +297,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404716",
    "time": "Fri, 01 Jan 2027 20:23:56 GMT",
    "ts": 1798835036.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404715",
@@ -307,8 +306,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404715",
    "time": "Fri, 01 Jan 2027 20:21:54 GMT",
    "ts": 1798834914.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404714",
@@ -317,8 +315,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404714",
    "time": "Fri, 01 Jan 2027 20:20:49 GMT",
    "ts": 1798834849.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-skc4qfbm7g",
@@ -327,8 +324,7 @@
    "url": "https://www.ynet.co.il/news/article/skc4qfbm7g",
    "time": "Fri, 01 Jan 2027 22:20:17 +0200",
    "ts": 1798834817.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h1cb2dsz7g",
@@ -337,8 +333,7 @@
    "url": "https://www.ynet.co.il/news/article/h1cb2dsz7g",
    "time": "Fri, 01 Jan 2027 22:11:47 +0200",
    "ts": 1798834307.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hydje00rgqx",
@@ -347,8 +342,7 @@
    "url": "https://www.ynet.co.il/news/article/hydje00rgqx",
    "time": "Fri, 01 Jan 2027 22:10:52 +0200",
    "ts": 1798834252.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404712",
@@ -357,8 +351,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404712",
    "time": "Fri, 01 Jan 2027 20:03:25 GMT",
    "ts": 1798833805.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bjcnkkrfmx",
@@ -368,8 +361,7 @@
    "time": "Fri, 01 Jan 2027 21:41:46 +0200",
    "ts": 1798832506.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1404708",
@@ -378,8 +370,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404708",
    "time": "Fri, 01 Jan 2027 19:38:41 GMT",
    "ts": 1798832321.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-israel-on-high-alert-iran-fortifies-mount-kushesh",
@@ -388,8 +379,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/israel-on-high-alert-iran-fortifies-mount-kushesh",
    "time": "Fri, 01 Jan 2027 19:31:58 GMT",
    "ts": 1798831918.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1404705",
@@ -398,8 +388,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1404705",
    "time": "Fri, 01 Jan 2027 19:31:43 GMT",
    "ts": 1798831903.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1b6hohm7g",
@@ -408,8 +397,7 @@
    "url": "https://www.ynet.co.il/news/article/b1b6hohm7g",
    "time": "Fri, 01 Jan 2027 21:31:23 +0200",
    "ts": 1798831883.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r13ivdhg7l",
@@ -418,8 +406,7 @@
    "url": "https://www.ynet.co.il/news/article/r13ivdhg7l",
    "time": "Fri, 01 Jan 2027 21:26:10 +0200",
    "ts": 1798831570.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404703",
@@ -428,8 +415,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404703",
    "time": "Fri, 01 Jan 2027 19:19:45 GMT",
    "ts": 1798831185.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-syaqydbm7x",
@@ -438,8 +424,7 @@
    "url": "https://www.ynet.co.il/news/article/syaqydbm7x",
    "time": "Fri, 01 Jan 2027 21:19:34 +0200",
    "ts": 1798831174.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969027",
@@ -448,8 +433,7 @@
    "url": "https://www.walla.co.il/news/israel/383969027",
    "time": "Fri, 01 Jan 2027 19:17:20 GMT",
    "ts": 1798831040.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-police-protest-preparedness-document-road-blocking",
@@ -458,8 +442,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/police-protest-preparedness-document-road-blocking",
    "time": "Fri, 01 Jan 2027 19:17:07 GMT",
    "ts": 1798831027.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-one543416",
@@ -469,8 +452,7 @@
    "time": "Fri, 01 Jan 2027 20:29:53 +0200",
    "ts": 1798828193.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1404698",
@@ -490,8 +472,7 @@
    "time": "Fri, 01 Jan 2027 20:27:46 +0200",
    "ts": 1798828066.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-sylnawbzmx",
@@ -500,8 +481,7 @@
    "url": "https://www.ynet.co.il/news/article/sylnawbzmx",
    "time": "Fri, 01 Jan 2027 20:21:15 +0200",
    "ts": 1798827675.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rjvzedgfqe",
@@ -510,8 +490,7 @@
    "url": "https://www.ynet.co.il/news/article/rjvzedgfqe",
    "time": "Fri, 01 Jan 2027 20:19:57 +0200",
    "ts": 1798827597.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404697",
@@ -520,8 +499,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1404697",
    "time": "Fri, 01 Jan 2027 18:13:06 GMT",
    "ts": 1798827186.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404696",
@@ -530,8 +508,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1404696",
    "time": "Fri, 01 Jan 2027 18:09:53 GMT",
    "ts": 1798826993.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hjvgcwhgxe",
@@ -540,8 +517,7 @@
    "url": "https://www.ynet.co.il/news/article/hjvgcwhgxe",
    "time": "Fri, 01 Jan 2027 20:03:48 +0200",
    "ts": 1798826628.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hjznbdsg7x",
@@ -551,8 +527,7 @@
    "time": "Fri, 01 Jan 2027 19:57:44 +0200",
    "ts": 1798826264.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-rjh5y8hg7x",
@@ -561,8 +536,7 @@
    "url": "https://www.ynet.co.il/news/article/rjh5y8hg7x",
    "time": "Fri, 01 Jan 2027 19:54:44 +0200",
    "ts": 1798826084.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969030",
@@ -571,8 +545,7 @@
    "url": "https://www.walla.co.il/news/israel/383969030",
    "time": "Fri, 01 Jan 2027 17:45:08 GMT",
    "ts": 1798825508.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404692",
@@ -13652,33 +13625,6 @@
    "time": "Wed, 30 Dec 2026 08:05:30 GMT",
    "ts": 1798617930.0,
    "src": "walla"
-  },
-  {
-   "id": "walla-383968565",
-   "title": "תקלת האיתות ברכבת תוקנה: התנועה חוזרת בהדרגה לסדרה",
-   "text": "מרכבת ישראל נמסר הבוקר (רביעי) כי התקלה במערכת האיתות בתל אביב תוקנה ותנועת הרכבות חוזרת בהדרגה לשגרה. התקלה גרמה לעיכובים כבדים בציר איילון ולשינויים בתנועת הרכבות בקו הרצליה-באר שבע, שבמסגרתם נאלצו נוסעים להחליף רכבות וספגו עיכובים של יותר מ-20 דקות.",
-   "url": "https://www.walla.co.il/news/breaking-news/383968565",
-   "time": "Wed, 30 Dec 2026 08:04:53 GMT",
-   "ts": 1798617893.0,
-   "src": "walla"
-  },
-  {
-   "id": "maariv-article-1403862",
-   "title": "סוריה חוזרת למוקד: ארה\"ב מנסה למנוע התגוששות ישראלית-טורקית על הגבול",
-   "text": "השליח האמריקאי המיוחד לסוריה ושגריר ארצות הברית בטורקיה, טום ברק, מסר היום (רביעי) כי וושינגטון מקווה ל\"דיאלוג בונה יותר\" בין דמשק לממשלתו החדשה של ראש הממשלה גדי איזנקוט, אך הבהיר כי טרם נקבע מועד לסבב חדש של שיחות בתיווך אמריקאי. בהצהרה כתובה שמסר לסוכנות הידיעות AP, ציין ברק כי ארצות הברית תשב סביב שולחן המשא ומתן גם בסבב הבא, כפי שעשתה בסבבים הקודמים של השיחות להשגת הסכם ביטחוני בתקופת בנימין נתניהו, שנקלעו למבוי סתום. לדברי ברק, הנוכחות האמריקאית תתקיים בהנחיית הנשיא דונלד טראמפ ומזכיר המדינה מרקו רוביו. עם זאת, הוא הדגיש כי \"טרם נקבעו מועד, מקום או מתכונת\", אך הוסיף כי גם ישראל וגם סוריה \"אותתו על פתיחות לדיאלוג, והנשיא טראמפ הבהיר כי הוא רוצה לראות זאת מצליח\". עוד אמר: \"מה שאנו מקווים לו הוא דיאלוג רענן ובונה יותר, ללא תנאים מוקדמים מאף צד\".  ביום שני אמר שר החוץ הסורי, אסעד אל-שייבאני, כי מוקד השיחות הוא הגעה להסכם ביטחוני שיענה על חששות שני הצדדים, ולא הכרה רשמית של סוריה בישראל, והוסיף כי תרחיש כזה רחוק כעת. ברק סירב להתייחס לשאלה אם הוא מצפה מאיזנקוט לנקוט גישה שונה מזו של קודמו, לאחר שגורמים סוריים האשימו את נתניהו בהצבת דרישות מקסימליסטיות. הוא ציין כי נותרו סוגיות פתוחות הנוגעות ל\"ביטחון של צד אחד וריבונותו של הצד האחר, וזו הסיבה שאף אחת מהן לא הניבה תשובה מהירה\". ברק התייחס גם למתיחות בין ישראל לטורקיה סביב הסיוע והנוכחות הצבאית של אנקרה בסוריה, ואמר כי \"דאגתה של ישראל לביטחון גבולה היא לגיטימית\", בעוד \"סוריה היא מדינה ריבונית ובוחרת את שותפויותיה בעצמה\". לדבריו, טורקיה היא \"בעלת ברית בנאט\"ו וידידה מהימנה, וישראל היא בעלת ברית ושותפה מרכזית באזור\", ולכן \"המשימה המעשית היא לוודא שלא תתרחש תקרית בלתי מכוונת ביניהן בסוריה, וכי השאלה מי נמצא בסמוך לגבול ישראל, ובאילו יכולות, תוסדר בהסכמה\".  סוגיה נפיצה נוספת היא מעמדה של א-סווידא בדרום סוריה, הנשלטת בידי פלגים דרוזיים הנתמכים בידי ישראל ומתנגדים להכפפת האזור לשליטת דמשק, לאחר עימותים קודמים שהתדרדרו למעשי טבח לכאורה באזרחים דרוזים. איזנקוט הצהיר כי ביטחון הדרוזים בסוריה נותר בראש סדר העדיפויות של ישראל. ברק מסר כי נמשכים המאמצים לתווך פתרון באזור, אך ציין כי \"זה נותר החלק הכי פחות גמור של העבודה\". לדבריו, הסכם שנחתם מוקדם יותר השנה בין דמשק לבין הכוחות הסוריים הדמוקרטיים בהובלת הכורדים בצפון-מזרח סוריה \"הראה ששילוב בכבוד הוא אפשרי\", אך \"לא-סווידא יש היסטוריה משלה וטענות משלה\". הוא סיכם כי \"מתן דין וחשבון על מה שאירע שם וביטחונה של הקהילה הדרוזית חייבים להיות חלק מכל הסדר הראוי לשמו\".",
-   "url": "https://www.maariv.co.il/news/world/article-1403862",
-   "time": "Wed, 30 Dec 2026 08:04:19 GMT",
-   "ts": 1798617859.0,
-   "src": "maariv"
-  },
-  {
-   "id": "maariv-article-1403854",
-   "title": "המוסד המיתולוגי נסגר אחרי 170 שנה - והפרידה הפכה לכאוס וביזה",
-   "text": "מה שאמור היה להיות יום פרידה מרגש מאחד מסמלי המסחר המוכרים ביותר בפריז, הסתיים בכאוס. בית הכלבו המיתולוגי BHV, שפעל בבירת צרפת מאז שנת 1856, סגר ביום ראשון האחרון את שעריו לצמיתות, לאחר שנקלע לקשיים כלכליים ולא נמצא רוכש שיציל אותו מקריסה. מאות בני אדם הגיעו למקום במהלך היום האחרון לפעילותו. חלקם ביקשו לרכוש מזכרת אחרונה, אחרים הגיעו להיפרד מהמקום שבו נהגו לערוך קניות עוד בילדותם. אלא שלצד הלקוחות הנרגשים הגיעו גם בוזזים שניסו לנצל את המצב ולגנוב מוצרים מהחנות.  בעקבות מקרי הביזה הוחלט להקדים את סגירת הכלבו בשעתיים. לקוחות זועמים פרצו פנימה, וכוחות המשטרה נאלצו להתערב. על חלונות הראווה הדביקו עוברי אורח שלטים שעליהם נכתבו מסרים המביעים צער על אובדן המוסד ההיסטורי.  חלק בלתי נפרד מפריז ההיסטורית בית הכלבו, הממוקם ברחוב ריבולי מול בניין עיריית פריז, הפך במשך השנים למוקד משיכה לתושבים ולתיירים. בניגוד לבתי הכלבו היוקרתיים בעיר, הוא הציע מגוון רחב של מוצרים במחירים נגישים יחסית, ובהם כלי עבודה, ריהוט, בגדים, צעצועים וכלי מטבח. אלא שבשנים האחרונות הידרדר מצבו הכלכלי, בין היתר בעקבות התחרות הגוברת מצד אתרי המסחר המקוון, קשיים מול ספקים והצטברות חובות. בניסיון להציל את העסק נחתם ב-2025 שיתוף פעולה עם ענקית האופנה הסינית SHEIN, שעורר מחלוקת ציבורית בצרפת ולא הצליח למנוע את הקריסה.  בית הכלבו נכנס להליך הבראה בפיקוח בית המשפט, אולם הניסיונות למצוא רוכש שיבטיח את המשך פעילותו לא צלחו. סגירתו של הסניף ההיסטורי, לצד סניף נוסף בפרברי פריז, משפיעה על כ-650 עובדים.  בשעות האחרונות לפעילותו שוטטו הלקוחות בין המדפים שהתרוקנו כמעט לחלוטין, כשהם מחפשים מזכרת אחרונה מתקופה שלא תחזור. עבור רבים מתושבי פריז, סגירת הכלבו אינה רק קריסה של עסק ותיק, אלא היעלמות של חלק בלתי נפרד מנוף ילדותם ומההיסטוריה של העיר.",
-   "url": "https://www.maariv.co.il/news/viral/article-1403854",
-   "time": "Wed, 30 Dec 2026 08:03:02 GMT",
-   "ts": 1798617782.0,
-   "src": "maariv"
   }
  ]
 }
