@@ -1,14 +1,31 @@
 {
  "items": [
   {
+   "id": "ynet-bkavoihf7l",
+   "title": "דיווחים באיראן: מערכות הגנה אווירית הופעלו בטהרן",
+   "text": "בתאגיד השידור האיראני מדווחים כי מערכות הגנה אווירית הופעלו באזורים שונים בטהרן.",
+   "url": "https://www.ynet.co.il/news/article/bkavoihf7l",
+   "time": "Sat, 02 Jan 2027 00:41:05 +0200",
+   "ts": 1798843265.0,
+   "src": "ynet"
+  },
+  {
    "id": "walla-383969034",
    "title": "שעות גורליות: טראמפ צפוי לאשר תקיפה, מטוסי קרב אמריקניים בעיראק - באיראן מאיימים",
    "text": "",
    "url": "https://www.walla.co.il/news/israel/383969034",
    "time": "Fri, 01 Jan 2027 22:40:23 GMT",
    "ts": 1798843223.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
+  },
+  {
+   "id": "ynet-hjayijrmql",
+   "title": "דיווח סעודי: הפיצוץ באיראן - ניסיון התנקשות נגד בכיר",
+   "text": "מקורות אמרו לערוץ אל-ערביה הסעודי כי \"הפיצוץ במשהד היה ניסיון התנקשות נגד בכיר\".",
+   "url": "https://www.ynet.co.il/news/article/hjayijrmql",
+   "time": "Sat, 02 Jan 2027 00:38:56 +0200",
+   "ts": 1798843136.0,
+   "src": "ynet"
   },
   {
    "id": "ynet-bydsqihmmg",
@@ -17,8 +34,7 @@
    "url": "https://www.ynet.co.il/news/article/bydsqihmmg",
    "time": "Sat, 02 Jan 2027 00:35:58 +0200",
    "ts": 1798842958.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404747",
@@ -27,8 +43,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1404747",
    "time": "Fri, 01 Jan 2027 22:29:17 GMT",
    "ts": 1798842557.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rjc8qibfmx",
@@ -37,8 +52,7 @@
    "url": "https://www.ynet.co.il/news/article/rjc8qibfmx",
    "time": "Sat, 02 Jan 2027 00:23:43 +0200",
    "ts": 1798842223.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404745",
@@ -47,8 +61,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404745",
    "time": "Fri, 01 Jan 2027 22:20:21 GMT",
    "ts": 1798842021.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383969036",
@@ -57,8 +70,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969036",
    "time": "Fri, 01 Jan 2027 22:17:40 GMT",
    "ts": 1798841860.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404743",
@@ -67,8 +79,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404743",
    "time": "Fri, 01 Jan 2027 22:09:36 GMT",
    "ts": 1798841376.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hyv0xsrfmg",
@@ -77,8 +88,7 @@
    "url": "https://www.ynet.co.il/news/article/hyv0xsrfmg",
    "time": "Sat, 02 Jan 2027 00:00:13 +0200",
    "ts": 1798840813.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sk8ukcrm7x",
@@ -87,8 +97,7 @@
    "url": "https://www.ynet.co.il/news/article/sk8ukcrm7x",
    "time": "Fri, 01 Jan 2027 23:55:56 +0200",
    "ts": 1798840556.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404741",
@@ -97,8 +106,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404741",
    "time": "Fri, 01 Jan 2027 21:55:16 GMT",
    "ts": 1798840516.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hylvgorzml",
@@ -107,8 +115,7 @@
    "url": "https://www.ynet.co.il/news/article/hylvgorzml",
    "time": "Fri, 01 Jan 2027 23:54:46 +0200",
    "ts": 1798840486.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404740",
@@ -117,8 +124,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404740",
    "time": "Fri, 01 Jan 2027 21:53:49 GMT",
    "ts": 1798840429.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b115c9smql",
@@ -127,8 +133,7 @@
    "url": "https://www.ynet.co.il/news/article/b115c9smql",
    "time": "Fri, 01 Jan 2027 23:52:07 +0200",
    "ts": 1798840327.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404739",
@@ -137,8 +142,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404739",
    "time": "Fri, 01 Jan 2027 21:47:23 GMT",
    "ts": 1798840043.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sys1a5rf7e",
@@ -147,8 +151,7 @@
    "url": "https://www.ynet.co.il/news/article/sys1a5rf7e",
    "time": "Fri, 01 Jan 2027 23:45:11 +0200",
    "ts": 1798839911.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404738",
@@ -157,8 +160,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404738",
    "time": "Fri, 01 Jan 2027 21:44:13 GMT",
    "ts": 1798839853.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383969035",
@@ -167,8 +169,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969035",
    "time": "Fri, 01 Jan 2027 21:43:31 GMT",
    "ts": 1798839811.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404737",
@@ -177,8 +178,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404737",
    "time": "Fri, 01 Jan 2027 21:43:01 GMT",
    "ts": 1798839781.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bjv92qrgqg",
@@ -187,8 +187,7 @@
    "url": "https://www.ynet.co.il/news/article/bjv92qrgqg",
    "time": "Fri, 01 Jan 2027 23:39:20 +0200",
    "ts": 1798839560.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404736",
@@ -197,8 +196,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1404736",
    "time": "Fri, 01 Jan 2027 21:37:27 GMT",
    "ts": 1798839447.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404735",
@@ -207,8 +205,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404735",
    "time": "Fri, 01 Jan 2027 21:37:22 GMT",
    "ts": 1798839442.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-us-prepares-second-round-strikes-cuba",
@@ -217,8 +214,7 @@
    "url": "https://www.i24news.tv/he/news/international/usa-canada/us-prepares-second-round-strikes-cuba",
    "time": "Fri, 01 Jan 2027 21:34:40 GMT",
    "ts": 1798839280.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1404733",
@@ -227,8 +223,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404733",
    "time": "Fri, 01 Jan 2027 21:33:18 GMT",
    "ts": 1798839198.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404732",
@@ -237,8 +232,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404732",
    "time": "Fri, 01 Jan 2027 21:27:57 GMT",
    "ts": 1798838877.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404730",
@@ -247,8 +241,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404730",
    "time": "Fri, 01 Jan 2027 21:21:43 GMT",
    "ts": 1798838503.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404729",
@@ -257,8 +250,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404729",
    "time": "Fri, 01 Jan 2027 21:12:07 GMT",
    "ts": 1798837927.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rkboeqsfxx",
@@ -267,8 +259,7 @@
    "url": "https://www.ynet.co.il/news/article/rkboeqsfxx",
    "time": "Fri, 01 Jan 2027 23:11:44 +0200",
    "ts": 1798837904.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404726",
@@ -277,8 +268,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404726",
    "time": "Fri, 01 Jan 2027 20:59:12 GMT",
    "ts": 1798837152.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hknnrkhgxl",
@@ -287,8 +277,7 @@
    "url": "https://www.ynet.co.il/news/article/hknnrkhgxl",
    "time": "Fri, 01 Jan 2027 22:55:21 +0200",
    "ts": 1798836921.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bkpj2fbmme",
@@ -297,8 +286,7 @@
    "url": "https://www.ynet.co.il/news/article/bkpj2fbmme",
    "time": "Fri, 01 Jan 2027 22:54:31 +0200",
    "ts": 1798836871.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkvhe9rm7g",
@@ -307,8 +295,7 @@
    "url": "https://www.ynet.co.il/news/article/rkvhe9rm7g",
    "time": "Fri, 01 Jan 2027 22:48:21 +0200",
    "ts": 1798836501.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969033",
@@ -317,8 +304,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969033",
    "time": "Fri, 01 Jan 2027 20:42:37 GMT",
    "ts": 1798836157.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-sjc0rybz7x",
@@ -327,8 +313,7 @@
    "url": "https://www.ynet.co.il/news/article/sjc0rybz7x",
    "time": "Fri, 01 Jan 2027 22:40:35 +0200",
    "ts": 1798836035.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkgcjthzml",
@@ -337,8 +322,7 @@
    "url": "https://www.ynet.co.il/news/article/rkgcjthzml",
    "time": "Fri, 01 Jan 2027 22:38:14 +0200",
    "ts": 1798835894.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969032",
@@ -347,8 +331,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969032",
    "time": "Fri, 01 Jan 2027 20:37:19 GMT",
    "ts": 1798835839.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404723",
@@ -367,8 +350,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404721",
    "time": "Fri, 01 Jan 2027 20:31:00 GMT",
    "ts": 1798835460.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404719",
@@ -387,8 +369,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404718",
    "time": "Fri, 01 Jan 2027 20:27:00 GMT",
    "ts": 1798835220.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-h1wbttsfqx",
@@ -397,8 +378,7 @@
    "url": "https://www.ynet.co.il/news/article/h1wbttsfqx",
    "time": "Fri, 01 Jan 2027 22:25:42 +0200",
    "ts": 1798835142.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404717",
@@ -407,8 +387,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404717",
    "time": "Fri, 01 Jan 2027 20:25:34 GMT",
    "ts": 1798835134.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404716",
@@ -417,8 +396,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404716",
    "time": "Fri, 01 Jan 2027 20:23:56 GMT",
    "ts": 1798835036.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404715",
@@ -427,8 +405,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404715",
    "time": "Fri, 01 Jan 2027 20:21:54 GMT",
    "ts": 1798834914.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404714",
@@ -437,8 +414,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404714",
    "time": "Fri, 01 Jan 2027 20:20:49 GMT",
    "ts": 1798834849.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-skc4qfbm7g",
@@ -447,8 +423,7 @@
    "url": "https://www.ynet.co.il/news/article/skc4qfbm7g",
    "time": "Fri, 01 Jan 2027 22:20:17 +0200",
    "ts": 1798834817.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h1cb2dsz7g",
@@ -457,8 +432,7 @@
    "url": "https://www.ynet.co.il/news/article/h1cb2dsz7g",
    "time": "Fri, 01 Jan 2027 22:11:47 +0200",
    "ts": 1798834307.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hydje00rgqx",
@@ -467,8 +441,7 @@
    "url": "https://www.ynet.co.il/news/article/hydje00rgqx",
    "time": "Fri, 01 Jan 2027 22:10:52 +0200",
    "ts": 1798834252.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404712",
@@ -477,8 +450,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404712",
    "time": "Fri, 01 Jan 2027 20:03:25 GMT",
    "ts": 1798833805.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bjcnkkrfmx",
@@ -488,8 +460,7 @@
    "time": "Fri, 01 Jan 2027 21:41:46 +0200",
    "ts": 1798832506.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1404708",
@@ -508,8 +479,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/israel-on-high-alert-iran-fortifies-mount-kushesh",
    "time": "Fri, 01 Jan 2027 19:31:58 GMT",
    "ts": 1798831918.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1404705",
@@ -518,8 +488,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1404705",
    "time": "Fri, 01 Jan 2027 19:31:43 GMT",
    "ts": 1798831903.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1b6hohm7g",
@@ -528,8 +497,7 @@
    "url": "https://www.ynet.co.il/news/article/b1b6hohm7g",
    "time": "Fri, 01 Jan 2027 21:31:23 +0200",
    "ts": 1798831883.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r13ivdhg7l",
@@ -538,8 +506,7 @@
    "url": "https://www.ynet.co.il/news/article/r13ivdhg7l",
    "time": "Fri, 01 Jan 2027 21:26:10 +0200",
    "ts": 1798831570.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404703",
@@ -558,8 +525,7 @@
    "url": "https://www.ynet.co.il/news/article/syaqydbm7x",
    "time": "Fri, 01 Jan 2027 21:19:34 +0200",
    "ts": 1798831174.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969027",
@@ -568,8 +534,7 @@
    "url": "https://www.walla.co.il/news/israel/383969027",
    "time": "Fri, 01 Jan 2027 19:17:20 GMT",
    "ts": 1798831040.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-police-protest-preparedness-document-road-blocking",
@@ -578,8 +543,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/police-protest-preparedness-document-road-blocking",
    "time": "Fri, 01 Jan 2027 19:17:07 GMT",
    "ts": 1798831027.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-one543416",
@@ -589,8 +553,7 @@
    "time": "Fri, 01 Jan 2027 20:29:53 +0200",
    "ts": 1798828193.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1404698",
@@ -13660,24 +13623,6 @@
    "url": "https://www.ynet.co.il/news/article/rk3waezgxg",
    "time": "Wed, 30 Dec 2026 10:14:00 +0200",
    "ts": 1798618440.0,
-   "src": "ynet"
-  },
-  {
-   "id": "srugim-101020459-באמצע-הביצוע-כוכבת-הריאליטי-גילחה-את",
-   "title": "באמצע הביצוע: כוכבת הריאליטי גילחה את ראשה על הבמה",
-   "text": "השיר, מתמודדת ״הכוכב הבא״ הפתיעה את כולם כשהוציאה מכונת תספורת והתחילה לגלח את ראשה. אלא שהייתה לה סיבה מרגשת לעשות את זה",
-   "url": "https://www.srugim.co.il/101020459-באמצע-הביצוע-כוכבת-הריאליטי-גילחה-את",
-   "time": "Wed, 30 Dec 2026 08:13:49 GMT",
-   "ts": 1798618429.0,
-   "src": "srugim"
-  },
-  {
-   "id": "ynet-hyejliwfqe",
-   "title": "\"זה משהו חריג\": מבצע \"דלת הקסמים\" להשמדת המתחם של חיזבאללה, בגשם כבד",
-   "text": "במשך ימים פעלו לוחמי אגוז, יהל\"ם וגדוד יהונתן כדי לאתר, לחקור ולהשמיד מתחם צבאי שהכין חיזבאללה לקראת פעילות נגד כוחות צה\"ל. מדובר בהשמדה של חמש מנהרות תוך שימוש ב-30 טונות של חומר נפץ.       כעבור יממה נוספת, במוצאי שבת, חוסל הרמטכ\"ל של ארגון הטרור בילאל אבו עיסא. בעקבות החיסול הועלתה הכוננות בקרב הכוחות בגזרה וחודדו הנהלים, מתוך חשש לניסיון תגובה של הארגון. אלו, יחד עם תקיפות באזורים נרחבים בדרום לבנון שבהם צה\"ל לא תקף שבועות, לצד הודעות פינוי, העלו את רף החיכוך וההסלמה בגבול לבנון. בריאיון מיוחד ל-ynet ו\"ידיעות אחרונות\" מספרים המפקדים שלקחו חלק בפיצוץ תשתית התת-קרקע על הפעולה שכונתה \"דלת הקסמים\" ועל מה מצאו שם. כמו כן סיפרו על המצב בגזרה בימים הראשונים שלאחר חיסול אבו עיסא. לדברי המפקדים, אחד הממצאים המשמעותיים בפעילות היה איתור של מנהרה באורך של כ-150 מטרים, בעומק שהגיע לכ-15 מטר. בתוך המנהרה הזאת נמצאו מסדרונות וחדרים בעלי ייעודים שונים, ובהם חדרי לינה, אזורי אחסון תחמושת, אמצעי תקשוב וחלל שנראה כמו חדר מיון. במקום נמצאו גם מיטות, מזרנים, כיסאות, מים ומזון. \"אנחנו רגילים למצוא תת-קרקע מקומי, עד 70 מטרים, עם קצת חדרים. כאן מצאנו מתחם של כ-150 מטרים, עם אלמנטים של פיקוד ושליטה\", סיפר סגן אלוף ד', מספר 2 ביחידת יהל\"ם. לדבריו: \"זה משהו חריג. לא הייתי מהמר למצוא שם תת-קרקע כזה\".      על פי סגן אלוף ד', גם אופן הבנייה של המתחם היה יוצא דופן. הוא הוקם בתוך שטח סבוך במיוחד, ללא גישה נוחה, ונראה כי חלק ניכר מהעבודה נעשה באופן ידני. \"המתחם היה ערוך ללינה ולשהייה. היו שם מים, אוכל, כיסאות, מיטות ומזרנים. מצאנו גם אמצעי תקשוב ואמצעי לחימה. הוא היה נקי באופן יחסי ונראה פעיל\".  48 שעות תחת גשם כבד  אלא שהמנהרות לא היו האתגר היחיד. סביב המתחם אותרו זירות מטענים, שנועדו לעכב כוחות צה\"ל ולפגוע בהם. באחת הזירות נמצאו ארבעה מטעני רסס מחוברים ומוכנים להפעלה. \"אלה מטענים תקניים של חיזבאללה, לא מטענים מאולתרים. הם מיועדים לפגיעה באדם ויכולים להיות משמעותיים מאוד. כאן מצאנו זירות מוכנות ומחוברות\", מספר סא\"ל ד'. את המאמץ הקרקעי הוביל כוח של יחידת אגוז, בשיתוף יהל\"ם. מפקד פלגה באגוז סרן א' מספר כי נדרשו לכוחות מספר ימים כדי לאתר את המתחם, לאסוף עליו מידע ולפגוע בתשתיות האויב לפני הכניסה. הפעילות התנהלה בשטח מבוצר וסבוך, תחת גשם כבד שנמשך 48 שעות.     \"לקחנו לאויב נכס משמעותי\", הוא אומר. \"הוא יכול היה לשמש אותו כשטח היערכות וכמקפצה לפעילות רגלית, אבל גם כמתחם שיגור. מצאנו שם חמישה-שישה אופנועים, תיקים עם תחמושת ונשקים, לרבות RPG. מדובר במרחק של ארבעה-חמישה קילומטרים מהגבול. באמצעות האופנועים האלה אפשר היה לנייד מחבלים במהירות לעבר הגבול\".  איתור האופנועים הוא חשוב ומשמעותי, משום שכך נעים מחבלי חיזבאללה בין האתרים השונים בזמן לחימה בדרום לבנון. יתרה מכך, אלו הכלים שאיתם בין היתר היו אמורים לפלוש ליישובים או למוצבי צה\"ל. הימצאות האופנועים שם מלמדת על המטרות של המתחם עבור חיזבאללה ועל חלקו במימוש תוכניות הפלישה.  לדברי סרן א', מדובר באחת התשתיות הטקטיות המשמעותיות שבהן נתקל במהלך הלחימה. \"מצאתי בעבר מנהרות גדולות יותר, אבל הן היו ריקות. כאן היה מתחם של 150 מטרים עם סימני חיים, אמצעי לחימה והגנה משמעותית סביבו. זה אחד המתחמים המשמעותיים שראיתי\". בפעילות השתתפו גם לוחמי גדוד יהונתן, מפלוגת חשמונאים, שאבטחו את המרחב ואפשרו לכוחות ההנדסיים להשלים את המשימה.    סרן נ', מ\"פ רובאית בחטיבת החשמונאים, סיפר כי הכוח נדרש לוודא שאף גורם עוין לא יגיע לאזור במהלך הטיפול בתשתיות. \"היינו צריכים לחזור למתחם, להמשיך סריקות ולהשמיד את שני המתקנים האלו. לאחר שאבטחנו את המרחב, הכנסנו את הכוחות של יהל\"ם ואגוז ומשם זה עיקר המשימה שלנו - לאבטח ולוודא שלא מגיע אויב. כמו כן אנו אמורים לוודא שאין בהכנסת חומרים (לצורך פיצוץ התשתית). היו שני אירועים בגזרת סוריה כשמחבלים הצליחו להתקרב עד לקו כוחותינו. אז פה חיזבאללה הוא ארגון יותר מיומן ולא יכולנו לקחת סיכונים\". לאחר סיום המשימה חלה, כאמור, התפתחות משמעותית בדמות חיסול רמטכ\"ל חיזבאללה. בעקבות זאת התגברה המתיחות בגזרה והכוחות הגבירו את הערנות. \"כמפקד גזרה אני חושב כל הזמן איך האויב ירצה לנצל את הפערים שלנו. העלינו כוננות וחידדנו נהלים\", אומר סרן נ' והוסיף: \"אנחנו ממשיכים בפעילות השוטפת\".",
-   "url": "https://www.ynet.co.il/news/article/hyejliwfqe",
-   "time": "Wed, 30 Dec 2026 10:13:32 +0200",
-   "ts": 1798618412.0,
    "src": "ynet"
   }
  ]
