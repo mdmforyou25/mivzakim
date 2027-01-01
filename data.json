@@ -1,14 +1,31 @@
 {
  "items": [
   {
+   "id": "srugim-101020684-השירות-המטאורולוגי-בעדכון-משמח",
+   "title": "השירות המטאורולוגי בעדכון משמח",
+   "text": "השירות המטאורולוגי מסכם את פתיחת החורף: כמויות המשקעים הארציות עומדות על 135% מהממוצע, ובחוף הדרומי כבר הגיעו לכמעט מלוא הכמות השנתית",
+   "url": "https://www.srugim.co.il/101020684-השירות-המטאורולוגי-בעדכון-משמח",
+   "time": "Fri, 01 Jan 2027 06:35:32 GMT",
+   "ts": 1798785332.0,
+   "src": "srugim"
+  },
+  {
+   "id": "maariv-article-1404557",
+   "title": "אישה כבת 50 נפצעה באורח בינוני בתאונת דרכים סמוך לראש העין",
+   "text": "אישה כבת 50 נפצעה הבוקר באורח בינוני בתאונת דרכים בכביש 4711, סמוך לראש העין. חובשים ופראמדיקים של מד\"א העניקו לה טיפול רפואי ופינו אותה לבית החולים בילינסון כשהיא סובלת מחבלות בחזה ובגפיים.",
+   "url": "https://www.maariv.co.il/breaking-news/article-1404557",
+   "time": "Fri, 01 Jan 2027 06:34:47 GMT",
+   "ts": 1798785287.0,
+   "src": "maariv"
+  },
+  {
    "id": "srugim-101020683-דיווח-מרדכי-דוד-גוייס-כמקור-בשבכ-זו",
    "title": "דיווח: מרדכי דוד גוייס כמקור בשב\"כ; זו הסיבה שהקשר איתו נותק",
    "text": "על פי פרסום בתוכנית \"עובדה\", דוד הופעל במהלך 2023 לאיסוף מודיעין בימין הקיצוני, עד שהקשר נותק מחשש לאיבוד שליטה",
    "url": "https://www.srugim.co.il/101020683-דיווח-מרדכי-דוד-גוייס-כמקור-בשבכ-זו",
    "time": "Fri, 01 Jan 2027 06:31:29 GMT",
    "ts": 1798785089.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-chicken-soup-alternative-natural-winter-remedies",
@@ -17,8 +34,7 @@
    "url": "https://www.i24news.tv/he/news/news/health/chicken-soup-alternative-natural-winter-remedies",
    "time": "Fri, 01 Jan 2027 06:30:00 GMT",
    "ts": 1798785000.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-live-news-1-1-2027",
@@ -27,8 +43,7 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-1-1-2027",
    "time": "Fri, 01 Jan 2027 06:29:24 GMT",
    "ts": 1798784964.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hj11d724m7g",
@@ -37,8 +52,7 @@
    "url": "https://www.ynet.co.il/news/article/hj11d724m7g",
    "time": "Fri, 01 Jan 2027 08:29:10 +0200",
    "ts": 1798784950.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968977",
@@ -47,8 +61,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968977",
    "time": "Fri, 01 Jan 2027 06:26:31 GMT",
    "ts": 1798784791.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020682-דיווח-טראמפ-קיבל-החלטה-בנוגע-לתקיפה",
@@ -57,8 +70,7 @@
    "url": "https://www.srugim.co.il/101020682-דיווח-טראמפ-קיבל-החלטה-בנוגע-לתקיפה",
    "time": "Fri, 01 Jan 2027 06:21:14 GMT",
    "ts": 1798784474.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-s1ptnxvzml",
@@ -67,8 +79,7 @@
    "url": "https://www.ynet.co.il/news/article/s1ptnxvzml",
    "time": "Fri, 01 Jan 2027 08:21:11 +0200",
    "ts": 1798784471.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404550",
@@ -77,8 +88,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1404550",
    "time": "Fri, 01 Jan 2027 06:08:46 GMT",
    "ts": 1798783726.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968976",
@@ -98,8 +108,7 @@
    "time": "Fri, 01 Jan 2027 08:00:00 +0200",
    "ts": 1798783200.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "i24-elite-idf-unit-desert-night-training",
@@ -108,8 +117,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/elite-idf-unit-desert-night-training",
    "time": "Fri, 01 Jan 2027 06:00:00 GMT",
    "ts": 1798783200.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383968975",
@@ -128,8 +136,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1404546",
    "time": "Fri, 01 Jan 2027 05:47:55 GMT",
    "ts": 1798782475.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-trump-nothing-immediate-with-iran",
@@ -138,8 +145,7 @@
    "url": "https://www.i24news.tv/he/news/news/diplomacy/trump-nothing-immediate-with-iran",
    "time": "Fri, 01 Jan 2027 05:35:48 GMT",
    "ts": 1798781748.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-b1sdwn4zxe",
@@ -148,8 +154,7 @@
    "url": "https://www.ynet.co.il/news/article/b1sdwn4zxe",
    "time": "Fri, 01 Jan 2027 07:25:29 +0200",
    "ts": 1798781129.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404544",
@@ -158,8 +163,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1404544",
    "time": "Fri, 01 Jan 2027 05:25:27 GMT",
    "ts": 1798781127.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hjbofq4z7x",
@@ -169,8 +173,7 @@
    "time": "Fri, 01 Jan 2027 07:21:17 +0200",
    "ts": 1798780877.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383968973",
@@ -179,8 +182,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968973",
    "time": "Fri, 01 Jan 2027 05:20:44 GMT",
    "ts": 1798780844.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404542",
@@ -189,8 +191,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404542",
    "time": "Fri, 01 Jan 2027 05:20:09 GMT",
    "ts": 1798780809.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-man-dies-netanya-fire",
@@ -199,8 +200,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/man-dies-netanya-fire",
    "time": "Fri, 01 Jan 2027 05:19:19 GMT",
    "ts": 1798780759.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-SyzSPhVf7g",
@@ -209,8 +209,7 @@
    "url": "https://www.ynet.co.il/news/article/SyzSPhVf7g",
    "time": "Fri, 01 Jan 2027 07:18:49 +0200",
    "ts": 1798780729.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404541",
@@ -219,8 +218,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404541",
    "time": "Fri, 01 Jan 2027 05:14:47 GMT",
    "ts": 1798780487.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404540",
@@ -229,8 +227,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404540",
    "time": "Fri, 01 Jan 2027 05:14:06 GMT",
    "ts": 1798780446.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404539",
@@ -239,8 +236,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404539",
    "time": "Fri, 01 Jan 2027 05:13:26 GMT",
    "ts": 1798780406.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404538",
@@ -249,8 +245,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404538",
    "time": "Fri, 01 Jan 2027 05:12:44 GMT",
    "ts": 1798780364.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404537",
@@ -259,8 +254,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404537",
    "time": "Fri, 01 Jan 2027 05:11:40 GMT",
    "ts": 1798780300.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404536",
@@ -269,8 +263,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404536",
    "time": "Fri, 01 Jan 2027 05:11:38 GMT",
    "ts": 1798780298.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404535",
@@ -279,8 +272,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404535",
    "time": "Fri, 01 Jan 2027 05:08:09 GMT",
    "ts": 1798780089.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404534",
@@ -289,8 +281,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404534",
    "time": "Fri, 01 Jan 2027 05:05:55 GMT",
    "ts": 1798779955.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1lhw3vz7g",
@@ -299,8 +290,7 @@
    "url": "https://www.ynet.co.il/news/article/b1lhw3vz7g",
    "time": "Fri, 01 Jan 2027 07:05:34 +0200",
    "ts": 1798779934.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-iran-tactical-move-military-confrontation-gains",
@@ -309,8 +299,7 @@
    "url": "https://www.i24news.tv/he/news/opinion-and-analysis/iran-tactical-move-military-confrontation-gains",
    "time": "Fri, 01 Jan 2027 05:04:42 GMT",
    "ts": 1798779882.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-bk00s3txfxe",
@@ -320,8 +309,7 @@
    "time": "Fri, 01 Jan 2027 07:00:00 +0200",
    "ts": 1798779600.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "i24-falafel-taste-test-national-dish-winner",
@@ -330,8 +318,7 @@
    "url": "https://www.i24news.tv/he/news/i24news-shows/madad-gilboa/falafel-taste-test-national-dish-winner",
    "time": "Fri, 01 Jan 2027 05:00:00 GMT",
    "ts": 1798779600.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-sj9hgb4fqg",
@@ -341,8 +328,7 @@
    "time": "Fri, 01 Jan 2027 06:54:49 +0200",
    "ts": 1798779289.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-yokra15006747",
@@ -352,8 +338,7 @@
    "time": "Fri, 01 Jan 2027 06:52:04 +0200",
    "ts": 1798779124.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-skvzpc7mqg",
@@ -363,8 +348,7 @@
    "time": "Fri, 01 Jan 2027 06:50:29 +0200",
    "ts": 1798779029.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "ynet-sy11vghvf7e",
@@ -373,8 +357,7 @@
    "url": "https://www.ynet.co.il/news/article/sy11vghvf7e",
    "time": "Fri, 01 Jan 2027 06:49:08 +0200",
    "ts": 1798778948.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968972",
@@ -383,8 +366,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968972",
    "time": "Fri, 01 Jan 2027 04:39:49 GMT",
    "ts": 1798778389.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-one543363",
@@ -394,8 +376,7 @@
    "time": "Fri, 01 Jan 2027 06:30:02 +0200",
    "ts": 1798777802.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-h1v81j4zxl",
@@ -405,8 +386,7 @@
    "time": "Fri, 01 Jan 2027 06:30:00 +0200",
    "ts": 1798777800.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-s18d7uem7x",
@@ -416,8 +396,7 @@
    "time": "Fri, 01 Jan 2027 06:30:00 +0200",
    "ts": 1798777800.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-ry7e994fxx",
@@ -427,8 +406,7 @@
    "time": "Fri, 01 Jan 2027 06:30:00 +0200",
    "ts": 1798777800.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "walla-383968971",
@@ -437,8 +415,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968971",
    "time": "Fri, 01 Jan 2027 04:25:56 GMT",
    "ts": 1798777556.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-mc02cstk0",
@@ -447,8 +424,7 @@
    "url": "https://www.ynet.co.il/news/article/mc02cstk0",
    "time": "Fri, 01 Jan 2027 06:18:00 +0200",
    "ts": 1798777080.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkrcnqmzql",
@@ -457,8 +433,7 @@
    "url": "https://www.ynet.co.il/news/article/rkrcnqmzql",
    "time": "Fri, 01 Jan 2027 06:12:00 +0200",
    "ts": 1798776720.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968970",
@@ -467,8 +442,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968970",
    "time": "Fri, 01 Jan 2027 04:12:00 GMT",
    "ts": 1798776720.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-yokra15008564",
@@ -477,8 +451,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra15008564",
    "time": "Fri, 01 Jan 2027 06:01:16 +0200",
    "ts": 1798776076.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968969",
@@ -487,8 +460,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968969",
    "time": "Fri, 01 Jan 2027 04:01:00 GMT",
    "ts": 1798776060.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404514",
@@ -497,8 +469,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1404514",
    "time": "Fri, 01 Jan 2027 04:00:37 GMT",
    "ts": 1798776037.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404504",
@@ -507,8 +478,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1404504",
    "time": "Fri, 01 Jan 2027 04:00:37 GMT",
    "ts": 1798776037.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404499",
@@ -517,8 +487,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1404499",
    "time": "Fri, 01 Jan 2027 04:00:37 GMT",
    "ts": 1798776037.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404488",
@@ -527,8 +496,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1404488",
    "time": "Fri, 01 Jan 2027 04:00:37 GMT",
    "ts": 1798776037.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404485",
@@ -537,8 +505,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1404485",
    "time": "Fri, 01 Jan 2027 04:00:37 GMT",
    "ts": 1798776037.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404474",
@@ -547,8 +514,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1404474",
    "time": "Fri, 01 Jan 2027 04:00:37 GMT",
    "ts": 1798776037.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404471",
@@ -557,8 +523,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1404471",
    "time": "Fri, 01 Jan 2027 04:00:37 GMT",
    "ts": 1798776037.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404468",
@@ -567,8 +532,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1404468",
    "time": "Fri, 01 Jan 2027 04:00:37 GMT",
    "ts": 1798776037.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404459",
@@ -577,8 +541,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1404459",
    "time": "Fri, 01 Jan 2027 04:00:37 GMT",
    "ts": 1798776037.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404448",
@@ -587,8 +550,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1404448",
    "time": "Fri, 01 Jan 2027 04:00:37 GMT",
    "ts": 1798776037.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404445",
@@ -13702,24 +13664,6 @@
    "time": "Tue, 29 Dec 2026 18:01:30 GMT",
    "ts": 1798567290.0,
    "src": "i24"
-  },
-  {
-   "id": "ynet-rkb4118wfmg",
-   "title": "נחל עוז דחה את בקשת עמרי מירן לשמר את ביתו: \"יוצר אצלי רגרסיה, אני לא ישן\"",
-   "text": "חברי קיבוץ נחל עוז הצביעו אמש (שני) בעד השמשתו מחדש למגורים של הבית שבו התגורר שורד השבי עמרי מירן עם משפחתו - ובכך דחו את בקשתם של מירן ורעייתו, לישי מירן לביא, לשמר את המבנה כאתר מורשת. ההחלטה התקבלה לפי הקיבוץ לאחר דיון כואב וממושך, והתקבלה ברוב גדול. מירן שיתף היום בשיחה עם ynet: \"אני כבר כמה שבועות לא ישן טוב בגלל הסיפור הזה, וזה יוצר אצלי מעין רגרסיה. ברגע שמנסים למחוק את ההיסטוריה, זה רק מגביר את הקושי\".    לדברי מירן, \"זה חשוב לי הרבה מעבר לרמה האישית. זו הדירה היחידה שנשארה בנחל עוז ולא נגעו בה. היא נכס של הקיבוץ, לא רכוש פרטי שלי, והקיבוץ יכול ורצוי שיחליט שזהו מבנה לשימור. אני אזכור היטב את 7 באוקטובר – זה בגופי ובגופנו לנצח – אבל צריך לחשוב גם על היום שבו אנחנו כבר לא נהיה כאן. בלי עדות פיזית ובלי שימור הזיכרון, המורשת וההנצחה נותרות חסרות\". שורד השבי המשיך: \"חשוב לי להדגיש שזה לא מגיע רק מהמקום הפרטי שלי, הסיפור של כל הקיבוץ צריך להיות שם. הבית הזה הוא האתר היחיד שנשאר, והוא יכול לשמש בעתיד כארכיון או כמרכז הנצחה. חשוב גם לציין שמבחוץ הבית נראה כמו כל דירה אחרת בקיבוץ, פרט לחור באחד החלונות – אפשר בקלות לסדר את החזות החיצונית כך שתהיה נעימה לעין\".   מירן הוסיף כי \"בקיבוץ נחל עוז לא נעשה תהליך אמיתי סביב השאלה איך משמרים, איך זוכרים ואיך מנציחים. אין תוכנית סדורה, ואנחנו כבר יותר משלוש שנים אחרי 7 באוקטובר, בעוד שבקיבוצים אחרים התהליך הזה החל כבר לפני שנה וחצי ושנתיים. אני לא מתכוון לכפות את דעתי, אבל בואו נקיים על זה דיון. צריך קודם כל להתחיל בשימור, ורק אחר כך להחליט מה עושים עם המקום. \"כשמחליטים למחוק את הבית עכשיו, מוחקים לתמיד את האפשרות לשימור. פשוט מעדיפים לא להתעסק עם הרגשות הקשים. זה חלק מההיסטוריה של מדינת ישראל, ואני מצפה לא רק מהקיבוץ, אלא גם מהמדינה, לקחת אחריות – מה שלא עשתה הממשלה הקודמת – ולהביע עמדה בנושא. זהו הזיכרון והמורשת של כולנו, ואנחנו חייבים להיאבק על השימור. כרגע אנחנו בוחנים את האפשרויות שלנו ונראה איך ממשיכים מכאן\".  לדבריו: \"אני כבר כמה שבועות לא ישן טוב בגלל הסיפור הזה, וזה יוצר אצלי מעין רגרסיה. לפעמים אנשים רואים אותי ממשיך בחיים עם המשפחה, שלכאורה לא נפגעה פיזית, ומניחים שהכול בסדר. אבל יש עדיין התמודדויות והשלכות, והדברים האלה לא עוזבים – וברגע שמנסים למחוק את ההיסטוריה, זה רק מגביר את הקושי\".   בסרטון שפרסם היום מירן אמר שורד השבי: \"בבית הזה, שבו הוחזקנו כבני ערובה, שבו אשתי, בנותיי ואני הוחזקנו כשקנים של נשקים מופנים לראשינו, שממנו נלקחתי ונחטפתי לעזה למשך שנתיים. ההחלטה שלי לשמר את הזיכרון והדירה התקבלה באושוויץ, במצעד החיים. אני רוצה שתבינו - אם הבית הזה יימחק, לא תהיה שום עדות פיזית למה שהתרחש בנחל עוז. אני קורא מפה למקבלי ההחלטות בקיבוץ להודיע על הקפאת מצב ועל קיום תהליך מעמיק ותקין, כי לא תהיה דרך חזרה\". מקיבוץ נחל עוז נמסר: \"אתמול נדרשה קהילת נחל עוז להחלטה האם לשנות ייעוד של בית מגורים שנפגע ב-7/10 למרכז מורשת או להחזירו למגורים. לאחר דיון רגיש, כואב וממושך הכריעה הקהילה ברוב גדול כי הבית יחזור לשמש כבית מגורים. במקביל, ממשיכה הקהילה בבניית חייה מחדש, וזאת לצד הנצחה, תיעוד וזיכרון של ה-7/10 כחלק בלתי נפרד מהסיפור של נחל עוז\".",
-   "url": "https://www.ynet.co.il/news/article/rkb4118wfmg",
-   "time": "Tue, 29 Dec 2026 20:00:00 +0200",
-   "ts": 1798567200.0,
-   "src": "ynet"
-  },
-  {
-   "id": "srugim-101020427-נתניהו-בתגובה-מהירה-לדיווח-הדרמטי",
-   "title": "נתניהו בתגובה מהירה לדיווח הדרמטי",
-   "text": "לפי דיווח של עמיאל ירחי, טיבי ואלהואשלה מתאמים הצבעות בכנסת; פולקמן מכחיש: \"מדובר בישיבות עבודה פרלמנטריות בלבד\"",
-   "url": "https://www.srugim.co.il/101020427-נתניהו-בתגובה-מהירה-לדיווח-הדרמטי",
-   "time": "Tue, 29 Dec 2026 17:51:20 GMT",
-   "ts": 1798566680.0,
-   "src": "srugim"
   }
  ]
 }
