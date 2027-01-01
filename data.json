@@ -1,14 +1,22 @@
 {
  "items": [
   {
+   "id": "walla-383968963",
+   "title": "דיווח: מכלית נפגעה סמוך לחופי עומאן",
+   "text": "המרכז הבריטי לפעולות סחר ימי (UKMTO) הודיע היום (שישי) כי מכלית דיווחה על פיצוץ בצדה השמאלי כתוצאה מפגיעת קליע ממקור לא ידוע, כתשעה מיילים ימיים מצפון לעיר סוחאר שבעומאן. היקף הנזק לכלי השיט וההשלכות הסביבתיות אינם ידועים. לא דווח על נפגעים.",
+   "url": "https://www.walla.co.il/news/breaking-news/383968963",
+   "time": "Fri, 01 Jan 2027 01:01:00 GMT",
+   "ts": 1798765260.0,
+   "src": "walla"
+  },
+  {
    "id": "ynet-bjjl4unfmg",
    "title": "שני דמוקרטים בולטים הודיעו על כוונתם לרוץ לנשיאות ארה\"ב ב-2028",
    "text": "שני מועמדים ראשונים בולטים הודיעו על כוונה רשמית להיכנס בינואר למרוץ לנשיאות ארה\"ב בבחירות 2028: חבר הקונגרס הדמוקרטי מקליפורניה רו קאנה ומושל קנטקי אנדי בשיר. קאנה,  המזוהה עם האגף הפרוגרסיבי במפלגה הדמוקרטית, מאשים את ישראל בביצוע רצח עם בעזה וקורא להפסקה מוחלטת של הסיוע האמריקני לה. הוא צפוי להכריז על מועמדותו בעצרת בפנסילבניה ב-12 בינואר. בשיר, המזוהה עם האגף המתון ונחשב למושל פופולרי במדינה רפובליקנית, צפוי לעשות זאת בסוף החודש. בכך ייפתח המרוץ הדמוקרטי לבית הלבן כמעט שנתיים לפני הבחירות.",
    "url": "https://www.ynet.co.il/news/article/bjjl4unfmg",
    "time": "Fri, 01 Jan 2027 02:54:24 +0200",
    "ts": 1798764864.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404528",
@@ -17,8 +25,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404528",
    "time": "Fri, 01 Jan 2027 00:26:31 GMT",
    "ts": 1798763191.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404527",
@@ -27,8 +34,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404527",
    "time": "Fri, 01 Jan 2027 00:17:25 GMT",
    "ts": 1798762645.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404526",
@@ -37,8 +43,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404526",
    "time": "Fri, 01 Jan 2027 00:11:41 GMT",
    "ts": 1798762301.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968961",
@@ -47,8 +52,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968961",
    "time": "Fri, 01 Jan 2027 00:09:22 GMT",
    "ts": 1798762162.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968959",
@@ -57,8 +61,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968959",
    "time": "Fri, 01 Jan 2027 00:04:06 GMT",
    "ts": 1798761846.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404525",
@@ -67,8 +70,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404525",
    "time": "Thu, 31 Dec 2026 23:59:41 GMT",
    "ts": 1798761581.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404524",
@@ -77,8 +79,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404524",
    "time": "Thu, 31 Dec 2026 23:55:28 GMT",
    "ts": 1798761328.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hjbofq4z7x",
@@ -88,8 +89,7 @@
    "time": "Fri, 01 Jan 2027 01:30:00 +0200",
    "ts": 1798759800.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-rj76q4eg7l",
@@ -99,8 +99,7 @@
    "time": "Fri, 01 Jan 2027 01:30:00 +0200",
    "ts": 1798759800.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1404523",
@@ -109,8 +108,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404523",
    "time": "Thu, 31 Dec 2026 23:25:59 GMT",
    "ts": 1798759559.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-byd00md4zme",
@@ -119,8 +117,7 @@
    "url": "https://www.ynet.co.il/news/article/byd00md4zme",
    "time": "Fri, 01 Jan 2027 01:23:06 +0200",
    "ts": 1798759386.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968956",
@@ -129,8 +126,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968956",
    "time": "Thu, 31 Dec 2026 23:18:49 GMT",
    "ts": 1798759129.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-sy56u7vmme",
@@ -139,8 +135,7 @@
    "url": "https://www.ynet.co.il/news/article/sy56u7vmme",
    "time": "Fri, 01 Jan 2027 01:01:38 +0200",
    "ts": 1798758098.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404522",
@@ -149,8 +144,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404522",
    "time": "Thu, 31 Dec 2026 22:58:03 GMT",
    "ts": 1798757883.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hj2f3gez7e",
@@ -159,8 +153,7 @@
    "url": "https://www.ynet.co.il/news/article/hj2f3gez7e",
    "time": "Fri, 01 Jan 2027 00:57:06 +0200",
    "ts": 1798757826.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sj1rningxl",
@@ -169,8 +162,7 @@
    "url": "https://www.ynet.co.il/news/article/sj1rningxl",
    "time": "Fri, 01 Jan 2027 00:55:18 +0200",
    "ts": 1798757718.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968954",
@@ -179,8 +171,7 @@
    "url": "https://www.walla.co.il/news/israel/383968954",
    "time": "Thu, 31 Dec 2026 22:53:35 GMT",
    "ts": 1798757615.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404521",
@@ -189,8 +180,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404521",
    "time": "Thu, 31 Dec 2026 22:46:58 GMT",
    "ts": 1798757218.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404520",
@@ -199,8 +189,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404520",
    "time": "Thu, 31 Dec 2026 22:37:41 GMT",
    "ts": 1798756661.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968953",
@@ -209,8 +198,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968953",
    "time": "Thu, 31 Dec 2026 22:37:00 GMT",
    "ts": 1798756620.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404519",
@@ -219,8 +207,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404519",
    "time": "Thu, 31 Dec 2026 22:31:59 GMT",
    "ts": 1798756319.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404518",
@@ -229,8 +216,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404518",
    "time": "Thu, 31 Dec 2026 22:26:26 GMT",
    "ts": 1798755986.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404517",
@@ -239,8 +225,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404517",
    "time": "Thu, 31 Dec 2026 22:15:56 GMT",
    "ts": 1798755356.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hya6i0qgmx",
@@ -249,8 +234,7 @@
    "url": "https://www.ynet.co.il/news/article/hya6i0qgmx",
    "time": "Fri, 01 Jan 2027 00:01:00 +0200",
    "ts": 1798754460.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjhbhjqfmx",
@@ -259,8 +243,7 @@
    "url": "https://www.ynet.co.il/news/article/bjhbhjqfmx",
    "time": "Fri, 01 Jan 2027 00:01:00 +0200",
    "ts": 1798754460.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sjie08ywml",
@@ -269,8 +252,7 @@
    "url": "https://www.ynet.co.il/news/article/sjie08ywml",
    "time": "Fri, 01 Jan 2027 00:01:00 +0200",
    "ts": 1798754460.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bk5ztzbmxe",
@@ -279,8 +261,7 @@
    "url": "https://www.ynet.co.il/news/article/bk5ztzbmxe",
    "time": "Fri, 01 Jan 2027 00:01:00 +0200",
    "ts": 1798754460.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404516",
@@ -289,8 +270,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404516",
    "time": "Thu, 31 Dec 2026 22:00:54 GMT",
    "ts": 1798754454.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-yokra15003404",
@@ -299,8 +279,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra15003404",
    "time": "Fri, 01 Jan 2027 00:00:00 +0200",
    "ts": 1798754400.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra15004147",
@@ -309,8 +288,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra15004147",
    "time": "Fri, 01 Jan 2027 00:00:00 +0200",
    "ts": 1798754400.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra15003148",
@@ -319,8 +297,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra15003148",
    "time": "Fri, 01 Jan 2027 00:00:00 +0200",
    "ts": 1798754400.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra15007447",
@@ -329,8 +306,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra15007447",
    "time": "Fri, 01 Jan 2027 00:00:00 +0200",
    "ts": 1798754400.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra15007395",
@@ -339,8 +315,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra15007395",
    "time": "Fri, 01 Jan 2027 00:00:00 +0200",
    "ts": 1798754400.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra15005834",
@@ -349,8 +324,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra15005834",
    "time": "Fri, 01 Jan 2027 00:00:00 +0200",
    "ts": 1798754400.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra15006829",
@@ -359,8 +333,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra15006829",
    "time": "Fri, 01 Jan 2027 00:00:00 +0200",
    "ts": 1798754400.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra15006862",
@@ -369,8 +342,7 @@
    "url": "https://www.ynet.co.il/news/article/yokra15006862",
    "time": "Fri, 01 Jan 2027 00:00:00 +0200",
    "ts": 1798754400.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-yokra15006747",
@@ -380,8 +352,7 @@
    "time": "Fri, 01 Jan 2027 00:00:00 +0200",
    "ts": 1798754400.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "walla-383968949",
@@ -390,8 +361,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968949",
    "time": "Thu, 31 Dec 2026 21:46:46 GMT",
    "ts": 1798753606.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-new-year-2027-celebrations",
@@ -400,8 +370,7 @@
    "url": "https://www.i24news.tv/he/news/international/new-year-2027-celebrations",
    "time": "Thu, 31 Dec 2026 21:28:56 GMT",
    "ts": 1798752536.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-syfy8hnf7l",
@@ -410,8 +379,7 @@
    "url": "https://www.ynet.co.il/news/article/syfy8hnf7l",
    "time": "Thu, 31 Dec 2026 23:16:36 +0200",
    "ts": 1798751796.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968947",
@@ -420,8 +388,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968947",
    "time": "Thu, 31 Dec 2026 21:09:34 GMT",
    "ts": 1798751374.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404511",
@@ -430,8 +397,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404511",
    "time": "Thu, 31 Dec 2026 21:09:00 GMT",
    "ts": 1798751340.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404509",
@@ -440,8 +406,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404509",
    "time": "Thu, 31 Dec 2026 21:04:25 GMT",
    "ts": 1798751065.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hj011fhez7l",
@@ -451,8 +416,7 @@
    "time": "Thu, 31 Dec 2026 23:04:23 +0200",
    "ts": 1798751063.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-sk1qdengql",
@@ -461,8 +425,7 @@
    "url": "https://www.ynet.co.il/news/article/sk1qdengql",
    "time": "Thu, 31 Dec 2026 23:03:30 +0200",
    "ts": 1798751010.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1xbm9xgqx",
@@ -471,8 +434,7 @@
    "url": "https://www.ynet.co.il/news/article/r1xbm9xgqx",
    "time": "Thu, 31 Dec 2026 22:56:46 +0200",
    "ts": 1798750606.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404505",
@@ -481,8 +443,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404505",
    "time": "Thu, 31 Dec 2026 20:44:31 GMT",
    "ts": 1798749871.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-byf1pb4mxe",
@@ -491,8 +452,7 @@
    "url": "https://www.ynet.co.il/news/article/byf1pb4mxe",
    "time": "Thu, 31 Dec 2026 22:44:29 +0200",
    "ts": 1798749869.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-satellite-images-iran-nuclear-site-strike",
@@ -501,8 +461,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/satellite-images-iran-nuclear-site-strike",
    "time": "Thu, 31 Dec 2026 20:43:31 GMT",
    "ts": 1798749811.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1404503",
@@ -511,8 +470,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404503",
    "time": "Thu, 31 Dec 2026 20:42:45 GMT",
    "ts": 1798749765.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404502",
@@ -521,8 +479,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404502",
    "time": "Thu, 31 Dec 2026 20:41:05 GMT",
    "ts": 1798749665.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-one543295",
@@ -532,8 +489,7 @@
    "time": "Thu, 31 Dec 2026 22:36:37 +0200",
    "ts": 1798749397.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-hjvrn44mxx",
@@ -542,8 +498,7 @@
    "url": "https://www.ynet.co.il/news/article/hjvrn44mxx",
    "time": "Thu, 31 Dec 2026 22:35:42 +0200",
    "ts": 1798749342.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968945",
@@ -552,8 +507,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968945",
    "time": "Thu, 31 Dec 2026 20:35:11 GMT",
    "ts": 1798749311.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383968944",
@@ -562,8 +516,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968944",
    "time": "Thu, 31 Dec 2026 20:34:20 GMT",
    "ts": 1798749260.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020681-גוטליב-למה-אילנה-דיין-יכולה-לחשוף-סוכן",
@@ -572,8 +525,7 @@
    "url": "https://www.srugim.co.il/101020681-גוטליב-למה-אילנה-דיין-יכולה-לחשוף-סוכן",
    "time": "Thu, 31 Dec 2026 20:32:00 GMT",
    "ts": 1798749120.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968943",
@@ -582,8 +534,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968943",
    "time": "Thu, 31 Dec 2026 20:28:38 GMT",
    "ts": 1798748918.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hkc85nngqx",
@@ -592,8 +543,7 @@
    "url": "https://www.ynet.co.il/news/article/hkc85nngqx",
    "time": "Thu, 31 Dec 2026 22:27:04 +0200",
    "ts": 1798748824.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404497",
@@ -602,8 +552,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1404497",
    "time": "Thu, 31 Dec 2026 20:22:30 GMT",
    "ts": 1798748550.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404495",
@@ -13707,15 +13656,6 @@
    "url": "https://www.maariv.co.il/news/military/article-1403686",
    "time": "Tue, 29 Dec 2026 15:45:59 GMT",
    "ts": 1798559159.0,
-   "src": "maariv"
-  },
-  {
-   "id": "maariv-article-1403682",
-   "title": "\"טענות רבות - וראיות מעטות\": ועדת הבחירות על ערעורי הליכוד ועוצמה יהודית",
-   "text": "פרקליטות מחוז ירושלים (אזרחי) הגישה היום (שלישי) לבית המשפט המחוזי בעיר את עמדת ועדת הבחירות המרכזית ביחס לערעורי הבחירות שהוגשו על ידי סיעות הליכוד ועוצמה יהודית כנגד תוצאות הבחירות לכנסת ה-26. במסגרת התגובה, מבקשת הפרקליטות בשם ועדת הבחירות המרכזית לדחות את שני הערעורים ומדגישה כי מערכת הבחירות התנהלה כסדרה תוך הפעלת מערך פיקוח ובקרה קפדני וחסר תקדים, שהבטיח את טוהר הבחירות ואת שיקוף רצון הבוחר. בתגובתה מבהירה ועדת הבחירות המרכזית כי שני הערעורים מבוססים על \"ספקולציות ללא תשתית ראייתית. המערערים כשלו לחלוטין מלהניח תשתית עובדתית לקיומו של ליקוי היורד לשורשו של עניין, ובוודאי שלא הוכיחו קשר סיבתי או פוטנציאל השפעה כלשהו על חלוקת המנדטים או על התוצאות הסופיות של הבחירות\". נזכיר, ערעור אחד הוגש על ידי סיעת הליכוד נגד תוצאות הבחירות. במסגרת הערעור מבקש הליכוד לבטל את תוצאות הבחירות ב-120 קלפיות ולהורות על עריכת ספירתן בשנית - זאת בשל \"פגמים שונים אשר נפלו לשיטת הליכוד בהליך הבחירות בקלפיות אלה. האחד, העברת מידע בניגוד לדין בדבר מימוש זכות ההצבעה, באופן המצדיק לשיטתה להורות על ביטול תוצאות הבחירות ב-95 קלפיות\".  הטענה השנייה של הליכוד היא \"הפרת חשאיות הבחירות, באופן המצדיק לשיטתה להורות על ביטול תוצאות הבחירות ב-53 קלפיות\". את טענתה בדבר ההשפעה על תוצאות הבחירות תומכת המערערת על חוות דעתו של פרופ' אברהם דיסקין, שלפיה הגידול בשיעור ההצבעה בחברה הערבית היה חריג סטטיסטית\". ערעור נוסף הוגש על ידי סיעת עוצמה יהודית ואחרים כנגד תוצאות הבחירות. עוצמה יהודית מבקשת להורות על ביטול הבחירות לכנסת ועריכתן בשנית, ולמצער על פסילתן של קלפיות אשר ההצבעה בהן כללה \"ביצוע עבירות פליליות רבות היקף\". לחלופין, התבקש בית המשפט הנכבד להורות לבטל את תוצאות הבחירות ב-56 קלפיות. לטענת עוצמה יהודית העלייה בשיעור ההצבעה בחברה הערבית מקורו ב\"מבצע השפעה עברייני רחב היקף\". בעמדת ועדת הבחירות המרכזית נכתב: \"המערערים בשני הערעורים הביאו בערעוריהם טענות רבות - וראיות מעטות. נזכיר מושכלות ראשונים טענה אינה ראיה, ודאי לא ראיה שאמורה להביא לתוצאה חמורה של פסילת קולות או קלפיות בבחירות. המערערים אפילו לא התקרבו למילוי דרישות הדין בעניין.  \"קשה להתחמק מן הרושם שהערעורים הוגשו לשם הגשתם, כדי להשאיר בשיח הציבורי את הטענה שהבחירות מוטלות בספק. במצב דברים זה, בלי להיכנס לטענות אפשריות של שימוש לרעה בהליכי משפט, יש מקום לדחות את הערעורים עצמם כבר בשלב זה. לא רק משום שאין בהם ממש וכפי שהוסבר, הם אינם ממלאים את הדרישות לקבלת ערעור בחירות אלא גם משום שהציבור זכאי לוודאות בדבר תוצאות הבחירות ובדבר בחירתו את נציגיו לכנסת\". על עמדת הליכוד נכתב: \"דומה שבבסיס כתב הערעור של הליכוד ניצבות שתי הנחות. ראשית, \"טענה\" שוות ערך ל\"ראיה\"; שנית, על ועדת הבחירות המרכזית מוטל הנטל להפריך טענות. בפועל, הליכוד מבקשת מבית המשפט הנכבד להסיק מן הפרט אל הכלל: מאירועים בודדים שתוארו אל \"תופעה רחבה\", ומן התופעה \"הרחבה\" הנטענת אל פגם שדבק בהצבעה בקלפיות כולן. \"הכללה זו נעשית בלא דיון בראיות לגבי כל קלפי, ולמעשה תוך היפוך נטל ההוכחה, כאילו על המשיבים להוכיח כי ההצבעה בקלפיות אלה התנהלה כסדרה. אלא שעל פי דיני הבחירות הנטל מוטל על המערער. החוק מתנה את הערעור בכך ש\"הליקוי שטוענים עליו עשוי היה להשפיע על תוצאות הבחירות\", והפסיקה קבעה כידוע כי \"נטל ההוכחה המוטל על מי שמבקש להביא לביטולן של בחירות הוא נטל הוכחה גבוה\", נוסף על כך, מנגנוני הפיקוח הרבים בקלפי, יוצרים מעין חזקת תקינות להתנהלות הבחירות\".  \"נוכח כל האמור\", נכתב, \"אין להיעתר לבקשה הגורפת של הליכוד לבטל את ההצבעה בכל הקלפיות המנויות בערעור על יסוד צירוף של אירועים השונים זה מזה במהותם, שאין ביניהם קשר נראה לעין, בלא ממצאים בדבר עצם התרחשותם, היקפם והאפשרות שהשפיעו על התוצאות\". עוד הוסיפה ועדת הבחירות כי \"אין לבטל את ההצבעה בקלפיות שלמות בשל טענות שלא הוכחו להפרות במישור דיני הפרטיות או החשאיות, ואשר ממילא לא ניתן לקשור בינן, אם אכן אירעו, להשפעה על תוצאות הבחירות\". על הערעור של עצמה יהודית נכתב בעמדת ועדת הבחירות: \"היא מבקשת בערעורה סעד קיצוני ובלתי מבוסס לביטול הבחירות בכללותן... עוצמה יהודית מבקשת סעד קיצוני כאמור ללא תשתית עובדתית או משפטית... מעבר לכך, עוצמה יהודית מבקשת לטעון למבצע השפעה רחב היקף, מבלי שהטענות בוססו בראיות, ומבקשת להשלים את החסר באמצעות בקשה כי נציגי גורמי הביטחון הם שיציגו לבית המשפט מידע שיחזק, כך על פי הטענה, את טענות המערערת. \"לא ניתן להשלים את החסר בערעור בדרך זו. ככל שבית המשפט יקבע כאמור, לא תתנגד המדינה להצגת עדכון בנוגע להליכי החקירה לבית המשפט במעמד צד אחד, וכפי שכבר מצא יו\"ר ועדת הבחירות אין במידע זה כדי להצביע על תשלום שוחד בחירות לבוחרים בהיקף שעשוי להשפיע על התוצאות. הערעור אינו מבסס ראיות שניתן להגיע על בסיסן למסקנה אחרת\".",
-   "url": "https://www.maariv.co.il/news/law/article-1403682",
-   "time": "Tue, 29 Dec 2026 15:45:31 GMT",
-   "ts": 1798559131.0,
    "src": "maariv"
   }
  ]
