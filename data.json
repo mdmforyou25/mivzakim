@@ -1,14 +1,22 @@
 {
  "items": [
   {
+   "id": "ynet-bk00wjr4z7e",
+   "title": "נעצרו שני קטינים בחשד ליידוי אבנים לעבר אוטובוסים בפתח תקווה, אין נפגעים",
+   "text": "המשטרה עצרה שני קטינים בחשד שיידו אבנים לעבר אוטובוסים חולפים בפתח תקווה. אין נפגעים בתקרית, אך נגרם נזק לרכוש.",
+   "url": "https://www.ynet.co.il/news/article/bk00wjr4z7e",
+   "time": "Fri, 01 Jan 2027 10:06:47 +0200",
+   "ts": 1798790807.0,
+   "src": "ynet"
+  },
+  {
    "id": "maariv-article-1404578",
    "title": "ליל השנה החדשה בתל אביב: 55 נהגים עוכבו בחשד לנהיגה בשכרות",
    "text": "55 נהגים עוכבו בחשד לנהיגה בשכרות, 30 כלי רכב הושבתו מנהלית ושמונה חשודים נעצרו בגין עבירות שונות במהלך פעילות משטרת מחוז תל אביב הלילה (שישי), במסגרת חגיגות פתיחת השנה האזרחית החדשה 2027. מאות שוטרים, לוחמי יס\"מ ומג\"ב, מתנדבים וחברי כיתות כוננות התפרסו ברחבי תל אביב, במוקדי הבילוי, במקומות הומי קהל ובצירי התנועה המרכזיים. מפקד מחוז תל אביב, ניצב חיים סרגרוף, עמד מקרוב על היערכות הכוחות ופעילותם בשטח. לצד פעילות הביטחון השוטף, הגבירה המשטרה את פעילותה הגלויה והסמויה, בדגש על מניעת עבירות אלימות, נהיגה בשכרות, בריונות בכביש ועבירות רישוי עסקים. במסגרת הפעילות, ובשיתוף הרשות הלאומית לבטיחות בדרכים ועיריית תל אביב-יפו, הוצבו עמדות מניעה ומחסומים לבדיקת שכרות בקרב נהגים. במהלך הלילה עוכבו כאמור 55 נהגים בחשד לנהיגה בשכרות, נערכו שימועים בשטח, נפסלו רישיונות נהיגה ו-30 כלי רכב הושבתו מנהלית. במקביל, ביצעו שוטרי המחוז ביקורות במועדונים ובבתי עסק, בדגש על מניעת מכירת אלכוהול לקטינים ובדיקת עמידתם בתנאי הרישוי. במהלך הביקורות נרשמו שבעה דו\"חות בגין ליקויים שהתגלו בבתי העסק, ובמקרים מסוימים נסגרו בתי עסק על ידי יחידות הרישוי של המחוז. כמו כן, במהלך הלילה נעצרו שמונה חשודים בחשד לעבירות שהייה בלתי חוקית, סחר בסמים וניהול בית הימורים.",
    "url": "https://www.maariv.co.il/breaking-news/article-1404578",
    "time": "Fri, 01 Jan 2027 08:01:42 GMT",
    "ts": 1798790502.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rj76q4eg7l",
@@ -18,8 +26,7 @@
    "time": "Fri, 01 Jan 2027 10:00:13 +0200",
    "ts": 1798790413.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-hjbofq4z7x",
@@ -29,8 +36,7 @@
    "time": "Fri, 01 Jan 2027 10:00:02 +0200",
    "ts": 1798790402.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1404576",
@@ -39,8 +45,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1404576",
    "time": "Fri, 01 Jan 2027 07:59:42 GMT",
    "ts": 1798790382.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sjc2jrngmx",
@@ -49,8 +54,7 @@
    "url": "https://www.ynet.co.il/news/article/sjc2jrngmx",
    "time": "Fri, 01 Jan 2027 09:53:45 +0200",
    "ts": 1798790025.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968983",
@@ -59,8 +63,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968983",
    "time": "Fri, 01 Jan 2027 07:49:10 GMT",
    "ts": 1798789750.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020692-אילה-חסון-קורה-פה-משהו-מאוד-לא-טוב",
@@ -69,8 +72,7 @@
    "url": "https://www.srugim.co.il/101020692-אילה-חסון-קורה-פה-משהו-מאוד-לא-טוב",
    "time": "Fri, 01 Jan 2027 07:47:47 GMT",
    "ts": 1798789667.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-symj006nmxx",
@@ -79,8 +81,7 @@
    "url": "https://www.ynet.co.il/news/article/symj006nmxx",
    "time": "Fri, 01 Jan 2027 09:42:03 +0200",
    "ts": 1798789323.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "srugim-101020691-אחרי-3-שבועות-בלבד-שתי-מפלגות-שוקלות",
@@ -89,8 +90,7 @@
    "url": "https://www.srugim.co.il/101020691-אחרי-3-שבועות-בלבד-שתי-מפלגות-שוקלות",
    "time": "Fri, 01 Jan 2027 07:41:42 GMT",
    "ts": 1798789302.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968982",
@@ -99,8 +99,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968982",
    "time": "Fri, 01 Jan 2027 07:41:32 GMT",
    "ts": 1798789292.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404571",
@@ -109,8 +108,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404571",
    "time": "Fri, 01 Jan 2027 07:41:28 GMT",
    "ts": 1798789288.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020690-משה-סעדה-חושף-חכים-מהקואליציה-אמרו-לי",
@@ -119,8 +117,7 @@
    "url": "https://www.srugim.co.il/101020690-משה-סעדה-חושף-חכים-מהקואליציה-אמרו-לי",
    "time": "Fri, 01 Jan 2027 07:34:56 GMT",
    "ts": 1798788896.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-harry-potter-hbo-series-reactions",
@@ -129,8 +126,7 @@
    "url": "https://www.i24news.tv/he/news/culture/harry-potter-hbo-series-reactions",
    "time": "Fri, 01 Jan 2027 07:31:00 GMT",
    "ts": 1798788660.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1404568",
@@ -139,8 +135,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1404568",
    "time": "Fri, 01 Jan 2027 07:30:59 GMT",
    "ts": 1798788659.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-border-police-fighters-denied-police-medal-of",
@@ -149,8 +144,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/border-police-fighters-denied-police-medal-of",
    "time": "Fri, 01 Jan 2027 07:30:00 GMT",
    "ts": 1798788600.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020689-בכירה-לשעבר-בשבכ-קראתי-בתקשורת-שפוטרתי",
@@ -159,8 +153,7 @@
    "url": "https://www.srugim.co.il/101020689-בכירה-לשעבר-בשבכ-קראתי-בתקשורת-שפוטרתי",
    "time": "Fri, 01 Jan 2027 07:27:46 GMT",
    "ts": 1798788466.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020688-שרת-החינוך-מורשתו-של-הרב-דרוקמן-היא",
@@ -169,8 +162,7 @@
    "url": "https://www.srugim.co.il/101020688-שרת-החינוך-מורשתו-של-הרב-דרוקמן-היא",
    "time": "Fri, 01 Jan 2027 07:15:50 GMT",
    "ts": 1798787750.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "srugim-101020687-המומחה-מעריך-הלבנה-הראשונה-בחומה-של",
@@ -179,8 +171,7 @@
    "url": "https://www.srugim.co.il/101020687-המומחה-מעריך-הלבנה-הראשונה-בחומה-של",
    "time": "Fri, 01 Jan 2027 07:08:07 GMT",
    "ts": 1798787287.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1404486",
@@ -189,8 +180,7 @@
    "url": "https://www.maariv.co.il/news/opinions/article-1404486",
    "time": "Fri, 01 Jan 2027 07:01:42 GMT",
    "ts": 1798786902.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-quantum-computing-technology-race",
@@ -199,8 +189,7 @@
    "url": "https://www.i24news.tv/he/news/science-and-technology/quantum-computing-technology-race",
    "time": "Fri, 01 Jan 2027 07:00:00 GMT",
    "ts": 1798786800.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "srugim-101020686-דיווח-דרמטי-המהלך-שימנע-מנתניהו-להיות",
@@ -209,8 +198,7 @@
    "url": "https://www.srugim.co.il/101020686-דיווח-דרמטי-המהלך-שימנע-מנתניהו-להיות",
    "time": "Fri, 01 Jan 2027 06:57:49 GMT",
    "ts": 1798786669.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "walla-383968978",
@@ -219,8 +207,7 @@
    "url": "https://www.walla.co.il/news/israel/383968978",
    "time": "Fri, 01 Jan 2027 06:57:02 GMT",
    "ts": 1798786622.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-sky3s6nzqx",
@@ -230,8 +217,7 @@
    "time": "Fri, 01 Jan 2027 08:52:33 +0200",
    "ts": 1798786353.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "maariv-article-1404494",
@@ -240,8 +226,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1404494",
    "time": "Fri, 01 Jan 2027 06:52:02 GMT",
    "ts": 1798786322.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020685-ביטוח-לאומי-בבשורה-נפלאה-אלפי-שקלים-ישר",
@@ -250,8 +235,7 @@
    "url": "https://www.srugim.co.il/101020685-ביטוח-לאומי-בבשורה-נפלאה-אלפי-שקלים-ישר",
    "time": "Fri, 01 Jan 2027 06:49:18 GMT",
    "ts": 1798786158.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-byyjoanm7l",
@@ -261,8 +245,7 @@
    "time": "Fri, 01 Jan 2027 08:45:56 +0200",
    "ts": 1798785956.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "srugim-101020684-השירות-המטאורולוגי-בעדכון-משמח",
@@ -271,8 +254,7 @@
    "url": "https://www.srugim.co.il/101020684-השירות-המטאורולוגי-בעדכון-משמח",
    "time": "Fri, 01 Jan 2027 06:35:32 GMT",
    "ts": 1798785332.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "maariv-article-1404557",
@@ -281,8 +263,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404557",
    "time": "Fri, 01 Jan 2027 06:34:47 GMT",
    "ts": 1798785287.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "srugim-101020683-דיווח-מרדכי-דוד-גוייס-כמקור-בשבכ-זו",
@@ -291,8 +272,7 @@
    "url": "https://www.srugim.co.il/101020683-דיווח-מרדכי-דוד-גוייס-כמקור-בשבכ-זו",
    "time": "Fri, 01 Jan 2027 06:31:29 GMT",
    "ts": 1798785089.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "i24-chicken-soup-alternative-natural-winter-remedies",
@@ -301,18 +281,16 @@
    "url": "https://www.i24news.tv/he/news/news/health/chicken-soup-alternative-natural-winter-remedies",
    "time": "Fri, 01 Jan 2027 06:30:00 GMT",
    "ts": 1798785000.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-live-news-1-1-2027",
-   "title": "דיווחים: 10 הרוגים בתקיפת בית בעיר עזה",
-   "text": "לפי הפלסטינים, בין ההרוגים שחולצו מהמבנה שהותקף יש ילד • שני מחבלים חוסלו ביום רביעי בתקיפה ברצועה, אחד מהם פשט לישראל ב-7.10 • טראמפ: אין שום דבר מיידי עם איראן, אבל היא לא מתנהגת יפה",
+   "title": "שני מחבלים חוסלו לפני יומיים בתקיפה ברצועה, אחד מהם פשט לישראל ב-7.10",
+   "text": "הבוקר: דיווחים פלסטינים על 10 הרוגים בתקיפה במרכז הרצועה • לפי הפלסטינים, בין ההרוגים שחולצו מהמבנה שהותקף יש ילד • טראמפ: אין שום דבר מיידי עם איראן, אבל היא לא מתנהגת יפה",
    "url": "https://www.i24news.tv/he/news/real-time-news/live-news-1-1-2027",
    "time": "Fri, 01 Jan 2027 06:29:24 GMT",
    "ts": 1798784964.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hj11d724m7g",
@@ -321,8 +299,7 @@
    "url": "https://www.ynet.co.il/news/article/hj11d724m7g",
    "time": "Fri, 01 Jan 2027 08:29:10 +0200",
    "ts": 1798784950.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383968977",
@@ -331,8 +308,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968977",
    "time": "Fri, 01 Jan 2027 06:26:31 GMT",
    "ts": 1798784791.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "srugim-101020682-דיווח-טראמפ-קיבל-החלטה-בנוגע-לתקיפה",
@@ -341,8 +317,7 @@
    "url": "https://www.srugim.co.il/101020682-דיווח-טראמפ-קיבל-החלטה-בנוגע-לתקיפה",
    "time": "Fri, 01 Jan 2027 06:21:14 GMT",
    "ts": 1798784474.0,
-   "src": "srugim",
-   "audio": 1
+   "src": "srugim"
   },
   {
    "id": "ynet-s1ptnxvzml",
@@ -351,8 +326,7 @@
    "url": "https://www.ynet.co.il/news/article/s1ptnxvzml",
    "time": "Fri, 01 Jan 2027 08:21:11 +0200",
    "ts": 1798784471.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404550",
@@ -361,8 +335,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1404550",
    "time": "Fri, 01 Jan 2027 06:08:46 GMT",
    "ts": 1798783726.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968976",
@@ -371,8 +344,7 @@
    "url": "https://www.walla.co.il/news/israel/383968976",
    "time": "Fri, 01 Jan 2027 06:05:58 GMT",
    "ts": 1798783558.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bk1yb4nzmx",
@@ -382,8 +354,7 @@
    "time": "Fri, 01 Jan 2027 08:00:00 +0200",
    "ts": 1798783200.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "i24-elite-idf-unit-desert-night-training",
@@ -392,8 +363,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/elite-idf-unit-desert-night-training",
    "time": "Fri, 01 Jan 2027 06:00:00 GMT",
    "ts": 1798783200.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383968975",
@@ -402,8 +372,7 @@
    "url": "https://www.walla.co.il/news/israel/383968975",
    "time": "Fri, 01 Jan 2027 05:55:53 GMT",
    "ts": 1798782953.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404546",
@@ -412,8 +381,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1404546",
    "time": "Fri, 01 Jan 2027 05:47:55 GMT",
    "ts": 1798782475.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-trump-nothing-immediate-with-iran",
@@ -422,8 +390,7 @@
    "url": "https://www.i24news.tv/he/news/news/diplomacy/trump-nothing-immediate-with-iran",
    "time": "Fri, 01 Jan 2027 05:35:48 GMT",
    "ts": 1798781748.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-b1sdwn4zxe",
@@ -432,8 +399,7 @@
    "url": "https://www.ynet.co.il/news/article/b1sdwn4zxe",
    "time": "Fri, 01 Jan 2027 07:25:29 +0200",
    "ts": 1798781129.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404544",
@@ -442,8 +408,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1404544",
    "time": "Fri, 01 Jan 2027 05:25:27 GMT",
    "ts": 1798781127.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383968973",
@@ -452,8 +417,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383968973",
    "time": "Fri, 01 Jan 2027 05:20:44 GMT",
    "ts": 1798780844.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404542",
@@ -462,8 +426,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404542",
    "time": "Fri, 01 Jan 2027 05:20:09 GMT",
    "ts": 1798780809.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-man-dies-netanya-fire",
@@ -472,8 +435,7 @@
    "url": "https://www.i24news.tv/he/news/news/local/man-dies-netanya-fire",
    "time": "Fri, 01 Jan 2027 05:19:19 GMT",
    "ts": 1798780759.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-SyzSPhVf7g",
@@ -482,8 +444,7 @@
    "url": "https://www.ynet.co.il/news/article/SyzSPhVf7g",
    "time": "Fri, 01 Jan 2027 07:18:49 +0200",
    "ts": 1798780729.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404541",
@@ -492,8 +453,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404541",
    "time": "Fri, 01 Jan 2027 05:14:47 GMT",
    "ts": 1798780487.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404540",
@@ -502,8 +462,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404540",
    "time": "Fri, 01 Jan 2027 05:14:06 GMT",
    "ts": 1798780446.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404539",
@@ -512,8 +471,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404539",
    "time": "Fri, 01 Jan 2027 05:13:26 GMT",
    "ts": 1798780406.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404538",
@@ -522,8 +480,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404538",
    "time": "Fri, 01 Jan 2027 05:12:44 GMT",
    "ts": 1798780364.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404537",
@@ -532,8 +489,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404537",
    "time": "Fri, 01 Jan 2027 05:11:40 GMT",
    "ts": 1798780300.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404536",
@@ -542,8 +498,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404536",
    "time": "Fri, 01 Jan 2027 05:11:38 GMT",
    "ts": 1798780298.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404535",
@@ -552,8 +507,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404535",
    "time": "Fri, 01 Jan 2027 05:08:09 GMT",
    "ts": 1798780089.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404534",
@@ -562,8 +516,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404534",
    "time": "Fri, 01 Jan 2027 05:05:55 GMT",
    "ts": 1798779955.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1lhw3vz7g",
@@ -572,8 +525,7 @@
    "url": "https://www.ynet.co.il/news/article/b1lhw3vz7g",
    "time": "Fri, 01 Jan 2027 07:05:34 +0200",
    "ts": 1798779934.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-iran-tactical-move-military-confrontation-gains",
@@ -582,8 +534,7 @@
    "url": "https://www.i24news.tv/he/news/opinion-and-analysis/iran-tactical-move-military-confrontation-gains",
    "time": "Fri, 01 Jan 2027 05:04:42 GMT",
    "ts": 1798779882.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-bk00s3txfxe",
@@ -593,8 +544,7 @@
    "time": "Fri, 01 Jan 2027 07:00:00 +0200",
    "ts": 1798779600.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "i24-falafel-taste-test-national-dish-winner",
@@ -603,8 +553,7 @@
    "url": "https://www.i24news.tv/he/news/i24news-shows/madad-gilboa/falafel-taste-test-national-dish-winner",
    "time": "Fri, 01 Jan 2027 05:00:00 GMT",
    "ts": 1798779600.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-sj9hgb4fqg",
@@ -13710,16 +13659,6 @@
    "time": "Tue, 29 Dec 2026 19:00:14 GMT",
    "ts": 1798570814.0,
    "src": "i24"
-  },
-  {
-   "id": "walla-3880997",
-   "title": "פוטרו בגלל AI. עכשיו מבקשים מהם לחזור בשכר נמוך יותר",
-   "text": "סקר בינלאומי בקרב 2,284 עובדים שתפקידיהם בוטלו או צומצמו בעקבות כניסת הבינה המלאכותית, ושקיבלו פנייה לחזור, חושף תופעה מעניינת: מעסיקים מנסים להשיב את הידע המקצועי שאיבדו, אך לא תמיד מוכנים לשלם עליו כפי ששילמו בעבר",
-   "url": "https://career.walla.co.il/item/3880997",
-   "time": "Tue, 29 Dec 2026 19:00:00 GMT",
-   "ts": 1798570800.0,
-   "src": "walla",
-   "cat": "ספורט"
   }
  ]
 }
