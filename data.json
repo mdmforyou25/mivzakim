@@ -1,14 +1,31 @@
 {
  "items": [
   {
+   "id": "ynet-rjqr2crf7l",
+   "title": "אזעקות במרכז ובצפון",
+   "text": "אזעקות המתריעות על ירי טילים הופעלו ביישובים רבים במרכז ובצפון הארץ.",
+   "url": "https://www.ynet.co.il/news/article/rjqr2crf7l",
+   "time": "Sat, 02 Jan 2027 04:12:58 +0200",
+   "ts": 1798855978.0,
+   "src": "ynet"
+  },
+  {
+   "id": "ynet-byfv2rsmxx",
+   "title": "זוהו שיגורים מאיראן לצפון ולמרכז הארץ",
+   "text": "זוהו שיגורים מאיראן לצפון ולשרון. בדקות הקרובות צפויות להתקבל התרעות באזורים הבאים: בקעת בית שאן, העמקים, מרכז הגליל, גליל תחתון, גליל עליון, דרום הגולן, שומרון, שרון, ואדי ערה, מנשה, דן, ירקון, השפלה.",
+   "url": "https://www.ynet.co.il/news/article/byfv2rsmxx",
+   "time": "Sat, 02 Jan 2027 04:10:53 +0200",
+   "ts": 1798855853.0,
+   "src": "ynet"
+  },
+  {
    "id": "ynet-bkkziarzmg",
    "title": "איראן: נציגו לשעבר של עלי חמינאי במועצה לביטחון לאומי חוסל בתקיפות",
    "text": "רשת השידור הממלכתית של איראן, Press TV, הודיעה כי סעיד ג'לילי, יועץ בכיר למנהיג העליון של איראן ולשעבר מנהל צוות המשא ומתן בנושא הגרעין, נהרג יחד עם משפחתו במתקפה אמריקנית-ישראלית. הוא היה נציגו של חמינאי האב במועצה העליונה לביטחון לאומי והתמודד גם על תפקיד הנשיאות.",
    "url": "https://www.ynet.co.il/news/article/bkkziarzmg",
    "time": "Sat, 02 Jan 2027 04:07:45 +0200",
    "ts": 1798855665.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969055",
@@ -17,8 +34,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969055",
    "time": "Sat, 02 Jan 2027 02:02:18 GMT",
    "ts": 1798855338.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hjs00trhgxe",
@@ -27,8 +43,7 @@
    "url": "https://www.ynet.co.il/news/article/hjs00trhgxe",
    "time": "Sat, 02 Jan 2027 03:59:12 +0200",
    "ts": 1798855152.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404782",
@@ -47,8 +62,7 @@
    "url": "https://www.ynet.co.il/news/article/bjevu0szmx",
    "time": "Sat, 02 Jan 2027 03:56:16 +0200",
    "ts": 1798854976.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404781",
@@ -67,8 +81,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969053",
    "time": "Sat, 02 Jan 2027 01:53:31 GMT",
    "ts": 1798854811.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404780",
@@ -87,8 +100,7 @@
    "url": "https://www.ynet.co.il/news/article/r1lhiarf7x",
    "time": "Sat, 02 Jan 2027 03:46:44 +0200",
    "ts": 1798854404.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-by3u8chgme",
@@ -97,8 +109,7 @@
    "url": "https://www.ynet.co.il/news/article/by3u8chgme",
    "time": "Sat, 02 Jan 2027 03:45:02 +0200",
    "ts": 1798854302.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-national-security-council-travel-warning-iran",
@@ -107,8 +118,7 @@
    "url": "https://www.i24news.tv/he/news/news/national-security-council-travel-warning-iran",
    "time": "Sat, 02 Jan 2027 01:42:59 GMT",
    "ts": 1798854179.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1404779",
@@ -127,8 +137,7 @@
    "url": "https://www.ynet.co.il/news/article/hkv11sasm7l",
    "time": "Sat, 02 Jan 2027 03:40:07 +0200",
    "ts": 1798854007.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404778",
@@ -147,8 +156,7 @@
    "url": "https://www.ynet.co.il/news/article/bj9l4crz7e",
    "time": "Sat, 02 Jan 2027 03:36:06 +0200",
    "ts": 1798853766.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sjwzx0hz7l",
@@ -157,8 +165,7 @@
    "url": "https://www.ynet.co.il/news/article/sjwzx0hz7l",
    "time": "Sat, 02 Jan 2027 03:32:11 +0200",
    "ts": 1798853531.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969052",
@@ -167,8 +174,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969052",
    "time": "Sat, 02 Jan 2027 01:30:35 GMT",
    "ts": 1798853435.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383969051",
@@ -177,8 +183,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969051",
    "time": "Sat, 02 Jan 2027 01:29:44 GMT",
    "ts": 1798853384.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383969050",
@@ -187,8 +192,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969050",
    "time": "Sat, 02 Jan 2027 01:28:41 GMT",
    "ts": 1798853321.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-skf2wcrmxx",
@@ -197,8 +201,7 @@
    "url": "https://www.ynet.co.il/news/article/skf2wcrmxx",
    "time": "Sat, 02 Jan 2027 03:27:56 +0200",
    "ts": 1798853276.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404777",
@@ -217,8 +220,7 @@
    "url": "https://www.i24news.tv/he/news/news/education/education-ministry-emergency-mode-iran-operation",
    "time": "Sat, 02 Jan 2027 01:25:15 GMT",
    "ts": 1798853115.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383969047",
@@ -227,8 +229,7 @@
    "url": "https://www.walla.co.il/news/israel/383969047",
    "time": "Sat, 02 Jan 2027 01:24:18 GMT",
    "ts": 1798853058.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383969049",
@@ -237,8 +238,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969049",
    "time": "Sat, 02 Jan 2027 01:22:54 GMT",
    "ts": 1798852974.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-hagari-national-spokesperson-appointment",
@@ -247,8 +247,7 @@
    "url": "https://www.i24news.tv/he/news/news/hagari-national-spokesperson-appointment",
    "time": "Sat, 02 Jan 2027 01:20:46 GMT",
    "ts": 1798852846.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-rkbelrbfqg",
@@ -257,8 +256,7 @@
    "url": "https://www.ynet.co.il/news/article/rkbelrbfqg",
    "time": "Sat, 02 Jan 2027 03:18:27 +0200",
    "ts": 1798852707.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hk6caabgqx",
@@ -267,8 +265,7 @@
    "url": "https://www.ynet.co.il/news/article/hk6caabgqx",
    "time": "Sat, 02 Jan 2027 03:16:18 +0200",
    "ts": 1798852578.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-by1wkarfqe",
@@ -277,8 +274,7 @@
    "url": "https://www.ynet.co.il/news/article/by1wkarfqe",
    "time": "Sat, 02 Jan 2027 03:15:08 +0200",
    "ts": 1798852508.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404776",
@@ -307,8 +303,7 @@
    "url": "https://www.ynet.co.il/news/article/hkmo2abfml",
    "time": "Sat, 02 Jan 2027 03:12:54 +0200",
    "ts": 1798852374.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-skycr6sz7x",
@@ -317,8 +312,7 @@
    "url": "https://www.ynet.co.il/news/article/skycr6sz7x",
    "time": "Sat, 02 Jan 2027 03:11:29 +0200",
    "ts": 1798852289.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-s16u9psgqe",
@@ -327,8 +321,7 @@
    "url": "https://www.ynet.co.il/news/article/s16u9psgqe",
    "time": "Sat, 02 Jan 2027 03:10:24 +0200",
    "ts": 1798852224.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-labor-ministry-essential-workers-mobilization",
@@ -337,8 +330,7 @@
    "url": "https://www.i24news.tv/he/news/economic/labor-ministry-essential-workers-mobilization",
    "time": "Sat, 02 Jan 2027 01:08:37 GMT",
    "ts": 1798852117.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-ry0itpbfxe",
@@ -347,8 +339,7 @@
    "url": "https://www.ynet.co.il/news/article/ry0itpbfxe",
    "time": "Sat, 02 Jan 2027 03:08:14 +0200",
    "ts": 1798852094.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404774",
@@ -367,8 +358,7 @@
    "url": "https://www.ynet.co.il/news/article/ah3t7kdna",
    "time": "Sat, 02 Jan 2027 03:06:16 +0200",
    "ts": 1798851976.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-b1y76pbzml",
@@ -377,8 +367,7 @@
    "url": "https://www.ynet.co.il/news/article/b1y76pbzml",
    "time": "Sat, 02 Jan 2027 03:05:42 +0200",
    "ts": 1798851942.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404773",
@@ -407,8 +396,7 @@
    "url": "https://www.walla.co.il/news/israel/383969042",
    "time": "Sat, 02 Jan 2027 01:01:47 GMT",
    "ts": 1798851707.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bksj2arg7x",
@@ -417,8 +405,7 @@
    "url": "https://www.ynet.co.il/news/article/bksj2arg7x",
    "time": "Sat, 02 Jan 2027 03:01:15 +0200",
    "ts": 1798851675.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkbyjasmmg",
@@ -427,8 +414,7 @@
    "url": "https://www.ynet.co.il/news/article/rkbyjasmmg",
    "time": "Sat, 02 Jan 2027 02:59:06 +0200",
    "ts": 1798851546.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hkgy9aszql",
@@ -437,8 +423,7 @@
    "url": "https://www.ynet.co.il/news/article/hkgy9aszql",
    "time": "Sat, 02 Jan 2027 02:56:01 +0200",
    "ts": 1798851361.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404771",
@@ -457,8 +442,7 @@
    "url": "https://www.ynet.co.il/news/article/h12uoabgxx",
    "time": "Sat, 02 Jan 2027 02:51:42 +0200",
    "ts": 1798851102.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hysehtrgxe",
@@ -467,8 +451,7 @@
    "url": "https://www.ynet.co.il/news/article/hysehtrgxe",
    "time": "Sat, 02 Jan 2027 02:49:20 +0200",
    "ts": 1798850960.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-ry00qktsfxl",
@@ -477,8 +460,7 @@
    "url": "https://www.ynet.co.il/news/article/ry00qktsfxl",
    "time": "Sat, 02 Jan 2027 02:49:12 +0200",
    "ts": 1798850952.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404770",
@@ -497,8 +479,7 @@
    "url": "https://www.ynet.co.il/news/article/byc0000asmxg",
    "time": "Sat, 02 Jan 2027 02:46:17 +0200",
    "ts": 1798850777.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1roitrgqx",
@@ -507,8 +488,7 @@
    "url": "https://www.ynet.co.il/news/article/r1roitrgqx",
    "time": "Sat, 02 Jan 2027 02:44:12 +0200",
    "ts": 1798850652.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bynpwphfql",
@@ -517,8 +497,7 @@
    "url": "https://www.ynet.co.il/news/article/bynpwphfql",
    "time": "Sat, 02 Jan 2027 02:42:48 +0200",
    "ts": 1798850568.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1gzwtbgql",
@@ -527,8 +506,7 @@
    "url": "https://www.ynet.co.il/news/article/r1gzwtbgql",
    "time": "Sat, 02 Jan 2027 02:39:44 +0200",
    "ts": 1798850384.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-s1ws8arzxl",
@@ -537,8 +515,7 @@
    "url": "https://www.ynet.co.il/news/article/s1ws8arzxl",
    "time": "Sat, 02 Jan 2027 02:38:26 +0200",
    "ts": 1798850306.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rjblrtrfme",
@@ -547,8 +524,7 @@
    "url": "https://www.ynet.co.il/news/article/rjblrtrfme",
    "time": "Sat, 02 Jan 2027 02:37:28 +0200",
    "ts": 1798850248.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rk9uqtszxg",
@@ -557,8 +533,7 @@
    "url": "https://www.ynet.co.il/news/article/rk9uqtszxg",
    "time": "Sat, 02 Jan 2027 02:35:10 +0200",
    "ts": 1798850110.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rjtre6hfxl",
@@ -567,8 +542,7 @@
    "url": "https://www.ynet.co.il/news/article/rjtre6hfxl",
    "time": "Sat, 02 Jan 2027 02:33:53 +0200",
    "ts": 1798850033.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-syxjbphgmx",
@@ -578,8 +552,7 @@
    "time": "Sat, 02 Jan 2027 02:33:24 +0200",
    "ts": 1798850004.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1404769",
@@ -598,8 +571,7 @@
    "url": "https://www.i24news.tv/he/news/news/eisenkot-israel-us-strike-iran",
    "time": "Sat, 02 Jan 2027 00:28:49 GMT",
    "ts": 1798849729.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hy3unasfqx",
@@ -13654,24 +13626,6 @@
    "time": "Wed, 30 Dec 2026 11:27:51 GMT",
    "ts": 1798630071.0,
    "src": "i24"
-  },
-  {
-   "id": "maariv-article-1403951",
-   "title": "לא מחיר נמוך יותר: מעל 50% השיבו - זה מה שהישראלים באמת רוצים באוטובוס",
-   "text": "56% מהנוסעים בישראל סבורים שאוטובוסים תכופים יותר יגרמו להם לנסוע יותר - השיעור הגבוה מבין 16 מדינות. כך עולה מדו\"ח התחבורה הציבורית העולמי של Moovit לשנת 2026, המבוסס על ניתוח מיליוני בקשות נסיעה באפליקציה ועל סקר בקרב יותר מ-70 אלף נוסעים ב-37 מטרופולינים מרכזיים ב-16 מדינות בעולם. הממצא הבולט בישראל חושף פער חד מול העולם: 56.4% מהנוסעים בישראל ציינו כי תדירות גבוהה יותר תגרום להם להשתמש יותר בתחבורה ציבורית, לעומת 46.2% בממוצע העולמי. רק 15.4% בחרו במחיר נמוך יותר, ורק 3.4% ציינו ביטחון אישי - השיעור הנמוך ביותר מבין כלל הערים. הסיבה לביקוש האדיר לתדירות מתחדדת בהשוואה לתוצאות הדו\"ח הקודם מ-2024: בעוד שזמן הנסיעה הממוצע בתחבורה ציבורית ישראל ירד קלות מ-49 דקות ל-48 דקות, זמן ההמתנה הממוצע בתחנה התארך בשתי דקות - מ-13 דקות ב-2024 ל-15 דקות כיום.   המשמעות בפועל: הנוסע הישראלי מבלה כיום כ-10 שעות בחודש וכחמש יממות בשנה בהמתנה על הרציף (לעומת כתשע שעות בחודש ו-4.5 יממות ב-2024). זמן נסיעה כולל - 48.1 דקות לכיוון ישראל מדורגת במקום ה-6 מתוך 16 מדינות ומהירה ב-5 דקות מהממוצע העולמי (53 דקות) - נתון כמעט זהה לפריז (48 דקות) ולניו יורק (49 דקות), ומהיר מרומא (53 דקות) וממדריד (55 דקות). 67% מהישראלים מדווחים על נסיעה יומית קצרה (מקום שלישי מבין המדינות, לעומת 56.3% בעולם). זמן המתנה בתחנה - 14.5 דקות למרות העלייה לעומת 2024, ישראל עדיין מהירה בכשלוש דקות מהממוצע העולמי (17.4 דקות) ומדורגת במקום ה-6 מתוך 16 מדינות (ומקום 9 מתוך 37 מטרופולינים). 53.8% מהנוסעים מדווחים על המתנה קצרה בתחנה (לעומת 45.6% בעולם), ורק 6.3% חווים המתנה ממושכת (מקום 5 לטובה מבין המדינות, לעומת 10.8% בעולם).  הזמן המצטבר לאורך החיים - שנה וארבעה חודשים נוסע ישראלי ממוצע יבלה שנה וארבעה חודשים (1.37 שנים) בתחבורה ציבורית - פחות מהממוצע העולמי (שנה וחצי) ומבוגוטה (שנה ו-11.5 חודשים), אך יותר מלונדון (שנה וחודשיים). מעט החלפות, הרבה קווים ישירים 79% מהנוסעים בישראל מגיעים ליעדם בקו אחד או שניים בלבד (מקום 4 מבין המדינות, לעומת 75.7% בממוצע העולמי), ו-44.1% נוסעים בקו ישיר אחד (מקום 4 מבין המדינות, לעומת 37.9% בעולם).  ממוצע הקווים לנסיעה בישראל עומד על 1.64 בלבד, רק 15.4% נזקקים לשלושה קווים ויותר (לעומת 18% בעולם), ו-5.7% מסתמכים על הליכה, אופניים או קורקינט. זיו קברטי, סמנכ\"ל מוצר ב-Moovit ציין, כי הנתונים של 2026 מוכיחים שוב שזמן הוא המשאב היקר ביותר של הנוסע העירוני.",
-   "url": "https://www.maariv.co.il/news/israel/article-1403951",
-   "time": "Wed, 30 Dec 2026 11:24:41 GMT",
-   "ts": 1798629881.0,
-   "src": "maariv"
-  },
-  {
-   "id": "ynet-s13eypzgqe",
-   "title": "אותרה הנערה בת ה-16 שנעדרה מביתר עילית",
-   "text": "המשטרה איתרה באשקלון את הנערה בת ה-16 שנעדרה מאז אתמול בביתר עילית. היא אותרה בריאה ושלמה.",
-   "url": "https://www.ynet.co.il/news/article/s13eypzgqe",
-   "time": "Wed, 30 Dec 2026 13:22:55 +0200",
-   "ts": 1798629775.0,
-   "src": "ynet"
   }
  ]
 }
