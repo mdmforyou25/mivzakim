@@ -1,14 +1,49 @@
 {
  "items": [
   {
+   "id": "walla-383969096",
+   "title": "נפילת שברי יירוט בירושלים: גבר בן 64 נפצע קשה וגבר נוסף נפצע קל",
+   "text": "גבר בן 64 נפצע הבוקר (שבת) באורח קשה וגבר כבן 30 נפצע באורח קל בעקבות נפילת שברי יירוט ופרוץ שריפה בשכונת סילוואן בירושלים, סמוך להר הבית. צוותי מד\"א פינו את השניים לבית החולים הדסה עין כרם. הפצוע קשה סובל מכוויות ומשאיפת עשן, וככל הנראה נפגע מרסיס. לוחמי האש פועלים לכיבוי השריפה ולסריקות בזירה.",
+   "url": "https://www.walla.co.il/news/breaking-news/383969096",
+   "time": "Sat, 02 Jan 2027 07:41:58 GMT",
+   "ts": 1798875718.0,
+   "src": "walla"
+  },
+  {
+   "id": "maariv-article-1404845",
+   "title": "פצוע נוסף בירושלים: בן 64 במצב קשה עם כוויות",
+   "text": "ממד\"א נמסר כי חובשים ופראמדיקים של מעניקים טיפול רפואי ומפנים לבי\"ח הדסה עין כרם, גבר בן 64 במצב קשה, עם כוויות בגופו ושאיפת עשן. עדכון בהמשך.",
+   "url": "https://www.maariv.co.il/breaking-news/article-1404845",
+   "time": "Sat, 02 Jan 2027 07:38:19 GMT",
+   "ts": 1798875499.0,
+   "src": "maariv"
+  },
+  {
+   "id": "walla-383969095",
+   "title": "שר הביטחון לשעבר כ\"ץ בירך את הממשלה ואת טראמפ על ההחלטה לתקוף באיראן",
+   "text": "שר הביטחון לשעבר, ח\"כ ישראל כ\"ץ, בירך הבוקר (שבת) את ממשלת ישראל ואת נשיא ארצות הברית דונלד טראמפ על ההחלטה לתקוף באיראן. לדבריו, התקיפה הייתה הכרחית לסיכול האיומים בתחום הנשק הכימי ולהשלמת הפגיעה בתוכנית הגרעין האיראנית וביעדים אסטרטגיים נוספים. כ\"ץ ציין כי ליווה במשך חודשים את גיבוש תוכניות התקיפה המשותפות במסגרת תפקידו כשר הביטחון, והוסיף: \"עם ישראל חזק, העורף הישראלי חזק, ואויבינו ימצאו מולם עם נחוש ומאוחד\".",
+   "url": "https://www.walla.co.il/news/breaking-news/383969095",
+   "time": "Sat, 02 Jan 2027 07:37:30 GMT",
+   "ts": 1798875450.0,
+   "src": "walla"
+  },
+  {
+   "id": "ynet-sk8md78z7l",
+   "title": "צה\"ל: מטוסי קרב תקפו אתרי שיגור, מערכות הגנה וחיילים של המשטר באיראן",
+   "text": "צה\"ל ממשיך לפגוע באתרי שיגור הטילים של המשטר האיראני. כך מסר דובר צה\"ל, שציין כי עשרות מטוסי קרב של חיל האוויר תקפו בשעות האחרונות באופן ממוקד, במספר גלים ובאמצעות חימושים רבים אתרי שיגור טילים, מערכות הגנה וחיילים של משטר הטרור האיראני שפעלו באתרי השיגור. עוד מסר דובר צה\"ל כי \"משטר הטרור האיראני פעל לשיקום מערך הטילים הבליסטיים, אותם תכנן לשגר לעבר מדינת ישראל והאזור כולו. צה\"ל ממשיך להעמיק את הפגיעה במערך הטילים ובמערכות ההגנה של משטר הטרור האיראני\".",
+   "url": "https://www.ynet.co.il/news/article/sk8md78z7l",
+   "time": "Sat, 02 Jan 2027 09:35:16 +0200",
+   "ts": 1798875316.0,
+   "src": "ynet"
+  },
+  {
    "id": "walla-383969094",
    "title": "גל תקיפות נוסף באיראן: צה\"ל תוקף אתרי שיגור טילים ומערכות הגנה",
    "text": "צה\"ל הודיע הבוקר (שבת) כי הוא ממשיך לתקוף אתרי שיגור טילים, מערכות הגנה וחיילים איראנים שפעלו באתרי השיגור. לפי צה\"ל, המשטר האיראני פעל לשיקום מערך הטילים הבליסטיים במטרה לשגרם לעבר ישראל והאזור כולו. בצבא הדגישו כי נמשכת העמקת הפגיעה במערכי הטילים וההגנה של המשטר.",
    "url": "https://www.walla.co.il/news/breaking-news/383969094",
    "time": "Sat, 02 Jan 2027 07:34:01 GMT",
    "ts": 1798875241.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-b1tnlmuf7l",
@@ -17,8 +52,7 @@
    "url": "https://www.ynet.co.il/news/article/b1tnlmuf7l",
    "time": "Sat, 02 Jan 2027 09:30:36 +0200",
    "ts": 1798875036.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404844",
@@ -27,8 +61,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404844",
    "time": "Sat, 02 Jan 2027 07:30:23 GMT",
    "ts": 1798875023.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404843",
@@ -37,8 +70,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404843",
    "time": "Sat, 02 Jan 2027 07:30:02 GMT",
    "ts": 1798875002.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-israel-hospitals-emergency-mode",
@@ -47,8 +79,7 @@
    "url": "https://www.i24news.tv/he/news/news/health/israel-hospitals-emergency-mode",
    "time": "Sat, 02 Jan 2027 07:28:03 GMT",
    "ts": 1798874883.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1404842",
@@ -57,18 +88,16 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404842",
    "time": "Sat, 02 Jan 2027 07:27:20 GMT",
    "ts": 1798874840.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bjybuximxl",
-   "title": "דובר צה\"ל ימסור הצהרה ב-10:00",
+   "title": "דובר צה\"ל ימסור הצהרה ב-10:05",
    "text": "דובר צה\"ל, תת-אלוף אפי דפרין, ימסור הצהרה לתקשורת בשעה 10:00.",
    "url": "https://www.ynet.co.il/news/article/bjybuximxl",
    "time": "Sat, 02 Jan 2027 09:24:48 +0200",
    "ts": 1798874688.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969093",
@@ -77,8 +106,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969093",
    "time": "Sat, 02 Jan 2027 07:22:57 GMT",
    "ts": 1798874577.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-s1wwrquz7e",
@@ -87,8 +115,7 @@
    "url": "https://www.ynet.co.il/news/article/s1wwrquz7e",
    "time": "Sat, 02 Jan 2027 09:22:40 +0200",
    "ts": 1798874560.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjq0nxizqx",
@@ -97,8 +124,7 @@
    "url": "https://www.ynet.co.il/news/article/bjq0nxizqx",
    "time": "Sat, 02 Jan 2027 09:20:14 +0200",
    "ts": 1798874414.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hy00d4xlz7l",
@@ -108,8 +134,7 @@
    "time": "Sat, 02 Jan 2027 09:20:04 +0200",
    "ts": 1798874404.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "maariv-article-1404841",
@@ -118,8 +143,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404841",
    "time": "Sat, 02 Jan 2027 07:19:45 GMT",
    "ts": 1798874385.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rk5dvxig7x",
@@ -128,8 +152,7 @@
    "url": "https://www.ynet.co.il/news/article/rk5dvxig7x",
    "time": "Sat, 02 Jan 2027 09:18:37 +0200",
    "ts": 1798874317.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1dpzmuzqe",
@@ -138,8 +161,7 @@
    "url": "https://www.ynet.co.il/news/article/r1dpzmuzqe",
    "time": "Sat, 02 Jan 2027 09:16:48 +0200",
    "ts": 1798874208.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969092",
@@ -148,8 +170,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969092",
    "time": "Sat, 02 Jan 2027 07:11:23 GMT",
    "ts": 1798873883.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-byyezqlgqx",
@@ -158,8 +179,7 @@
    "url": "https://www.ynet.co.il/news/article/byyezqlgqx",
    "time": "Sat, 02 Jan 2027 09:08:29 +0200",
    "ts": 1798873709.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404840",
@@ -168,8 +188,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404840",
    "time": "Sat, 02 Jan 2027 07:06:36 GMT",
    "ts": 1798873596.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hkz1111xufqg",
@@ -178,8 +197,7 @@
    "url": "https://www.ynet.co.il/news/article/hkz1111xufqg",
    "time": "Sat, 02 Jan 2027 09:03:48 +0200",
    "ts": 1798873428.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404838",
@@ -188,8 +206,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404838",
    "time": "Sat, 02 Jan 2027 07:02:13 GMT",
    "ts": 1798873333.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-byfae7izxg",
@@ -198,8 +215,7 @@
    "url": "https://www.ynet.co.il/news/article/byfae7izxg",
    "time": "Sat, 02 Jan 2027 09:01:54 +0200",
    "ts": 1798873314.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-skj91qim7g",
@@ -208,8 +224,7 @@
    "url": "https://www.ynet.co.il/news/article/skj91qim7g",
    "time": "Sat, 02 Jan 2027 09:00:57 +0200",
    "ts": 1798873257.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969090",
@@ -218,8 +233,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969090",
    "time": "Sat, 02 Jan 2027 06:59:42 GMT",
    "ts": 1798873182.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-byriqgizmx",
@@ -228,8 +242,7 @@
    "url": "https://www.ynet.co.il/news/article/byriqgizmx",
    "time": "Sat, 02 Jan 2027 08:54:02 +0200",
    "ts": 1798872842.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-mamdani-ackman-iran-strikes",
@@ -238,8 +251,7 @@
    "url": "https://www.i24news.tv/he/news/international/usa-canada/mamdani-ackman-iran-strikes",
    "time": "Sat, 02 Jan 2027 06:51:09 GMT",
    "ts": 1798872669.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1404837",
@@ -248,8 +260,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404837",
    "time": "Sat, 02 Jan 2027 06:49:53 GMT",
    "ts": 1798872593.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383969089",
@@ -258,8 +269,7 @@
    "url": "https://www.walla.co.il/news/israel/383969089",
    "time": "Sat, 02 Jan 2027 06:49:12 GMT",
    "ts": 1798872552.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383969088",
@@ -268,8 +278,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969088",
    "time": "Sat, 02 Jan 2027 06:47:51 GMT",
    "ts": 1798872471.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404836",
@@ -278,8 +287,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404836",
    "time": "Sat, 02 Jan 2027 06:46:53 GMT",
    "ts": 1798872413.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404835",
@@ -288,8 +296,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404835",
    "time": "Sat, 02 Jan 2027 06:46:52 GMT",
    "ts": 1798872412.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rjv85f8gqe",
@@ -298,8 +305,7 @@
    "url": "https://www.ynet.co.il/news/article/rjv85f8gqe",
    "time": "Sat, 02 Jan 2027 08:36:05 +0200",
    "ts": 1798871765.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rjpvfg8gqx",
@@ -308,8 +314,7 @@
    "url": "https://www.ynet.co.il/news/article/rjpvfg8gqx",
    "time": "Sat, 02 Jan 2027 08:34:58 +0200",
    "ts": 1798871698.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969087",
@@ -318,8 +323,7 @@
    "url": "https://www.walla.co.il/news/israel/383969087",
    "time": "Sat, 02 Jan 2027 06:34:57 GMT",
    "ts": 1798871697.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404828",
@@ -328,8 +332,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1404828",
    "time": "Sat, 02 Jan 2027 06:34:29 GMT",
    "ts": 1798871669.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404831",
@@ -338,8 +341,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404831",
    "time": "Sat, 02 Jan 2027 06:33:13 GMT",
    "ts": 1798871593.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rkcudgugml",
@@ -349,8 +351,7 @@
    "time": "Sat, 02 Jan 2027 08:33:03 +0200",
    "ts": 1798871583.0,
    "src": "ynet",
-   "cat": "כלכלה",
-   "audio": 1
+   "cat": "כלכלה"
   },
   {
    "id": "walla-383969086",
@@ -359,8 +360,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969086",
    "time": "Sat, 02 Jan 2027 06:31:18 GMT",
    "ts": 1798871478.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bjewkgumqx",
@@ -369,8 +369,7 @@
    "url": "https://www.ynet.co.il/news/article/bjewkgumqx",
    "time": "Sat, 02 Jan 2027 08:29:00 +0200",
    "ts": 1798871340.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-h1jsoglgme",
@@ -379,8 +378,7 @@
    "url": "https://www.ynet.co.il/news/article/h1jsoglgme",
    "time": "Sat, 02 Jan 2027 08:28:09 +0200",
    "ts": 1798871289.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rjcz00zimqg",
@@ -390,8 +388,7 @@
    "time": "Sat, 02 Jan 2027 08:27:26 +0200",
    "ts": 1798871246.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-bkhcpflz7l",
@@ -400,8 +397,7 @@
    "url": "https://www.ynet.co.il/news/article/bkhcpflz7l",
    "time": "Sat, 02 Jan 2027 08:26:30 +0200",
    "ts": 1798871190.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hjblpfimxx",
@@ -410,8 +406,7 @@
    "url": "https://www.ynet.co.il/news/article/hjblpfimxx",
    "time": "Sat, 02 Jan 2027 08:23:06 +0200",
    "ts": 1798870986.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969085",
@@ -420,8 +415,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969085",
    "time": "Sat, 02 Jan 2027 06:22:46 GMT",
    "ts": 1798870966.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hy4ulflgmx",
@@ -430,8 +424,7 @@
    "url": "https://www.ynet.co.il/news/article/hy4ulflgmx",
    "time": "Sat, 02 Jan 2027 08:18:56 +0200",
    "ts": 1798870736.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969084",
@@ -440,18 +433,16 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969084",
    "time": "Sat, 02 Jan 2027 06:18:11 GMT",
    "ts": 1798870691.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-israel-iran-operation-live-updates-2027-01-02",
-   "title": "עשרות טילים נורו לעבר ישראל מתחילת המבצע  - מרביתם יורטו ע\"י מערכות ההגנה | עדכונים שוטפים",
-   "text": "מבצע \"ברית אמת\" של ארה\"ב וישראל יצא לדרך באיראן, אזעקות נשמעו לאורך הלילה ברחבי הארץ • בכירי משטר בטהרן חוסלו במתקפה • רה\"מ איזנקוט: \"המשטר האיץ את מאמציו להתחמש ביכולות גרעיניות\"",
+   "title": "הירי מאיראן: שני פצועים באורח קשה ובינוני מפגיעת רסיסים | עדכונים שוטפים",
+   "text": "מבצע \"ברית אמת\" של ארה\"ב וישראל יצא לדרך באיראן, אזעקות נשמעו לאורך הלילה ברחבי הארץ • עשרות טילים נורו לעבר ישראל מתחילת המבצע  - מרביתם יורטו ע\"י מערכות ההגנה  • רה\"מ איזנקוט: \"המשטר האיץ את מאמציו להתחמש ביכולות גרעיניות\"",
    "url": "https://www.i24news.tv/he/news/real-time-news/israel-iran-operation-live-updates-2027-01-02",
    "time": "Sat, 02 Jan 2027 06:17:44 GMT",
    "ts": 1798870664.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1404829",
@@ -460,8 +451,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404829",
    "time": "Sat, 02 Jan 2027 06:14:31 GMT",
    "ts": 1798870471.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hym2nguzml",
@@ -470,8 +460,7 @@
    "url": "https://www.ynet.co.il/news/article/hym2nguzml",
    "time": "Sat, 02 Jan 2027 08:14:14 +0200",
    "ts": 1798870454.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-syxjbphgmx",
@@ -481,8 +470,7 @@
    "time": "Sat, 02 Jan 2027 08:13:18 +0200",
    "ts": 1798870398.0,
    "src": "ynet",
-   "cat": "ספורט",
-   "audio": 1
+   "cat": "ספורט"
   },
   {
    "id": "ynet-hjbzvgugmx",
@@ -491,8 +479,7 @@
    "url": "https://www.ynet.co.il/news/article/hjbzvgugmx",
    "time": "Sat, 02 Jan 2027 08:09:43 +0200",
    "ts": 1798870183.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969083",
@@ -501,8 +488,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969083",
    "time": "Sat, 02 Jan 2027 06:09:05 GMT",
    "ts": 1798870145.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-byssqmummx",
@@ -511,8 +497,7 @@
    "url": "https://www.ynet.co.il/news/article/byssqmummx",
    "time": "Sat, 02 Jan 2027 08:06:14 +0200",
    "ts": 1798869974.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969082",
@@ -521,8 +506,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969082",
    "time": "Sat, 02 Jan 2027 06:05:39 GMT",
    "ts": 1798869939.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-2026-elections-world-order",
@@ -531,8 +515,7 @@
    "url": "https://www.i24news.tv/he/news/news/diplomacy/2026-elections-world-order",
    "time": "Sat, 02 Jan 2027 06:05:00 GMT",
    "ts": 1798869900.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1404827",
@@ -541,8 +524,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404827",
    "time": "Sat, 02 Jan 2027 06:04:17 GMT",
    "ts": 1798869857.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hklrfflfqx",
@@ -551,8 +533,7 @@
    "url": "https://www.ynet.co.il/news/article/hklrfflfqx",
    "time": "Sat, 02 Jan 2027 08:03:04 +0200",
    "ts": 1798869784.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404826",
@@ -561,8 +542,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404826",
    "time": "Sat, 02 Jan 2027 06:02:26 GMT",
    "ts": 1798869746.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sjo9gmlgxx",
@@ -571,8 +551,7 @@
    "url": "https://www.ynet.co.il/news/article/sjo9gmlgxx",
    "time": "Sat, 02 Jan 2027 07:58:40 +0200",
    "ts": 1798869520.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404825",
@@ -581,8 +560,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404825",
    "time": "Sat, 02 Jan 2027 05:57:32 GMT",
    "ts": 1798869452.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404824",
@@ -591,8 +569,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404824",
    "time": "Sat, 02 Jan 2027 05:57:13 GMT",
    "ts": 1798869433.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-h1llbglgxx",
@@ -601,8 +578,7 @@
    "url": "https://www.ynet.co.il/news/article/h1llbglgxx",
    "time": "Sat, 02 Jan 2027 07:56:46 +0200",
    "ts": 1798869406.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-by7irzimqg",
@@ -13626,42 +13602,6 @@
    "url": "https://www.ynet.co.il/news/article/sjaaq2mgql",
    "time": "Wed, 30 Dec 2026 18:44:33 +0200",
    "ts": 1798649073.0,
-   "src": "ynet"
-  },
-  {
-   "id": "walla-383968694",
-   "title": "ניר ברקת הגיש את מועמדותו לוועדה לבחירת שופטים",
-   "text": "שר הכלכלה והתעשייה לשעבר, ח\"כ ניר ברקת, הגיש היום (רביעי) במזכירות הכנסת את מועמדותו לוועדה לבחירת שופטים. ההצבעה החשאית לבחירת נציגי הקואליציה והאופוזיציה בוועדה תתקיים במליאת הכנסת ב-13 בינואר.",
-   "url": "https://www.walla.co.il/news/breaking-news/383968694",
-   "time": "Wed, 30 Dec 2026 16:42:15 GMT",
-   "ts": 1798648935.0,
-   "src": "walla"
-  },
-  {
-   "id": "ynet-rkilx2fgql",
-   "title": "התרגיל של ברקת שעשוי לסייע לקואליציה",
-   "text": "חבר הכנסת ניר ברקת הגיש אחר הצהריים (רביעי) במזכירות הכנסת את מועמדותו לוועדה לבחירת שופטים. ההצבעה החשאית על נציגי האופוזיציה והקואליציה בוועדה תתקיים במליאה ב-13 בינואר.  הקואליציה, נזכיר, ביטלה את התיקון שעבר בכנסת הקודמת להרכב הוועדה לבחירת שופטים. כעת מונה הוועדה, כמו בעבר, שני חברי כנסת - נציג מטעם הקואליציה ונציג מטעם האופוזיציה - ולצידם שלושה שופטי עליון, שני נציגי לשכת עורכי הדין ושני שרים, בהם שר המשפטים. המשמעות של הגשת מועמדותו של ברקת היא שהקואליציה יכולה להחליט לבחור אותו - וכך למנות לוועדה לבחירת שופטים נציג אופוזיציה, שהוא בפועל לעומתי לאופוזיציה.  פרטים נוספים מיד.",
-   "url": "https://www.ynet.co.il/news/article/rkilx2fgql",
-   "time": "Wed, 30 Dec 2026 18:41:05 +0200",
-   "ts": 1798648865.0,
-   "src": "ynet"
-  },
-  {
-   "id": "srugim-101020530-מביך-את-נתניהו-ניר-ברקת-הגיש-מועמדות",
-   "title": "מביך את נתניהו: ניר ברקת הגיש מועמדות לוועדה לבחירת שופטים",
-   "text": "שבועיים לפני ההצבעה במליאת הכנסת על נציגי הכנסת בוועדה לבחירת שופטים, ח\"כ ניר ברקת מהליכוד מגיש את מועמדותו לתפקיד הנחשק – מהלך שעשוי לפתוח חזית חדשה מול ראש האופוזיציה בנימין נתניהו וסיעת הליכוד",
-   "url": "https://www.srugim.co.il/101020530-מביך-את-נתניהו-ניר-ברקת-הגיש-מועמדות",
-   "time": "Wed, 30 Dec 2026 16:39:37 GMT",
-   "ts": 1798648777.0,
-   "src": "srugim"
-  },
-  {
-   "id": "ynet-byk813mgme",
-   "title": "נתניהו: נתנגד לממשלה בכל חזית, אך אם תוציא לפועל את תוכנית התקיפה באיראן - נביע תמיכה",
-   "text": "ראש האופוזיציה בנימין נתניהו התייחס במליאת הכנסת למתיחות מול איראן, ואמר: \"שבועות רבים לפני הבחירות הכנו תוכנית לפעולה עוצמתית יחד עם ארה\"ב, ואם צריך גם בלעדיה. תוכנית שתפגע קשות במשטר הזה, ותפגע ביכולות שלו לייצר נשק להשמדה המונית\". לדבריו, \"היא נדחתה פעם אחר פעם לא בגללנו, אבל היא מוכנה, כחרב מושחזת. אנחנו נתנגד לממשלה הזו בכל החזיתות, אבל בעניין הזה אם אכן תתבצע הפעולה הזו - אנחנו נתמוך תמיכה מלאה\".",
-   "url": "https://www.ynet.co.il/news/article/byk813mgme",
-   "time": "Wed, 30 Dec 2026 18:39:25 +0200",
-   "ts": 1798648765.0,
    "src": "ynet"
   }
  ]
