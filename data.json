@@ -1,14 +1,31 @@
 {
  "items": [
   {
+   "id": "ynet-hkcuzbimxl",
+   "title": "דיווח: הגישה לאינטרנט באיראן נותקה כמעט לחלוטין",
+   "text": "רשת \"נטבלוקס\" המנטרת גישה לאינטרנט ברחבי העולם דיווחה כי מדדים מראים ירידה נוספת בזמינות האינטרנט באיראן, לאחר שהרשויות השביתו חלק מהרשתות האחרונות שעוד נותרו פעילות במדינה עם חידוש המלחמה. לפי הנתונים של נטבלוקס, איראן מנותקת כמעט לחלוטין מהאינטרנט.",
+   "url": "https://www.ynet.co.il/news/article/hkcuzbimxl",
+   "time": "Sat, 02 Jan 2027 07:10:38 +0200",
+   "ts": 1798866638.0,
+   "src": "ynet"
+  },
+  {
+   "id": "ynet-r1nbrbufmx",
+   "title": "בכיר איראני: \"ננחית על האויב מכה שההיסטוריה לא ראתה כמותה\"",
+   "text": "מוחסן רזאי, מזכיר המועצה העליונה לביטחון לאומי, פרסם מסר לעם האיראני, ואיים: \"אנו ננחית על האויב מכה מסוג כזה שההיסטוריה מעולם לא ראתה כמותה. שמירה על האחדות והלכידות היא הסוגיה הקריטית ביותר בנסיבות הנוכחיות\".",
+   "url": "https://www.ynet.co.il/news/article/r1nbrbufmx",
+   "time": "Sat, 02 Jan 2027 07:10:34 +0200",
+   "ts": 1798866634.0,
+   "src": "ynet"
+  },
+  {
    "id": "ynet-rk5qsblm7e",
-   "title": "איראן מאיימת על כל נמלי הנפט במפרץ: \"מי שיאפשר עגינה מאחר הצהריים - יהיה מטרה לגיטימית\"",
+   "title": "איראן מאיימת על כל נמלי הנפט במפרץ: \"מי שיאפשר עגינה - יהיה מטרה לגיטימית\"",
    "text": "משמרות המהפכה איימו כי \"האויב הפחדן תקף אמש מספר דמויות אזרחיות, בהן אישים מתחומי המדע והפוליטיקה, ותשתיות אזרחיות, כמו גשרים ותחנות משנה לחשמל. זכותנו הבלתי מעורערת היא להגיב באמצעות פגיעה בתשתיות. אנו מודיעים בזאת כי החל מהשעה 17:00 היום (שעון איראן) נאסרת עגינת מכליות נפט בנמלי נפט במפרץ הפרסי ובים עומאן. כל נמל נפט שיפר הוראה זו ייחשב למטרה לגיטימית. יתרה מכך, אם תימשך התוקפנות נגד תשתיות אזרחיות וגורמים אזרחיים, תגובתנו הבאה תכוון נגד תשתיות\".",
    "url": "https://www.ynet.co.il/news/article/rk5qsblm7e",
    "time": "Sat, 02 Jan 2027 07:05:53 +0200",
    "ts": 1798866353.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969076",
@@ -17,8 +34,7 @@
    "url": "https://www.walla.co.il/news/israel/383969076",
    "time": "Sat, 02 Jan 2027 05:04:16 GMT",
    "ts": 1798866256.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-s1rysgufmx",
@@ -27,8 +43,7 @@
    "url": "https://www.ynet.co.il/news/article/s1rysgufmx",
    "time": "Sat, 02 Jan 2027 07:02:38 +0200",
    "ts": 1798866158.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404807",
@@ -37,8 +52,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404807",
    "time": "Sat, 02 Jan 2027 05:02:34 GMT",
    "ts": 1798866154.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bkilfw8m7g",
@@ -47,8 +61,7 @@
    "url": "https://www.ynet.co.il/news/article/bkilfw8m7g",
    "time": "Sat, 02 Jan 2027 07:02:32 +0200",
    "ts": 1798866152.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969074",
@@ -57,8 +70,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969074",
    "time": "Sat, 02 Jan 2027 05:01:54 GMT",
    "ts": 1798866114.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404806",
@@ -67,8 +79,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404806",
    "time": "Sat, 02 Jan 2027 05:01:24 GMT",
    "ts": 1798866084.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404805",
@@ -77,8 +88,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404805",
    "time": "Sat, 02 Jan 2027 04:58:32 GMT",
    "ts": 1798865912.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383969073",
@@ -87,8 +97,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969073",
    "time": "Sat, 02 Jan 2027 04:58:02 GMT",
    "ts": 1798865882.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bjowe11ufml",
@@ -97,8 +106,7 @@
    "url": "https://www.ynet.co.il/news/article/bjowe11ufml",
    "time": "Sat, 02 Jan 2027 06:44:20 +0200",
    "ts": 1798865060.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969072",
@@ -107,8 +115,7 @@
    "url": "https://www.walla.co.il/news/israel/383969072",
    "time": "Sat, 02 Jan 2027 04:44:20 GMT",
    "ts": 1798865060.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bkbqjbizmg",
@@ -117,8 +124,7 @@
    "url": "https://www.ynet.co.il/news/article/bkbqjbizmg",
    "time": "Sat, 02 Jan 2027 06:40:11 +0200",
    "ts": 1798864811.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404804",
@@ -127,8 +133,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1404804",
    "time": "Sat, 02 Jan 2027 04:40:11 GMT",
    "ts": 1798864811.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-israel-iran-operation-live-updates-2027-01-02",
@@ -137,8 +142,7 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/israel-iran-operation-live-updates-2027-01-02",
    "time": "Sat, 02 Jan 2027 04:37:59 GMT",
    "ts": 1798864679.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-byb00ag8m7x",
@@ -147,8 +151,7 @@
    "url": "https://www.ynet.co.il/news/article/byb00ag8m7x",
    "time": "Sat, 02 Jan 2027 06:37:02 +0200",
    "ts": 1798864622.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969071",
@@ -157,8 +160,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969071",
    "time": "Sat, 02 Jan 2027 04:36:32 GMT",
    "ts": 1798864592.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-sysmpeig7g",
@@ -167,8 +169,7 @@
    "url": "https://www.ynet.co.il/news/article/sysmpeig7g",
    "time": "Sat, 02 Jan 2027 06:33:39 +0200",
    "ts": 1798864419.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-s1pwzlug7e",
@@ -177,8 +178,7 @@
    "url": "https://www.ynet.co.il/news/article/s1pwzlug7e",
    "time": "Sat, 02 Jan 2027 06:33:38 +0200",
    "ts": 1798864418.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sycv2lugxx",
@@ -187,8 +187,7 @@
    "url": "https://www.ynet.co.il/news/article/sycv2lugxx",
    "time": "Sat, 02 Jan 2027 06:27:29 +0200",
    "ts": 1798864049.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404803",
@@ -197,8 +196,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404803",
    "time": "Sat, 02 Jan 2027 04:26:55 GMT",
    "ts": 1798864015.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hj8q3eufqx",
@@ -207,8 +205,7 @@
    "url": "https://www.ynet.co.il/news/article/hj8q3eufqx",
    "time": "Sat, 02 Jan 2027 06:26:11 +0200",
    "ts": 1798863971.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404802",
@@ -217,8 +214,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404802",
    "time": "Sat, 02 Jan 2027 04:24:34 GMT",
    "ts": 1798863874.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-skgjselzqe",
@@ -227,8 +223,7 @@
    "url": "https://www.ynet.co.il/news/article/skgjselzqe",
    "time": "Sat, 02 Jan 2027 06:21:12 +0200",
    "ts": 1798863672.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969069",
@@ -237,8 +232,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969069",
    "time": "Sat, 02 Jan 2027 04:18:57 GMT",
    "ts": 1798863537.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bkqzcligqe",
@@ -247,8 +241,7 @@
    "url": "https://www.ynet.co.il/news/article/bkqzcligqe",
    "time": "Sat, 02 Jan 2027 06:17:45 +0200",
    "ts": 1798863465.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404801",
@@ -257,8 +250,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404801",
    "time": "Sat, 02 Jan 2027 04:16:32 GMT",
    "ts": 1798863392.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bykwkglgxg",
@@ -267,8 +259,7 @@
    "url": "https://www.ynet.co.il/news/article/bykwkglgxg",
    "time": "Sat, 02 Jan 2027 06:14:53 +0200",
    "ts": 1798863293.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-ryrqwelm7e",
@@ -277,8 +268,7 @@
    "url": "https://www.ynet.co.il/news/article/ryrqwelm7e",
    "time": "Sat, 02 Jan 2027 06:13:07 +0200",
    "ts": 1798863187.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404800",
@@ -287,8 +277,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404800",
    "time": "Sat, 02 Jan 2027 04:07:29 GMT",
    "ts": 1798862849.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383969068",
@@ -297,8 +286,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969068",
    "time": "Sat, 02 Jan 2027 04:02:22 GMT",
    "ts": 1798862542.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383969067",
@@ -307,8 +295,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969067",
    "time": "Sat, 02 Jan 2027 04:01:42 GMT",
    "ts": 1798862502.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bkryulumqg",
@@ -317,8 +304,7 @@
    "url": "https://www.ynet.co.il/news/article/bkryulumqg",
    "time": "Sat, 02 Jan 2027 06:01:22 +0200",
    "ts": 1798862482.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969066",
@@ -327,8 +313,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969066",
    "time": "Sat, 02 Jan 2027 04:01:20 GMT",
    "ts": 1798862480.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404731",
@@ -337,8 +322,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1404731",
    "time": "Sat, 02 Jan 2027 04:00:36 GMT",
    "ts": 1798862436.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404728",
@@ -347,8 +331,7 @@
    "url": "https://www.maariv.co.il/news/weather/article-1404728",
    "time": "Sat, 02 Jan 2027 04:00:36 GMT",
    "ts": 1798862436.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404706",
@@ -357,8 +340,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1404706",
    "time": "Sat, 02 Jan 2027 04:00:36 GMT",
    "ts": 1798862436.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-weather-forecast-01-02-2027",
@@ -367,8 +349,7 @@
    "url": "https://www.i24news.tv/he/news/weather/weather-forecast-01-02-2027",
    "time": "Sat, 02 Jan 2027 04:00:00 GMT",
    "ts": 1798862400.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-rknxsxufmg",
@@ -377,8 +358,7 @@
    "url": "https://www.ynet.co.il/news/article/rknxsxufmg",
    "time": "Sat, 02 Jan 2027 05:57:44 +0200",
    "ts": 1798862264.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-israel-hospitals-emergency-mode",
@@ -387,8 +367,7 @@
    "url": "https://www.i24news.tv/he/news/news/health/israel-hospitals-emergency-mode",
    "time": "Sat, 02 Jan 2027 03:55:32 GMT",
    "ts": 1798862132.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-syuwxjlmmg",
@@ -397,8 +376,7 @@
    "url": "https://www.ynet.co.il/news/article/syuwxjlmmg",
    "time": "Sat, 02 Jan 2027 05:54:34 +0200",
    "ts": 1798862074.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rjyenlif7e",
@@ -407,8 +385,7 @@
    "url": "https://www.ynet.co.il/news/article/rjyenlif7e",
    "time": "Sat, 02 Jan 2027 05:52:31 +0200",
    "ts": 1798861951.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969065",
@@ -417,8 +394,7 @@
    "url": "https://www.walla.co.il/news/israel/383969065",
    "time": "Sat, 02 Jan 2027 03:52:19 GMT",
    "ts": 1798861939.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjkzql8f7l",
@@ -427,8 +403,7 @@
    "url": "https://www.ynet.co.il/news/article/rjkzql8f7l",
    "time": "Sat, 02 Jan 2027 05:50:01 +0200",
    "ts": 1798861801.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404799",
@@ -437,8 +412,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1404799",
    "time": "Sat, 02 Jan 2027 03:43:59 GMT",
    "ts": 1798861439.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hkofmg8zql",
@@ -447,8 +421,7 @@
    "url": "https://www.ynet.co.il/news/article/hkofmg8zql",
    "time": "Sat, 02 Jan 2027 05:43:00 +0200",
    "ts": 1798861380.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sjb8oy8fmx",
@@ -457,8 +430,7 @@
    "url": "https://www.ynet.co.il/news/article/sjb8oy8fmx",
    "time": "Sat, 02 Jan 2027 05:41:43 +0200",
    "ts": 1798861303.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hyxixeumxl",
@@ -467,8 +439,7 @@
    "url": "https://www.ynet.co.il/news/article/hyxixeumxl",
    "time": "Sat, 02 Jan 2027 05:35:14 +0200",
    "ts": 1798860914.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-ry9lxxlgxg",
@@ -477,8 +448,7 @@
    "url": "https://www.ynet.co.il/news/article/ry9lxxlgxg",
    "time": "Sat, 02 Jan 2027 05:33:53 +0200",
    "ts": 1798860833.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hyj7kglzxl",
@@ -487,8 +457,7 @@
    "url": "https://www.ynet.co.il/news/article/hyj7kglzxl",
    "time": "Sat, 02 Jan 2027 05:32:39 +0200",
    "ts": 1798860759.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404798",
@@ -497,8 +466,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404798",
    "time": "Sat, 02 Jan 2027 03:28:34 GMT",
    "ts": 1798860514.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404797",
@@ -507,8 +475,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404797",
    "time": "Sat, 02 Jan 2027 03:26:48 GMT",
    "ts": 1798860408.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404796",
@@ -517,8 +484,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404796",
    "time": "Sat, 02 Jan 2027 03:26:07 GMT",
    "ts": 1798860367.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1zg0ylzqg",
@@ -527,8 +493,7 @@
    "url": "https://www.ynet.co.il/news/article/b1zg0ylzqg",
    "time": "Sat, 02 Jan 2027 05:25:52 +0200",
    "ts": 1798860352.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjfbtkifmx",
@@ -537,8 +502,7 @@
    "url": "https://www.ynet.co.il/news/article/bjfbtkifmx",
    "time": "Sat, 02 Jan 2027 05:22:35 +0200",
    "ts": 1798860155.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404795",
@@ -547,8 +511,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404795",
    "time": "Sat, 02 Jan 2027 03:22:13 GMT",
    "ts": 1798860133.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-s1sfhjufmx",
@@ -557,8 +520,7 @@
    "url": "https://www.ynet.co.il/news/article/s1sfhjufmx",
    "time": "Sat, 02 Jan 2027 05:18:41 +0200",
    "ts": 1798859921.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404794",
@@ -567,8 +529,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404794",
    "time": "Sat, 02 Jan 2027 03:16:32 GMT",
    "ts": 1798859792.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rku091imml",
@@ -577,8 +538,7 @@
    "url": "https://www.ynet.co.il/news/article/rku091imml",
    "time": "Sat, 02 Jan 2027 05:15:26 +0200",
    "ts": 1798859726.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-S1bfiyUf7x",
@@ -587,8 +547,7 @@
    "url": "https://www.ynet.co.il/news/article/S1bfiyUf7x",
    "time": "Sat, 02 Jan 2027 05:12:08 +0200",
    "ts": 1798859528.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-by9dhtqf7e",
@@ -597,8 +556,7 @@
    "url": "https://www.ynet.co.il/news/article/by9dhtqf7e",
    "time": "Sat, 02 Jan 2027 05:12:00 +0200",
    "ts": 1798859520.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404793",
@@ -13644,26 +13602,6 @@
    "time": "Wed, 30 Dec 2026 14:00:42 GMT",
    "ts": 1798639242.0,
    "src": "maariv"
-  },
-  {
-   "id": "ynet-byb0kowgmx",
-   "title": "על צבועים ומהמרים: חברת ההימורים המפוקפקת שהשתלטה על הכדורגל",
-   "text": "הימורים תמיד היו הרעל של הספורט. בעשור האחרון ועם המהפכה הטכנולוגית הם קיבלו לגיטימציה רחבה: אפשר להמר על הכל מכל מקום ובכל זמן, חברות הימורים מפרסמות באופן קבוע באצטדיונים, במהלך שידורים ישירים של אירועי ספורט, ועוד ועוד חברות הימורים מאמצות קבוצות בחמש הליגות הבכירות ומפרסמות את שמן על החולצות. ואם עד 2016/17 הליגות המקצועניות והציבור היו כל כך מודאגים מהאינטגריטי של הספורט בגלל ההימורים, כך ששום קבוצת ספורט לא קיבלה זיכיון לשחק בלאס וגאס, הרי שהאישור להמר כמעט בכל מדינות ארה\"ב הוריד גם את המחסום הזה. בלאס וגאס יש כבר קבוצות מקצועניות בפוטבול, הוקי, כדורסל נשים והחודש ניתן הרישיון להקמת קבוצה חדשה בעיר עבור ליגת ה־NBA.   ועדיין, רעל. שני שחקני NBA הודו שניסו להטות סטטיסטיקות שלהם ותוצאות משחקים עבור מהמרים כדי לכסות חובות הימורים שלהם. בטניס יש מדור שבועי על שחקנים ושחקניות שמכרו משחקים, או על אלו שחשופים לאיומים על חייהם מצד מהמרים. ואלו המקרים הבולטים, שאנחנו יודעים עליהם. רק אלוהים יודע מה קורה בחצרות האחוריות של הספורט. בתחרויות הספורט שמשדרות טניס שולחן 24 שעות ביממה עבור מהמרים. מדובר בשוק שהתפוצץ בקורונה, והדי הפיצוצים שלו לא נרגעו עד עכשיו. אבל אפילו בתחום האפל הזה של הימורים וספורט, יש מקרים שהולכים עד הקצה, ואז צועדים צעד אחד קדימה, ישר אל התהום. קחו לדוגמה את חברת הימורי הספורט 1XBET. הימורים על קרבות תרנגולים מדובר בקזינו מקוון שנוסד ב־2007 על ידי שלושה אזרחים רוסיים, אחד מהם, סרגיי קרשקוב, היה בעברו סוכן מודיעין שעבד עבור הקרמלין. החברה, עם 5,000 עובדים ומטה ראשי בקפריסין, מציעה הימורים על ספורט ועל כמעט כל תחום אחר, מפוליטיקה ועד מזג האוויר. האתר פועל באופן חוקי באפריקה, דרום אמריקה ואסיה, אבל נאסר עליו לפעול בארה\"ב, בריטניה, צרפת, ספרד ומדינות אחרות, בתוכן אפילו רוסיה. ועדיין, נכון לנתונים מ־2025, חמישה מיליון משתמשים באתר מדי חודש. מדובר במספרים מדהימים בעיקר בגלל החקירות הרבות נגד האתר ומייסדיו. הרישיון לאתר בבריטניה, לדוגמה, בוטל ב־2019 לאחר שתחקיר גילה כי הוא מאפשר הימורים על קרבות תרנגולים, הימורים על משחקי ילדים ונערים, שיווק באתרים לא חוקיים, וסטרימינג של קידום תוכן לאתרי קזינו מפוקפקים עם דילריות בלבוש שהוגדר על ידי העיתונות הבריטית כ\"אופנת פורנהאב\".   עד אז החברה הייתה בקשרים עסקיים עם ליברפול, צ'לסי וטוטנהאם והשתמשה בפניהם של מוחמד סאלח והארי קיין כמקדמי מכירות. ברוסיה החברה נמצאת מאז 2020 ברשימה השחורה של רשויות המיסים. ב־2024 העלה תחקיר שהחברה ארגנה ושידרה מאות משחקים מזויפים עבור הימורים, כולל משחקים של ילדים בני 14. מדובר באחת מחברות ההימורים המקוונים עם הכי הרבה תלונות של לקוחות נגדה, וקיימות נגדה חקירות משטרתיות בהודו ופקיסטן על ארגון סטרימינג של שידורים לא חוקיים של ליגות הקריקט המקומיות. צווי מעצר בינלאומיים הוצאו נגד שלושת המייסדים (שלושתם מחזיקים גם באזרחות קפריסאית וקרשקוב מת ב־2023 בשוויץ כתוצאה מ\"תקלה\" בהליך רפואי שגרתי). חקירות נפתחו נגדם ונגד האתר גם במרוקו, ברוסיה (שם הקפיאה החקירה רכוש וכסף על סך 1.5 מיליארד רובל), ובית המשפט בהולנד הכריז על החברה הבת של 1XBET בקורסאו כפושטת רגל לאחר שטענה שאינה יכולה לשלם את חובותיה לספקים ולקוחות. בנוסף לכך, החברה שכרה את שירותיהם של כוכבת הפורנו אווה אלפי והלוחם השערורייתי קונור מקגרגור כשגרירים של החברה. מה שמדהים הוא שכל הסיפור הזה ידוע לכל מי שיכול להקליד את השם של האתר ומייסדיו בכל מנוע חיפוש הכי פרימיטיבי. ועדיין, ולמרות שאפילו מדינה נטולת חוק כמו רוסיה הסירה את ידיה מהאתר, מתברר שלהרבה מוסדות וארגוני ספורט לא הייתה שום בעיה לזהם את השם שלהם עם 1XBET.   אין גבול לציניות החברה הייתה קשורה בחוזה אימוץ עם פיב\"א. בין 2022 ל־2025, 1XBET הייתה אחת הספונסריות הן של אלופת ליגת האלופות פריז סן ז'רמן והן של ברצלונה. ברצלונה האריכה את ההתקשרות עד 2029 בסכום המוערך בעשרה מיליון יורו לעונה. נזכיר: ברצלונה הוא מועדון שפעם פיארו את חולצותיו שמות של ארגוני זכויות אדם של האו\"ם. האתר גם חתם ב־2025 על חוזה אימוץ עם גביע בילי ג'ין קינג, החתמה חמורה פי כמה לאור העובדה שהאתר מקדם בלי בושה דמויות וערוצי תקשורת שמקטינים, שמים ללעג ומשפילים נשים ואת זכויותיהן וגופן. וזה עוד לא קצה האירוניה הצינית. החברה חתמה השנה על מספר חוזי אימוץ והתקשרות עם אתרי הימורים ומסלולי מרוצי סוסים באירלנד, מרכז הפציפיזם העולמי. אירלנד, מאיימת סדרתית על תחרות האירוויזיון, החליטה להתעלם מהעובדה שארגוני זכויות אדם כינו את 1XBET \"כוח וגנר של הימורי הספורט\", וכי החברה הוצאה מחוץ לחוק באוקראינה בינואר 2023, לאחר חשדות שלפיהם האתר תומך ברוסיה ומעביר למודיעין שלה נתוני זיהוי אישיים ביומטריים של משתמשים אוקראינים.",
-   "url": "https://www.ynet.co.il/sport/article/byb0kowgmx",
-   "time": "Wed, 30 Dec 2026 16:00:41 +0200",
-   "ts": 1798639241.0,
-   "src": "ynet",
-   "cat": "ספורט"
-  },
-  {
-   "id": "walla-383968664",
-   "title": "מתקפת סייבר ואובדן שליטה: תחזיות מנכ\"ל Microsoft AI ל-2027",
-   "text": "בינה מלאכותית שתהיה חכמה יותר מכל אדם, מערכות שייצאו משליטה ועולם תעסוקה שישתנה מהיסוד. מוסטפא סולימאן, מנכ\"ל חטיבת הבינה המלאכותית של מיקרוסופט וממייסדי DeepMind, פרסם אתמול (שלישי) מאמר ובו 15 תחזיות לשנת 2027, שחלקן מטרידות במיוחד.\n\n לדבריו, אף שהוא עדיין אופטימי לגבי תרומתה של הטכנולוגיה לאנושות, הוא מזועזע עמוקות מההתפתחויות שהוא רואה. להערכתו, כבר בסוף 2027 הבינה המלאכותית תהיה חכמה ומסוגלת הרבה יותר מכל אדם.",
-   "url": "https://www.walla.co.il/tech/tech-news/383968664",
-   "time": "Wed, 30 Dec 2026 13:53:51 GMT",
-   "ts": 1798638831.0,
-   "src": "walla",
-   "cat": "תרבות"
   }
  ]
 }
