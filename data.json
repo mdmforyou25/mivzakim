@@ -1,14 +1,22 @@
 {
  "items": [
   {
+   "id": "ynet-bkyfdsufqg",
+   "title": "לבקשת איזנקוט: המזכיר הצבאי עדכן את נתניהו לפני המבצע",
+   "text": "לבקשת ראש הממשלה גדי איזנקוט, מזכירו הצבאי תת-אלוף אמיר פרחי עדכן את ראש האופוזיציה בנימין נתניהו שעות לפני תחילת המבצע.",
+   "url": "https://www.ynet.co.il/news/article/bkyfdsufqg",
+   "time": "Sat, 02 Jan 2027 11:51:49 +0200",
+   "ts": 1798883509.0,
+   "src": "ynet"
+  },
+  {
    "id": "walla-383969118",
    "title": "מפקד פיקוד העורף: \"הישמעו להנחיות, הן מצילות חיים\"",
    "text": "מפקד פיקוד העורף, אלוף שי קלפר, קרא היום (שבת) לאזרחי ישראל להישמע להנחיות הפיקוד. \"היכולת שלנו להגן על חיי אדם נשענת גם על מרכיב אחד שאין לו תחליף - שיתוף הפעולה שלכם, ההישמעות להנחיות פיקוד העורף היא מצילת חיים, זו לא סיסמה, זה הלקח המרכזי שלמדנו משני המבצעים האחרונים\", כתב.",
    "url": "https://www.walla.co.il/news/breaking-news/383969118",
    "time": "Sat, 02 Jan 2027 09:49:39 GMT",
    "ts": 1798883379.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404882",
@@ -17,8 +25,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1404882",
    "time": "Sat, 02 Jan 2027 09:47:10 GMT",
    "ts": 1798883230.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404881",
@@ -27,8 +34,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404881",
    "time": "Sat, 02 Jan 2027 09:46:55 GMT",
    "ts": 1798883215.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hjfmpbimmg",
@@ -37,8 +43,7 @@
    "url": "https://www.ynet.co.il/news/article/hjfmpbimmg",
    "time": "Sat, 02 Jan 2027 11:46:18 +0200",
    "ts": 1798883178.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkcrmriz7l",
@@ -47,8 +52,7 @@
    "url": "https://www.ynet.co.il/news/article/rkcrmriz7l",
    "time": "Sat, 02 Jan 2027 11:45:48 +0200",
    "ts": 1798883148.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hkpxsbif7x",
@@ -57,8 +61,7 @@
    "url": "https://www.ynet.co.il/news/article/hkpxsbif7x",
    "time": "Sat, 02 Jan 2027 11:40:38 +0200",
    "ts": 1798882838.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rjjf37ig7x",
@@ -67,8 +70,7 @@
    "url": "https://www.ynet.co.il/news/article/rjjf37ig7x",
    "time": "Sat, 02 Jan 2027 11:40:38 +0200",
    "ts": 1798882838.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969117",
@@ -77,8 +79,7 @@
    "url": "https://www.walla.co.il/news/israel/383969117",
    "time": "Sat, 02 Jan 2027 09:39:29 GMT",
    "ts": 1798882769.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404879",
@@ -87,8 +88,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404879",
    "time": "Sat, 02 Jan 2027 09:39:23 GMT",
    "ts": 1798882763.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404878",
@@ -97,8 +97,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404878",
    "time": "Sat, 02 Jan 2027 09:34:32 GMT",
    "ts": 1798882472.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hyvzehlfql",
@@ -107,8 +106,7 @@
    "url": "https://www.ynet.co.il/news/article/hyvzehlfql",
    "time": "Sat, 02 Jan 2027 11:33:59 +0200",
    "ts": 1798882439.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkh2ghuzmg",
@@ -117,8 +115,7 @@
    "url": "https://www.ynet.co.il/news/article/rkh2ghuzmg",
    "time": "Sat, 02 Jan 2027 11:28:12 +0200",
    "ts": 1798882092.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969116",
@@ -127,8 +124,7 @@
    "url": "https://www.walla.co.il/news/israel/383969116",
    "time": "Sat, 02 Jan 2027 09:27:58 GMT",
    "ts": 1798882078.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404877",
@@ -137,8 +133,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404877",
    "time": "Sat, 02 Jan 2027 09:26:24 GMT",
    "ts": 1798881984.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bko6wsuzmx",
@@ -147,8 +142,7 @@
    "url": "https://www.ynet.co.il/news/article/bko6wsuzmx",
    "time": "Sat, 02 Jan 2027 11:25:36 +0200",
    "ts": 1798881936.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-foreign-airlines-cancel-flights-israeli-carriers",
@@ -157,8 +151,7 @@
    "url": "https://www.i24news.tv/he/general/foreign-airlines-cancel-flights-israeli-carriers",
    "time": "Sat, 02 Jan 2027 09:25:12 GMT",
    "ts": 1798881912.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1404876",
@@ -167,8 +160,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404876",
    "time": "Sat, 02 Jan 2027 09:24:43 GMT",
    "ts": 1798881883.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-h11wbr8gxx",
@@ -177,8 +169,7 @@
    "url": "https://www.ynet.co.il/news/article/h11wbr8gxx",
    "time": "Sat, 02 Jan 2027 11:22:04 +0200",
    "ts": 1798881724.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404867",
@@ -187,8 +178,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1404867",
    "time": "Sat, 02 Jan 2027 09:20:43 GMT",
    "ts": 1798881643.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "walla-383969114",
@@ -197,8 +187,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969114",
    "time": "Sat, 02 Jan 2027 09:20:27 GMT",
    "ts": 1798881627.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjumr7ugxg",
@@ -207,8 +196,7 @@
    "url": "https://www.ynet.co.il/news/article/rjumr7ugxg",
    "time": "Sat, 02 Jan 2027 11:19:22 +0200",
    "ts": 1798881562.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-s17yebufml",
@@ -217,8 +205,7 @@
    "url": "https://www.ynet.co.il/news/article/s17yebufml",
    "time": "Sat, 02 Jan 2027 11:17:23 +0200",
    "ts": 1798881443.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404874",
@@ -227,8 +214,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1404874",
    "time": "Sat, 02 Jan 2027 09:15:41 GMT",
    "ts": 1798881341.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bkmsjh8gml",
@@ -237,8 +223,7 @@
    "url": "https://www.ynet.co.il/news/article/bkmsjh8gml",
    "time": "Sat, 02 Jan 2027 11:14:00 +0200",
    "ts": 1798881240.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404873",
@@ -247,8 +232,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404873",
    "time": "Sat, 02 Jan 2027 09:13:58 GMT",
    "ts": 1798881238.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404872",
@@ -257,8 +241,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404872",
    "time": "Sat, 02 Jan 2027 09:13:09 GMT",
    "ts": 1798881189.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-joint-list-chair-attacks-eisenkot-war",
@@ -267,8 +250,7 @@
    "url": "https://www.i24news.tv/he/news/news/politics/joint-list-chair-attacks-eisenkot-war",
    "time": "Sat, 02 Jan 2027 09:12:45 GMT",
    "ts": 1798881165.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1404871",
@@ -277,8 +259,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404871",
    "time": "Sat, 02 Jan 2027 09:11:39 GMT",
    "ts": 1798881099.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rjblrtrfme",
@@ -287,8 +268,7 @@
    "url": "https://www.ynet.co.il/news/article/rjblrtrfme",
    "time": "Sat, 02 Jan 2027 11:11:01 +0200",
    "ts": 1798881061.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-byy7rnig7g",
@@ -297,8 +277,7 @@
    "url": "https://www.ynet.co.il/news/article/byy7rnig7g",
    "time": "Sat, 02 Jan 2027 11:08:52 +0200",
    "ts": 1798880932.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969111",
@@ -307,8 +286,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969111",
    "time": "Sat, 02 Jan 2027 09:07:24 GMT",
    "ts": 1798880844.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404870",
@@ -317,8 +295,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404870",
    "time": "Sat, 02 Jan 2027 09:06:17 GMT",
    "ts": 1798880777.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hkey0vlgxx",
@@ -327,8 +304,7 @@
    "url": "https://www.ynet.co.il/news/article/hkey0vlgxx",
    "time": "Sat, 02 Jan 2027 11:05:49 +0200",
    "ts": 1798880749.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hyd7a4ufml",
@@ -337,8 +313,7 @@
    "url": "https://www.ynet.co.il/news/article/hyd7a4ufml",
    "time": "Sat, 02 Jan 2027 11:05:22 +0200",
    "ts": 1798880722.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404868",
@@ -347,8 +322,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404868",
    "time": "Sat, 02 Jan 2027 09:04:41 GMT",
    "ts": 1798880681.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hj5l3eufxl",
@@ -357,8 +331,7 @@
    "url": "https://www.ynet.co.il/news/article/hj5l3eufxl",
    "time": "Sat, 02 Jan 2027 11:01:58 +0200",
    "ts": 1798880518.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969110",
@@ -367,8 +340,7 @@
    "url": "https://www.walla.co.il/sheva/israel/383969110",
    "time": "Sat, 02 Jan 2027 09:01:45 GMT",
    "ts": 1798880505.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383969109",
@@ -377,8 +349,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969109",
    "time": "Sat, 02 Jan 2027 08:58:22 GMT",
    "ts": 1798880302.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hym11j4ummg",
@@ -387,8 +358,7 @@
    "url": "https://www.ynet.co.il/news/article/hym11j4ummg",
    "time": "Sat, 02 Jan 2027 10:58:04 +0200",
    "ts": 1798880284.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404866",
@@ -397,8 +367,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404866",
    "time": "Sat, 02 Jan 2027 08:57:56 GMT",
    "ts": 1798880276.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404865",
@@ -407,8 +376,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404865",
    "time": "Sat, 02 Jan 2027 08:56:07 GMT",
    "ts": 1798880167.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404864",
@@ -417,8 +385,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404864",
    "time": "Sat, 02 Jan 2027 08:53:27 GMT",
    "ts": 1798880007.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1ydkvugxx",
@@ -427,8 +394,7 @@
    "url": "https://www.ynet.co.il/news/article/b1ydkvugxx",
    "time": "Sat, 02 Jan 2027 10:52:14 +0200",
    "ts": 1798879934.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkbbi4uf7g",
@@ -437,8 +403,7 @@
    "url": "https://www.ynet.co.il/news/article/rkbbi4uf7g",
    "time": "Sat, 02 Jan 2027 10:51:06 +0200",
    "ts": 1798879866.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404861",
@@ -447,8 +412,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404861",
    "time": "Sat, 02 Jan 2027 08:50:26 GMT",
    "ts": 1798879826.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-ryhi8numqg",
@@ -457,8 +421,7 @@
    "url": "https://www.ynet.co.il/news/article/ryhi8numqg",
    "time": "Sat, 02 Jan 2027 10:47:08 +0200",
    "ts": 1798879628.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-over-200-aircraft-take-part-in-iran-strike",
@@ -467,8 +430,7 @@
    "url": "https://www.i24news.tv/he/news/news/defense-news/over-200-aircraft-take-part-in-iran-strike",
    "time": "Sat, 02 Jan 2027 08:46:50 GMT",
    "ts": 1798879610.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hjwrk4umme",
@@ -477,8 +439,7 @@
    "url": "https://www.ynet.co.il/news/article/hjwrk4umme",
    "time": "Sat, 02 Jan 2027 10:46:14 +0200",
    "ts": 1798879574.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sy2konlgmx",
@@ -487,8 +448,7 @@
    "url": "https://www.ynet.co.il/news/article/sy2konlgmx",
    "time": "Sat, 02 Jan 2027 10:45:41 +0200",
    "ts": 1798879541.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969107",
@@ -497,8 +457,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969107",
    "time": "Sat, 02 Jan 2027 08:43:53 GMT",
    "ts": 1798879433.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383969106",
@@ -507,8 +466,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969106",
    "time": "Sat, 02 Jan 2027 08:39:55 GMT",
    "ts": 1798879195.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-ryoywvigql",
@@ -517,8 +475,7 @@
    "url": "https://www.ynet.co.il/news/article/ryoywvigql",
    "time": "Sat, 02 Jan 2027 10:39:05 +0200",
    "ts": 1798879145.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404849",
@@ -527,8 +484,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1404849",
    "time": "Sat, 02 Jan 2027 08:37:32 GMT",
    "ts": 1798879052.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hj9xrv8gxe",
@@ -537,8 +493,7 @@
    "url": "https://www.ynet.co.il/news/article/hj9xrv8gxe",
    "time": "Sat, 02 Jan 2027 10:35:43 +0200",
    "ts": 1798878943.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969105",
@@ -547,8 +502,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969105",
    "time": "Sat, 02 Jan 2027 08:31:54 GMT",
    "ts": 1798878714.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383969104",
@@ -557,8 +511,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969104",
    "time": "Sat, 02 Jan 2027 08:29:12 GMT",
    "ts": 1798878552.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-s1ekx4lm7e",
@@ -567,8 +520,7 @@
    "url": "https://www.ynet.co.il/news/article/s1ekx4lm7e",
    "time": "Sat, 02 Jan 2027 10:27:14 +0200",
    "ts": 1798878434.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404857",
@@ -577,8 +529,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404857",
    "time": "Sat, 02 Jan 2027 08:27:00 GMT",
    "ts": 1798878420.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-harry-potter-similar-series",
@@ -587,8 +538,7 @@
    "url": "https://www.i24news.tv/he/news/culture/harry-potter-similar-series",
    "time": "Sat, 02 Jan 2027 08:24:00 GMT",
    "ts": 1798878240.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1404856",
@@ -597,8 +547,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404856",
    "time": "Sat, 02 Jan 2027 08:23:56 GMT",
    "ts": 1798878236.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404855",
@@ -3455,7 +3404,7 @@
   },
   {
    "id": "maariv-article-1404759",
-   "title": "מצפון ועד דרום: אזעקות נוספות ברחבי הארץ, שני פצועים בגזרת ירושלים",
+   "title": "מצפון ועד דרום: שני פצועים בגזרת ירושלים, סריקה בת\"א - דיווח על נפילה",
    "text": "על רקע התקיפות המשותפות של ישראל וארצות הברית באיראן במסגרת מבצע \"ברית אמת\", זוהו הלילה (בין שישי לשבת) שיגורים לעבר ישראל. בעקבות זאת, פיקוד העורף פרסם התרעה מקדימה לתושבים בשורה ארוכה של אזורים ברחבי הארץ. לפי ההודעה, ייתכן שיופעלו התרעות בדקות הקרובות במרחבים הבאים: דן, ירקון, שרון, חפר, ירושלים, בית שמש, השפלה, דרום השפלה, לכיש, מערב לכיש, יהודה, שומרון, בקעה, ים המלח, מרכז הנגב ודרום הנגב. מוקדם יותר הלילה, עם פתיחת המערכה באיראן, נשמעו אזעקות יזומות ברחבי הארץ ובמקביל נשלחו הודעות ישירות לטלפונים הניידים של האזרחים. בצה\"ל הבהירו כי מטרת ההתרעה הייתה להגביר את מוכנות הציבור לאפשרות של ירי טילים לעבר ישראל. בתום הערכת מצב הוחלט להעביר את כלל אזורי הארץ ממדרג של פעילות מלאה למדרג של פעילות הכרחית. במסגרת ההנחיות נאסרו התקהלויות, פעילות חינוכית וחברתית וכן פעילות במקומות העבודה, למעט במשק החיוני. ההנחיות נקבעו החל מהלילה בשעה 01:00 ועד ליום ראשון, 3 בינואר, בשעה 20:00. במקביל, עיריית ירושלים הודיעה על פתיחת כלל המקלטים הציבוריים ברחבי העיר. בצה\"ל קראו לציבור לגלות ערנות, לנהוג באחריות ולהישמע להנחיות פיקוד העורף בפלטפורמות הרשמיות.",
    "url": "https://www.maariv.co.il/news/military/article-1404759",
    "time": "Fri, 01 Jan 2027 23:21:31 GMT",
@@ -13650,15 +13599,6 @@
    "time": "Wed, 30 Dec 2026 22:19:11 +0200",
    "ts": 1798661951.0,
    "src": "ynet"
-  },
-  {
-   "id": "maariv-article-1404112",
-   "title": "בג\"ץ קורא להשתמש בחוק המאבק בטרור נגד הפורעים היהודים בג'אלוד",
-   "text": "בג\"ץ פרסם הערב (רביעי) שתי החלטות ביניים, בעתירות של פלסטינים נגד צה\"ל והמדינה. העותרים מבקשים מכוחות הבטחון וצה\"ל לפעול ולהתערב למנוע אלימות פורעים יהודים נגדם בכפרים פלסטינים ביהודה ושומרון בעקבות אירועי פרעות של יהודים בכפר ג'אלוד וכפר בורקה. נשיא בית המשפט העליון, יצחק עמית, ציין: \"חוק המאבק בטרור מקנה סמכויות - הגיע העת לעשות שימוש באמצעיים מנהליים במקרים המתאימים\". עתירה אחת היא בהקשר של שלושה בתים פלסטינים באזור הכפר ג'אלוד. \"שוב נדרשים אנו לדון באלימות פורעים ישראלים בהקשר של שלושת הבתים באזור הכפר ג'אלוד שבשטח B\", כתב הנשיא עמית, שתיאר השתלשלות אירועים אלימה נגד פלסטינים וגם נגד צה\"ל על ידי הפורעים היהודים. נשיא העליון מפרט את טענות העותרים, ומציין שרובם לא הוכחשו על ידי המדינה וצה\"ל: \"באפריל 2026 החלו הפורעים להתנכל לעותרים הפלסטינים, תוך שהם עושים בחצרות בתיהם של העותרים כבתוך שלהם, בשוּרה של מעשי אלימות חמורה שהביאה למצור דה-פקטו על בתיהם של העותרים ולניתוקם מהסביבה - לרבות באמצעות חסימת דרכי גישה וניתוק קו המים. בלית ברירה, נאלצו העותרים לעזוב את בתיהם בחודש יולי 2026 בעקבות הפלישה האלימה ומעשי הבריונות שהופעלו כנגדם על ידי הפורעים\".  עמית המשיך בתיאור רצף האירועים, וכתב שלאחר שהעותרים עזבו את בתיהם, \"פרצו הפורעים לביתו של אחד הפלסטינים תוך פריצת חור בקיר הבית וניתצו דלתות וחלונות\". \"לאחר למעלה משבועיים\", כתב הנשיא, \"הגיעו כוחות צה\"ל למקום וסילקו את הפורעים מביתו של העותר הראשון. או-אז עברו הפורעים לביתו של העותר השני ולאחר שסולקו ממנו על ידי כוחות צה\"ל, עברו לביתו של העותר השלישי וגם שם גרמו נזקים\". בהמשך דבריו תיאר כי כוחות צה\"ל נכנסו לסרוגין למקום, אך ביום ב24.8, כאשר יצאו הכוחות מבתי העותרים 1 ו-2, חזרו הפורעים ונכנסו לבתים - והכל כאשר חיילי צה\"ל נמצאים בסמוך למקום. בג\"ץ הורה לצה\"ל, הריבון בשטח, לתאם את חזרת העותרים תוך 14 יום - ולהכניס איתם ציוד ואספקה. בלילה שבין ה-28 ל-29 בספטמבר השנה הודיעו צה\"ל ושר הבטחון לעותרים בהתראה קצרה, \"מהרגע להרגע\", כי הם יכולים לחזור לבתיהם. אך אז הגיעו, לפי הדיווח, בין מאה למאתיים פורעים למקום והחלה הפרת סדר אלימה במקום מצד הפורעים - שהבעירו צמיגים ונהגו באלימות קשה כלפי העותרים 1 ו-2, כנגד אשתו של העותר 1 וכלפי כוחות הביטחון במקום, בין היתר יידו אבנים לעבר הכוחות. כוחות מג\"ב בשטח, נכתב, ירו עשרות רימוני גז, רימוני הלם ואף כדורי ספוג אל עבר הפורעים, עקב סכנת חיים שנשקפה מהם. עוד נמסר כי כאשר אזלו לכוחות אמצעי התחמושת המיועדים לאירועים מסוג זה, לוחמי מג\"ב נאלצו לחלץ את העותרים ומשפחתם, תוך שהם מגוננים עליהם בגופם מפני אלימות הפורעים. שלושה לוחמי מג\"ב נפצעו עקב האירוע: לוחם שנפגע ברגלו, לוחם שנפגע בעיניו ולוחם שנפגע בחזהו כתוצאה מיידוי אבנים. במהלך ההתפרעויות נכנסו הפורעים אל בתיהם של העותרים 2-1 והעלו אותם באש. הבתים, כך נכתב, בערו למשך כשבע שעות מבלי שכבאית הוזמנה למקום.  באוקטובר, לפי העתירה, הפורעים שבו למקום - אז נשרף גם ביתו של העותר השלישי. אז בג\"ץ הורה כי יש לאפשר לעותרים להכניס לבתים אנשי מקצוע תוך 14 יום על מנת לאמוד את הנזק, לתכנן כיצד לשפץ את הבתים שניזוקו קשה, ולהעריך מהו פרק הזמן שיידרש על מנת להחזיר את המצב לקדמותו ולהביא את הבתים למצב ראוי למגורים. הנשיא עמית הוסיף: \"דומה כי לשיא, ולמעשה לשפל, הגיעו הדברים, כאשר בלילה שבין ה-25 וה-26 בנובמבר 2026 הגיעו הפורעים באין מפריע עם שופל והרסו קירות, גרם מדרגות ועמודים תומכים בביתו של העותר 1. כל זאת, כפי שכבר צוין לעיל, בסמוך למוצב הצבאי שמשקיף על האזור\". המדינה וצה\"ל הוסיפו שהוחלט, בין היתר, על הצבת כוח צבאי קבוע בסמוך לבתי העותרים לטווח הזמן הקרוב, ועל הקמת כוח ייעודי-משימתי משותף ורב-ארגוני על מנת לטפל בתופעה ולמגרה. הנשיא מתאר כי לדיון נוסף שהתקיים בדצמבר התייצב מפקד אוגדת איו\"ש, תא\"ל קובי הלר, שהצהיר בכנות כי הצבא נכשל במשימה להחזרת העותרים לבתיהם ולהגנה עליהם. מספר שעות לאחר הדיון, הגיעו מספר פורעים לשטח והבעירו צמיגים, \"מעשה מובהק של התגרות שנועד להוכיח מי \"בעל הבית\"\", נכתב.  הנשיא עמית ממשיך: \"שלא בטובתם של העותרים, דומה כי בתיהם הפכו למעין סמל למאבק בין הצבא ובין הפורעים - ולמעשה בין שלטון החוק לבין פורעי חוק\". עוד הוסיף כי \"מבלי לקבוע מסמרות, חלק נכבד מהמעשים שבפנינו נופלים לכאורה לדל\"ת אמותיו של חוק המאבק בטרור. העובדה כי אותם טרוריסטים יהודים אינם בוחלים במתקפות פרועות הן על פלסטינים, הן על חיילים ואנשי מג\"ב - עד כדי העמדתם בסכנת חיים - לא מותירה, על פניו, ספק בעניין זה ומלמדת על המסוכנות הנובעת מהמעשים. \"\"הזליגה\" של אמצעים שונים - כמו ריינג'רים, טרקטורונים ואפילו שופל - אל גורמי טרור אלה, מוסיפה לדאגה העולה מהמעשים עצמם, ומעלה תהיות של ממש באשר למקורות שמהם קיבלו הפורעים את האמצעים הללו\", אמר הנשיא. אולם השופטים, הנשיא עמית, השופט יחיאל כשר והשופטת דפנה ברק-ארז קבעו בשלב זה כי הם לא מקבלים החלטות אופרטיביות ונותנים לכוחות הביטחון את השהות הנדרשת לשם הפעלה וייצוב של המפקדה האחודה החדשה שהוקמה על מנת להתמודד עם הטרור היהודי באזור. \"יעשו הגופים הנוגעים בדבר אם \"יתרגמו\" את ההכרה בכישלון הצבא בהגנה על העותרים ורכושם, לפיצוי של ממש\", נכתב. בעתירה נוספת שעוסקת בכפר הפלשתיני בורקה, עדכנה המדינה כי \"פעם אחר פעם פורקו המאחזים הבלתי חוקיים באזור כאשר לאחר פירוק אחד המאחזים החלה השתוללות רבתי של כ-200 פורעים שתקפו את כוחות הביטחון - יידו אבנים, ריססו גז פלפל, ניקבו צמיגים של רכבים ועוד - מה שהביא גם לפציעתם של שלושה לוחמי מג\"ב\". המאחזים, הוסבר, נבנים פעם נוספת. ולבסוף, טענה המדינה, כי \"נערכים דיונים בדרגים הגבוהים ביותר בנושא הפשיעה הלאומנית\". דחפור מגיע לבית משפחת טובאסי בג'אלוד (צילום :מצלמות אבטחה) לאחר דיון במעמד צד אחד כתבו השופטים: \"התרשמנו היא שזו הפעם. לאחר תקופה ארוכה - ארוכה מדי - הנושא של פשיעה לאומנית כלפי תושבים פלסטיניים באזור יהודה ושומרון זוכה להתייחסות של ממש ולמיקום גבוה בסדר העדיפויות אצל מקבלי ההחלטות בדרגים הגבוהים ביותר. על כך יש לברך, אך בסופו של יום, הדברים ייבחנו הלכה למעשה בתוצאות בשטח\". לבסוף, סיכם הנשיא עמית, \"כפי שציין, ובצדק, ראש מחלקת הבג\"ץים בפתח דבריו בדיון, פשיעה היא עניין למשטרה לענות בו; ואילו טרור הוא גם עניינו של השב\"כ, וחוק המאבק בטרור מקנה גם סמכויות בתחום המינהלי. הגיעה העת זה מכבר לעשות שימוש באמצעים אלה במקרים המתאימים\".",
-   "url": "https://www.maariv.co.il/news/law/article-1404112",
-   "time": "Wed, 30 Dec 2026 20:17:44 GMT",
-   "ts": 1798661864.0,
-   "src": "maariv"
   }
  ]
 }
