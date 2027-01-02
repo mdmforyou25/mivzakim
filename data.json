@@ -1,14 +1,22 @@
 {
  "items": [
   {
+   "id": "i24-israel-iran-operation-live-updates-2027-01-02",
+   "title": "גורם אמריקני ל-i24NEWS: איראן הייתה במרחק שבועות מהשגת חומר לנשק כימי",
+   "text": "המבצע המשותף של ארה\"ב וישראל \"ברית אמת\" יצא לדרך באיראן • דיווחים על ניסיון חיסול של המנהיג העליון מוג'תבא ח'מינאי • רה\"מ איזנקוט: \"המשטר האיץ את מאמציו להתחמש ביכולות גרעיניות\"",
+   "url": "https://www.i24news.tv/he/news/real-time-news/israel-iran-operation-live-updates-2027-01-02",
+   "time": "Sat, 02 Jan 2027 03:58:10 GMT",
+   "ts": 1798862290.0,
+   "src": "i24"
+  },
+  {
    "id": "ynet-rjyenlif7e",
    "title": "ירדן: יירטנו 7 טילים בליסטיים מאיראן",
    "text": "צבא ירדן הודיע כי יירט בהצלחה שבעה טילים בליסטיים ששוגרו מאיראן.",
    "url": "https://www.ynet.co.il/news/article/rjyenlif7e",
    "time": "Sat, 02 Jan 2027 05:52:31 +0200",
    "ts": 1798861951.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969065",
@@ -17,8 +25,7 @@
    "url": "https://www.walla.co.il/news/israel/383969065",
    "time": "Sat, 02 Jan 2027 03:52:19 GMT",
    "ts": 1798861939.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjkzql8f7l",
@@ -27,8 +34,7 @@
    "url": "https://www.ynet.co.il/news/article/rjkzql8f7l",
    "time": "Sat, 02 Jan 2027 05:50:01 +0200",
    "ts": 1798861801.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404799",
@@ -37,8 +43,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1404799",
    "time": "Sat, 02 Jan 2027 03:43:59 GMT",
    "ts": 1798861439.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hkofmg8zql",
@@ -47,8 +52,7 @@
    "url": "https://www.ynet.co.il/news/article/hkofmg8zql",
    "time": "Sat, 02 Jan 2027 05:43:00 +0200",
    "ts": 1798861380.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sjb8oy8fmx",
@@ -57,8 +61,7 @@
    "url": "https://www.ynet.co.il/news/article/sjb8oy8fmx",
    "time": "Sat, 02 Jan 2027 05:41:43 +0200",
    "ts": 1798861303.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hyxixeumxl",
@@ -67,18 +70,7 @@
    "url": "https://www.ynet.co.il/news/article/hyxixeumxl",
    "time": "Sat, 02 Jan 2027 05:35:14 +0200",
    "ts": 1798860914.0,
-   "src": "ynet",
-   "audio": 1
-  },
-  {
-   "id": "i24-israel-iran-operation-live-updates-2027-01-02",
-   "title": "אזעקות ללא הפסקה ברחבי הארץ בעקבות שיגורים מאיראן",
-   "text": "המבצע המשותף של ארה\"ב וישראל \"ברית אמת\" יצא לדרך באיראן • דיווחים על ניסיון חיסול של המנהיג העליון מוג'תבא ח'מינאי • רה\"מ איזנקוט: \"המשטר האיץ את מאמציו להתחמש ביכולות גרעיניות\"",
-   "url": "https://www.i24news.tv/he/news/real-time-news/israel-iran-operation-live-updates-2027-01-02",
-   "time": "Sat, 02 Jan 2027 03:34:52 GMT",
-   "ts": 1798860892.0,
-   "src": "i24",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-ry9lxxlgxg",
@@ -87,8 +79,7 @@
    "url": "https://www.ynet.co.il/news/article/ry9lxxlgxg",
    "time": "Sat, 02 Jan 2027 05:33:53 +0200",
    "ts": 1798860833.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hyj7kglzxl",
@@ -97,8 +88,7 @@
    "url": "https://www.ynet.co.il/news/article/hyj7kglzxl",
    "time": "Sat, 02 Jan 2027 05:32:39 +0200",
    "ts": 1798860759.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404798",
@@ -107,8 +97,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404798",
    "time": "Sat, 02 Jan 2027 03:28:34 GMT",
    "ts": 1798860514.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404797",
@@ -117,8 +106,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404797",
    "time": "Sat, 02 Jan 2027 03:26:48 GMT",
    "ts": 1798860408.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404796",
@@ -127,8 +115,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404796",
    "time": "Sat, 02 Jan 2027 03:26:07 GMT",
    "ts": 1798860367.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1zg0ylzqg",
@@ -137,8 +124,7 @@
    "url": "https://www.ynet.co.il/news/article/b1zg0ylzqg",
    "time": "Sat, 02 Jan 2027 05:25:52 +0200",
    "ts": 1798860352.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjfbtkifmx",
@@ -147,8 +133,7 @@
    "url": "https://www.ynet.co.il/news/article/bjfbtkifmx",
    "time": "Sat, 02 Jan 2027 05:22:35 +0200",
    "ts": 1798860155.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404795",
@@ -157,8 +142,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404795",
    "time": "Sat, 02 Jan 2027 03:22:13 GMT",
    "ts": 1798860133.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-s1sfhjufmx",
@@ -167,8 +151,7 @@
    "url": "https://www.ynet.co.il/news/article/s1sfhjufmx",
    "time": "Sat, 02 Jan 2027 05:18:41 +0200",
    "ts": 1798859921.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404794",
@@ -177,8 +160,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404794",
    "time": "Sat, 02 Jan 2027 03:16:32 GMT",
    "ts": 1798859792.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rku091imml",
@@ -187,8 +169,7 @@
    "url": "https://www.ynet.co.il/news/article/rku091imml",
    "time": "Sat, 02 Jan 2027 05:15:26 +0200",
    "ts": 1798859726.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-S1bfiyUf7x",
@@ -197,8 +178,7 @@
    "url": "https://www.ynet.co.il/news/article/S1bfiyUf7x",
    "time": "Sat, 02 Jan 2027 05:12:08 +0200",
    "ts": 1798859528.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-by9dhtqf7e",
@@ -207,8 +187,7 @@
    "url": "https://www.ynet.co.il/news/article/by9dhtqf7e",
    "time": "Sat, 02 Jan 2027 05:12:00 +0200",
    "ts": 1798859520.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404793",
@@ -217,8 +196,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404793",
    "time": "Sat, 02 Jan 2027 03:11:59 GMT",
    "ts": 1798859519.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hk3q5jlmmg",
@@ -227,8 +205,7 @@
    "url": "https://www.ynet.co.il/news/article/hk3q5jlmmg",
    "time": "Sat, 02 Jan 2027 05:10:47 +0200",
    "ts": 1798859447.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969062",
@@ -237,8 +214,7 @@
    "url": "https://www.walla.co.il/news/israel/383969062",
    "time": "Sat, 02 Jan 2027 03:10:00 GMT",
    "ts": 1798859400.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rylk9ylgxx",
@@ -247,8 +223,7 @@
    "url": "https://www.ynet.co.il/news/article/rylk9ylgxx",
    "time": "Sat, 02 Jan 2027 05:09:46 +0200",
    "ts": 1798859386.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rjnj8yumqx",
@@ -257,8 +232,7 @@
    "url": "https://www.ynet.co.il/news/article/rjnj8yumqx",
    "time": "Sat, 02 Jan 2027 05:08:12 +0200",
    "ts": 1798859292.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404792",
@@ -267,8 +241,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404792",
    "time": "Sat, 02 Jan 2027 03:08:06 GMT",
    "ts": 1798859286.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-ryjvykuf7g",
@@ -277,8 +250,7 @@
    "url": "https://www.ynet.co.il/news/article/ryjvykuf7g",
    "time": "Sat, 02 Jan 2027 05:06:48 +0200",
    "ts": 1798859208.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404791",
@@ -287,8 +259,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404791",
    "time": "Sat, 02 Jan 2027 03:04:36 GMT",
    "ts": 1798859076.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hywwkjlm7e",
@@ -297,8 +268,7 @@
    "url": "https://www.ynet.co.il/news/article/hywwkjlm7e",
    "time": "Sat, 02 Jan 2027 05:04:34 +0200",
    "ts": 1798859074.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969061",
@@ -307,8 +277,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969061",
    "time": "Sat, 02 Jan 2027 03:01:24 GMT",
    "ts": 1798858884.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404720",
@@ -317,8 +286,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1404720",
    "time": "Sat, 02 Jan 2027 03:01:07 GMT",
    "ts": 1798858867.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rym4d1uzxx",
@@ -327,8 +295,7 @@
    "url": "https://www.ynet.co.il/news/article/rym4d1uzxx",
    "time": "Sat, 02 Jan 2027 05:00:58 +0200",
    "ts": 1798858858.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bypiwkiz7g",
@@ -337,8 +304,7 @@
    "url": "https://www.ynet.co.il/news/article/bypiwkiz7g",
    "time": "Sat, 02 Jan 2027 04:59:17 +0200",
    "ts": 1798858757.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjvjljlm7g",
@@ -347,8 +313,7 @@
    "url": "https://www.ynet.co.il/news/article/bjvjljlm7g",
    "time": "Sat, 02 Jan 2027 04:53:54 +0200",
    "ts": 1798858434.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404790",
@@ -357,8 +322,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404790",
    "time": "Sat, 02 Jan 2027 02:52:49 GMT",
    "ts": 1798858369.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bjdfskif7g",
@@ -367,8 +331,7 @@
    "url": "https://www.ynet.co.il/news/article/bjdfskif7g",
    "time": "Sat, 02 Jan 2027 04:52:30 +0200",
    "ts": 1798858350.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-trump-iran-strikes-schumer-democrats",
@@ -377,8 +340,7 @@
    "url": "https://www.i24news.tv/he/news/international/trump-iran-strikes-schumer-democrats",
    "time": "Sat, 02 Jan 2027 02:51:18 GMT",
    "ts": 1798858278.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hyoejj8fml",
@@ -387,8 +349,7 @@
    "url": "https://www.ynet.co.il/news/article/hyoejj8fml",
    "time": "Sat, 02 Jan 2027 04:50:41 +0200",
    "ts": 1798858241.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-skwlbkizqe",
@@ -397,8 +358,7 @@
    "url": "https://www.ynet.co.il/news/article/skwlbkizqe",
    "time": "Sat, 02 Jan 2027 04:48:37 +0200",
    "ts": 1798858117.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1ydmjummx",
@@ -407,8 +367,7 @@
    "url": "https://www.ynet.co.il/news/article/r1ydmjummx",
    "time": "Sat, 02 Jan 2027 04:42:22 +0200",
    "ts": 1798857742.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969059",
@@ -417,8 +376,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969059",
    "time": "Sat, 02 Jan 2027 02:40:23 GMT",
    "ts": 1798857623.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383969058",
@@ -427,8 +385,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969058",
    "time": "Sat, 02 Jan 2027 02:40:00 GMT",
    "ts": 1798857600.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hklmfyumxl",
@@ -437,8 +394,7 @@
    "url": "https://www.ynet.co.il/news/article/hklmfyumxl",
    "time": "Sat, 02 Jan 2027 04:39:10 +0200",
    "ts": 1798857550.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404789",
@@ -447,8 +403,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404789",
    "time": "Sat, 02 Jan 2027 02:33:25 GMT",
    "ts": 1798857205.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404788",
@@ -457,8 +412,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404788",
    "time": "Sat, 02 Jan 2027 02:32:39 GMT",
    "ts": 1798857159.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sjly11jum7g",
@@ -467,8 +421,7 @@
    "url": "https://www.ynet.co.il/news/article/sjly11jum7g",
    "time": "Sat, 02 Jan 2027 04:31:59 +0200",
    "ts": 1798857119.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404787",
@@ -477,8 +430,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404787",
    "time": "Sat, 02 Jan 2027 02:30:47 GMT",
    "ts": 1798857047.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sysyxj8fql",
@@ -487,8 +439,7 @@
    "url": "https://www.ynet.co.il/news/article/sysyxj8fql",
    "time": "Sat, 02 Jan 2027 04:28:43 +0200",
    "ts": 1798856923.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-byhnjphgme",
@@ -497,8 +448,7 @@
    "url": "https://www.ynet.co.il/news/article/byhnjphgme",
    "time": "Sat, 02 Jan 2027 04:28:40 +0200",
    "ts": 1798856920.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-skugjyifql",
@@ -507,8 +457,7 @@
    "url": "https://www.ynet.co.il/news/article/skugjyifql",
    "time": "Sat, 02 Jan 2027 04:26:57 +0200",
    "ts": 1798856817.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-reza-pahlavi-statement-israel-us-operation-iran",
@@ -517,8 +466,7 @@
    "url": "https://www.i24news.tv/he/news/international/middle-east/reza-pahlavi-statement-israel-us-operation-iran",
    "time": "Sat, 02 Jan 2027 02:23:16 GMT",
    "ts": 1798856596.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1404786",
@@ -527,8 +475,7 @@
    "url": "https://www.maariv.co.il/news/military/article-1404786",
    "time": "Sat, 02 Jan 2027 02:20:09 GMT",
    "ts": 1798856409.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bkvj0asfmg",
@@ -537,8 +484,7 @@
    "url": "https://www.ynet.co.il/news/article/bkvj0asfmg",
    "time": "Sat, 02 Jan 2027 04:19:07 +0200",
    "ts": 1798856347.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rjqjcrbmqx",
@@ -547,8 +493,7 @@
    "url": "https://www.ynet.co.il/news/article/rjqjcrbmqx",
    "time": "Sat, 02 Jan 2027 04:17:04 +0200",
    "ts": 1798856224.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rj7z7asmxe",
@@ -577,8 +522,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404785",
    "time": "Sat, 02 Jan 2027 02:12:58 GMT",
    "ts": 1798855978.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404784",
@@ -587,8 +531,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404784",
    "time": "Sat, 02 Jan 2027 02:12:08 GMT",
    "ts": 1798855928.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-byfv2rsmxx",
@@ -2545,7 +2488,7 @@
   },
   {
    "id": "ynet-bjl5wpqfql",
-   "title": "למה ילדים מוותרים כל כך מהר ואיך מלמדים אותם להתמיד הבספורט? | תוכן גולשים",
+   "title": "למה ילדים מוותרים כל כך מהר ואיך מלמדים אותם להתמיד בספורט? | תוכן גולשים",
    "text": "\"אני לא טוב בזה\". את המשפט הזה אני שומעת כמעט בכל אימון. מה שמפתיע אותי בכל פעם מחדש הוא כמה מעט זמן עובר מהרגע שבו ילד מנסה לעשות משהו בפעם הראשונה ועד שהוא מגיע למסקנה הזאת. לפעמים מספיק ניסיון אחד שלא צלח. אני לא חושבת שהילדים של היום עצלנים. הם פשוט גדלים בעולם שבו הכל קורה מיד. לוחצים ומקבלים, ואם משהו לא מספיק מעניין, גוללים הלאה. על מסלול האתלטיקה אין לאן לגלול. צריך לנסות, ואז לנסות שוב, ולפעמים לחכות לא מעט זמן עד שרואים תוצאות.   כמי שהתחרתה בריצות קצרות ובקפיצה לרוחק במדי נבחרות אוקראינה וישראל, הדבר החשוב ביותר שלמדתי כספורטאית, והיום אני מנסה להעביר לילדים שאני מאמנת, הוא איך להמשיך גם כשקשה. אני יכולה לדבר עם הילדים שעה שלמה על חשיבות ההתמדה, אבל ספק אם אצליח להעביר את המסר טוב יותר משנייה אחת על שעון העצר. אותה שנייה שהילד שסיים אחרון בחודש שעבר הצליח לקזז מהזמן שלו. מבחינתי, מרגש באותה מידה לראות ילדה שעד לא מזמן פחדה לקפוץ והיום כבר עושה את זה בכוחות עצמה. ברגע שילד מגלה שהמאמץ שלו השתלם, קל לו יותר להאמין ביכולת שלו להתמודד עם קשיים גם מחוץ למגרש, בלימודים, בבית ובחברה. אחד הדברים שאני מנסה ללמד את הילדים שלי הוא להפריד בין מה שקרה להם בתחרות לבין מה שהם חושבים על עצמם. יש הבדל גדול בין \"הפסדתי היום\" לבין \"אני לא טוב בזה\". מה אפשר לשפר? על מה כדאי לעבוד באימון הבא? אלה השאלות שאני רוצה שיעסיקו אותם בדרך הביתה. אגב, גם לנצח צריך לדעת. קל מאוד לשכוח ברגע של התלהבות שמי שהתחרה מולך השקיע והתאמץ בדיוק כמוך. לדעת לשמוח בהישג שלך בלי לזלזל באחרים הוא שיעור חשוב לא פחות בהתנהגות ספורטיבית. ומה עם משמעת? בעיניי, היא מתחילה הרבה לפני שריקת הזינוק. להגיע בזמן לאימון, לזכור להביא בקבוק מים, להקשיב להוראות, לחכות לתורך ולעודד חבר לקבוצה גם כשאתה בעצמך מתקשה. בעידן שבו ילדים מבלים שעות מול המסכים, שעה אחת של תנועה באוויר הפתוח עם חברים שווה בעיניי יותר מכל אפליקציה. הורים שואלים אותי לא פעם מה הם יכולים לעשות בבית כדי לעזור לילדים להתמיד. העצה הראשונה שלי היא להתאפק קצת. תנו לילד לנסות בעצמו ואל תמהרו לחלץ אותו מכל קושי. כשהוא חוזר מתחרות, תתעניינו גם במאמץ שהשקיע בדרך, ולא רק במקום שבו סיים. ותזכרו שילד שרואה את ההורים שלו מתאמנים, מתאמצים ולא מוותרים, לומד מהם גם בלי שיגידו לו מילה. לא כל ילד שאני מאמנת יהיה אלוף, וזו גם לא המטרה שלי. אבל בפעם הבאה שאותו ילד ינסה משהו ולא יצליח, הייתי רוצה שבמקום להגיד \"אני לא טוב בזה\", הוא ישאל אותי אם אפשר לנסות שוב.  *הכותבת היא מאמנת אתלטיקה בהפועל עמק חפר ובנתניה, לשעבר חברת נבחרות אוקראינה וישראל בריצות קצרות ובקפיצה לרוחק, חברת איגוד המאמנים הישראלי ורעייתו של קופץ המוט דני קרסנוב, שייצג את ישראל בשלוש אולימפיאדות והיה לגבר הישראלי הראשון שהעפיל לגמר אולימפי באתלטיקה, בברצלונה 1992.  גם לכם יש דעה על הספורט בארץ ובעולם? רוצים לכתוב על הקבוצה שלכם, על שחקן אהוב או על נושא שמעסיק אתכם? שלחו לנו את הטורים שלכם לכתובת kick@ynet.co.il, ואולי גם הטור שלכם יתפרסם במדור. אורך הטקסט הרצוי: 250–800 מילים. אין לצרף תמונות, טבלאות או גרפים. אם הטקסט מתייחס לאירוע עתידי – שלחו אותו מספר ימים מראש.",
    "url": "https://www.ynet.co.il/sport/article/bjl5wpqfql",
    "time": "Fri, 01 Jan 2027 18:00:00 +0200",
