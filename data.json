@@ -1,14 +1,22 @@
 {
  "items": [
   {
+   "id": "maariv-article-1404800",
+   "title": "איראן: תקיפות ישראל וארה\"ב השביתו קווי רכבת וכבישים מרכזיים",
+   "text": "הרשויות באיראן דיווחו כי התקיפות הישראליות והאמריקאיות שיבשו צירי תחבורה מרכזיים סמוך לגבולות עם עיראק ואפגניסטן. לפי התקשורת הממלכתית באיראן, תנועת הרכבות באזורים אלה הופסקה, שני כבישים מהירים יצאו מכלל שימוש וגשר מרכזי ניזוק.",
+   "url": "https://www.maariv.co.il/breaking-news/article-1404800",
+   "time": "Sat, 02 Jan 2027 04:07:29 GMT",
+   "ts": 1798862849.0,
+   "src": "maariv"
+  },
+  {
    "id": "walla-383969068",
    "title": "חיל האוויר תוקף אתרי שיגור באיראן",
    "text": "חיל האוויר ממשיך לתקוף אתרי שיגור באיראן ופועל להשגת עליונות אווירית בדרך לטהראן. הטייסים פועלים באזורים רוויי טילי קרקע-אוויר במטרה להסיר איומים ולהשמיד משגרים לפני שיספיקו לשגר לעבר ישראל.",
    "url": "https://www.walla.co.il/news/breaking-news/383969068",
    "time": "Sat, 02 Jan 2027 04:02:22 GMT",
    "ts": 1798862542.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383969067",
@@ -17,8 +25,16 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969067",
    "time": "Sat, 02 Jan 2027 04:01:42 GMT",
    "ts": 1798862502.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
+  },
+  {
+   "id": "ynet-bkryulumqg",
+   "title": "באיראן אישרו את חיסולו של הבכיר עלי באקרי כני",
+   "text": "סוכנות הידיעות האיראנית תסנים דיווחה כי בתקיפות של ארה\"ב וישראל חוסל עלי באקרי כני, שהיה ממלא מקום שר החוץ של איראן אחרי התרסקות המסוק של הנשיא לשעבר אבראהים ראיסי, וכיהן בשנים האלה כסגן מזכיר המועצה לביטחון לאומי. לפי הדיווח בתסנים מותו של כני אושר על ידי \"מקורות המקורבים\" אליו.",
+   "url": "https://www.ynet.co.il/news/article/bkryulumqg",
+   "time": "Sat, 02 Jan 2027 06:01:22 +0200",
+   "ts": 1798862482.0,
+   "src": "ynet"
   },
   {
    "id": "walla-383969066",
@@ -27,8 +43,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969066",
    "time": "Sat, 02 Jan 2027 04:01:20 GMT",
    "ts": 1798862480.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404731",
@@ -37,8 +52,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1404731",
    "time": "Sat, 02 Jan 2027 04:00:36 GMT",
    "ts": 1798862436.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404728",
@@ -47,8 +61,7 @@
    "url": "https://www.maariv.co.il/news/weather/article-1404728",
    "time": "Sat, 02 Jan 2027 04:00:36 GMT",
    "ts": 1798862436.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404706",
@@ -57,8 +70,7 @@
    "url": "https://www.maariv.co.il/news/law/article-1404706",
    "time": "Sat, 02 Jan 2027 04:00:36 GMT",
    "ts": 1798862436.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "i24-weather-forecast-01-02-2027",
@@ -67,8 +79,7 @@
    "url": "https://www.i24news.tv/he/news/weather/weather-forecast-01-02-2027",
    "time": "Sat, 02 Jan 2027 04:00:00 GMT",
    "ts": 1798862400.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "i24-israel-iran-operation-live-updates-2027-01-02",
@@ -77,8 +88,7 @@
    "url": "https://www.i24news.tv/he/news/real-time-news/israel-iran-operation-live-updates-2027-01-02",
    "time": "Sat, 02 Jan 2027 03:58:10 GMT",
    "ts": 1798862290.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-rknxsxufmg",
@@ -87,8 +97,16 @@
    "url": "https://www.ynet.co.il/news/article/rknxsxufmg",
    "time": "Sat, 02 Jan 2027 05:57:44 +0200",
    "ts": 1798862264.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
+  },
+  {
+   "id": "i24-israel-hospitals-emergency-mode",
+   "title": "בעקבות ההסלמה: בתי החולים בישראל עוברים למתכונת חירום וממגנים מחלקות",
+   "text": "לאחר לילה של שיגורים מאיראן ואזעקות, מערכת הבריאות נערכת להמשך מבצע \"ברית אמת\" ומדללת מאושפזים • איכילוב כבר פתח את המתחם התת-קרקעי והעביר את חדרי הלידה והפגייה למרחבים ממוגנים",
+   "url": "https://www.i24news.tv/he/news/news/health/israel-hospitals-emergency-mode",
+   "time": "Sat, 02 Jan 2027 03:55:32 GMT",
+   "ts": 1798862132.0,
+   "src": "i24"
   },
   {
    "id": "ynet-syuwxjlmmg",
@@ -97,8 +115,7 @@
    "url": "https://www.ynet.co.il/news/article/syuwxjlmmg",
    "time": "Sat, 02 Jan 2027 05:54:34 +0200",
    "ts": 1798862074.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rjyenlif7e",
@@ -107,8 +124,7 @@
    "url": "https://www.ynet.co.il/news/article/rjyenlif7e",
    "time": "Sat, 02 Jan 2027 05:52:31 +0200",
    "ts": 1798861951.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969065",
@@ -117,8 +133,7 @@
    "url": "https://www.walla.co.il/news/israel/383969065",
    "time": "Sat, 02 Jan 2027 03:52:19 GMT",
    "ts": 1798861939.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rjkzql8f7l",
@@ -127,8 +142,7 @@
    "url": "https://www.ynet.co.il/news/article/rjkzql8f7l",
    "time": "Sat, 02 Jan 2027 05:50:01 +0200",
    "ts": 1798861801.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404799",
@@ -137,8 +151,7 @@
    "url": "https://www.maariv.co.il/news/world/article-1404799",
    "time": "Sat, 02 Jan 2027 03:43:59 GMT",
    "ts": 1798861439.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hkofmg8zql",
@@ -147,8 +160,7 @@
    "url": "https://www.ynet.co.il/news/article/hkofmg8zql",
    "time": "Sat, 02 Jan 2027 05:43:00 +0200",
    "ts": 1798861380.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sjb8oy8fmx",
@@ -157,8 +169,7 @@
    "url": "https://www.ynet.co.il/news/article/sjb8oy8fmx",
    "time": "Sat, 02 Jan 2027 05:41:43 +0200",
    "ts": 1798861303.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hyxixeumxl",
@@ -167,8 +178,7 @@
    "url": "https://www.ynet.co.il/news/article/hyxixeumxl",
    "time": "Sat, 02 Jan 2027 05:35:14 +0200",
    "ts": 1798860914.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-ry9lxxlgxg",
@@ -177,8 +187,7 @@
    "url": "https://www.ynet.co.il/news/article/ry9lxxlgxg",
    "time": "Sat, 02 Jan 2027 05:33:53 +0200",
    "ts": 1798860833.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hyj7kglzxl",
@@ -187,8 +196,7 @@
    "url": "https://www.ynet.co.il/news/article/hyj7kglzxl",
    "time": "Sat, 02 Jan 2027 05:32:39 +0200",
    "ts": 1798860759.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404798",
@@ -197,8 +205,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404798",
    "time": "Sat, 02 Jan 2027 03:28:34 GMT",
    "ts": 1798860514.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404797",
@@ -207,8 +214,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404797",
    "time": "Sat, 02 Jan 2027 03:26:48 GMT",
    "ts": 1798860408.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404796",
@@ -217,8 +223,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404796",
    "time": "Sat, 02 Jan 2027 03:26:07 GMT",
    "ts": 1798860367.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-b1zg0ylzqg",
@@ -227,8 +232,7 @@
    "url": "https://www.ynet.co.il/news/article/b1zg0ylzqg",
    "time": "Sat, 02 Jan 2027 05:25:52 +0200",
    "ts": 1798860352.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjfbtkifmx",
@@ -237,8 +241,7 @@
    "url": "https://www.ynet.co.il/news/article/bjfbtkifmx",
    "time": "Sat, 02 Jan 2027 05:22:35 +0200",
    "ts": 1798860155.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404795",
@@ -247,8 +250,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404795",
    "time": "Sat, 02 Jan 2027 03:22:13 GMT",
    "ts": 1798860133.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-s1sfhjufmx",
@@ -257,8 +259,7 @@
    "url": "https://www.ynet.co.il/news/article/s1sfhjufmx",
    "time": "Sat, 02 Jan 2027 05:18:41 +0200",
    "ts": 1798859921.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404794",
@@ -267,8 +268,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404794",
    "time": "Sat, 02 Jan 2027 03:16:32 GMT",
    "ts": 1798859792.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rku091imml",
@@ -277,8 +277,7 @@
    "url": "https://www.ynet.co.il/news/article/rku091imml",
    "time": "Sat, 02 Jan 2027 05:15:26 +0200",
    "ts": 1798859726.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-S1bfiyUf7x",
@@ -287,8 +286,7 @@
    "url": "https://www.ynet.co.il/news/article/S1bfiyUf7x",
    "time": "Sat, 02 Jan 2027 05:12:08 +0200",
    "ts": 1798859528.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-by9dhtqf7e",
@@ -297,8 +295,7 @@
    "url": "https://www.ynet.co.il/news/article/by9dhtqf7e",
    "time": "Sat, 02 Jan 2027 05:12:00 +0200",
    "ts": 1798859520.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404793",
@@ -307,8 +304,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404793",
    "time": "Sat, 02 Jan 2027 03:11:59 GMT",
    "ts": 1798859519.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hk3q5jlmmg",
@@ -317,8 +313,7 @@
    "url": "https://www.ynet.co.il/news/article/hk3q5jlmmg",
    "time": "Sat, 02 Jan 2027 05:10:47 +0200",
    "ts": 1798859447.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969062",
@@ -327,8 +322,7 @@
    "url": "https://www.walla.co.il/news/israel/383969062",
    "time": "Sat, 02 Jan 2027 03:10:00 GMT",
    "ts": 1798859400.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-rylk9ylgxx",
@@ -337,8 +331,7 @@
    "url": "https://www.ynet.co.il/news/article/rylk9ylgxx",
    "time": "Sat, 02 Jan 2027 05:09:46 +0200",
    "ts": 1798859386.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rjnj8yumqx",
@@ -347,8 +340,7 @@
    "url": "https://www.ynet.co.il/news/article/rjnj8yumqx",
    "time": "Sat, 02 Jan 2027 05:08:12 +0200",
    "ts": 1798859292.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404792",
@@ -357,8 +349,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404792",
    "time": "Sat, 02 Jan 2027 03:08:06 GMT",
    "ts": 1798859286.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-ryjvykuf7g",
@@ -367,8 +358,7 @@
    "url": "https://www.ynet.co.il/news/article/ryjvykuf7g",
    "time": "Sat, 02 Jan 2027 05:06:48 +0200",
    "ts": 1798859208.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404791",
@@ -377,8 +367,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404791",
    "time": "Sat, 02 Jan 2027 03:04:36 GMT",
    "ts": 1798859076.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-hywwkjlm7e",
@@ -387,8 +376,7 @@
    "url": "https://www.ynet.co.il/news/article/hywwkjlm7e",
    "time": "Sat, 02 Jan 2027 05:04:34 +0200",
    "ts": 1798859074.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969061",
@@ -397,8 +385,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969061",
    "time": "Sat, 02 Jan 2027 03:01:24 GMT",
    "ts": 1798858884.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404720",
@@ -407,8 +394,7 @@
    "url": "https://www.maariv.co.il/news/politics/article-1404720",
    "time": "Sat, 02 Jan 2027 03:01:07 GMT",
    "ts": 1798858867.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-rym4d1uzxx",
@@ -417,8 +403,7 @@
    "url": "https://www.ynet.co.il/news/article/rym4d1uzxx",
    "time": "Sat, 02 Jan 2027 05:00:58 +0200",
    "ts": 1798858858.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bypiwkiz7g",
@@ -427,8 +412,7 @@
    "url": "https://www.ynet.co.il/news/article/bypiwkiz7g",
    "time": "Sat, 02 Jan 2027 04:59:17 +0200",
    "ts": 1798858757.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bjvjljlm7g",
@@ -437,8 +421,7 @@
    "url": "https://www.ynet.co.il/news/article/bjvjljlm7g",
    "time": "Sat, 02 Jan 2027 04:53:54 +0200",
    "ts": 1798858434.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404790",
@@ -447,8 +430,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404790",
    "time": "Sat, 02 Jan 2027 02:52:49 GMT",
    "ts": 1798858369.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-bjdfskif7g",
@@ -457,8 +439,7 @@
    "url": "https://www.ynet.co.il/news/article/bjdfskif7g",
    "time": "Sat, 02 Jan 2027 04:52:30 +0200",
    "ts": 1798858350.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-trump-iran-strikes-schumer-democrats",
@@ -467,8 +448,7 @@
    "url": "https://www.i24news.tv/he/news/international/trump-iran-strikes-schumer-democrats",
    "time": "Sat, 02 Jan 2027 02:51:18 GMT",
    "ts": 1798858278.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-hyoejj8fml",
@@ -477,8 +457,7 @@
    "url": "https://www.ynet.co.il/news/article/hyoejj8fml",
    "time": "Sat, 02 Jan 2027 04:50:41 +0200",
    "ts": 1798858241.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-skwlbkizqe",
@@ -487,8 +466,7 @@
    "url": "https://www.ynet.co.il/news/article/skwlbkizqe",
    "time": "Sat, 02 Jan 2027 04:48:37 +0200",
    "ts": 1798858117.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-r1ydmjummx",
@@ -497,8 +475,7 @@
    "url": "https://www.ynet.co.il/news/article/r1ydmjummx",
    "time": "Sat, 02 Jan 2027 04:42:22 +0200",
    "ts": 1798857742.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969059",
@@ -507,8 +484,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969059",
    "time": "Sat, 02 Jan 2027 02:40:23 GMT",
    "ts": 1798857623.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383969058",
@@ -517,8 +493,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969058",
    "time": "Sat, 02 Jan 2027 02:40:00 GMT",
    "ts": 1798857600.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hklmfyumxl",
@@ -527,8 +502,7 @@
    "url": "https://www.ynet.co.il/news/article/hklmfyumxl",
    "time": "Sat, 02 Jan 2027 04:39:10 +0200",
    "ts": 1798857550.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404789",
@@ -537,8 +511,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404789",
    "time": "Sat, 02 Jan 2027 02:33:25 GMT",
    "ts": 1798857205.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "maariv-article-1404788",
@@ -547,8 +520,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404788",
    "time": "Sat, 02 Jan 2027 02:32:39 GMT",
    "ts": 1798857159.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sjly11jum7g",
@@ -557,8 +529,7 @@
    "url": "https://www.ynet.co.il/news/article/sjly11jum7g",
    "time": "Sat, 02 Jan 2027 04:31:59 +0200",
    "ts": 1798857119.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404787",
@@ -567,8 +538,7 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404787",
    "time": "Sat, 02 Jan 2027 02:30:47 GMT",
    "ts": 1798857047.0,
-   "src": "maariv",
-   "audio": 1
+   "src": "maariv"
   },
   {
    "id": "ynet-sysyxj8fql",
@@ -577,8 +547,7 @@
    "url": "https://www.ynet.co.il/news/article/sysyxj8fql",
    "time": "Sat, 02 Jan 2027 04:28:43 +0200",
    "ts": 1798856923.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-byhnjphgme",
@@ -587,8 +556,7 @@
    "url": "https://www.ynet.co.il/news/article/byhnjphgme",
    "time": "Sat, 02 Jan 2027 04:28:40 +0200",
    "ts": 1798856920.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-skugjyifql",
@@ -597,8 +565,7 @@
    "url": "https://www.ynet.co.il/news/article/skugjyifql",
    "time": "Sat, 02 Jan 2027 04:26:57 +0200",
    "ts": 1798856817.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-reza-pahlavi-statement-israel-us-operation-iran",
@@ -13638,33 +13605,6 @@
    "time": "Wed, 30 Dec 2026 13:07:35 GMT",
    "ts": 1798636055.0,
    "src": "walla"
-  },
-  {
-   "id": "i24-santos-goalkeeper-found-dead-boating-accident",
-   "title": "אחרי שניימאר הציע את מסוקו הפרטי לחיפושים: נמצאה גופתו של השוער הברזילאי שטבע בלב ים",
-   "text": "בתום שעות ארוכות של חיפושים בהשתתפות חיל הים, צוללנים ורחפנים - אושר היום מותו של דיוגנס ויניסיוס דה סילבה, בן 25, לאחר שסירה ששכרה משפחתו התהפכה סמוך לחוף • באסון הכבד נספו גם אמו, בנו מיגל בן 11 החודשים והמטפלת של המשפחה • על פי דיווחים, חברו לקבוצה ניימאר הציע את המסוק שלו לטובת החיפושים",
-   "url": "https://www.i24news.tv/he/news/sport/santos-goalkeeper-found-dead-boating-accident",
-   "time": "Wed, 30 Dec 2026 13:07:01 GMT",
-   "ts": 1798636021.0,
-   "src": "i24"
-  },
-  {
-   "id": "srugim-101020495-התפתחות-מפתיעה-בפרשת-הטלפון-של-הפצרית",
-   "title": "התפתחות מפתיעה בפרשת הטלפון של הפצ״רית",
-   "text": "בית המשפט דחה את תביעתה של נועה איתיאל, שאיתרה את מכשיר הטלפון של הפצ”רית לשעבר יפעת תומר-ירושלמי, נגד איש התקשורת יוסי דוידוב מגלי ישראל. איתיאל דרשה לקבל את הפרס הכספי שהובטח למי שיאתר את המכשיר, אך מסרה אותו לידי המשטרה ולא לידי דוידוב, כפי שלטענתו נדרש בתנאי ההצעה",
-   "url": "https://www.srugim.co.il/101020495-התפתחות-מפתיעה-בפרשת-הטלפון-של-הפצרית",
-   "time": "Wed, 30 Dec 2026 13:06:40 GMT",
-   "ts": 1798636000.0,
-   "src": "srugim"
-  },
-  {
-   "id": "maariv-article-1403987",
-   "title": "המומחית מזהירה - האיום האמיתי על איראן מגיע מבפנים",
-   "text": "המומחית לזירה האיראנית דוקטור תמר עילם גינדין, סיפקה הצצה קטנה לחיי האיראני הממוצע. בשיחה עם בן כספית וינון מגל בתוכניתם ב-103fm העריכה כי לאיראן יש מספיק צרות גם בלי עוד מלחמה על הראש, ואיך המשבר בקובה קשור לכל התסבוכת הזו. האם המלחמה באיראן תתחדש? עילם גינדין לא עוצרת את נשימתה:  \"כשמלחמה נגמרת, נראה כאילו ההתחדשות שלה זה עניין של מתי ולא של האם\", אמרה, \"אבל מאז קרו כמה דברים, ועוד מעט טראמפ מאבד מכוחו בארצות הברית. אז אני כבר לא כל כך בטוחה שזה מתי. הדמוקרטים עושים לו את המוות אפילו על התקיפה בקובה\".  (function(){const e=document.querySelector('iframe[src*=\"103\"]');let t=!1;const n={title:document.title,url:window.location.href,referrer:document.referrer};e&&!t&&\"postMessage\"in window&&(e.onload=function(){e.contentWindow.postMessage(n,\"https://103embed.maariv.co.il\"),t=!0})})();  עילם גינדין הסבירה כי קובה ואיראן קשורות: \"זה שיש ציר בין כמה מדינות, גם במזרח התיכון וגם בדרום אמריקה, שמתנגדות לארצות הברית, זה לא דבר חדש. גם במשך שנים ונצואלה הייתה אחת המדינות היחידות בעולם שאיראנים יכלו להיכנס אליה בלי ויזה\", אמרה. \"מעניין שגם בשנה שעברה, יום אחרי שטראמפ איים על הרפובליקה האסלאמית, הוא חטף את מדורו כדי להמחיש שהוא רציני\". \"משפחה עם שני עובדי מדינה לא סוגרת את החודש\" בהמשך סיפרה על החיים הקשים של האיראני הפשוט: \"המחירים עולים כל הזמן. עכשיו התפרסם המדד לחודש האחרון, בשנה האחרונה המחירים עלו ביותר מפי שניים, כל מחירי המזון, וגם בגלל שהדולר עלה פי שניים בשנה האחרונה\". היא פירטה: \"חישבתי את זה בשקלים לא מזמן: שכר מינימום הוא פחות מ־200 שקלים, ועובד מדינה ממוצע מרוויח משהו כמו 300 שקלים בחודש, כאשר קו העוני הוא משהו כמו 620 שקלים בחודש. כלומר, גם משפחה שיש בה שני עובדי מדינה לא סוגרת את החודש. שאלתי חבר, הוא אומר שהם מוסיפים יותר מים למרק\", אמרה.  אבל המשטר הטוטליטרי מפגין כמובן ביטחון עצמי. עילם גינדין המחישה את זה באמצעות אנקדוטה ממדינה שכנה. \"אחת הדוגמאות שאני אוהבת לצטט, היא דווקא לא מאיראן, אלא מעיראק. המילים הראשונות של סדאם לחיילים האמריקאים שהוציאו אותו מהבור היו, 'אני נשיא עיראק ואני מוכן למשא ומתן'\".",
-   "url": "https://www.maariv.co.il/news/politics/article-1403987",
-   "time": "Wed, 30 Dec 2026 13:02:47 GMT",
-   "ts": 1798635767.0,
-   "src": "maariv"
   }
  ]
 }
