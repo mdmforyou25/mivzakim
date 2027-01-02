@@ -1,14 +1,40 @@
 {
  "items": [
   {
+   "id": "ynet-r1ydmjummx",
+   "title": "ליברמן: לפנינו ימים מאתגרים - הגיע זמן המעשים",
+   "text": "שר הביטחון אביגדור ליברמן אמר בהצהרה ראשונה עם פתיחת מבצע \"ברית אמת\" כי \"נגמר זמן הדיבורים - הגיע זמן המעשים\". הוא ציין כי \"צה\"ל וצבא ארה\"ב פועלים כתף אל כתף כדי להסיר את האיום הקיומי מעל מדינת ישראל. יש לנו את היכולות ואת אורך הנשימה להשלים את המשימה. אזרחי ישראל, לפנינו ימים מאתגרים. מערכי ההגנה פועלים במלוא עוצמתם, אך ההגנה אינה הרמטית. אני קורא לכם להישמע בקפדנות להנחיות פיקוד העורף - הן מצילות חיים - ולהימנע מתיעוד והפצת מיקומי נפילות, המסייעים לאויב\".",
+   "url": "https://www.ynet.co.il/news/article/r1ydmjummx",
+   "time": "Sat, 02 Jan 2027 04:42:22 +0200",
+   "ts": 1798857742.0,
+   "src": "ynet"
+  },
+  {
+   "id": "walla-383969059",
+   "title": "ליברמן: \"נגמר זמן הדיבורים - הגיע זמן המעשים\"",
+   "text": "שר הביטחון וממלא מקום ראש הממשלה אביגדור ליברמן אמר בהצהרה עם פתיחת מבצע \"ברית אמת\" כי צה\"ל וצבא ארצות הברית פועלים יחד להסרת האיום הקיומי מעל ישראל. לדבריו, מערכת הביטחון נערכה למערכה במשך חודשים ויש לה את היכולות ואורך הנשימה להשלמת המשימה. ליברמן הזהיר כי הימים הקרובים יהיו מאתגרים וקרא לציבור להישמע להנחיות פיקוד העורף.",
+   "url": "https://www.walla.co.il/news/breaking-news/383969059",
+   "time": "Sat, 02 Jan 2027 02:40:23 GMT",
+   "ts": 1798857623.0,
+   "src": "walla"
+  },
+  {
+   "id": "walla-383969058",
+   "title": "טראמפ: הסיכוי שחמינאי חוסל עומד על 50-50, אולי 70-30",
+   "text": "נשיא ארצות הברית דונלד טראמפ אמר בשיחה עם הניו יורק טיימס כי ארצות הברית תקפה מתחם שבו, לפי ההערכות, התקיימה פגישה בהשתתפות המנהיג העליון של איראן מוג'תבא חמינאי ומפקד משמרות המהפכה. לדבריו, הסיכוי ששניהם חוסלו עומד על \"50-50, אולי 70-30\". טראמפ הוסיף כי ייתכן שהתשובה תתברר בתוך 24 עד 48 שעות, ואמר: \"נדע כשהגופה תוצא\". מדבריו עולה כי ארצות הברית היא שניסתה לחסל את חמינאי.",
+   "url": "https://www.walla.co.il/news/breaking-news/383969058",
+   "time": "Sat, 02 Jan 2027 02:40:00 GMT",
+   "ts": 1798857600.0,
+   "src": "walla"
+  },
+  {
    "id": "ynet-hklmfyumxl",
    "title": "ארה\"ב: הטלנו את \"אם כל הפצצות\" על אי איראני; טראמפ: \"סיכוי 50-50 שמוג'תבא חוסל\"",
    "text": "צבא ארה\"ב הודיע כי במהלך השעה הראשונה לחידוש הלחימה הוטלה פצצת GBU-43 (\"אם כל הפצצות\") על \"אי איראני ששימש את משמרות המהפכה (IRGC) לאיום על שכנותיה האזוריות ועל כלי שיט מסחריים העוברים במצר הורמוז\". עוד נמסר כי \"התקיפה כוונה לנוכחות משמרות המהפכה באי\". במקביל, הנשיא דונלד טראמפ אמר בריאיון ל\"ניו יורק טיימס\" כי הסיכוי שהמנהיג העליון של איראן מוג'תבא חמינאי חוסל עומד על \"50-50, אולי 70-30\". לדבריו, \"נדע תוך 24 שעות, אולי 48, כשיוציאו את הגופה\".",
    "url": "https://www.ynet.co.il/news/article/hklmfyumxl",
    "time": "Sat, 02 Jan 2027 04:39:10 +0200",
    "ts": 1798857550.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404789",
@@ -37,8 +63,7 @@
    "url": "https://www.ynet.co.il/news/article/sjly11jum7g",
    "time": "Sat, 02 Jan 2027 04:31:59 +0200",
    "ts": 1798857119.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404787",
@@ -57,8 +82,7 @@
    "url": "https://www.ynet.co.il/news/article/sysyxj8fql",
    "time": "Sat, 02 Jan 2027 04:28:43 +0200",
    "ts": 1798856923.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-byhnjphgme",
@@ -67,8 +91,7 @@
    "url": "https://www.ynet.co.il/news/article/byhnjphgme",
    "time": "Sat, 02 Jan 2027 04:28:40 +0200",
    "ts": 1798856920.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-skugjyifql",
@@ -77,8 +100,7 @@
    "url": "https://www.ynet.co.il/news/article/skugjyifql",
    "time": "Sat, 02 Jan 2027 04:26:57 +0200",
    "ts": 1798856817.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-reza-pahlavi-statement-israel-us-operation-iran",
@@ -87,8 +109,7 @@
    "url": "https://www.i24news.tv/he/news/international/middle-east/reza-pahlavi-statement-israel-us-operation-iran",
    "time": "Sat, 02 Jan 2027 02:23:16 GMT",
    "ts": 1798856596.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1404786",
@@ -107,8 +128,7 @@
    "url": "https://www.ynet.co.il/news/article/bkvj0asfmg",
    "time": "Sat, 02 Jan 2027 04:19:07 +0200",
    "ts": 1798856347.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rjqjcrbmqx",
@@ -117,8 +137,7 @@
    "url": "https://www.ynet.co.il/news/article/rjqjcrbmqx",
    "time": "Sat, 02 Jan 2027 04:17:04 +0200",
    "ts": 1798856224.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rj7z7asmxe",
@@ -127,8 +146,7 @@
    "url": "https://www.ynet.co.il/news/article/rj7z7asmxe",
    "time": "Sat, 02 Jan 2027 04:15:43 +0200",
    "ts": 1798856143.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rjqr2crf7l",
@@ -137,8 +155,7 @@
    "url": "https://www.ynet.co.il/news/article/rjqr2crf7l",
    "time": "Sat, 02 Jan 2027 04:12:58 +0200",
    "ts": 1798855978.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404785",
@@ -167,8 +184,7 @@
    "url": "https://www.ynet.co.il/news/article/byfv2rsmxx",
    "time": "Sat, 02 Jan 2027 04:10:53 +0200",
    "ts": 1798855853.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-bkkziarzmg",
@@ -177,8 +193,7 @@
    "url": "https://www.ynet.co.il/news/article/bkkziarzmg",
    "time": "Sat, 02 Jan 2027 04:07:45 +0200",
    "ts": 1798855665.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969055",
@@ -187,8 +202,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969055",
    "time": "Sat, 02 Jan 2027 02:02:18 GMT",
    "ts": 1798855338.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-hjs00trhgxe",
@@ -197,8 +211,7 @@
    "url": "https://www.ynet.co.il/news/article/hjs00trhgxe",
    "time": "Sat, 02 Jan 2027 03:59:12 +0200",
    "ts": 1798855152.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404782",
@@ -217,8 +230,7 @@
    "url": "https://www.ynet.co.il/news/article/bjevu0szmx",
    "time": "Sat, 02 Jan 2027 03:56:16 +0200",
    "ts": 1798854976.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404781",
@@ -237,8 +249,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969053",
    "time": "Sat, 02 Jan 2027 01:53:31 GMT",
    "ts": 1798854811.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "maariv-article-1404780",
@@ -257,8 +268,7 @@
    "url": "https://www.ynet.co.il/news/article/r1lhiarf7x",
    "time": "Sat, 02 Jan 2027 03:46:44 +0200",
    "ts": 1798854404.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-by3u8chgme",
@@ -267,8 +277,7 @@
    "url": "https://www.ynet.co.il/news/article/by3u8chgme",
    "time": "Sat, 02 Jan 2027 03:45:02 +0200",
    "ts": 1798854302.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-national-security-council-travel-warning-iran",
@@ -277,8 +286,7 @@
    "url": "https://www.i24news.tv/he/news/news/national-security-council-travel-warning-iran",
    "time": "Sat, 02 Jan 2027 01:42:59 GMT",
    "ts": 1798854179.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "maariv-article-1404779",
@@ -297,8 +305,7 @@
    "url": "https://www.ynet.co.il/news/article/hkv11sasm7l",
    "time": "Sat, 02 Jan 2027 03:40:07 +0200",
    "ts": 1798854007.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404778",
@@ -317,8 +324,7 @@
    "url": "https://www.ynet.co.il/news/article/bj9l4crz7e",
    "time": "Sat, 02 Jan 2027 03:36:06 +0200",
    "ts": 1798853766.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-sjwzx0hz7l",
@@ -327,8 +333,7 @@
    "url": "https://www.ynet.co.il/news/article/sjwzx0hz7l",
    "time": "Sat, 02 Jan 2027 03:32:11 +0200",
    "ts": 1798853531.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "walla-383969052",
@@ -337,8 +342,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969052",
    "time": "Sat, 02 Jan 2027 01:30:35 GMT",
    "ts": 1798853435.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383969051",
@@ -347,8 +351,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969051",
    "time": "Sat, 02 Jan 2027 01:29:44 GMT",
    "ts": 1798853384.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383969050",
@@ -357,8 +360,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969050",
    "time": "Sat, 02 Jan 2027 01:28:41 GMT",
    "ts": 1798853321.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-skf2wcrmxx",
@@ -367,8 +369,7 @@
    "url": "https://www.ynet.co.il/news/article/skf2wcrmxx",
    "time": "Sat, 02 Jan 2027 03:27:56 +0200",
    "ts": 1798853276.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404777",
@@ -387,8 +388,7 @@
    "url": "https://www.i24news.tv/he/news/news/education/education-ministry-emergency-mode-iran-operation",
    "time": "Sat, 02 Jan 2027 01:25:15 GMT",
    "ts": 1798853115.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "walla-383969047",
@@ -397,8 +397,7 @@
    "url": "https://www.walla.co.il/news/israel/383969047",
    "time": "Sat, 02 Jan 2027 01:24:18 GMT",
    "ts": 1798853058.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "walla-383969049",
@@ -407,8 +406,7 @@
    "url": "https://www.walla.co.il/news/breaking-news/383969049",
    "time": "Sat, 02 Jan 2027 01:22:54 GMT",
    "ts": 1798852974.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "i24-hagari-national-spokesperson-appointment",
@@ -417,8 +415,7 @@
    "url": "https://www.i24news.tv/he/news/news/hagari-national-spokesperson-appointment",
    "time": "Sat, 02 Jan 2027 01:20:46 GMT",
    "ts": 1798852846.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-rkbelrbfqg",
@@ -427,8 +424,7 @@
    "url": "https://www.ynet.co.il/news/article/rkbelrbfqg",
    "time": "Sat, 02 Jan 2027 03:18:27 +0200",
    "ts": 1798852707.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hk6caabgqx",
@@ -437,8 +433,7 @@
    "url": "https://www.ynet.co.il/news/article/hk6caabgqx",
    "time": "Sat, 02 Jan 2027 03:16:18 +0200",
    "ts": 1798852578.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-by1wkarfqe",
@@ -447,8 +442,7 @@
    "url": "https://www.ynet.co.il/news/article/by1wkarfqe",
    "time": "Sat, 02 Jan 2027 03:15:08 +0200",
    "ts": 1798852508.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404776",
@@ -477,8 +471,7 @@
    "url": "https://www.ynet.co.il/news/article/hkmo2abfml",
    "time": "Sat, 02 Jan 2027 03:12:54 +0200",
    "ts": 1798852374.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-skycr6sz7x",
@@ -487,8 +480,7 @@
    "url": "https://www.ynet.co.il/news/article/skycr6sz7x",
    "time": "Sat, 02 Jan 2027 03:11:29 +0200",
    "ts": 1798852289.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-s16u9psgqe",
@@ -497,8 +489,7 @@
    "url": "https://www.ynet.co.il/news/article/s16u9psgqe",
    "time": "Sat, 02 Jan 2027 03:10:24 +0200",
    "ts": 1798852224.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "i24-labor-ministry-essential-workers-mobilization",
@@ -507,8 +498,7 @@
    "url": "https://www.i24news.tv/he/news/economic/labor-ministry-essential-workers-mobilization",
    "time": "Sat, 02 Jan 2027 01:08:37 GMT",
    "ts": 1798852117.0,
-   "src": "i24",
-   "audio": 1
+   "src": "i24"
   },
   {
    "id": "ynet-ry0itpbfxe",
@@ -517,8 +507,7 @@
    "url": "https://www.ynet.co.il/news/article/ry0itpbfxe",
    "time": "Sat, 02 Jan 2027 03:08:14 +0200",
    "ts": 1798852094.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404774",
@@ -537,8 +526,7 @@
    "url": "https://www.ynet.co.il/news/article/ah3t7kdna",
    "time": "Sat, 02 Jan 2027 03:06:16 +0200",
    "ts": 1798851976.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-b1y76pbzml",
@@ -547,8 +535,7 @@
    "url": "https://www.ynet.co.il/news/article/b1y76pbzml",
    "time": "Sat, 02 Jan 2027 03:05:42 +0200",
    "ts": 1798851942.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "maariv-article-1404773",
@@ -577,8 +564,7 @@
    "url": "https://www.walla.co.il/news/israel/383969042",
    "time": "Sat, 02 Jan 2027 01:01:47 GMT",
    "ts": 1798851707.0,
-   "src": "walla",
-   "audio": 1
+   "src": "walla"
   },
   {
    "id": "ynet-bksj2arg7x",
@@ -587,8 +573,7 @@
    "url": "https://www.ynet.co.il/news/article/bksj2arg7x",
    "time": "Sat, 02 Jan 2027 03:01:15 +0200",
    "ts": 1798851675.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-rkbyjasmmg",
@@ -597,8 +582,7 @@
    "url": "https://www.ynet.co.il/news/article/rkbyjasmmg",
    "time": "Sat, 02 Jan 2027 02:59:06 +0200",
    "ts": 1798851546.0,
-   "src": "ynet",
-   "audio": 1
+   "src": "ynet"
   },
   {
    "id": "ynet-hkgy9aszql",
@@ -13643,33 +13627,6 @@
    "time": "Wed, 30 Dec 2026 11:47:30 GMT",
    "ts": 1798631250.0,
    "src": "walla"
-  },
-  {
-   "id": "walla-383968639",
-   "title": "בפעם השלישית: הוארך מעצרו של החשוד באיומים על ח\"כ יונתן שלו",
-   "text": "בית משפט השלום בקריות האריך היום (רביעי) בפעם השלישית את מעצרו של דניאל אסרף, בן 28 מקריית ביאליק, החשוד באיומים ובהסתה לאלימות נגד ח\"כ יונתן שלו. סנגוריתו טענה כי הוא מכחיש שפרסם את הפוסט המיוחס לו וכי מדובר באדם ש\"לא מסוגל לפגוע בזבוב\". השופט קבע כי החשד הסביר מבוסס, כי נשקפת מאסרף מסוכנות וכי קיים חשש לשיבוש החקירה.",
-   "url": "https://www.walla.co.il/news/breaking-news/383968639",
-   "time": "Wed, 30 Dec 2026 11:46:20 GMT",
-   "ts": 1798631180.0,
-   "src": "walla"
-  },
-  {
-   "id": "walla-383968638",
-   "title": "לזימי תכנס דיון מיוחד בעקבות אלימות נוער הגבעות: \"בני נוער לא ינוצלו עוד למטרות לאומניות\"",
-   "text": "שרת העבודה והרווחה נעמה לזימי הודיעה היום (רביעי) כי תכנס ישיבה מיוחדת בעקבות התגברות האלימות מצד נוער הגבעות והחשש מזליגת תקציבי מדינה למסגרות לא מפוקחות בתקופת הקואליציה הקודמת. הדיון יעסוק בגיבוש מענים חינוכיים וטיפוליים ובהידוק הפיקוח על כספי המשרד. \"אציב גבול ערכי - ותקציבי - חד משמעי, ולא נאפשר לכספי ציבור להגיע למימון או עידוד של פשיעה לאומנית ואלימות\", הצהירה.",
-   "url": "https://www.walla.co.il/news/breaking-news/383968638",
-   "time": "Wed, 30 Dec 2026 11:46:10 GMT",
-   "ts": 1798631170.0,
-   "src": "walla"
-  },
-  {
-   "id": "maariv-article-1403967",
-   "title": "הרכבת האווירית לישראל נמשכת: שרי החוץ של אוסטריה, גרמניה והודו יגיעו לירושלים",
-   "text": "למעריב נודע כי שר החוץ יאיר לפיד יארח בשבוע הבא את שרי החוץ של אוסטריה וגרמניה, ובהמשך ינואר צפוי להגיע גם שר החוץ ההודי. במוקד הביקורים יעמדו בין היתר גיבוש חלופה לכוח יוניפי\"ל בלבנון, שיקום היחסים עם אירופה וקידום שיתופי פעולה כלכליים ואסטרטגיים.",
-   "url": "https://www.maariv.co.il/breaking-news/article-1403967",
-   "time": "Wed, 30 Dec 2026 11:45:46 GMT",
-   "ts": 1798631146.0,
-   "src": "maariv"
   }
  ]
 }
